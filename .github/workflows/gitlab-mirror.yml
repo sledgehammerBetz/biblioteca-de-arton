@@ -9,6 +9,7 @@ on:
   push:
     branches: ["**"]
     tags: ["**"]
+  workflow_dispatch:
 
 jobs:
   mirror:
@@ -26,4 +27,5 @@ jobs:
             echo "GITLAB_TOKEN ou GITLAB_REPO não configurado; espelho pulado."; exit 0
           fi
           git remote add gitlab "https://oauth2:${GITLAB_TOKEN}@gitlab.com/${GITLAB_REPO}.git"
-          git push gitlab "HEAD:${GITHUB_REF}" --force
+          git push gitlab --force --all
+          git push gitlab --force --tags
