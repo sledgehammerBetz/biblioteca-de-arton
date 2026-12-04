@@ -1,0 +1,255 @@
+{
+  "folder": "iGhsT6mLySZ7nItm",
+  "name": "Machado do abismo",
+  "type": "arma",
+  "_id": "A4si1lrv5jeF1s3h",
+  "img": "icons/weapons/axes/axe-double-evil.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Este machado de lâmina dupla é feito de metal negro e emite um leve brilho púrpura. É um <em>machado de batalha macabro formidável</em>. Você pode gastar uma ação de movimento e 3 PM para invocar uma onda de energia abissal. Quando faz isso, criaturas a sua escolha em um raio de 9m sofrem 4d8 pontos de dano de essência e ficam abaladas por 1 rodada (Vontade CD For ou Des reduz o dano à metade e evita a condição).</p>",
+      "unidentified": ""
+    },
+    "source": "T20 - Heróis de Arton (pág. 258)",
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "automationtags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "carregado": true,
+    "espacos": 1,
+    "peso": 0,
+    "qtd": 1,
+    "preco": 36000,
+    "pv": {
+      "value": 0,
+      "max": 0
+    },
+    "rd": 0,
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "consume": {
+      "amount": 0,
+      "mpMultiplier": false,
+      "target": "",
+      "type": ""
+    },
+    "alcance": "",
+    "upgrades": {
+      "melhoria1": "macabre",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": "",
+      "encanto1": "formidable",
+      "encanto2": "",
+      "encanto3": ""
+    },
+    "enableAutoUpgrades": true,
+    "rolls": [
+      {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+          [
+            "1d20",
+            ""
+          ],
+          [
+            "luta",
+            ""
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+      },
+      {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d8",
+            "corte"
+          ],
+          [
+            "@for",
+            ""
+          ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+      }
+    ],
+    "ataques": 0,
+    "equipado": 0,
+    "equipado2": {
+      "slot": 0,
+      "type": "hand"
+    },
+    "tipoUso": "sim",
+    "proficiencia": "simples",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "uma",
+    "criticoM": 20,
+    "criticoX": 3,
+    "propriedades": {
+      "ada": false,
+      "agi": false,
+      "alo": false,
+      "des": false,
+      "dup": false,
+      "ver": false,
+      "hib": false
+    },
+    "size": "normal"
+  },
+  "effects": [
+    {
+      "name": "Macabro",
+      "description": "Um item macabro é pintado com sangue seco, esculpido na forma de uma caveira ou decorado com pedaços de orelhas, dedos e olhos. Essa aparência assustadora fornece +2 em testes de Intimidação, mas impõe uma penalidade de –2 em testes de Diplomacia.",
+      "tint": "#8b0000",
+      "changes": [
+        {
+          "key": "system.pericias.inti.bonus",
+          "value": "2",
+          "mode": 2,
+          "priority": 0
+        },
+        {
+          "key": "system.pericias.dipl.bonus",
+          "value": "-2",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "upgrade": "macabre",
+          "self": false,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": true,
+      "origin": "Compendium.world.herois-de-arton.Item.A4si1lrv5jeF1s3h",
+      "img": "icons/weapons/axes/axe-double-evil.webp",
+      "_id": "2dVX5cZ5x22kuTgK",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "createdTime": 1759434437038,
+        "modifiedTime": 1759434437038,
+        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+      },
+      "_key": "!items.effects!A4si1lrv5jeF1s3h.2dVX5cZ5x22kuTgK"
+    },
+    {
+      "name": "Formidável",
+      "img": "icons/svg/upgrade.svg",
+      "origin": "Compendium.world.herois-de-arton.Item.A4si1lrv5jeF1s3h",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "_id": "owzwrnGXgKFjqdF1",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "createdTime": 1759434449862,
+        "modifiedTime": 1759434460111,
+        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+      },
+      "_key": "!items.effects!A4si1lrv5jeF1s3h.owzwrnGXgKFjqdF1"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.012",
+    "createdTime": 1759434257456,
+    "modifiedTime": 1759434570883,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!A4si1lrv5jeF1s3h"
+}

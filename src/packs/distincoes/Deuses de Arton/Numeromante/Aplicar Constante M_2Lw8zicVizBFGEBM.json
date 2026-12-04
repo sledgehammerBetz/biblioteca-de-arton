@@ -1,0 +1,268 @@
+{
+  "folder": "6LvTVQuGFwOHhavG",
+  "name": "Aplicar Constante M",
+  "type": "poder",
+  "_id": "2Lw8zicVizBFGEBM",
+  "img": "modules/biblioteca-de-arton/assets/imgur/AsFVdVZ.png",
+  "system": {
+    "description": {
+      "value": "<blockquote><p style=\"text-align:justify\">A Criação foi feita a partir da matemática, que também rege toda magia.</p></blockquote><p style=\"text-align:justify\">No início de cada cena, role 1d4 e anote o resultado. Esse número passa a ser sua Constante M. Suas magias com um teste de resistência ganham o seguinte aprimoramento. +2PM: criaturas que falhem no teste de resistência sofrem uma penalidade na Defesa e em testes de resistência igual a sua Constante M. <br /><em>Pré-requisitos: treinado em Conhecimento e Misticismo, capacidade de lançar magias arcanas de 2º círculo.</em></p><p style=\"text-align:justify\"><span style=\"box-sizing:border-box;user-select:text;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Nota: Para o efeito funcionar na criatura, use o poder (o 1d4 irá ser rolado normalmente) e você deve substituir o \"M\" no efeito, cuidado para não tirar o \"-\", se ele for retirado, vai somar bônus na criatura.</span></p>",
+      "unidentified": ""
+    },
+    "source": "T20 - Deuses de Arton (pág. 114)",
+    "origin": "",
+    "tags": [],
+    "rolltags": [
+      "Numeromante"
+    ],
+    "automationtags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "duracao": {
+      "units": "inst",
+      "value": 0,
+      "special": ""
+    },
+    "range": {
+      "units": "",
+      "value": 0
+    },
+    "alcance": "none",
+    "area": "",
+    "efeito": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [
+      {
+        "name": "Formula",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            ""
+          ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+      }
+    ],
+    "tipo": "distincao",
+    "subtipo": "Numeromante"
+  },
+  "effects": [
+    {
+      "name": "Aplicar Constante M (Penalidade)",
+      "img": "modules/biblioteca-de-arton/assets/imgur/AsFVdVZ.png",
+      "origin": "Compendium.distincoes.distincoes.Item.2Lw8zicVizBFGEBM",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.resistencia",
+          "mode": 2,
+          "value": "0",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "0",
+          "priority": null
+        }
+      ],
+      "_id": "4OtsKFcX9OuI85JT",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.013",
+        "createdTime": 1762637014912,
+        "modifiedTime": 1762911090394,
+        "lastModifiedBy": "kb3DAg2oEyOAvsQI"
+      },
+      "_key": "!items.effects!2Lw8zicVizBFGEBM.4OtsKFcX9OuI85JT"
+    },
+    {
+      "name": "Aplicar Constante M: criaturas que falhem no teste de resistência sofrem uma penalidade na Defesa e em testes de resistência igual a sua Constante M",
+      "img": "icons/svg/upgrade.svg",
+      "origin": "Compendium.distincoes.distincoes.Item.2Lw8zicVizBFGEBM",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "changes": [],
+      "_id": "x3ICM8MXeXxFHk9S",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.013",
+        "createdTime": 1762637156200,
+        "modifiedTime": 1762637170829,
+        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+      },
+      "_key": "!items.effects!2Lw8zicVizBFGEBM.x3ICM8MXeXxFHk9S"
+    },
+    {
+      "name": "Valor da Constante M (Valor Base: 1)",
+      "img": "icons/svg/upgrade.svg",
+      "origin": "Compendium.distincoes.distincoes.Item.2Lw8zicVizBFGEBM",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.resistencia",
+          "mode": 5,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 5,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "_id": "wKOPaZ81JcDPXCgf",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.013",
+        "createdTime": 1762910771385,
+        "modifiedTime": 1762911122535,
+        "lastModifiedBy": "kb3DAg2oEyOAvsQI"
+      },
+      "_key": "!items.effects!2Lw8zicVizBFGEBM.wKOPaZ81JcDPXCgf"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.013",
+    "createdTime": 1762636830459,
+    "modifiedTime": 1762912118911,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!2Lw8zicVizBFGEBM"
+}

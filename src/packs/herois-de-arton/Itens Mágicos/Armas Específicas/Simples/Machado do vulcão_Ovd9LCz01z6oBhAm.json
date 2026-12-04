@@ -1,0 +1,253 @@
+{
+  "folder": "iGhsT6mLySZ7nItm",
+  "name": "Machado do vulcão",
+  "type": "arma",
+  "_id": "Ovd9LCz01z6oBhAm",
+  "img": "icons/weapons/axes/axe-battle-elemental-lava.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Este <em>machado de guerra maciço flamejante formidável</em> tem textura vítrea, com magma rodopiando em seu interior. Você pode gastar uma ação de movimento e 3 PM para causar uma de- tonação vulcânica em um quadrado de 3m em alcance médio. Criaturas nessa área sofrem 3d10 pontos de dano de fogo e ficam em chamas (Ref CD For ou Des reduz à metade e evita a condição).</p>",
+      "unidentified": ""
+    },
+    "source": "T20 - Heróis de Arton (pág. 258)",
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "automationtags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "carregado": true,
+    "espacos": 1,
+    "peso": 0,
+    "qtd": 1,
+    "preco": 54000,
+    "pv": {
+      "value": 0,
+      "max": 0
+    },
+    "rd": 0,
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "consume": {
+      "amount": 0,
+      "mpMultiplier": false,
+      "target": "",
+      "type": ""
+    },
+    "alcance": "",
+    "upgrades": {
+      "melhoria1": "massive",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": "",
+      "encanto1": "flaming",
+      "encanto2": "formidable",
+      "encanto3": ""
+    },
+    "enableAutoUpgrades": true,
+    "rolls": [
+      {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+          [
+            "1d20",
+            ""
+          ],
+          [
+            "luta",
+            ""
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+      },
+      {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d8",
+            "corte"
+          ],
+          [
+            "@for",
+            ""
+          ],
+          [
+            "1d6",
+            "fogo"
+          ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+      }
+    ],
+    "ataques": 0,
+    "equipado": 0,
+    "equipado2": {
+      "slot": 0,
+      "type": "hand"
+    },
+    "tipoUso": "sim",
+    "proficiencia": "simples",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "uma",
+    "criticoM": 20,
+    "criticoX": 3,
+    "propriedades": {
+      "ada": false,
+      "agi": false,
+      "alo": false,
+      "des": false,
+      "dup": false,
+      "ver": false,
+      "hib": false
+    },
+    "size": "normal"
+  },
+  "effects": [
+    {
+      "name": "Maciça",
+      "description": "A arma é feita com material denso, fazendo com que seus golpes tenham impacto terrível. O multiplicador de crítico da arma aumenta em 1 ponto. Uma arma não pode ser maciça e precisa.",
+      "tint": "#800080",
+      "changes": [
+        {
+          "key": "criticoX",
+          "value": "1",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "massive",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Compendium.world.herois-de-arton.Item.Ovd9LCz01z6oBhAm",
+      "img": "icons/weapons/axes/axe-battle-elemental-lava.webp",
+      "_id": "sizRBX8gnJAZKStn",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "createdTime": 1759434588571,
+        "modifiedTime": 1759434588571,
+        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+      },
+      "_key": "!items.effects!Ovd9LCz01z6oBhAm.sizRBX8gnJAZKStn"
+    },
+    {
+      "name": "Formidável",
+      "img": "icons/svg/upgrade.svg",
+      "origin": "Compendium.world.herois-de-arton.Item.Ovd9LCz01z6oBhAm",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "_id": "heyFk6suOw2OHzSa",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "createdTime": 1759434626212,
+        "modifiedTime": 1759434637215,
+        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+      },
+      "_key": "!items.effects!Ovd9LCz01z6oBhAm.heyFk6suOw2OHzSa"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.012",
+    "createdTime": 1759434269550,
+    "modifiedTime": 1759434640729,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Ovd9LCz01z6oBhAm"
+}

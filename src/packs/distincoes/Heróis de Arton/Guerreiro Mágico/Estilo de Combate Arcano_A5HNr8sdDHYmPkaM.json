@@ -1,0 +1,209 @@
+{
+  "folder": "44plVXDCgm87HEiD",
+  "name": "Estilo de Combate Arcano",
+  "type": "poder",
+  "img": "modules/biblioteca-de-arton/assets/imgur/8k7IVnY.jpeg",
+  "system": {
+    "description": {
+      "value": "<blockquote><p>Leves ou pesadas, armaduras fazem parte do treinamento de um guerreiro mágico.</p></blockquote><p>Escolha um estilo de combate entre Encouraçado Místico e Dançarino Marcial. Uma vez feita, essa escolha não pode ser mudada.</p><ul><li><p><strong>Encouraçado Místico:</strong> você pode lançar magias arcanas vestindo armaduras sem precisar de testes de Misticismo e recebe +1 em testes de resistência se estiver de armadura.</p></li><li><p><strong>Dançarino Marcial:</strong> você recebe +1 na Defesa e em rolagens de dano com armas.</p></li></ul><p>Em ambos os casos, os bônus aumentam em +1 para cada outro poder da distinção que você tiver.</p><p><em>Pré-requisitos:</em> habilidade de classe Magias, treinado em Luta.</p><p></p><p><em>Ambos os estilos serão aplicados a ficha, remova manualmente o efeito passivo do estilo indesejado.</em></p>",
+      "unidentified": ""
+    },
+    "source": "T20 - Heróis de Arton (pág. 171)",
+    "origin": "",
+    "tags": [],
+    "rolltags": [
+      "Arcano"
+    ],
+    "automationtags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "duracao": {
+      "units": "inst",
+      "value": 0,
+      "special": ""
+    },
+    "range": {
+      "units": "",
+      "value": 0
+    },
+    "alcance": "none",
+    "area": "",
+    "efeito": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "tipo": "distincao",
+    "subtipo": "Guerreiro Mágico"
+  },
+  "effects": [
+    {
+      "name": "Dançarino Marcial",
+      "img": "modules/biblioteca-de-arton/assets/imgur/8k7IVnY.jpeg",
+      "origin": "Actor.tKIVwwgnt7M7q5Sj.Item.3T9x1EmjQw6vzUZ8",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.modificadores.dano.ad",
+          "mode": 2,
+          "value": "@Arcano",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "@Arcano",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.dano.cac",
+          "mode": 2,
+          "value": "@Arcano",
+          "priority": null
+        }
+      ],
+      "_id": "9ha1RqJHY5sHMQ7o",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.013",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!A5HNr8sdDHYmPkaM.9ha1RqJHY5sHMQ7o"
+    },
+    {
+      "name": "Encouraçado Místico",
+      "img": "modules/biblioteca-de-arton/assets/imgur/8k7IVnY.jpeg",
+      "origin": "Item.ZsgrNySq97W3oXO4",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.pericias.vont.bonus",
+          "mode": 2,
+          "value": "@Arcano",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.refl.bonus",
+          "mode": 2,
+          "value": "@Arcano",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.fort.bonus",
+          "mode": 2,
+          "value": "@Arcano",
+          "priority": null
+        }
+      ],
+      "_id": "BYYwfpeXd3vT67ek",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.013",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!A5HNr8sdDHYmPkaM.BYYwfpeXd3vT67ek"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.013",
+    "createdTime": 1762530830996,
+    "modifiedTime": 1762537284689,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "A5HNr8sdDHYmPkaM",
+  "sort": 200000,
+  "_key": "!items!A5HNr8sdDHYmPkaM"
+}

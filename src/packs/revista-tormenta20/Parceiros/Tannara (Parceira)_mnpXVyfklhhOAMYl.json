@@ -1,0 +1,262 @@
+{
+  "_id": "mnpXVyfklhhOAMYl",
+  "name": "Tannara (Parceira)",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+  "system": {
+    "description": {
+      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Parceira guardiã <strong>mestre</strong>: você recebe <strong>+4 em Sobrevivência</strong>, <strong>redução de frio 10</strong> e a habilidade <em>Filha do Gelo</em>: em terreno ártico, +6 na Defesa e em Acrobacia, Atletismo, Furtividade, Percepção e Sobrevivência, e seus ataques corpo a corpo causam +2d6 de frio.</p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Revista Tormenta20 #17 (pág. 27)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "effects": [
+    {
+      "name": "Tannara (mestre): +4 Sobrevivência, redução de frio 10",
+      "img": "icons/svg/upgrade.svg",
+      "origin": null,
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "_id": "C0TTxQ3zLbhBBr5Z",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.sobr.bonus",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.resistencias.frio.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "createdTime": 1796342400000,
+        "modifiedTime": 1796342400000,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!mnpXVyfklhhOAMYl.C0TTxQ3zLbhBBr5Z"
+    },
+    {
+      "name": "Filha do Gelo (terreno ártico): +6 Defesa e perícias",
+      "img": "icons/svg/upgrade.svg",
+      "origin": null,
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "_id": "2KHdOARagrOfoHNE",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "6",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.acro.bonus",
+          "mode": 2,
+          "value": "6",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.atle.bonus",
+          "mode": 2,
+          "value": "6",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.furt.bonus",
+          "mode": 2,
+          "value": "6",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.perc.bonus",
+          "mode": 2,
+          "value": "6",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.sobr.bonus",
+          "mode": 2,
+          "value": "6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "createdTime": 1796342400000,
+        "modifiedTime": 1796342400000,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!mnpXVyfklhhOAMYl.2KHdOARagrOfoHNE"
+    },
+    {
+      "name": "Filha do Gelo (terreno ártico): +2d6 frio",
+      "img": "icons/svg/upgrade.svg",
+      "origin": null,
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "_id": "L4Rb7P4BpF7DsEp2",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "createdTime": 1796342400000,
+        "modifiedTime": 1796342400000,
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!mnpXVyfklhhOAMYl.L4Rb7P4BpF7DsEp2"
+    }
+  ],
+  "folder": "L4AW8Z5Nrc30UZvt",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.015",
+    "createdTime": 1796342400000,
+    "modifiedTime": 1796342400000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!mnpXVyfklhhOAMYl"
+}

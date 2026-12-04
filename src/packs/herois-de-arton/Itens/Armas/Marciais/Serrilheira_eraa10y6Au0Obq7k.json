@@ -1,0 +1,341 @@
+{
+  "folder": "Uj6BkwowcASGlk1E",
+  "name": "Serrilheira",
+  "type": "arma",
+  "img": "icons/weapons/daggers/dagger-jagged-handguard-black.webp",
+  "system": {
+    "description": {
+      "value": "<p>Este facão largo possui um gume serrilhado e várias rebarbas dispostas ao longo de sua lâmina. Sempre que acerta um ataque com um resultado que ultrapassa a Defesa do alvo por 5 ou mais, você deixa essa criatura vulnerável por 1 rodada e sangrando. Uma serrilheira possui uma aparência bastante agressiva, mesmo para uma arma, por isso impõe –2 em Diplomacia e Enganação, cumulativo com outros efeitos de itens.</p>",
+      "unidentified": ""
+    },
+    "source": "T20 - Heróis de Arton (pág. 221)",
+    "equipado": 0,
+    "equipado2": {
+      "slot": 0,
+      "type": "hand"
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 1,
+    "qtd": 1,
+    "preco": 25,
+    "pv": {
+      "value": 5,
+      "max": 5
+    },
+    "rd": 5,
+    "rolls": [
+      {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+          [
+            "1d20",
+            "",
+            ""
+          ],
+          [
+            "luta",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "dano",
+            ""
+          ],
+          [
+            "@for",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "criticoM": 19,
+    "criticoX": 2,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+      "ada": false,
+      "agi": false,
+      "alo": false,
+      "des": false,
+      "dup": false,
+      "ver": false,
+      "hib": false
+    },
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "",
+      "qtd": "",
+      "special": ""
+    },
+    "consume": {
+      "amount": 0,
+      "mpMultiplier": false,
+      "target": "",
+      "type": ""
+    },
+    "upgrades": {
+      "melhoria1": "",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": "",
+      "encanto1": "",
+      "encanto2": "",
+      "encanto3": ""
+    },
+    "ataques": 0,
+    "proficiencia": "marcial",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "uma",
+    "size": "normal",
+    "enableAutoUpgrades": false,
+    "automationtags": []
+  },
+  "effects": [
+    {
+      "name": "Serrilheira (Penalidade)",
+      "origin": "Item.eraa10y6Au0Obq7k",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        },
+        "ActiveAuras": {
+          "isAura": false,
+          "aura": "None",
+          "nameOverride": "",
+          "radius": "",
+          "alignment": "",
+          "type": "",
+          "customCheck": "",
+          "ignoreSelf": false,
+          "height": false,
+          "hidden": false,
+          "displayTemp": false,
+          "hostile": false,
+          "onlyOnce": false,
+          "wallsBlock": "system"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/daggers/dagger-jagged-handguard-black.webp",
+      "_id": "AWb8ZNQzP8rMEEya",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.dipl.bonus",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.enga.bonus",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!eraa10y6Au0Obq7k.AWb8ZNQzP8rMEEya"
+    },
+    {
+      "name": "Vulnerável",
+      "origin": "Item.eraa10y6Au0Obq7k",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true,
+          "condition": true
+        },
+        "ActiveAuras": {
+          "isAura": false,
+          "aura": "None",
+          "nameOverride": "",
+          "radius": "",
+          "alignment": "",
+          "type": "",
+          "customCheck": "",
+          "ignoreSelf": false,
+          "height": false,
+          "hidden": false,
+          "displayTemp": false,
+          "hostile": false,
+          "onlyOnce": false,
+          "wallsBlock": "system"
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/vulneravel.svg",
+      "_id": "cGEhiLetpwTjJg5i",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.condi",
+          "value": "-2",
+          "mode": 3,
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "vulneravel"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!eraa10y6Au0Obq7k.cGEhiLetpwTjJg5i"
+    },
+    {
+      "name": "Sangrando",
+      "origin": "Item.eraa10y6Au0Obq7k",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true,
+          "condition": true,
+          "category": "metabolismo"
+        },
+        "ActiveAuras": {
+          "isAura": false,
+          "aura": "None",
+          "nameOverride": "",
+          "radius": "",
+          "alignment": "",
+          "type": "",
+          "customCheck": "",
+          "ignoreSelf": false,
+          "height": false,
+          "hidden": false,
+          "displayTemp": false,
+          "hostile": false,
+          "onlyOnce": false,
+          "wallsBlock": "system"
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/sangrando.svg",
+      "_id": "LNI39uAKtPSOJJmY",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "value": "1d6[perda]",
+          "mode": 0,
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "sangrando"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!eraa10y6Au0Obq7k.LNI39uAKtPSOJJmY"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.345",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.002",
+    "createdTime": 1750618507553,
+    "modifiedTime": 1750618507553,
+    "lastModifiedBy": null
+  },
+  "_id": "eraa10y6Au0Obq7k",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!eraa10y6Au0Obq7k"
+}

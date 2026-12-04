@@ -1,0 +1,243 @@
+{
+  "name": "Linhagem Distinta",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/classes/nobre.webp",
+  "effects": [
+    {
+      "name": "Linhagem Distinta: Orgulho custa -1 PM.",
+      "origin": "Item.KcGSPgJU7E3mbkMJ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "_id": "AGgiTz01Trpkuv3I",
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_key": "!items.effects!KcGSPgJU7E3mbkMJ.AGgiTz01Trpkuv3I"
+    },
+    {
+      "name": "Linhagem Distinta: uma vez por cena, dobra o bônus de Orgulho e rola dois dados e usa o melhor resultado.",
+      "img": "icons/svg/upgrade.svg",
+      "origin": "Item.KcGSPgJU7E3mbkMJ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "5"
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "_id": "1iCdtP4uH7fXbqBa",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "@Orgulho#roll",
+          "mode": 1,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "roll",
+          "mode": 0,
+          "value": "kh",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!KcGSPgJU7E3mbkMJ.1iCdtP4uH7fXbqBa"
+    },
+    {
+      "name": "Linhagem Distinta: Orgulho Dobrado",
+      "img": "icons/svg/upgrade.svg",
+      "origin": "Item.KcGSPgJU7E3mbkMJ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "_id": "WhcKqzN5asvw9o08",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        },
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!KcGSPgJU7E3mbkMJ.WhcKqzN5asvw9o08"
+    }
+  ],
+  "folder": "WKeA087Brrh7rShx",
+  "flags": {
+    "core": {}
+  },
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Você descende de uma família ilustre — ou, por suas ações, tornou sua família ilustre. Seja como for, o nome de sua família o inspira a grandes feitos. Quando você usa @UUID[Compendium.tormenta20.poderes.Item.NUezHHlKivTJ6lAd]{Orgulho}, o custo da habilidade diminui em –1 PM. Além disso, uma vez por cena, quando usa Orgulho, você pode gastar +5 PM. Se fizer isso, o bônus fornecido pela habilidade dobra e, ao fazer o teste de perícia afetado por ela, você rola dois dados e usa o melhor resultado. <em>Pré-requisito: 17º nível de nobre.</em></p>",
+      "unidentified": ""
+    },
+    "source": "T20 - Heróis de Arton (pág. 75)",
+    "ativacao": {
+      "execucao": "action",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "car",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "classe",
+    "subtipo": "Nobre",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "compendiumSource": "Compendium.tormenta20.poderes.Item.vkEMHB8LOif8TNlr",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.345",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.002",
+    "createdTime": 1750618316811,
+    "modifiedTime": 1750618316811,
+    "lastModifiedBy": null
+  },
+  "_id": "KcGSPgJU7E3mbkMJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!KcGSPgJU7E3mbkMJ"
+}

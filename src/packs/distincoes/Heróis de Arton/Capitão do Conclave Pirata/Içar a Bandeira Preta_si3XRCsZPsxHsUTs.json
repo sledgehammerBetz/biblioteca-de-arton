@@ -1,0 +1,172 @@
+{
+  "folder": "Us6HxjXAsZBXtef1",
+  "name": "Içar a Bandeira Preta",
+  "type": "poder",
+  "_id": "si3XRCsZPsxHsUTs",
+  "img": "modules/biblioteca-de-arton/assets/imgur/8b4NNUp.png",
+  "system": {
+    "description": {
+      "value": "<p>Uma vez por cena, você pode gastar uma ação de movimento e 5 PM para motivar seus aliados e assustar seus inimigos. Aliados em alcance curto recebem 5 PV e 1 PM temporários para cada poder da distinção que você possui, que duram até o fim da cena. Inimigos em alcance curto ficam abalados por 1d4 rodadas (Vontade CD Car evita). Caso sua bandeira já esteja visível no começo da cena, você pode usar este poder gastando apenas uma ação livre e 3 PM. <em>Pré-requisitos:</em> treinado em Intimidação e Pilotagem, Audácia.</p>",
+      "unidentified": ""
+    },
+    "source": "T20 - Heróis de Arton (pág. 132)",
+    "origin": "",
+    "tags": [],
+    "rolltags": [
+      "Pirata"
+    ],
+    "automationtags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+      "custo": 5,
+      "condicao": "",
+      "execucao": "move",
+      "qtd": "",
+      "special": ""
+    },
+    "duracao": {
+      "units": "inst",
+      "value": 0,
+      "special": ""
+    },
+    "range": {
+      "units": "",
+      "value": 0
+    },
+    "alcance": "none",
+    "area": "",
+    "efeito": "",
+    "resistencia": {
+      "txt": "Vontade evita",
+      "pericia": "",
+      "atributo": "car",
+      "bonus": 0
+    },
+    "rolls": [
+      {
+        "name": "Abalado",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            ""
+          ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+      },
+      {
+        "name": "Pv Temporários",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "5",
+            "curatpv"
+          ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+      },
+      {
+        "name": "Pm Temporários",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "1",
+            "curatpm"
+          ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+      }
+    ],
+    "tipo": "distincao",
+    "subtipo": "Capitão do Conclave Pirata"
+  },
+  "effects": [
+    {
+      "name": "Abalado",
+      "img": "systems/tormenta20/icons/conditions/abalado.svg",
+      "origin": "Item.si3XRCsZPsxHsUTs",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "",
+          "condition": true,
+          "stack": "apavorado",
+          "category": "medo"
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.pericias.*.condi",
+          "value": "-2",
+          "mode": 3,
+          "priority": null
+        }
+      ],
+      "_id": "MQXoVqdM7XrglxDC",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "abalado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.013",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!si3XRCsZPsxHsUTs.MQXoVqdM7XrglxDC"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.013",
+    "createdTime": 1761357097400,
+    "modifiedTime": 1761357281706,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!si3XRCsZPsxHsUTs"
+}

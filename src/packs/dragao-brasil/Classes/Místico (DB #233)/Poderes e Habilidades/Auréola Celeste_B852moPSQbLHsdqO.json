@@ -1,0 +1,196 @@
+{
+  "folder": "cXzvU3L6h8gWoTs9",
+  "name": "Auréola Celeste",
+  "type": "poder",
+  "img": "icons/magic/control/silhouette-aura-energy.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Quando usa uma magia de abjuração ou que cause dano de luz, você pode gastar uma ação de movimento e PM para fazer uma auréola surgir sobre a cabeça de um aliado em alcance curto. A auréola concede 5 PV temporários por PM gasto, desaparecendo quando acabarem os PV ou no final da cena. Além disso, enquanto a auréola durar, o aliado recebe +1 em testes de resistência. <br /><em>Pré-requisito: Afinidade Elemental (luz).</em></p>",
+      "unidentified": ""
+    },
+    "source": "Dragão Brasil #233 (pág. 26)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 1,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": 0,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [
+      {
+        "name": "Auréola Celeste",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "5",
+            "curatpv"
+          ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+      }
+    ],
+    "tipo": "classe",
+    "subtipo": "Místico",
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "automationtags": []
+  },
+  "effects": [
+    {
+      "name": "+5 PV",
+      "img": "icons/svg/upgrade.svg",
+      "origin": "Compendium.world.guia-de-npcs-and-dbs.Item.B852moPSQbLHsdqO",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "_id": "N9VzG1fC4OFBhhjB",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "createdTime": 1759096248119,
+        "modifiedTime": 1759096390599,
+        "lastModifiedBy": "GQP2vhN0Okb2vXTH"
+      },
+      "_key": "!items.effects!B852moPSQbLHsdqO.N9VzG1fC4OFBhhjB"
+    },
+    {
+      "name": "Auréola Celeste",
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "origin": "Compendium.world.guia-de-npcs-and-dbs.Item.B852moPSQbLHsdqO",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "startTime": null,
+        "combat": null
+      },
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.resistencia",
+          "mode": 2,
+          "value": "1"
+        }
+      ],
+      "_id": "VvqB6XrhxjX5dpAX",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "createdTime": 1759096469626,
+        "modifiedTime": 1759096469626,
+        "lastModifiedBy": "GQP2vhN0Okb2vXTH"
+      },
+      "_key": "!items.effects!B852moPSQbLHsdqO.VvqB6XrhxjX5dpAX"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.012",
+    "createdTime": 1756641064857,
+    "modifiedTime": 1759111834611,
+    "lastModifiedBy": null
+  },
+  "_id": "B852moPSQbLHsdqO",
+  "sort": 700000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!B852moPSQbLHsdqO"
+}

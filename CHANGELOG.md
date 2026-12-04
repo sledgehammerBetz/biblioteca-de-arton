@@ -1,0 +1,795 @@
+# Histórico de mudanças
+
+Da versão mais nova para a mais antiga.
+
+## 2.1.0: Livro Básico, livros, aventuras e Dragão Brasil
+
+- **Fontes recriadas**: `src/packs` foi extraído dos packs da 2.0.0 (3.321 itens e 522 pastas, um JSON por documento, mesmos ids), com `package.json` e `tools/` (`backup`, `extract`, `build`, `check`, `compare`, `zip`). Extrair e compilar de novo gera packs idênticos; o conteúdo não mudou.
+- **Novo compêndio Livro Básico** (`livro-basico`, primeiro da pasta Biblioteca de Arton): 71 itens do Tormenta20 Jogo do Ano que o sistema Tormenta20 1.5 não tem. Adaga da Tormenta (Itens Mágicos › Armas Específicas › Simples); A Espada-Deus, A Joia da Alma, O Baralho do Caos, O Olho de Sszzaas e Os Rubis da Virtude (Artefatos); cavalo de guerra, pônei e pônei de guerra (Itens › Animais); as 35 origens como item, com os benefícios ligados aos poderes do sistema (Origens); 8 doenças (Doenças); 16 armadilhas e 3 perigos complexos (Armadilhas e Perigos). Os itens do sistema com nome da 1ª impressão não foram renomeados nem duplicados.
+- **Livros oficiais, itens que faltavam** (118 itens novos, revisão livros × módulo de 03/12):
+  - **Heróis de Arton**: poder de nobre Palavras Ressonantes; complicações Criado na Cidade, Emotivo e Paladar Infantil (Complicações › Gerais); Montaria: Javali Doherita (pasta nova Montarias); capangas Bando Duyshidakk, Esqueletos Animados, Pelotão de Infantaria, Tripulação, Turba de Camponeses e Unidade de Arqueiros (pasta nova Parceiros › Capangas); melhorias Balístico, Brasonado, Deslumbrante, Farpada, Injetora, Pressurizada, Prudente e Usado (pasta nova Itens › Melhorias); Culinária Avançada: 20 ingredientes (Itens › Alimentação › Ingredientes) e 27 pratos especiais com receita e CD (Itens › Alimentação › Pratos Especiais); Idades Variadas: 9 traços de faixa etária (Regras Opcionais › Idade › Faixas Etárias) e 19 complicações de idade (Regras Opcionais › Idade › Complicações de Idade).
+  - **Distinções (Heróis de Arton)**: Ferramenta de Morte, Postura de Combate: Tomada Furtiva e Trazemos a Luz (Cavaleiro do Corvo); Irmão Campestre (Ginete de Namalkah).
+  - **Deuses de Arton**: melhorias Canônico, Conduíte, Devotado, Diligente e Inscrito (pasta nova Itens › Melhorias).
+  - **Ameaças de Arton**: Hiena (Parceiro), Cavalo de Carga (Parceiro), Montaria: Gorlogg e Montaria: Gorlogg Alfa.
+  - **Bestiário de Arton**: magias Megalon (Magias › Universais) e Conjurar Noggs (Magias › Arcanas), Larva de Abelha Guerreira (Itens › Animais) e Penas de Fênix (Itens Mágicos › Acessórios).
+  - **Guia de NPCs**: Montaria: Hippion (pasta nova Montarias); Mestre Luriel, Rainha Euphana, Go Blinn, Molosso Deheoni, Brucutu e Falcão como parceiros (pasta nova Parceiros).
+- **Nomes corrigidos pelo livro** (mesmo id; o nome do arquivo em `src/packs` continua o antigo): Bode Expiatório, Valentia Nata (pág. 91), Casaca de Apetrechos, Máscara de Soldador (pág. 233); Armas da Destruição, Curar o Espírito (pág. 44), Trilha Desimpedida, Perceber Farsas, Espalhar a Corrupção, Tapeçaria da Guerra, Cilício Vivo - Aharadak, Panfleto de Aforismos, Bênção dos Mares, Coragem de Sangue, Linhagem Abençoada Superior; Agarra-me Se Puderes, Arborícola e Abraço de Urso (os links nas raças Moreau também).
+- **Itens das aventuras**: 48 itens que faltavam das aventuras (revisão de 03/12). **Jornadas Heroicas**: Coração de Rubi › Itens › Alquímicos (Antídoto Universal, Elixir da Vida, Pomada Protetora, Tônico Revigorante), Itens › Equipamento de Aventura (Lançador Alquímico), Artefatos (Coração de Rubi), Parceiros (K, Lonien, Masaru Yuudai, Reynard); Guerra Artoniana › Itens › Vestuário (Casaco de Capitão Pirata), Artefatos (Madeixa de Hippion, Zakharin, Tabula Militaris), Montarias (Dai-kabuto); A Libertação de Valkaria › Artefatos (Lágrima de Valkaria, O Desbravador); Fim dos Tempos › Itens › Materiais Especiais (Metal Arco-Íris), Parceiros (Batatino). **Revista Tormenta20**: Itens › Vestuário (Casaco Braseiro), Itens › Materiais Especiais (Vidro Selentino, Tixonessica, Aço Sillariano), Itens Mágicos › Acessórios Específicos (Cetro do Poder Usurpado, Coroa das Serpes), Itens Mágicos › Armas Específicas (Lança do Guerreiro Dragão), Artefatos (Pentalépide de Kryzzaorin, Hexalépide Draco-Real), Parceiros (Durgalinn, Dame Lia, Dennis Stramm, Kobold Corajoso, Mari Labareda, Mari Lanceira, Sir Daran Jamak, Nicanor, Orendir, Safira, Zaldrin Grymnix, Vitrúvio, Tannara, Koivus, Saragi) e Montarias (Serpe de Fogo). **Só Aventuras**: Itens › Alimentação (Fígado de Lagarto-Trovão), Parceiros (Lislah) e a pasta nova Torre dos Pesadelos (Artefatos: Tomo do Pesadelo; Parceiros: Judara), porque a Torre dos Pesadelos não tem pack próprio.
+- **Navios de Guerra Artoniana** (pág. 135): Prosciutto Del Mare, Caronte e Navio Que Nós Compramos Barato, em Jornadas Heroicas › Guerra Artoniana › Itens › Veículos (tesouro com preço, no formato dos veículos do Heróis de Arton; o Navio Barato tem –2 em Pilotagem para ligar ao pilotar).
+- **Itens da Dragão Brasil**: 386 itens novos no pack `dragao-brasil` (revisão DB #143–#233 + Almanaque do Dobrador, 04/12), em 76 pastas novas. Artefatos (O Arsenal #188, Os Perpétuos #183, Frutos do Diabo #194, Aqui Há Dragões #201, Cartas Clow #215 com as 21 cartas da #215, Felina #209); Itens Mágicos (Runas dos Nove Reinos #188, Cristais de Invocação #192, Acessórios); Raças (DB #186–#187: anão de Svartalfheim, elfos de Alfheim, jotunns, Qunari, Vanir) e Raças Variantes (DB #224: Elfo-sombrio, Teju); Origens (DB #186); Classes › Dobrador (Almanaque DB), com 27 habilidades e poderes, Bloqueio de Chi e Modelo Avatar; Classes Variantes (DB #231) › Miragem (Caçador); Condições (DB #219, 21 condições); Armadilhas e Perigos (perigos complexos da #194 e da #207); Itens (DB #187–#221: comidas da #199, Tesouros Curiosos #218, Arsenal do Predador #221); Poderes Gerais (DB #199), Poderes de Classe e Totem Espiritual: Dragão; Parceiros (Dragões de Westeros #207, chocobos #192, Dungeon Meshi #199, Cães das Colinas #229, parceiros das Breves Jornadas a partir da #183, entre outros). Conteúdo anterior ao Jogo do Ano: o das DB #145, #151 e #163 ficou na pasta nova **Pré-Jogo do Ano (DB #145–#163)** (Culinária #145, Anão Tolo #151, Armadilhas #151, Esotéricos #163); o das DB #168–#182 ficou dentro da pasta Pré-Jogo do Ano (DB #166–#182), uma subpasta por matéria: Berserk e Traumas (#168), Costumes (#173), Távola Redonda (#176, com Merlin), Elden Ring (#177), Investigação (#178, com o perigo Interrogar Suspeito), Montaria (#178, com as 5 montarias), Perigos Complexos (#169), Aliados (#179: Arauto e Sábio), Chefe de Fase (#179: Cavaleiro da Lua), Breves Jornadas (#178–#179), Legado do Ódio (#179) › Artefatos (Dente do Oceano), Gênios (#181, com Disparo Gélido) e Magia Elemental (#182, com as outras 10 magias).
+- **Distinções em versão antiga**: no pack `distincoes`, pasta Dragão Brasil, ganharam pastas próprias Lobo Lunar (versão antiga, DB #196), Caçador de Dragões (versão DB #201) e Cavaleiro do Corvo (versão DB #202), com 22 poderes. Os nomes repetidos levam o sufixo da versão, como "(Lobo Lunar)", "(DB #201)" e "(DB #202)", para não confundir com as versões novas.
+- **Sem itens repetidos entre packs**: saíram as cópias de Montaria: Corcel de Comando (Revista Tormenta20 #05), Stagh (Familiar) e Montaria: Hippion (Jornadas Heroicas), Gema de Força (DB #203) e Mestre Luriel (DB #209). Valem as versões do Ameaças de Arton (Corcel, Stagh, Gema) e do Guia de NPCs (Hippion, Mestre Luriel). Ficaram como versão antiga, com sufixo: Lançador Alquímico (DB #166) e Martelo dos Trovões (DB #188).
+- **Correções**: Evasão Aprimorada (Ventanista) e Esquiva Sobrenatural não apontam mais para o compêndio de condições, que não existe no sistema 1.5; Magias (Magimarcialista) tem a fonte certa (Heróis de Arton, pág. 34); Bolsa de Ingredientes, Verdura Gysahl e Lançador Alquímico (DB #166) viraram ferramenta, e Santo Graal e Pelego do Descanso viraram acessório (antes tinham tipo vazio); os parceiros e a montaria do Guia de NPCs usam a fonte "Guia de NPCs (pág. N)", como o resto do pack.
+
+### Efeitos
+- Adaga da Tormenta: Formidável (+2 ataque e dano) e Tumular (+1d8 de trevas na rolagem; opção de +1d8 por 2 PM ao atacar).
+- A Espada-Deus: Atroz, Pungente, Precisa, Ameaçadora e Magnífica como opções ao atacar (ligadas).
+- A Joia da Alma (+3 Inteligência) e O Baralho do Caos (+10 Jogatina): para ligar quando valer.
+- Os Rubis da Virtude: RD 2 e +1 em Fortitude, Reflexos e Vontade (passivo, por rubi).
+- Livros (03/12): pratos especiais como opção ao usar (perícia, ataque, dano, dano de magia, –1 PM) ou PV/PM temporários; Javali do Bosque Enevoado, Salada de Salistick e Torta de Maçã para ligar quando valer.
+- Livros (03/12): faixas etárias com os modificadores de atributo (Protegido dos Deuses, Ímpeto Juvenil, Ai Minhas Costas, O Inverno da Vida); complicações de idade com penalidade fixa (Abatido, Catarata, Dedos Trêmulos, Definhamento, "Devagar, Jovem!", Juntas Duras, Melancólico, "No Meu Tempo...", Rabugento) e Criado na Cidade (–5 Sobrevivência), sempre ligadas.
+- Livros (03/12): parceiros e montarias com efeitos para ligar por nível (deslocamento, perícias, Defesa, carga) e dano extra como opção ao atacar; Tripulação (+1/+2/+5 Pilotagem); Tomada Furtiva (+2 ataque e dano à distância, para ligar); Irmão Campestre (+2/+4/+6 por 1/2/3 PM ao usar perícia); melhorias Pressurizada e Balístico (opção ao atacar), Conduíte, Diligente e Devotado (–1 PM), Canônico (+1 CD) e Inscrito (+1 resistência), para ligar.
+- Aventuras: bônus fixos passivos nos itens vestidos (Casaco de Capitão Pirata, Madeixa de Hippion, Tabula Militaris, Casaco Braseiro com redução de frio 1, Defesa da Pentalépide e da Hexalépide); opções ao usar para CD de magia (Pentalépide, Hexalépide, Lança do Guerreiro Dragão), dano extra (Anticriatura, formas do Desbravador, Masaru, Mari Lanceira, Tannara) e redução de PM (Batatino, Koivus, Saragi, Dennis Stramm); Pomada Protetora dá RD 5 na cena ao usar; Elixir da Vida rola 4d6 de cura; Coração de Rubi, Zakharin e O Desbravador com melhorias e encantos embutidos; parceiros e montarias com efeitos para ligar quando o parceiro estiver com você.
+- Dragão Brasil: 170 itens com efeitos. Bônus fixos passivos em raças, itens vestidos e acessórios; opções ao usar (dano extra, cura, RD, bônus em teste) em artefatos, runas, cristais de invocação e parceiros; parceiros com efeito ao atacar; esotéricos e catalisadores com efeito ao lançar magia; condições da #219 para ligar quando valer.
+
+### Ficou de fora (de propósito)
+- Livro Básico: opções de Forma Selvagem e animais do Totem Espiritual (o sistema já traz todas, com efeitos, nos poderes Forma Selvagem, Forma Selvagem Aprimorada/Superior e Totem Espiritual); doenças, armadilhas e perigos sem efeito (dependem de alvos e condições); preço da Adaga da Tormenta e dos artefatos (o livro não dá).
+- `scripts/lib` e `scripts/historico` (os scripts Python das versões antigas não estavam na pasta do projeto).
+- Livros (03/12), já existem no sistema Tormenta20 1.5.015 e não foram duplicados: Veleiro, Cajado de Batalha, Maça de Guerra, Preparação de Batalha, Liberdade Irrestrita, Montaria: Trobo e as melhorias Penetrante e Potencializador. Gorad Quente, Prato do Aventureiro e Sopa de Peixe estão no sistema (Livro Básico), mas entraram nos Pratos Especiais por trazerem a receita da Culinária Avançada.
+- Livros (03/12), sem efeito: capangas (dano automático não passa pela ficha), Banquete dos Heróis (atributo à escolha), Prato do Aventureiro e Sopa de Peixe (recuperação), complicações que dependem de rolagens ou condições (Desatento, Gota, Memórias Tristes, Pulmão Ruim, Recurvado, Sono Ruim, Teimoso, Tosse, Turrão, Velha Ferida, Emotivo, Paladar Infantil), Ferramenta de Morte e Trazemos a Luz (valor depende do PM gasto ou do teste).
+- Aventuras: Pulmão da Montanha (Coração de Rubi, sem regra própria); A Voz das Marés (nada faltando); parceiros que só "contam como parceiro X" sem benefício próprio (ex.: Klunc, Erneshia, Chèvre, Timm, Senhor Porrada; Ignis e Rexthor entraram pela DB #229); aba "Para decidir" da revisão, por decisão de 04/12: negócios, domínios e cômodos da Torre dos Libertadores (o T20 Toolkit já tem as ferramentas Negócios, Domínios e Bases, com efeitos), montarias de aluguel (só "contam como montaria veterana") e regras de campanha; parceiros das Breves Jornadas (entraram no pack Dragão Brasil). Ficaram só no texto: Coração da Tormenta da lança Coração de Rubi, resistência a dragões, efeitos que dependem de alvo (criaturas divinas, lefeu) e escolhas do jogador.
+- Dragão Brasil: Guardiões Cinzentos (#187, sem regra de T20); Grama Carnívora (#207, só legenda de ilustração); as Cartas Clow da #216 (não estavam na revisão); defensor rochoso desperto (#229, é o guardião veterano genérico); opções da Bênção das Fadas (já estão no texto do item); condição Em Chamas (#219, o sistema já tem). Encantos de arma que dependem do alvo ficaram só no texto. Grupos "para decidir" fora dos quatro aprovados (organizações, reputação, cômodos etc.) não entraram.
+
+## 2.0.0: nome próprio e estrutura de projeto
+
+- **Nome novo**: o módulo passa a se chamar **Biblioteca de Arton**, com id `biblioteca-de-arton`, para se diferenciar do Suplementos de Arton original. A pasta de compêndios também se chama Biblioteca de Arton.
+- **Mesmo conteúdo da 1.9.3-c31**, com os mesmos ids de item. Todos os links entre itens foram atualizados para o id novo.
+- O pack do Guia de NPCs passou de `guia-de-npcs-and-dbs` para `guia-de-npcs`.
+- **Estrutura de projeto**: fontes em `src/packs` (um JSON por documento), compilação com `npm run build`, scripts de manutenção em `scripts/lib`, histórico de scripts em `scripts/historico`, documentação em `docs/estrutura.md`, créditos em `CREDITOS.md`.
+- **Para quem já usava**: ative Biblioteca de Arton e desative "Suplementos de Arton (Corrigido)". Itens já arrastados para fichas continuam funcionando; só o link "veio do compêndio" aponta para o módulo antigo.
+
+## Histórico como Suplementos de Arton (Corrigido), id `suplementos-de-arton-corrigido`
+
+Desde a 1.9.3-c2 o módulo tinha id próprio (`suplementos-de-arton-corrigido`); na c1 ainda era `suplementos-de-arton`.
+
+### 1.9.3-c31: magias, armas e armaduras por tipo; DB sem repetir o oficial
+
+- **Magias** separadas em Arcanas, Divinas e Universais em todas as pastas de magias (Heróis, Ameaças, Deuses e Magias da DB #219).
+- **Armas** por proficiência (Simples, Marciais, Exóticas, de Fogo) também nas armas específicas mágicas do Heróis e da DB, nas armas litúrgicas do Deuses e nas armas da DB #183–#192 (a pasta "Armas Exóticas e de Pólvora" virou "Armas", porque tinha armas simples e marciais). A Boleadeira é arma simples e saiu de Exóticas.
+- **Armaduras e escudos** em Leves, Pesadas e Escudos (itens comuns do Heróis e do Ameaças e armaduras específicas do Heróis).
+- **Itens mágicos soltos** em Armas Específicas, Armaduras & Escudos Específicos e Acessórios Específicos (Ameaças e Guia de NPCs). Na Revista Tormenta20, Itens › Armas, Melhorias e Materiais Especiais.
+- **Classes da DB**: a pasta "Classes (DB #199)" virou "Classes", com uma pasta por classe: Miragem (DB #199), Místico (DB #233, versão final) e Samurai (DB #199), cada uma com a classe e os poderes e habilidades.
+- **Saiu da DB o que já é oficial**: os licantropos da DB #232 (o Bestiário de Arton traz a versão oficial), a Armadura do Devorador da DB #177 (está no Ameaças de Arton) e a magia Controlar Ar da DB #199 (o sistema já tem a versão da errata oficial). Links para esses itens apontam para a versão oficial.
+
+### 1.9.3-c30: cada coisa no seu livro, categoria e tipo
+
+Organização geral para facilitar buscas e o reconhecimento pelo t20-toolkits. Os itens movidos mantêm o mesmo id; só muda o pack (os links entre itens foram atualizados).
+
+- **Um pack para cada livro**: o material que estava em Dragão Brasil › Livros de Aventura e Dragão Brasil › Revista Tormenta20 agora fica nos packs **Jornadas Heroicas** (pastas A Libertação de Valkaria, Coração de Rubi, Guerra Artoniana e Fim dos Tempos), **Uma Visita a Vectora**, **Só Aventuras** e **Revista Tormenta20**. O pack Dragão Brasil ficou só com material da revista Dragão Brasil.
+- **Livro certo**: as 21 Heranças de Suraggel são do Deuses de Arton (p. 36–37) e foram do pack Heróis para Deuses › Raças › Habilidades de Raça › Variantes de Suraggel. 21 itens religiosos do Deuses (p. 48–52) diziam "Ameaças de Arton" na fonte. O chassi Dourado do golem estava repetido no Ameaças; fica só o Chassi Dourado do Deuses (com os atributos), em Deuses › Raças › Habilidades de Raça › Golem. A Ferramenta Agrícola aponta para o Atlas (p. 470). Nas distinções, o Cavaleiro da Redenção (versão Fim dos Tempos) foi para a pasta Jornadas Heroicas.
+- **Tipos**: comidas e bebidas do Heróis, Sashimi de Kraken e Treckod passam a "Comida"; Peçonha Irritante, Fitilho Consagrado e Frasco de Luz passam a alquímico; Assombrado, Cria de Nimb, Maneta, Divindade Exigente e Falastrão passam a complicação (subtipo vazio ou o nome da classe, como as outras); os poderes do Dracomante Real passam a poder de distinção; Golpe Semântico e Andarilho Carregado passam a poder concedido; Exército de um Grupo Só a poder geral; o chassi Ferro a habilidade racial do golem; os Arreios Namalkahnianos deixam de ser armadura leve (acessório). "Molde Pré-Fabricado." perdeu o ponto no nome.
+- **Pastas no mesmo padrão**: no Bestiário, as raças ficam em Raças e suas habilidades em Raças › Habilidades de Raça › <raça> (como no Heróis e no Ameaças); itens em Itens › Alimentação, Alquímicos e Materiais Especiais; o Amuleto de Neruíte em Itens Mágicos › Acessórios; Parceiros e Familiares em pastas separadas. Removidas pastas vazias (Dragão Brasil › Bestiário de Arton, Guia de NPCs › Concedidos).
+
+### 1.9.3-c29: Bestiário de Arton em pack próprio
+
+O Bestiário de Arton é livro oficial, então deixou de ficar dentro do pack Dragão Brasil e ganhou o pack **Bestiário de Arton** (pasta Suplementos de Arton). Os itens mantêm o mesmo id; só muda o pack.
+
+- **Movido para o pack novo**: tudo o que entrou na c27 (raças Elfo-do-Gelo, Lâmia, Manotauro e Salamandra, parceiros, familiares, itens e materiais) e o Vampiro, que agora fica em Raças › Raça: Vampiro.
+- **Vampiro na versão final do livro** (p. 162–163): textos de todas as bênçãos e fraquezas revisados pelo livro. Mudanças em relação à DB #220: Cura Acelerada passa a 10 PV por PM no 11º nível (não é mais escolhida duas vezes), Manto das Sombras exige 5º nível, Drenar Sangue não conta como se alimentar, Natureza Não Viva (alimenta-se só de sangue e prefere dormir de dia), Forma de Lobo e Forma de Morcego funcionam como a Forma Selvagem (o morcego fica com deslocamento 3m). A raça traz a lista de bênçãos e a Dieta de Sangue completa.
+- **Lobisomem** (p. 109–111, Raças › Lobisomem (licantropia)): Licantropia, Aversão a Mitral, Empatia com Lobos, Maldição da Licantropia, Sentidos Aguçados, Transformação Incontrolável, Forma Híbrida (Lobisomem), Forma de Lobo (Lobisomem) e o poder de destino Controlar Licantropia.
+- **Licantropos da DB #232** continuam no pack Dragão Brasil como regra geral para outros licantropos; os itens com o mesmo nome dos do livro ganharam "(DB #232)" no nome.
+
+### Efeitos
+- Sentidos Aguçados (faro e penumbra), Empatia com Lobos (+5 Adestramento, para ligar), Forma Híbrida (+2 Força, para ligar), Forma de Lobo (+2 Força, Médio, 15m, para ligar), Forma de Morcego (deslocamento 3m).
+
+### 1.9.3-c28: lacunas dos livros oficiais
+
+A partir desta versão os livros oficiais têm prioridade. Conferi Heróis, Deuses, Ameaças, Atlas, Bestiário, Guia de NPCs e Guia de Deuses Menores contra o módulo; o Guia de Deuses Menores e os parceiros do Ameaças já estavam completos. Entraram 55 itens novos e 3 foram atualizados:
+
+- **Heróis de Arton** (pack Heróis › Itens): os 15 aparatos de engenhoca (p. 235–236, pasta Aparatos), os veículos Barcaça, Biga de Guerra, Dirigível Goblin e Jangada (p. 243, pasta Veículos) e as 25 mobílias de base (p. 250–251, pasta Mobílias de Base). O item "Tamborete Tapistana" tinha o texto da Trombeta Tapistana e foi renomeado.
+- **Atlas de Arton**: origem Desertor da Supremacia (p. 473), o parceiro Alikunhá (p. 471, com link na origem Andarilho Ubaneri) e as receitas Macarrão de Caravana, Assado Deheoni e Buquê de Thantalla (p. 464, pasta Itens Regionais › Receitas).
+- **Ameaças de Arton**: as Dádivas de Aharadak (p. 60–61, pasta Itens Mágicos › Dádivas de Aharadak): Armadura, Asas, Flagelo, Mente e Olhos do Devorador; e o novo tipo de parceiro Besta de Carga (p. 416). A Armadura do Devorador da DB #177 continua no pack Dragão Brasil com o nome "Armadura do Devorador (DB #177)".
+
+### Efeitos
+- Desertor da Supremacia: treinado em Guerra; +2 nos ataques para ligar quando estiver com espada bastarda e escudo pesado.
+- Macarrão de Caravana: +2 em Fortitude ao consumir.
+- Dádivas: –1 Carisma cada; Mente +1 Int e Sab; Olhos +5 Percepção e visão no escuro; Asas com voo para ligar (ajuste o valor ao seu deslocamento).
+- Besta de Carga: +10, +15 ou +20 espaços de carga por patamar.
+
+### Ficou de fora
+Os encantos novos do Heróis (Crescente, Cronal, Manáfaga e outros), porque o sistema 1.5 ainda não tem encantos; os materiais especiais novos do Ameaças (Casco de Monstro, Couraça de Kaiju, Couro de Bulette, Cristal de Sol, Pena de Kraken) e a melhoria Multifuncional, que já vêm na ficha de item do sistema; serviços (banho quente, ópera, mercenários) e as regras de bases, cômodos, domínios e batalhas, que não são itens.
+
+### 1.9.3-c27: Bestiário de Arton
+
+Material de jogador do Bestiário de Arton (fichas de monstros ficam de fora, o módulo não tem atores). Entraram 52 itens novos e 2 foram atualizados, no pack Dragão Brasil › Bestiário de Arton (na c29 tudo foi para o pack próprio Bestiário de Arton):
+
+- **Raças**: Elfo-do-Gelo (p. 61: Graça de Beluhga, Herança Gélida, Sentidos Glaciais), Lâmia (p. 101: Corpo Felino, Magia das Lâmias, Natureza Predadora, Toque Psíquico), Manotauro (p. 112: Cascos, Chifres, Corpulento, Medo de Altura) e Salamandra (p. 151: Calor Natural, Cauda, Cria das Chamas, Fraqueza Glacial), mais o poder Alma da Fornalha.
+- **Vampiro**: nova bênção Predador Sorrateiro; Chamado das Trevas e a raça Vampiro (Dieta de Sangue) atualizados com o texto do livro (p. 162).
+- **Parceiros**: Abelha-Grifo, Alce, os Aspectos de Azgher, Hyninn, Megalokk, Tenebra e Thwor, Canifado, Chacal, Corcel das Trevas, Coruja-Gigante, os engenhômatos (Aranha, Coruja, Cão e Urso Engenhoca), Golfinho, Grifilho, Grifo Celestial, Hipogrifo, Hipogrifo de Nimb, Lagarto-Elétrico e Texugo.
+- **Familiares**: Vestígio da Encruzilhada, da Transformação e do Limiar (p. 167).
+- **Itens e materiais**: Cera e Mel de Abelha-Grifo, Carapaça de Ankthyr, Veneno Ósseo, Língua Amaldiçoada (catalisador) e Amuleto de Neruíte.
+
+### Efeitos
+- Raças: atributos, deslocamento, tamanho Grande (Lâmia e Manotauro), sentidos, perícias e resistências (frio e fogo 10); Herança Gélida e Calor Natural com dano extra ao usar; Alma da Fornalha imunidade a fogo.
+- Parceiros: um efeito por patamar (iniciante, veterano, mestre) para ligar; Aspecto de Thwor com +1d12 ao usar.
+- Mel (+2 PM), Carapaça de Ankthyr (RD 1 ou 2), Língua Amaldiçoada (+2 CD), Amuleto de Neruíte (RD psíquico 20), Predador Sorrateiro (+5 Furtividade).
+
+### Ficou de fora
+Fichas de monstros e regras de chefe final, Aspecto de Sszzaas (sem texto de parceiro), Gládio e Machado de Lenha (já existiam) e os recursos que só servem como tesouro (glândulas, couros, ovos). Licantropos continua com a versão da DB #232.
+
+### 1.9.3-c26: Jornadas Heroicas, Vectora e Só Aventuras
+
+Revisão do resto da pasta Revistas: os livros de aventura da linha Jornadas Heroicas (A Libertação de Valkaria, Coração de Rubi, Guerra Artoniana, Fim dos Tempos Arcos 1 e 2), Uma Visita a Vectora e Só Aventuras, mais os Encartes e o FAQ. Entraram 71 itens novos e 8 foram atualizados:
+
+- **Distinção Cavaleiro Libertador** (A Libertação de Valkaria, p. 186–187): marca Flâmula do Libertador (com a admissão) e os poderes Inspirar Bravura, Campeão da Deusa, Desafiar o Perigo, Habilidade de Herói e Por Valkaria!. Pack Distinções › Jornadas Heroicas › Cavaleiro Libertador.
+- **Origem Criação dos Deuses e poder Escolhido dos Deuses** (p. 188–191): a origem (espírito, RD 5 de trevas ou luz, +1 PM se o deus for sorteado) e um item por divindade (Escolhido de Aharadak a Escolhido de Wynna, 23 deuses), além do poder geral. Pack Dragão Brasil › Livros de Aventura › A Libertação de Valkaria.
+- **Cavaleiro da Redenção atualizado** para a versão final de Fim dos Tempos Arco 2 (p. 315–316): Presença Protetora vira a marca; Escudo Redentor, Conceder Segunda Chance, Palavras Redentoras (agora Escudo da Fé e Tranquilidade), Provocação Flamejante (+2d6 por PM) e Revoada da Fênix com o texto novo; a admissão foi reescrita. Compartilhar Defesa não existe na versão final e ficou marcado como opção da versão de teste.
+- **Uma Visita a Vectora**: melhorias Bolsos Internos, Tarimbado, Reforjado, Bênção da Guerra e Eletrificada; Pijama Hynne, Figurino Teatral, as esculturas de Zentura, Armadilha Comum, Armadilha Rara, Peça Letal, Instante Engarrafado, Relógio da Memória, Espelho do Futuro, Bússola do Desejo, Orbe da Visão Remota, Areia de Halak-Tûr, Chave Dimensional, Reagente Instável, Essência de Medo e as maldições engarrafadas; os catalisadores Mapa Planar, Cabelo de Fada, Cinzas de Pergaminho Ancestral, Fragmento de Mana Condensada, Nuvem Engarrafada e Pó de Estrela Cadente; os parceiros Coruja Conselheira, Glop de Guarda e os mecanosservos ajudante e guardião.
+- **Coração de Rubi**: Manopla dos Anões, Pingente da Sereia Adormecida, Cálices Encantados de Mulk, Manoplas do Mestre Moldador, Adaga do Último Suspiro e Espada da Tormenta.
+- **Guerra Artoniana**: Arco Élfico (arma exótica), Manto do Viajante e Cabana do Mago. **Fim dos Tempos**: Capa de Couro de Dragão do Esgoto. **Só Aventuras**: Vitarium (pedra bruta e material para esotéricos).
+
+### Efeitos
+- Escolhidos: Arsenal/Keenn (–2 Diplomacia, +1 ataque; toggle para PV abaixo da metade), Marah, Ragnar, Sszzaas, Hyninn, Lin-Wu, Oceano (natação; ajuste o valor), Wynna (escolha o atributo somado aos PM), e opções ao usar em Tauron, Tenebra e Thwor.
+- Criação dos Deuses: RD 5 trevas ligada, RD 5 luz e +1 PM para ligar se for o caso.
+- Inspirar Bravura (+2 no dano, 2 PM), Desafiar o Perigo (ligar quando valer), Habilidade de Herói (ligue o atributo escolhido).
+- Manopla dos Anões (+2 Força, 1 PM), Figurino Teatral (+5 no teste), Nuvem Engarrafada (voo 12m), Pó de Estrela Cadente e Mapa Planar (+2 CD), Bolsos Internos (+2 espaços), Bênção da Guerra (–2 Vontade), Manto do Viajante, Capa de Couro de Dragão do Esgoto, Vitarium, esculturas (PM), Glop de Guarda (RD) e Mecanosservo Guardião (Defesa).
+- Custo e execução preenchidos nos poderes ativados.
+
+### Ficou de fora de propósito
+Já estavam no módulo ou em livro: Presa de Serpente e Éter Elemental (Ameaças de Arton), Pistola-Tambor e Kum’shrak (Guia de NPCs), Andarilho do Horizonte e Vigilante Mascarado (sistema). Também ficaram de fora os serviços das lojas de Vectora (hospedagem, rituais, treinos, tratamentos), o Mapa da Cidade (só vale em Vectora), a Poção Maluca, os navios de Guerra Artoniana, as regras de domínios e batalhas, as regras de campanha de Fim dos Tempos (Lei & Ordem, atividades, metal arco-íris, negócios), os artefatos de história (O Desbravador, Pulmão da Montanha), as fichas de NPCs e criaturas, os Encartes (material de mesa das aventuras) e o FAQ (erratas). Dobrador (adaptação de Avatar), Dado do Panteão e Receitas não são material de Tormenta20 para o módulo.
+
+### 1.9.3-c25: Revista Tormenta20
+
+Revisão das 29 edições da Revista Tormenta20 (campanhas Duelo de Dragões, #01–#20, e Fulgor dos Deuses, #21–#29). São aventuras; o material de jogo que não está em livro nem no módulo entrou assim (16 itens):
+
+- **Raça Naidora (#06)**, os elfos-do-céu: Destreza +2, Carisma +1, Constituição –1; Alma das Nuvens, Asas Emplumadas e Sentidos Élficos (o do sistema). Pack Dragão Brasil › Revista Tormenta20 (#01–#29) › Raça: Naidora (#06).
+- **Distinção Cavaleiro Cerúleo (#06)**: marca Voar é Viver (com a admissão) e os poderes Investida Cerúlea, Acrobacia Aérea, Criar o Firmamento, Proteger Sempre e Nuvem de Aço. Pack Distinções › Revista Tormenta20 › Cavaleiro Cerúleo.
+- **Armas e equipamentos**: Espada Enigma (#06, arma híbrida exótica), Katar (#11), as melhorias Guarda e Tesoura (#11) e o material especial Quitina Razza (#19).
+- **Poderes de combate**: Método Zaratt (#16) e Enigma da Espada (#18).
+
+### Efeitos
+- Asas Emplumadas: ligar ao voar (voo 12m, +2 na Defesa e em Reflexos; 1 PM por rodada).
+- Investida Cerúlea: opção ao atacar, +1d8 no dano, 1 PM. Proteger Sempre: RD 5 e +2 nas resistências ao trocar de lugar, 2 PM. Acrobacia Aérea: ligar quando valer (ajuste o bônus pelos outros poderes).
+- Custo e execução preenchidos em Voar é Viver, Nuvem de Aço, Método Zaratt e nos demais poderes ativados.
+
+### Ficou de fora de propósito
+Já estavam no módulo ou em livro: Coração de Dragão (#13, igual ao da DB #200), Arpão (#17), Pistola-Punhal (#09) e Bomba de Fumaça (#11), estes três do Ameaças de Arton. Também ficaram de fora as recompensas presas à história das aventuras (como as bênçãos da Flor-Luz, #24, e a alabarda Promessa de Cinzas, #22, que não tem ficha) e as fichas de NPCs e criaturas.
+
+### 1.9.3-c24: Gênios como parceiros
+
+Segunda parte do material pré-Jogo do Ano: a matéria "Sim, Amo!" da DB #181. Entraram 7 itens no pack Dragão Brasil, na pasta Pré-Jogo do Ano (DB #166–#182) › Gênios (DB #181):
+
+- **Sim, Amo!** (poder de destino): vínculo com um gênio menor, com as regras de desejo (magias de até 2º círculo das escolas do gênio, teste da perícia associada contra CD 20 + custo em PM, +5 por desejo no mesmo dia).
+- **Seis gênios parceiros**: Gizzehi (fogo, Atletismo), Yazzu (água, Iniciativa), Jairuan (ar, Intuição), Allaraz (luz, Nobreza), Kemooz (terra, Fortitude) e Dabbus (trevas, Intimidação), cada um com as escolas de domínio e a regra do desejo. Fazer um desejo está marcado como ação padrão.
+
+Adaptação: na revista era um "aliado djinn"; aqui é um parceiro, sem patamares. A revista imprimiu as perícias e escolas fora de ordem na página; a correspondência foi conferida pelo texto de cada uma (o "allaraz" é citado pelo nome na de Nobreza).
+
+### 1.9.3-c23: Material pré-Jogo do Ano
+
+Material de Tormenta20 das DBs de antes da revisão Jogo do Ano (#166 a #182) que não saiu em livro. Entraram 44 itens no pack Dragão Brasil, na pasta nova **Pré-Jogo do Ano (DB #166–#182)**, já adaptados ("aliado" virou "parceiro", condições e nomes de habilidades da Jogo do Ano):
+
+- **Golpe Sujo (DB #175)**: Atacar Ferimento, Atacar Inocentes, Cegar, Cortar a Fronte, Decapitar, Eviscerar, Fraturar, Sede de Sangue (Combate) e Explorar Temores (destino).
+- **Ode às Armas (DB #180)**: Alcance Ampliado, Brecha na Guarda, Combatente Veterano, Contraguarda e Estocada Debilitante. Escolas de combate: Arquearia de Lariandhas, Centurião de Tauron, Quebra-Montanhas e Relâmpago de Aço. Mentores: Espírito Guia, origem Mestre Presente (Discípulo de um Campeão) e o parceiro Mentor.
+- **Montaria (DB #178)**: Dividir Fardo.
+- **Magia Elemental (DB #182)**: as quatro Cargas Elementais (Combustão de Mana, Corrosão Concentrada, Dínamo Mágico, Véu do Inverno) e Confluência Elemental (Cargas), a regra de cargas da revista.
+- **Instrumentos e Poderes de Bardo (DB #179)**: Apresentação Avassaladora, Desarranjo, Harmonizar, as Performances (Allegro, Crescendo, Fortíssimo, Prestissimo, Virtuoso, Vivace) e os instrumentos de corda, percussão e sopro com as regras de materiais.
+- **Arco da Fé (DB #177)**: Presa de Coral (Poder).
+- **Itens e Receitas**: Armadura de Couro Selako e Armadura do Devorador (#177), O Escudo de Azgher (#182) e Cozinhar Receita Mágica (#166).
+
+### Efeitos
+- Opções ao atacar, com o custo em PM: Atacar Ferimento, Cegar, Eviscerar, Fraturar, Cortar a Fronte, Decapitar, Brecha na Guarda (+1d6), Estocada Debilitante.
+- Passivos: Combatente Veterano (+1 na margem de ameaça), Arquearia de Lariandhas (ignora RD), Relâmpago de Aço, Quebra-Montanhas (+2d6/+4d6/+6d6 por patamar, ligue o que valer), Centurião de Tauron (−1 PM em Pancada Estonteante), Dividir Fardo (Força em dobro na carga), Armadura de Couro Selako.
+- Cargas Elementais: opção ao lançar magia, uma por carga gasta.
+- Custo e execução preenchidos nos poderes ativados (Performances em ação de movimento, Desarranjo e Harmonizar como reação).
+
+### Ficou de fora de propósito
+Poderes da mesma revista que Heróis de Arton reimprimiu ou revisou: Corte Lacerante, Ressoar, Arte Mágica, Acorde Poderoso (virou Acorde Místico), Esquiva Montada, Treinar Montaria, Montaria Aprimorada, Frio Penetrante e Matador de Gigantes, além dos que já estavam listados na proposta. Lista completa em `docs/proposta-pre-jogo-do-ano.md`.
+
+### 1.9.3-c22: Poderes da Dragão Brasil que faltavam
+
+Revisão de todas as DBs de #183 a #233 atrás de poderes que ficaram de fora. Entraram 52 itens no pack Dragão Brasil:
+
+- **Despertar Ancestral (DB #201)**: as 42 opções do poder de samurai, na pasta Classes (DB #199) › Poderes de Classe (Samurai) › Despertar Ancestral (DB #201). Cada item traz o pré-requisito (melhoria ou encanto da arma ancestral) e a regra geral do Despertar Ancestral. Opções que a revista imprimiu com o título trocado de coluna (Essência Fluida/Prateada, Essência Gélida/Monstruosa, Fulgor Púrpura, Nada Além de Um Assassino, Paradoxo do Gume e Tiro Perfeito) foram conferidas pelo pré-requisito.
+- **Arma Ancestral Adicional (DB #199)**: o único poder de samurai que faltava.
+- **Deuses Caídos (DB #203)**: pasta nova com os 9 poderes concedidos do Panteão antigo: Aura Bélica, Sede de Batalha, Cura Desafiadora e Desprezar Cura (Keenn); Arma de Morte e Toque da Ruína (Ragnar); Legião Tapistana, Músculos Divinos e Proteger os Fracos (Tauron).
+
+### Efeitos
+- Opções ao atacar, com o custo em PM: Corte do Vácuo (dano de essência), Essência Invencível e Dança dos Elementos (+1 passo), Essência Rubi (ignora RD), Lâmina Sedenta (+5), Paradoxo Absoluto (+Sab ou +2×Sab no dano), Paradoxo do Gume (+Sab na margem), Fulgor Púrpura (+1d8 a +5d8), Arma de Morte (+2 de trevas, com contador), Voo da Andorinha, Instinto Destruidor e as demais opções de Despertar Ancestral como lembrete com custo.
+- Ligar quando valer: Essência Lefeu, Essência Virente, Músculos Divinos (+2 For) e Desprezar Cura (ajuste o valor pelo círculo).
+- Passivo: Essência Marinha (+Sab em Atletismo). Essência Gélida dá redução de frio até o fim da cena.
+- Toque da Ruína rola 2d12 de trevas (Fortitude reduz à metade). Custo e execução preenchidos nos poderes ativados.
+
+### Ficou de fora de propósito
+Versões antigas que a própria revista substituiu (Lobo Lunar da #196, trocado pelo Andarilho do Ocaso da #232; playtest do elementalista das #191 e #199, trocado pelo Místico da #233). A lista completa está em `docs/revisao-poderes-db-c21.md`.
+
+### 1.9.3-c21: Efeitos no material da Dragão Brasil
+
+Passada poder por poder (e item por item) nas pastas das versões c18 a c20 do pack Dragão Brasil. 99 efeitos novos em 86 itens, e o custo em PM e a execução preenchidos em mais 33 poderes, para o sistema cobrar o PM ao usar.
+
+### Como os efeitos funcionam
+- **Passivos**: sempre ligados (ex.: Sempre Alerta soma Sabedoria na Iniciativa; Instinto Feral, Robusto e Sábio usam o mesmo bônus do Instinto Selvagem; Costas Largas II; Florete Floral; Glória de Mustaraf).
+- **Ligar quando valer**: ficam desligados na ficha (ex.: Main Gauche, Bravata Heroica cumprida, Defesa Hostil, Sexto Sentido, Gladiomancia, Situação de Barril, Siroco Eterno, Vitória Líquida, Atigili defensivo).
+- **Opções ao usar**: aparecem na janela de uso do ataque, perícia, magia ou poder certo, com o custo em PM quando houver. Ex.: Corte Arterial, Toque Cegante, Flechadas de Impacto, Golpe Aéreo, Herdeiro dos Gigantes, Orgulhoso Como um Dragão, Disfarce Perfeito, Faro de Caçador, Confluência Elemental (escolha do elemento), Palavras Rápidas, Brado Amplo, Encorajar Bravura, Competência Servil.
+- **Redução de custo**: −1 PM na janela de uso do poder ou magia afetada (Desafio Divino em Duelo, Ataque com Escudo II, Guerreiro Santificado, Faro de Caçador em Marca da Presa; e as magias dos itens Coroa de Milghazan, Lâmina do Sono Eterno, Maça de Geltor, Medalhão dos Povos, Mapa de Alastar, Rapieira do Destino; Língua do Trovão em Ataque Extra; Equilíbrio em Golpe Divino).
+- **Cura com rolagem**: Mente Sã em Corpo São (1d10 por PM) e Retomar Fôlego (1d8+1 por 2 PM), com o contador de PM na janela de uso.
+- **Armas**: Lâmina de Espinhos já rola +5 de dano; Vingança Rubra (+2d6 por 1 PM), Revérbero Carmesim (+1d6 de luz por 1d6 PV), Equilíbrio (+5 com as duas mãos) e Alfange dos Milagres (5 PM) têm opção ao atacar.
+- Ataque Furtivo Brutal (Capanga) funciona como o Ataque Furtivo do sistema, com d8 e contador para aumentar o dano.
+
+### Sem efeito (fica no texto)
+Poderes que dependem de situações que o Foundry não acompanha, como reações de aliados, condições em alvos, escolhas feitas na criação, terreno, "uma vez por aventura" ou regras de parceiros. A penalidade de −1 contra habilidades de dragões dos poderes dracônicos também ficou só no texto.
+
+### 1.9.3-c20: Itens e magias da Dragão Brasil
+
+Tudo no pack Dragão Brasil, em três pastas novas. Cada item foi conferido pelo nome com o sistema, Heróis de Arton e Ameaças de Arton antes de entrar.
+
+### Itens Mágicos (pasta com o nome que o T20 Toolkit procura)
+- Armas Específicas (Swordtember, #183 e #184): Valete de Nimb, Guarda Esquelética, Gwurthun, Pilar Primordial, Kiri, Espada da Herança Heroica, Pequena Cobra, Glória de Mustaraf, Florete Floral, Talho de Azgher, Yasidi.
+- Itens Amaldiçoados (#196): Cetro da Permuta Funesta, Coroa de Milghazan, Lâmina do Sono Eterno, Maça de Geltor, Medalhão dos Povos, O Incrível Mapa de Alastar. Cada um traz a regra de itens amaldiçoados no fim do texto.
+- Itens Dracônicos (#200): Escama Companheira, Vitória Líquida, Amuleto do Servo, Braceletes do Guerreiro Dragão, Colar do General Dragão.
+- Arsenal da Alvorada (#221): Corrente Zarihr, Lâmina de Hallias, Revérbero Carmesim.
+- Lâminas de Sir Duncan (#222): Gládio da Alvorada, Lâmina dos Ossos, Rapieira do Destino, Delírio Escarlate, Perdição das Brumas, Língua do Trovão, Vingança Rubra, Alfange dos Milagres, Equilíbrio, Brilhante Feérica (só as estatísticas de Tormenta20; artefatos).
+
+### Equipamentos (DB #183–#192)
+- Armas Exóticas e de Pólvora: At'mokhet, Atigili, MPP, Lâmina de Espinhos (#183, #184); Bazuca, Colete à Prova de Balas e Manopla Explosiva (#189, Caverna do Saber).
+- Materiais, Melhorias e Modificações: Quelícera, Chifre de Monstro, Lanajuste, Lâmina Rúnica, Semente-Espada, Luminosa, Hajalbar, Lâmina-Bruxa, Gorádio, Estampada, Fio-de-Aço (#183, #184); Cano Duplo, Cartucho de Papel, Engraxado, Munição Expansiva, Tambor (#189); Agulha, Cauda-de-Andorinha, Crescente de Lena, Fósforo, Incendiária, Punhal, Rombuda (melhorias de munição, #192).
+
+### Magias (DB #219, Caverna do Saber)
+- Armadura Gélida, Aura Restauradora, Chuva, Necrofogo, Toque Congelante e Ventania Mística, com os aprimoramentos como efeitos (do jeito das magias do sistema) e a definição das condições novas que cada uma usa no fim da descrição.
+
+### Ficaram de fora
+- Bacamarte e Pistola-Punhal (#189): já estão em Ameaças de Arton.
+- Flecha Assobiadora (#192): Heróis de Arton já tem Flechas Assobiadoras.
+- Os aprimoramentos novos da #219 para magias do livro básico (Bênção, Purificação, Queda Suave, Suporte Ambiental, Velocidade e magias de evocação), porque mudariam itens do sistema.
+
+### Efeitos
+- Medalhão dos Povos: +2 em ataque e dano.
+- Desligados, para ligar quando valer: Mapa de Alastar (bônus e maldição), Colete à Prova de Balas (penalidade de armadura).
+- Ao usar: Manopla Explosiva (+2d6 no crítico desarmado).
+- Magias: aprimoramentos de dano (Necrofogo, Toque Congelante), alcance e área, Defesa da Armadura Gélida.
+
+### 1.9.3-c19: Poderes de classe e gerais da Dragão Brasil
+
+Tudo no pack Dragão Brasil. Antes de entrar, cada poder foi conferido nome por nome e pelo texto com Heróis de Arton, o sistema e o próprio módulo. Os que já existem ou foram revisados em Heróis de Arton (às vezes com outro nome, como os Auspícios do druida de Tenebra ou Matador de Monstros) ficaram de fora, para não haver duas versões do mesmo poder.
+
+### Poderes de classe (pasta "Poderes de Classe (DB #185–#212)", uma subpasta por classe)
+- Ladino (#185, #189): Criatividade Técnica, Dança da Capa, Disfarce Perfeito, Esquema: Alvo Elusivo, Esquema: Finta Desconcertante, Travar Armadura, Truque Mágico Aprimorado, Truque Mágico Versátil, Veja Bem, Bomba Improvisada, Matar ou Morrer, Situação de Barril.
+- Bucaneiro (#189, #195, #200): Ainda Tenho uma Bala, Pegou no Chapéu, Vou, Vejo e Disparo, Bravata Heroica, Caneca Cheia, Defesa Desconcertante, Main Gauche, Orgulhoso Como um Dragão.
+- Lutador (#190): Dança de Batalha, Escudo de Punhos, Meditação de Ataque, Mente Sã em Corpo São, Onda de Choque, Passo Leve, Pontos de Pressão (Lutador), Segredo da Essência, Sexto Sentido (Lutador), Toque Cegante.
+- Caçador (#192): Armadilha Oportunista, Carnificina, Corte Arterial, Defesa Hostil, Disparo Distrator, Disparo Retentor, Encurralar Presa, Explorador Marcial, Improvisar Munição, Olhar Vigilante, Predador Solidário, Sempre Alerta, Tiro em Linha.
+- Nobre (#195): Antecipar Ataque, Aproveitar Brecha, Encorajar Bravura, Em Formação, Liderar o Ataque, Ordens Marciais, Palavras Rápidas.
+- Bárbaro (#198): Brado Amplo, Fúria Rodopiante, Instinto Feral, Instinto Furioso, Instinto Indomável, Instinto Sábio, Instinto Robusto, Sem Piedade.
+- Inventor (#198): Catalisador Composto, Catalisador Químico, Compartimento de Carga, Luthier, Saraivada, Traje de Batalha.
+- Arcanista e Cavaleiro (#200): Gerador Elemental, Sopro Elemental, Estandarte do Dragão, Postura de Combate: Dragão Incansável.
+- Druida (#204): Confluência Elemental, Ermos Rubros, Poder Tumular.
+- Poderes raciais de classe (#212), que pedem uma raça como pré-requisito: Encanto Feérico, Familiar Elemental (Qareen), Fúria Primordial, Fúria Trog, Fascínio Rubro, Amigo do Passado, Salmoura, Emboscada Oportuna, Faro de Caçador, Cavaleiro de Mim Mesmo, Desafio Divino, Devoção Finntroll, Anatomia Natural, Coragem dos Pampas, Sangue Ofídico (Druida), Herdeiro dos Gigantes, Armadura de Suporte, Síntese Goblin, Furtividade Murídea, Táticas Hobgoblin, Pele Grudenta, Abundância dos Pequeninos, Inspirar Medo, Mestra dos Sussurros, Aura de Arrependimento, Devoção de Muitos, Protetor.
+
+### Poderes dracônicos (pasta "Poderes Dracônicos (DB #200)")
+- Coração de Dragão e os 12 poderes gerais que o pedem: Asas do Dragão, Competência Servil, Conhecimento Dracônico, Covil Portátil, Garras Dracônicas, Instinto Dracônico, Senhor dos Céus (Dracônico), Sentidos Dracônicos (Poder), Servo do Ocaso, Servo da Proteção, Servo dos Segredos, Vigor Dracônico.
+
+### Escolas de combate (pasta "Escolas de Combate (DB #190)")
+- 10 escolas, que contam como poderes de combate: Caminho Pacificador, Cheiro do Medo, Coração da Montanha, Escudo da Luz, Folha no Vento, Garra do Dragão, Gladiador Imperial, Lâmina da Lua, Siroco Eterno, Tigre Branco Devora o Céu.
+
+### Efeitos
+- Bônus fixos: Coração de Dragão, Conhecimento Dracônico, Servo da Proteção, Servo dos Segredos, Sentidos Dracônicos, Vigor Dracônico, Instinto Dracônico, Folha no Vento.
+- Ao usar: Garras Dracônicas, Instinto Dracônico (garras), Dragão Incansável, Garra do Dragão, Lâmina da Lua, Coração da Montanha, Salmoura, Sem Piedade.
+- Desligados, para ligar quando valer: Senhor dos Céus, Dança de Batalha.
+
+### 1.9.3-c18: Material experimental da Caverna do Saber
+
+Tudo no pack Dragão Brasil. A própria revista avisa que esse material está em teste e pode mudar se for publicado oficialmente.
+
+### Classes variantes (pasta "Classes Variantes (DB #222–223)")
+- Comandante (variante de nobre) e Sentinela (variante de arcanista), DB #222; Capanga (variante de ladino) e Cruzado (variante de clérigo), DB #223.
+- Cada uma tem o item de classe (PV, PM, perícias, tabela de níveis e marcação "Variante", como as de Heróis de Arton) e a pasta "Habilidades de Classe" só com as habilidades novas. As que funcionam "como a classe básica" ficam indicadas na descrição.
+- Sentinela: 4 PV e 5 PM por nível.
+
+### Raças variantes (pasta "Raças Variantes (DB #224)")
+- Anão da Superfície (Int +1 no lugar de Sab +1; Somente o Necessário no lugar de Conhecimento das Rochas).
+- Feérico (humano com Bênção das Fadas no lugar de Versátil).
+- Medusa Dracônica (Int +2, Car +1; Natureza Elemental e Olhar Místico no lugar de Natureza Venenosa e Olhar Atordoante).
+- As raças concedem as habilidades certas ao entrar na ficha. Elfo-do-gelo, Elfo-sombrio e Teju ficaram de fora por serem "e se?" fora do cânone.
+
+### Poderes de combate (pasta "Poderes de Combate (DB #227)")
+- 38 poderes gerais de combate, como Esquiva II e III, Defesa Desarmada I a III, Flechada de Impacto, Golpe Aéreo, Torrente de Flechas e Retomar Fôlego.
+
+### Efeitos
+- Esquiva II (+3 Defesa e Reflexos), Presença de Liderança (+2 Intimidação), Flechada Precisa Distante I a III (margem de ameaça ao usar, com custo), Natureza Elemental (+1d12 ao usar), Rápido e Rasteiro (efeito desligado, para ligar na 1ª rodada).
+
+### 1.9.3-c17: Distinções exclusivas da Dragão Brasil
+
+### Distinções novas (pack Distinções, pasta Dragão Brasil)
+Onze distinções que só existem na Dragão Brasil, 75 itens no total, cada uma em uma subpasta própria:
+- Cavaleiro Silvestre (DB #186), Irmão Inseparável (#187), Mestre da Fúria Fria (#188) e Cavaleiro da Redenção (#194): publicadas na Caverna do Saber, antes do formato com marca. Cada uma tem um item "(Admissão)" com o texto de admissão e sete poderes.
+- Xerife de Azgher (#205), Menestrel Maldito e Presa de Coral (#206), Furioso Cinzento (#208), Campeão das Guildas, Centurião e Explorador Destemido (#215): marca (com a admissão) e os poderes.
+- Fonte de cada item com a página impressa da revista.
+- Efeitos simples: Ataque Elegante, Lâmina da Geleira, Golpe Congelante, Fúria Fria, Destruir o Crime, Sangue do Dragão-Rei, Arsenal de Coral e Voo do Texugo (ao usar); Voo do Texugo (+3m de voo, fixo); Defesa Coordenada, Escudo em Formação e Maldição do Menestrel (efeitos desligados, para ligar quando a condição valer).
+
+### Deixadas de fora
+- Lobo Lunar (#196): substituída pelo Andarilho do Ocaso (#232, já na c16).
+- Arqueiro Arcano (#202): substituída pelo Arqueiro de Lenórienn de Heróis de Arton, que já está no pack com os mesmos poderes.
+
+### Observação
+- Cavaleiro Silvestre é a versão de teste que deu origem ao Cavaleiro Feérico de Heróis de Arton, mas os poderes são diferentes, então ela entrou. "Arte Élfica" existe nas duas com regras diferentes.
+- Escudo Redentor mantém o pré-requisito "Con 4" como impresso na DB #194.
+
+### 1.9.3-c16: Conteúdo novo da Dragão Brasil
+
+### Místico atualizado para a DB #233
+- A classe e os poderes passam a seguir a versão final da DB #233 (os ids foram mantidos, então links e fichas continuam apontando para os mesmos itens).
+- Renomeados: Afinidade → Afinidade Elemental, Ataque Elemental → Combate Elemental (+1d6 por PM e condição do elemento), Escavador → Escavadeira, Manifestações Elementais → Guias Elementais (com os tipos de parceiro e as ordens novas).
+- Nova habilidade: Moldar Elemento. Novos poderes: Busca Mágica, Contramágica Poderosa, Elemento Indomável, Familiar Elemental, Frenesi Elemental, Pacto Hábil.
+- Removidos (não existem mais na versão final): Golpe Ardente, Golpe Congelante, Golpe Cortante, Golpe Ofuscante, Golpe Pujante, Elementalismo Marcial, Pacto Mágico.
+- Perícias de classe, tabela de níveis, tabela dos seis elementos e todos os textos revistos pela DB #233.
+- Efeitos: Tradição Oral deixa de dar +2 em Misticismo (agora é rolar de novo por 1 PM); Elemento Poderoso vira +1 na CD por PM; Flagelo Elemental corrigido (mexia na margem em vez do multiplicador); Visão Noturna dá visão na penumbra; Contramágica Elemental perde o efeito quebrado (chave de Acrobacia); novos efeitos em Afinidade Elemental, Combate Elemental, Perícia Mística e Escudo Elemental.
+
+### Itens novos (pack Dragão Brasil)
+- Ubani (DB #233): Qareen Ubaneri e Linhagem Kipane; origens Ajudante Nato, Bori Enredado, Celebrante da Vida e Verdugo da Morte; zipana.
+- Licantropos (DB #232): Licantropia, Aversão a Mitral, Empatia com [Feras], Maldição da Licantropia, Sentidos Aguçados, Transformação Incontrolável, Forma Híbrida, Forma de Fera e o poder de destino Controlar Licantropia.
+- Halak-Tûr (DB #231): Canção da Pedra (concedido de Allihanna e Megalokk); poderes de caçador Arsenal do Deserto, Escaramuça Distante, Passo Duplo, Passos Precisos e Tesouros da Natureza; origens Criança do Crepúsculo, Nascido nas Estepes e Nômade Ferani; raça Sahiri (variante de dahllan) com Animar Rochas e Proteção da Terra.
+- Divinas Organizações (DB #228): os 20 benefícios (itens mágicos, itens gerais, parceiros, poderes de destino, poder concedido de Hyninn e a magia Memorizar Conhecimento).
+
+### Distinções novas (pack Distinções, pasta Dragão Brasil)
+- Gêmeo do Trovão, Retalhador Panzajiri e Senhor das Chamas (DB #233) e Andarilho do Ocaso (DB #232), cada uma com a marca (e o texto de admissão) e os cinco poderes.
+
+### Observação
+- Itens que já estão em fichas guardam a cópia antiga. Arraste de novo os itens do Místico que você usa.
+
+### 1.9.3-c15: Correções
+
+Reorganização das pastas e compêndios. Nenhum item mudou de conteúdo.
+
+- Novo compêndio **Dragão Brasil** com as classes da DB #199 (Miragem, Místico, Samurai) e o Vampiro da DB #220. O antigo "Guia de NPC's & DB's" agora se chama **Guia de NPCs** e só tem os itens do guia. Os links internos para os itens que mudaram foram reescritos.
+- Pastas sem o prefixo do livro ("HdA -", "AdA -", "DdA-", "HdH -"...) e com a mesma estrutura nos livros: Classes, Poderes, Raças, Itens, Itens Mágicos, Magias. Os nomes "Itens Mágicos", "Artefatos" e "Itens Litúrgicos" continuam iguais.
+- Pastas vazias removidas e subpastas soltas agrupadas.
+
+Mudanças de pasta:
+
+- herois-de-arton: HdA - Classes → Classes
+- herois-de-arton: HdA - Classes Variantes → Classes Variantes
+- herois-de-arton: HdA - Novos Poderes de Classe → Poderes de Classe
+- herois-de-arton: HdA - Poderes Gerais → Poderes Gerais
+- herois-de-arton: HdA - Raças (Itens) → Raças
+- herois-de-arton: HdA - Raças (Poderes) → Raças/Habilidades de Raça
+- herois-de-arton: HdA - Variantes de Suraggel → Raças/Variantes de Suraggel
+- herois-de-arton: HdA - Origens Mundanas → Origens Mundanas
+- herois-de-arton: HdH - Complicações (Geral) → Complicações/Gerais
+- herois-de-arton: HdH - Complicações (Classe) → Complicações/De Classe
+- herois-de-arton: HdA - Itens → Itens
+- herois-de-arton: Itens/Ferramentas  Gerais → Itens/Ferramentas/Gerais
+- herois-de-arton: Itens/Ferramentas — Instrumentos Musicais → Itens/Ferramentas/Instrumentos Musicais
+- herois-de-arton: Itens/Alquímicos — Catalisadores → Itens/Alquímicos/Catalisadores
+- herois-de-arton: Itens/Alquímicos — Preparados → Itens/Alquímicos/Preparados
+- herois-de-arton: Itens/Alquímicos — Venenos → Itens/Alquímicos/Venenos
+- herois-de-arton: HdA - Itens Mágicos → Itens Mágicos
+- herois-de-arton: Itens Mágicos/Acessórios Específicos/Média → Itens Mágicos/Acessórios Específicos/Médios
+- herois-de-arton: Itens Mágicos/Acessórios Específicos/Menor → Itens Mágicos/Acessórios Específicos/Menores
+- herois-de-arton: Itens Mágicos/Acessórios Específicos/Maior → Itens Mágicos/Acessórios Específicos/Maiores
+- herois-de-arton: HdA - Novas Magias Arcanas → Magias
+- ameacas-de-arton: AdA - Raças (Itens) → Raças
+- ameacas-de-arton: AdA - Raças (Poderes) → Raças/Habilidades de Raça
+- ameacas-de-arton: AdA - Familiares → Familiares
+- ameacas-de-arton: AdA - Montarias → Montarias
+- ameacas-de-arton: Novos Poderes de Montaria → Montarias/Poderes de Montaria
+- ameacas-de-arton: AdA - Parceiros → Parceiros
+- ameacas-de-arton: Ameaças - Itens → Itens
+- ameacas-de-arton: Itens/Alquímicos/Catalizadores → Itens/Alquímicos/Catalisadores
+- ameacas-de-arton: Itens/Armas/Exótica → Itens/Armas/Exóticas
+- ameacas-de-arton: Itens/Armas/Marcial → Itens/Armas/Marciais
+- ameacas-de-arton: Ameaças - Itens Mágicos → Itens Mágicos
+- ameacas-de-arton: Ameaças - Artefatos → Artefatos
+- ameacas-de-arton: Ameaças - Novas Magias → Magias
+- atlas-de-arton: AtdA - Itens Regionais → Itens Regionais
+- atlas-de-arton: AtdA - Origens Regionais de Arton → Origens Regionais
+- deuses-de-arton: DdA - Classes → Classes
+- deuses-de-arton: DdA - Poderes Concedidos → Poderes Concedidos
+- deuses-de-arton: DdA - Parceiros → Parceiros
+- deuses-de-arton: DdA- Equipamentos Religiosos → Itens
+- deuses-de-arton: Itens/Alquímicos/Catalizadores → Itens/Alquímicos/Catalisadores
+- deuses-de-arton: DdA - Itens Litúrgicos → Itens Litúrgicos
+- deuses-de-arton: DdA - Novas Magias Divinas → Magias
+- deuses-de-arton: DdA - Extras → Extras
+- distincoes: Distinções - DdA → Deuses de Arton
+- distincoes: Distinções - HdA → Heróis de Arton
+- distincoes: Heróis de Arton/Guerreiro Magico → Heróis de Arton/Guerreiro Mágico
+- guia-de-deuses-menores: GdDM - Poderes Concedidos → Poderes Concedidos
+- guia-de-npcs-and-dbs: GdNPCs - Equipamentos → Itens
+- guia-de-npcs-and-dbs: Itens/Artefatos: → Itens/Artefatos
+- guia-de-npcs-and-dbs: Itens/Comuns: → Itens/Comuns
+- guia-de-npcs-and-dbs: Itens/Especificos: → Itens/Específicos
+- guia-de-npcs-and-dbs: GdNPCs - Poderes → Poderes
+- guia-de-npcs-and-dbs: Poderes/Classe:/Arcanista: → Poderes
+- guia-de-npcs-and-dbs: Poderes/Combate: → Poderes
+- dragao-brasil: Novas Classes (DB#199) → Classes (DB #199)
+- dragao-brasil: Raças - Vampiro (DB#220) → Vampiro (DB #220)
+
+### 1.9.3-c14: Correções
+
+Opções de uso que apareciam como contador (podiam ser pagas várias vezes) mas pelo livro valem uma vez só. Agora são caixas de marcar:
+
+- Tocado pela Dama Altiva: a opção vira caixa de marcar em vez de contador (o animal dá +2 fixo)
+- Alma em Erupção: a opção vira caixa de marcar em vez de contador (perde 2 PV para +1d8 de fogo, uma vez por dano)
+- Comandar Aprimorado: a opção vira caixa de marcar em vez de contador (gasta +2 PM uma vez para +1 no bônus)
+- Dizimar Infiéis: a opção vira caixa de marcar em vez de contador (ataque contra todos no alcance, não tem o que repetir)
+- Exército de um Grupo Só: a opção vira caixa de marcar em vez de contador (o bando dá +2 fixo)
+- Linhagem Distinta: a opção vira caixa de marcar em vez de contador (Orgulho dobrado, uma vez por cena)
+
+### 1.9.3-c13: Correções
+
+Opções de uso que nunca apareciam na janela de uso. A janela só mostra uma opção quando o nome do poder ou da perícia usada está escrito exatamente igual no campo de itens do efeito (perícias pelo nome da ficha, como "Percepção") e quando o tipo certo está marcado (poder, perícia, magia, ataque).
+
+### outros (3)
+- Arsenal do Oceano → “Arsenal do Oceano”: lista separada por vírgula e em minúsculas; agora Arpão;Rede;Tridente
+- Escapatória de Hyninn → “muda a execução para padrão e a duração para cena. Em vez do”: opção da própria magia filtrada por perícias, então nunca aparecia; filtro removido
+- Dizimar Infiéis → “Dizimar Infiéis: acerta todas as criaturas em alcance curto.”: o custo de 2 PM estava no campo de nomes; agora é custo
+### nomes (76)
+- Gambá (Parceiro) → “Gambá Iniciante: +2 em Iniciativa e Percepção”: investigacao;percepcao → Investigação;Percepção
+- Gambá (Parceiro) → “Gambá Mestre: +5 em Iniciativa e Percepção”: iniciativa;percepcao → Iniciativa;Percepção
+- Montaria: Cavalo Esqueleto → “Cavalo Esqueleto Veterano: +2 em Intimidação.”: intimidacao → Intimidação
+- Montaria: Dai-Kabuto → “Dai-Kabuto Iniciante: recebe +2 em testes de agarrar e derru”: luta → Luta
+- Montaria: Deinonico → “Deinonico Veterano: você recebe +5 em testes de Atletismo pa”: atletismo → Atletismo
+- Montaria: Dromedário → “Dromedário Veterano: você recebe +2 em Percepção e Sobrevivê”: percepcao;sobrevivencia → Percepção;Sobrevivência
+- Montaria: Elefante → “Elefante Mestre: Você recebe +5 em testes de manobra para at”: luta → Luta
+- Montaria: Galhada (Macho) → “Galhada (Macho) Iniciante: +2 em Sobrevivência”: sobrevivencia → Sobrevivência
+- Montaria: Hippossauro → “Hippossauro Macho Iniciante: +2 em Diplomacia.”: diplomacia → Diplomacia
+- Montaria: Hippossauro → “Hippossauro Fêmea Iniciante: +2 em Furtividade.”: furtividade → Furtividade
+- Montaria: Sapo Atroz → “Sapo Atroz Iniciante: +5 em testes de Atletismo para saltar.”: atletismo → Atletismo
+- Montaria: Sapo Atroz → “Sapo Atroz Veterano: você recebe +2 em testes para derrubar ”: luta → Luta
+- Montaria: Sapo Atroz → “Sapo Atroz Mestre: muda o bônus de Atletismo para +10.”: atletismo → Atletismo
+- Montaria: Tigre → “Tigre Iniciante: +5 em Iniciativa”: iniciativa → Iniciativa
+- Montaria: Troll → “Troll Veterano: você recebe +2 em testes para agarrar e derr”: luta → Luta
+- Montaria: Troll → “Troll Mestre: o bônus para agarrar e derrubar aumenta para +”: luta → Luta
+- Montaria: Tuntram → “Tuntram Iniciante: você recebe +2 em testes de ataque para d”: luta → Luta
+- Montaria: Urso Panda → “Urso Panda Iniciante: +2 em Diplomacia.”: diplomacia → Diplomacia
+- Perdigueiro Troll (Parceiro) → “Perdigueiro Troll Iniciante: você recebe +2 em Percepção e S”: percepcao;sobrevivencia → Percepção;Sobrevivência
+- Perdigueiro Troll (Parceiro) → “Perdigueiro Troll Veterano: você recebe +2 em testes para ag”: luta → Luta
+- Perdigueiro Troll (Parceiro) → “Perdigueiro Troll Mestre: você recebe +5 em Percepção e Sobr”: percepcao;sobrevivencia → Percepção;Sobrevivência
+- Saltador → “+10 em atletismo para saltar”: atletismo → Atletismo
+- Tentacute (Parceiro) → “Tentacute Iniciante: você recebe +2 em Percepção.”: percepcao → Percepção
+- Tentacute (Parceiro) → “Tentacute Mestre: você recebe +4 em Percepção.”: percepcao → Percepção
+- Veste de Teia de Aranha → “Veste de Teia de Aranha: +5 na furtividade.”: furtividade → Furtividade
+- Escudeiro Solitário → “Escudeiro Solitário: +10 em enganação”: Enganacao → Enganação
+- Lupa (Assistente Forense) → “+1 em investigação.”: investigacao → Investigação
+- Procurado: Vivo ou Morto → “Procurado: Vivo ou Morto (Intimidação)”: Intimidacao → Intimidação
+- Títulos de terras expirados → “+2 em diplomacia.”: diplomacia → Diplomacia
+- Tatuagem Mística → “Tatuagem Mística: Resistência a Magia +2”: fortitude;reflexos;vontade → Fortitude;Reflexos;Vontade
+- Turista da Academia → “Resistência a Magia +2”: fortitude;reflexos;vontade → Fortitude;Reflexos;Vontade
+- Luminar (Parceiro) → “Luminar (Veterano): pode gastar 2 PM para conceder um bônus ”: fortitude;reflexos;vontade → Fortitude;Reflexos;Vontade
+- Miragem de Sombras → “Miragem de Sombras: suas ilusões emanam uma aura de 3m que c”: Criar Ilusões → Criar Ilusão
+- Nunca Ceder → “Nunca Cede: +1 pra cada poder da Distinção”: Fortitude;Reflexos;Vontatade → Fortitude;Reflexos;Vontade
+- Inimigo dos Deuses → “Inimigo dos Deuses: Resistência a Magia Divina +5”: fortitude;reflexos;vontade → Fortitude;Reflexos;Vontade
+- Manha da Cidade → “Manha da Cidade: Quando está em uma comunidade, você soma su”: conhecimento;investigacao;ladinagem;nobreza → Conhecimento;Investigação;Ladinagem;Nobreza
+- Amuleto da visão etérea → “Resistência a Ilusões +5”: vontade → Vontade
+- Anel da proteção mental → “Anel da proteção mental: resistência a efeitos mentais +5”: vontade → Vontade
+- Arco das sombras → “Sombrio”: furtividade → Furtividade
+- Bolsões Insanos → “Bolsões Insanos: você recebe +5 em testes de Ladinagem para ”: ladinagem → Ladinagem
+- Botas do andarilho das sombras → “+5 em testes de Furtividade realizados em ambientes urbanos ”: furtividade → Furtividade
+- Camuflagem Mimética (Sereia/Tritão) → “Camuflagem Mimética: +10 em Furtividade se estiver sem armad”: furtividade → Furtividade
+- Camuflagem Mimética (Sereia/Tritão) → “Camuflagem Mimética: +5 em Furtividade se estiver de armadur”: furtividade → Furtividade
+- Camuflagem Mimética (Sereia/Tritão) → “Camuflagem Mimética: +2 em Furtividade se estiver de armadur”: furtividade → Furtividade
+- Camuflagem Mimética (Trog) → “Camuflagem Mimética: +10 em Furtividade se estiver sem armad”: furtividade → Furtividade
+- Camuflagem Mimética (Trog) → “Camuflagem Mimética: +5 em Furtividade se estiver de armadur”: furtividade → Furtividade
+- Camuflagem Mimética (Trog) → “Camuflagem Mimética: +2 em Furtividade se estiver de armadur”: furtividade → Furtividade
+- Canalizar Abençoado → “Canalizar Abençoado: as criaturas afetadas recebem 10 PV tem”: Canalizar Energia Positiva;Canalizar Energia Positiva/Negativa → Canalizar Energia Positiva/Negativa
+- Canalizar Concentrado → “Canalizar Concentrado: afeta apenas uma criatura no alcance,”: Canalizar Energia Positiva/Negativa;Canalizar Energia Positiva;Canalizar Energia Negativa → Canalizar Energia Positiva/Negativa
+- Canalizar Poderoso → “Canalizar Poderoso: muda os dados de dano para d10.”: Canalizar Energia Positiva/Negativa;Canalizar Energia Positiva;Canalizar Energia Negativa → Canalizar Energia Positiva/Negativa
+- Canalizar Profanado → “Canalizar Profanado: criaturas que falhem na resistência não”: Canalizar Energia Positiva/Negativa;Canalizar Energia Negativa → Canalizar Energia Positiva/Negativa
+- Cerveja Deheoni → “Cerveja Deheoni: Fornece +1 em testes de resistência”: fortitude;reflexos;vontade → Fortitude;Reflexos;Vontade
+- Contrabandista → “Contrabandista: +5 em testes de Ladinagem para ocultar itens”: ladinagem → Ladinagem
+- Couraça do Guardião Celeste → “Defensora: +2 em testes de resistência”: fortitude;reflexos;vontade → Fortitude;Reflexos;Vontade
+- Covarde → “Covarde: Você sofre –5 em testes de resistência contra efeit”: vontade → Vontade
+- Cozido de Pimenta → “Cozido de Pimenta: +1 em fortitude”: fortitude → Fortitude
+- Dança Defensiva → “Dança Defensiva: você pode gastar 1 carga marcial para receb”: fortitude;reflexos;vontade → Fortitude;Reflexos;Vontade
+- Elixir da eternidade → “Elixir da eternidade: resistencia a trevas +5”: fortitude;reflexos;vontade → Fortitude;Reflexos;Vontade
+- Escapada Criativa (Goblin) → “Escapada Criativa: Quando faz um teste de resistência, você ”: fortitude;reflexos;vontade → Fortitude;Reflexos;Vontade
+- Escapada Criativa (Meio-elfo) → “Escapada Criativa: Quando faz um teste de resistência, você ”: fortitude;reflexos;vontade → Fortitude;Reflexos;Vontade
+- Escriba → “Escriba: Se tiver Lendas e Historias (poder de bardo), receb”: Conhecimento;Misticismo;Nobreza;Religiao → Conhecimento;Misticismo;Nobreza;Religião
+- Exaltação do Rejeitado (Kaijin) → “Exaltação do Rejeitado: Quando lança uma magia divina, você ”: fortitude;reflexos;vontade → Fortitude;Reflexos;Vontade
+- Exaltação do Rejeitado (Lefou) → “Exaltação do Rejeitado: Quando lança uma magia divina, você ”: fortitude;reflexos;vontade → Fortitude;Reflexos;Vontade
+- Expurgo de Wynna → “Expurgo de Wynna: –5 em testes de resistência contra efeitos”: fortitude;reflexos;vontade → Fortitude;Reflexos;Vontade
+- Faro Aprimorado (Minotauro) → “Faro Aprimorado: +5 em testes de Sobrevivência para rastrear”: sobrevivencia → Sobrevivência
+- Faro Aprimorado (Moreau do Lobo) → “Faro Aprimorado: +5 em testes de Sobrevivência para rastrear”: sobrevivencia → Sobrevivência
+- Gavinhas → “Gavinhas: +2 em testes para de desarmar e derrubar.”: luta → Luta
+- Ginete de Javali → “Ginete de Javali: +2 em Adestramento e Cavalgar com o Javali”: adestramento;cavalgar → Adestramento;Cavalgar
+- Herança de Kundali → “Herança de Kundali: +2 em testes de manobra”: luta → Luta
+- Herança de Venomia → “Herança de Venomia: +2 em testes para evitar manobras de com”: luta → Luta
+- Manipulação Esquelética → “Manipulação Esquelética: +5 em Furtividade (nessa forma você”: furtividade → Furtividade
+- Precavido → “Precavido: -2 em testes de resistência.”: fortitude;reflexos;vontade → Fortitude;Reflexos;Vontade
+- Servo → “Servo: recebe +2 em testes de Diplomacia e Enganação contra ”: Diplomacia;Enganacao → Diplomacia;Enganação
+- Simetria Radial → “Simetria Radial: recebe um bônus de +5 para evitar ser agarr”: luta → Luta
+- Suserano → “Suserano: ocê recebe +5 em testes de Diplomacia e Intimidaçã”: diplomacia;intimidacao → Diplomacia;Intimidação
+- Ímpio → “Ímpio:  –5 em testes de resistência contra magias divinas.”: fortitude;reflexos;vontade → Fortitude;Reflexos;Vontade
+### nome (1)
+- Sacrário do Compartilhamneto → Sacrário do Compartilhamento (erro de digitação; as opções de Acelerar/Ampliar Sacrário procuram o nome certo)
+### tipo (3)
+- Armamento Trabalhado → “Armamento Trabalhado”: Conjurar Arma é poder, não magia; agora aparece ao usar Conjurar Arma
+- Comandar Aprimorado → “Comandar Aprimorado”: estava marcado como opção de perícia; agora é opção do poder Comandar e soma +1 ao bônus que ele dá aos aliados
+- Simetria Radial → “Simetria Radial: recebe um bônus de +5 para evitar ser agarr”: o bônus é num teste de Luta (perícia), mas estava marcado como opção de ataque com arma
+
+### 1.9.3-c12: Correções
+
+- **Kum’shrak** virou três itens, um por estágio do livro (Guia de NPCs, pág. 36): *Kum’shrak (Osso)* (–2 no ataque, 1d6 impacto, x2; mantém o id antigo), *Kum’shrak (Clava)* (1d6 impacto, x2) e *Kum’shrak (Machado de Batalha)* (1d8 corte, x3). O machado traz as três melhorias exclusivas: Eviscerador (sangrando no alvo), Necrótico (fraco no alvo) e Peçonhento (+1d6 perda de vida, opção na janela de ataque). O dano agora soma o atributo padrão, que antes faltava.
+- Armas do módulo inteiro:
+  - Arco das sombras (herois-de-arton): ataque de Luta → Pontaria (arma de disparo)
+  - Arco do crepúsculo (herois-de-arton): ataque de Luta → Pontaria (arma de disparo)
+  - Arpão (ameacas-de-arton): ataque de Luta → Pontaria (arma de arremesso)
+  - Arpão (ameacas-de-arton): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+  - Artefato de Cross (guia-de-npcs-and-dbs): ataque de Luta → Pontaria (arma de disparo)
+  - Artefato de Cross: tirei a Força do dano (é arma de fogo)
+  - Azagaia Fantasma (herois-de-arton): ataque de Luta → Pontaria (arma de arremesso)
+  - Açoite Finntroll (ameacas-de-arton): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+  - Besta Estelar (herois-de-arton): ataque de Luta → Pontaria (arma de disparo)
+  - Boleadeira (herois-de-arton): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+  - Boleadeira: propósito corpo a corpo → arremesso (o livro diz arma de arremesso)
+  - Chakram (herois-de-arton): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+  - Espada Vespa (ameacas-de-arton): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+  - Espada-Calibre (Arma de Fogo) (deuses-de-arton): ataque de Luta → Pontaria (arma de disparo)
+  - Gládio (ameacas-de-arton): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+  - Kimbata (herois-de-arton): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+  - Lança de Fogo (ameacas-de-arton): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+  - Machado de Lenha (guia-de-npcs-and-dbs): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+  - Mordida do Diabo (ameacas-de-arton): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+  - Neko-te (ameacas-de-arton): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+  - Pistola-Punhal (ameacas-de-arton): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+  - Pistola-Punhal: o dano 1d6 do item é o modo corpo a corpo, então o propósito virou corpo a corpo (o modo arma de fogo segue na descrição)
+  - Porrete (ameacas-de-arton): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+  - Presa de Serpente (ameacas-de-arton): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+  - Shuriken (ameacas-de-arton): ataque de Luta → Pontaria (arma de arremesso)
+  - Shuriken (ameacas-de-arton): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+  - Tai-Tai (herois-de-arton): ataque de Luta → Pontaria (arma de disparo)
+  - Tetsubo (ameacas-de-arton): dano agora soma o atributo padrão (Força, ou Destreza com acuidade)
+
+### 1.9.3-c11: Correções
+
+### Efeitos vazios
+Dos 318 efeitos sem nenhuma mudança, 282 são **opções da janela de uso** (aprimoramentos de magia, "+1 PM para...", lembretes que vão para o chat). Elas funcionam assim mesmo: o próprio sistema tem 302 efeitos desse tipo. Outros 12 são condições (Enjoado, Lento etc.) que funcionam pelo ícone de status. Ficaram como estavam.
+Sobraram 18 efeitos passivos e vazios. Os que ficavam no próprio personagem sem fazer nada foram corrigidos ou apagados:
+
+**Viraram condição do sistema:**
+- Bolor Hemorrágico: efeito vazio → condição Sangrando (aplicada no alvo)
+- Fumaça Onírica: efeito vazio → condição Fascinado (aplicada no alvo)
+- Gás Moroso: efeito vazio → condição Vulnerável (aplicada no alvo)
+
+**Marcador para o alvo:**
+- Seiva Necrótica: o efeito ficava no próprio personagem sem fazer nada. Agora é um marcador para pôr no alvo, com o lembrete da perda de vida.
+
+**Viraram opção de uso:**
+- Bênção Fortalecedora: agora aparece como opção quando você lança Bênção, com o lembrete dos PV temporários.
+- Armadura do Julgamento: "Refletir Pecados" tinha custo de 2 PM mas não era efeito de uso, então nunca aparecia. Agora aparece, com o texto do efeito.
+
+**Efeito que liga e desliga:**
+- Raízes Curativas: efeito desligado com +1d4 em testes de resistência, para ligar quando comer o prato.
+
+**Apagados:**
+- Golpe do Predador ("Golpe do Predador"): as condições Sangrando d8/d10/d12 do mesmo poder já fazem o trabalho.
+- Banquete de Canceronte ("Banquete de Canceronte"): cópia vazia do efeito de mesmo nome que funciona.
+- Especiarias Picantes ("Especiarias Picantes"): era só o nome; o +1d4 vale para um teste à escolha entre quatro perícias, e fica manual.
+- Ervas Aromáticas ("Ervas Aromáticas"): idem, um teste à escolha entre Misticismo, Ofício, Percepção ou Vontade.
+- Pedagogia Mágica ("Pedagogia Mágica"): o poder age nos alunos, não no personagem; o efeito ficava desligado e sem nada.
+- Asas Dracônicas ("Novo Efeito"): efeito sem nome ("Novo Efeito") esquecido ao lado do que dá o voo.
+
+Os que sobraram (Canalizar Profanado, Proteção Fúngica, Marcar Inimigo, Força da Natureza, Terror dos Injustos) não vão para o dono do item. São marcadores para pôr no alvo e foram mantidos.
+
+### Raças
+- Vampiro: 5 habilidades concedidas apontavam para o mundo do autor; agora apontam para o módulo.
+- Nagah (Macho): 4 habilidades concedidas apontavam para o mundo do autor; agora apontam para o módulo.
+- Na prática, escolher essas raças não entregava nenhuma habilidade racial.
+
+### 1.9.3-c10: Correções
+
+Revisão do compêndio Guia de Deuses Menores contra o PDF do livro. Os 60 poderes concedidos do pack correspondem aos 60 deuses do livro (nenhum faltando, nenhum sobrando). O resumo está em `Guia_de_Deuses_Menores_Mecanicas.md`.
+
+### Regras diferentes do livro
+- Espadachim Divino: o bônus é no **multiplicador de crítico**, não na margem de ameaça (pág. 5).
+- Arsenal do Oceano: faltava o +1 em testes de ataque com tridente (pág. 46).
+- Chamado da Colmeia: o enxame é **Grande**, não Médio (pág. 8).
+- Despertar do Gigante: a ativação é ação de **movimento**, não padrão (pág. 46).
+- Revoada de Texugos: a ativação é ação de **movimento**, não padrão (pág. 48).
+- Olhar Atordoante: quem já tem a habilidade passa a afetar **criaturas a sua escolha em alcance curto** (o pack dizia que o alcance aumentava um passo) (pág. 19).
+- Pé na Estrada: faltava a imunidade a imóvel e lento (pág. 31).
+- Canção dos Mares: quem já tem a habilidade também pode escolher **outras** magias da lista (pág. 9).
+- Pureza Corporal: o poder **ensina** Purificação; o –1 PM é só para quem aprender de novo (pág. 13).
+- Armas e Espólios: texto completado como no livro (pág. 18).
+- Poder da Amizade: o livro chama de "amigo de fé", não "melhor amigo" (pág. 9).
+- Toque Pestilento: erro de digitação.
+- Fisgar Corações: erro de digitação.
+- Sono Reparador: texto como no livro.
+
+### Efeitos
+- Espadachim Divino: o efeito reduzia a margem de ameaça (criticoM –1); agora soma +1 no multiplicador (criticoX +1).
+- Arsenal do Oceano: efeito ganhou +1 no ataque, junto da margem de ameaça.
+- Ginete Altivo: efeito se chamava "Ginete Ativo".
+- Manha da Cidade: o bônus usava min(1, Sab), que nunca passava de +1. Agora é max(1, Sab), "Sabedoria, mínimo 1".
+
+### Ativação e custo em PM (como o livro descreve)
+- Despertar do Gigante: action/3 PM → move/3 PM
+- Revoada de Texugos: action/3 PM → move/3 PM
+- Conjurar Cristal: passive/3 PM → move/3 PM
+- Bênção do Frio: action/None PM → passive/0 PM
+- Bolha Hídrica: passive/2 PM → reaction/2 PM
+- Casco de Tartaruga: passive/2 PM → reaction/2 PM
+- Furacão de Lâminas: passive/2 PM → reaction/2 PM
+- Ego: passive/0 PM → passive/1 PM
+- Inspiração Concedida: passive/0 PM → passive/2 PM
+- Investida Tempestade: passive/0 PM → passive/2 PM
+- Jogada Decisiva: passive/None PM → passive/1 PM
+
+### Deus do poder (subtipo)
+- Revoada de Texugos tinha `system.pericias.perc.bonus` no lugar do deus; agora é Tukala, a Deusa dos Texugos Alados.
+- Hippion e Inghlblhpholstgt ganharam o epíteto, como os outros deuses. Inghlblhpholstgt volta a ser escrito como no Guia de Deuses Menores (o Guia de NPCs escreve "Inghlblhpholtsgt"; a c9 tinha seguido o Guia de NPCs).
+- Espaços duplos removidos em 10 subtipos.
+
+### Páginas
+- Dom de Armadilheiro: Guia de Deuses Menores (pág. 13) → pág. 14
+- Fisgar Corações: Guia de Deuses Menores (pág. 28) → pág. 29
+- Ginete Altivo: Guia de Deuses Menores (pág. 28) → pág. 25
+- Na Ponta da Língua: Guia de Deuses Menores (pág. 28) → pág. 20
+- Poder da Amizade: Guia de Deuses Menores (pág. 8) → pág. 9
+
+### Texto
+- 18 descrições do módulo inteiro terminavam com um "e" solto, que é o símbolo de fim de texto dos livros copiado do PDF. Removido.
+
+### 1.9.3-c9: Correções
+
+Revisão do compêndio Guia de NPC's & DB's (parte do Guia de NPCs) contra o PDF do livro. O resumo das mecânicas está em `Guia_de_NPCs_Mecanicas.md`.
+
+### Itens removidos (já existiam em outro lugar)
+- Investida da Tempestade: é o poder concedido de Benthos; já está em Guia de Deuses Menores como "Investida Tempestade" (subtipo Benthos). A cópia daqui tinha subtipo "Barba Branca", que não é um deus.
+- Liberdade Irrestrita: o sistema Tormenta20 1.5.015 já traz este poder (poderes > concedido > Libertadora), com a mesma fonte.
+- Cajado de Batalha: o sistema Tormenta20 1.5.015 já traz esta arma (equipamentos > armas marciais), com a mesma fonte.
+
+### Itens do Guia de NPCs corrigidos
+- Carthalkan: o nome no livro é "Carthalkan, a Lâmina Cristalina" e a fonte é o Guia de NPCs (pág. 45), não o Jogo do Ano (pág. 148), que não tem esse item.
+- Serpentes Dracônicas: fonte preenchida (Guia de NPCs, pág. 25, Irmãs da Nova Escama). É um "Poder de Arcanista": o tipo passou de habilidade de classe para poder de classe, como os poderes de arcanista do sistema.
+- Pistola-Tambor: preço T$ 250 → T$ 2.100 (pág. 19) e nome com hífen, como no livro.
+- Machado de Lenha: preço T$ 0 → T$ 15 (pág. 69).
+- Bordão da Fé → "Báculo da Fé", o nome usado no livro (pág. 69, ficha do alto sacerdote).
+- Batina Consagrada: conta como manto eclesiástico **aprimorado**, então Religião +1 → +2. Novo efeito desligado "RD 5" para ligar quando quem veste é devoto do deus da batina.
+- Armadura de Khalmyr: a penalidade –3 da ficha já conta o "sob medida" (completa –5, sob medida reduz 2). Os efeitos "Ajustada" (–1) e "Sob medida" (–2) somavam mais –3 de penalidade no personagem (–6 no total). Foram removidos.
+- Avir: é um montante maciço, então o crítico passa de x2 para x3; proficiência exótica → marcial (montante é arma marcial; o livro não diz que Avir é exótica).
+- Anel da Felicidade de Vallen: tinha um efeito vazio chamado "Anel Refletor", copiado de outro item. Removido. A cura acelerada 10 continua manual (o sistema não tem campo para ela).
+- Coroa de Allihanna: o efeito dava For +3 e Con +3, mas faltava a redução de dano 20. Adicionada.
+- Gemas Eternas: adicionado +1 PM por nível ao efeito (Car +2 e Defesa +5 já estavam). O +2 na CD de magias arcanas continua manual.
+- Punhal Escarlate, Braceletes das Escamas e Face Dracônica: o quadro "As Obras das Irmãs" (pág. 26) diz que os poderes só funcionam com devotos de Kallyadranoch. A frase foi acrescentada à descrição.
+
+### Achados no caminho
+- Salto Anurídeo (Guia de Deuses Menores): o subtipo estava "Inghlblhpholstgt"; o nome do deus no Guia de NPCs é "Inghlblhpholtsgt".
+- Penalidade de armadura: no sistema, um efeito que soma –1 em `defesa.pda` piora a penalidade (ela é negativa). Os efeitos "Ajustada"/"Sob medida" faziam o contrário do que deviam. Agora a melhoria entra direto na penalidade da ficha: Armadura das Sombras Profundas –2 → 0, Cota da Serpente Marinha –2 → –1. Grilhão de Descrença tinha penalidade **+5** (bônus) e a Reforçada somava +1; agora é –6 (completa –5, reforçada –1).
+- Link quebrado (apontava para o mundo do autor) corrigido em Ábaco.
+- Link quebrado (apontava para o mundo do autor) corrigido em Natureza Vegetal.
+- Link quebrado (apontava para o mundo do autor) corrigido em Magias (Usurpador).
+- Link quebrado (apontava para o mundo do autor) corrigido em Fisgar Corações.
+
+### Conferidos e sem mudança
+Armadura de Crânio Negro, Artefato de Cross, Caminho da Mão Vazia, Coroa Imperial, Kum'shrak, Presuntador, Punhal Escarlate (preço e dano), Braceletes das Escamas e Face Dracônica (preços).
+
+### 1.9.3-c8: Correções
+
+### Efeitos novos em itens que não tinham nenhum
+Li os 102 itens cuja descrição dá um bônus e que não tinham efeito. Criei 27 efeitos em 24 itens, só onde o bônus é fixo ou fácil de ligar e desligar:
+- **Sempre ligados:**
+  - Visão no escuro e imunidades de Criatura Artificial, Híbrido Mecânico e Natureza Esquelética.
+  - +2 em Ofício (armeiro) da Metalurgia Hobgoblin.
+  - +20 PM do Fragmento de Filactério.
+  - RD 5 dos Braceletes das Escamas e da Resiliência Sombria.
+  - Percepção às cegas do Demônio de Areia: Serpente.
+  - Honra Inabalável (soma Sabedoria nos PV e dá imunidade a medo).
+  - Coração de Pedra (+1 PV por nível e imunidade a petrificação).
+  - Espiritualista (+1 PM por nível ímpar).
+  - Herança de Vitalia (+5 PV por patamar).
+  - Ocarina (+2 em Atuação).
+- **Com escolha:** Elemental, Aspecto de Kallyadranoch, Comunhão Suprema e Tabu usam `???` no lugar do tipo ou da perícia. Abra o efeito no personagem e troque o `???` pela escolha. Até isso ser feito, o sistema ignora o efeito.
+- **Para ligar quando valer:**
+  - Alabarda da Coragem e Varinha da Generosidade, para quem é devoto.
+  - Ushultt, quando o aliado está perto.
+  - Fofo (Iniciante, Veterano e Mestre).
+  - Ocarina, no caso de bardo.
+- **Efeito de uso:**
+  - Revoada de Texugos dá +2 em dano corpo a corpo e na Defesa até o fim da cena.
+  - Armas da Selvageria dá +2 de dano ao atacar.
+- Os outros itens da lista ficaram sem efeito automático porque o bônus depende de situação, alvo, rolagem ou escolha que o sistema não acompanha. Por exemplo: Lógica Alcoólica, Júbilo na Dor, Escudo do Grifo contra ataques à distância e bônus que vão para aliados ou parceiros. Eles estão listados no arquivo de revisão.
+
+### 1.9.3-c7: Correções
+
+### Efeitos quebrados
+Conferi as 2.459 mudanças de efeito contra os campos que o sistema Tormenta20 1.5.015 realmente lê.
+- **21 chaves ou valores corrigidos:**
+  - `defesa` → `system.attributes.defesa.bonus`: Escudo de Couro, Tatuagem Mística, Tornar-se Sombra, Conforto do Aço, Escudeiro Aprendiz e Meditação Autoafirmativa. Antes o bônus não entrava em lugar nenhum.
+  - `passo` → `passos`: Machado Lamnoriano e Arremesso Violento.
+  - `@pericia` → `roll`: Lupa, Bússola, Mapa e Mochila Discreta.
+  - Expurgo Sagrado: chave `@Golpe Divino#dano` (faltava o @) e +1 dado no lugar de 1d20.
+  - Vitalidade das Fadas (4 versões): `pv.total` não existe; agora é `pv.bonus.total`.
+  - Acelerar Sacrário: muda a execução para movimento pelo campo que o sistema usa.
+  - Patuá (RD 2) e Arsenal do Deserto (+2 de dano) estavam com o valor vazio.
+  - Passo Vampírico: o deslocamento de escalada recebia um texto em vez de número. Agora é 9m + 3m, igual ao deslocamento.
+- **41 efeitos de condição vazios viraram condições reais do sistema.** Exemplos: Cego e Surdo do Lutar Sujo, Paralisado do Golpe Paralisante e Abalado da Fúria Aterrorizante. Antes eram só um nome sem nenhuma penalidade. Agora trazem o ícone, as penalidades e os efeitos ligados da condição. Os que eram passados para o próprio dono do poder, como o Golpe Paralisante deixando o personagem "Paralisado", agora vão só para o alvo.
+  - Sensibilidade a Luz e Sensibilidade ao Sol ficam no personagem, desligadas. É só ligar quando estiver exposto à luz.
+- Sede Sanguinária tinha por engano um efeito copiado de Rigidez Selvagem, que foi removido.
+
+### 1.9.3-c6: Correções
+
+### Páginas da Dragão Brasil #199
+- Os 128 itens de Miragem, Místico e Samurai (classes, poderes, Demônios da Areia, Manifestações Elementais, Controlar Ar e Wakizashi) agora trazem a página da revista, de 78 a 94, conferida no PDF.
+
+### 1.9.3-c5: Correções
+
+### Fontes (livro e página)
+- **62 itens sem fonte** agora têm livro e página, conferidos nos PDFs: poderes das distinções Dançarina de Marah, Dracomante Real, Gigante Furioso e Poses de Combate; itens dos avatares de Deuses de Arton; escudos e esotéricos específicos de Heróis de Arton; habilidades do Minauro e do Finntroll; Montaria: Bulette; Chassi Dourado (Deuses de Arton, p. 279); entre outros.
+- **22 fontes erradas ou incompletas corrigidas:**
+  - Dente do Leviatã, Inoculadora e Exploradora apontavam para o Tormenta20 Jogo do Ano. São itens de avatar de Deuses de Arton (p. 199, 203 e 223).
+  - 10 vestimentas religiosas estavam sem página (Deuses de Arton, p. 49 e 51).
+  - 5 itens de origem do Atlas tinham o nome da origem no lugar da fonte, por exemplo "Barão Arruinado". Agora: Atlas de Arton, p. 471 e 472.
+  - Treinamento Defensivo dizia Ameaças de Arton, mas é de Heróis de Arton, p. 21.
+  - Florescer Feérico, Valentia Inata e Rocha Furiosa estavam com a página faltando ou mal escrita.
+- **338 fontes padronizadas** no formato `T20 - <Livro> (pág. N)`, `Dragão Brasil #N (pág. N)`, `Guia de Deuses Menores (pág. N)` e `Guia de NPCs (pág. N)`. Antes havia mais de 20 grafias diferentes, como "Herois de Arton. Pg 21", "Heróis de Arton, pg. 21", "DB#220, Pag 74" e "Deusesde Arton".
+- Ficou sem fonte só **Serpentes Dracônicas** (Guia de NPCs), porque o texto não aparece em nenhum dos PDFs disponíveis.
+- Os 128 itens da Dragão Brasil #199 (Miragem, Místico e Samurai) seguem sem página.
+
+### 1.9.3-c4: Correções
+
+### Imagens do imgur agora vêm no módulo
+- As 70 imagens que estavam hospedadas no imgur foram baixadas para `assets/imgur/` (mesmo nome de arquivo do imgur).
+- As 559 referências (ícones de 463 itens e dos seus efeitos) agora apontam para `modules/suplementos-de-arton-corrigido/assets/imgur/...`. Nenhum link externo de imagem sobrou.
+- Importante: a pasta do módulo dentro de `Data/modules` precisa se chamar exatamente `suplementos-de-arton-corrigido`, senão os ícones não carregam.
+- Itens já importados para um mundo antes desta versão continuam com o link antigo do imgur; reimporte do compêndio para trocar.
+
+### 1.9.3-c3: Correções
+
+### Descrições vazias (69 itens)
+- **46 raças** (Ameaças de Arton, Heróis de Arton e o Vampiro da DB #220): a descrição agora mostra os atributos e cada habilidade racial com o texto do próprio compêndio e link para o item.
+- **21 classes** (Frade, Treinador, Melhor Amigo, as 14 variantes de Heróis, Miragem, Místico e Samurai): resumo com PV, PM, perícias, proficiências, progressão e habilidades de classe, tirado dos resumos de mecânicas dos livros. No fim de cada uma, um aviso de que o texto completo está no livro.
+- **2 armas de distinção**: Garrafa da Felicidade (Mestre Bêbado) e Rocha Furiosa (Gigante Furioso).
+- Essas 69 entradas também ganharam a fonte (livro e página quando deu para deduzir pelas habilidades).
+- Observação: no Foundry v13, a ficha de raça e de classe não tem aba de descrição. O texto aparece ao expandir o item na ficha do personagem e no cartão do chat.
+
+### 1.9.3-c2: Correções
+
+### Id próprio
+- O módulo agora é `suplementos-de-arton-corrigido` (título "Suplementos de Arton (Corrigido)"). Os links internos foram trocados para o novo id. A pasta dentro de `Data/modules` precisa ter exatamente esse nome.
+- O module.json declara a flag `t20-toolkit.suplementos`, que o t20-toolkits lê para reconhecer este módulo (não é dependência).
+- Pode ficar instalado junto com o original sem conflito, mas os itens vão aparecer em dobro se os dois estiverem ativos.
+
+### Duplicatas removidas (22)
+- Poderes concedidos que estavam copiados em mais de uma pasta de Deuses de Arton: Terror Profundo (3 cópias), Imolação Sagrada, Alimentar-se do Pavor, O Dobro ou Nada, Alma de Mudança, Companheiro Celeste, Jurista Divino, Magia Piedosa, O Sol que nos Aquece. Ficou a cópia mais completa (com o texto "[Magia]" correto em Imolação Sagrada e execução "passiva").
+- Duque e Provocação Ousada estavam duas vezes em Heróis de Arton.
+- Vestuário religioso (Carcaça, Garras e Penas do Predador Primal, Hábito Monástico, Hábito Sacerdotal, Manto de Alto Sacerdote, Piercing de Umbigo, Sandálias, Tonsura, Túnica do Virtuoso) estava em Deuses e em Heróis. Ficou só em Deuses de Arton, que é o livro de origem, com a fonte corrigida (antes dizia "Ameaças de Arton"). Carcaça e Penas ganharam o efeito da cópia de Heróis, desligado por padrão porque só vale em forma selvagem. Tonsura recebeu o preço T$ 3.
+- Referências às cópias removidas foram redirecionadas para a cópia mantida.
+
+### Renomeados (itens diferentes com o mesmo nome)
+- Evasão / Evasão Aprimorada → "(Ventanista)", "(Seteiro)", "(Miragem)".
+- Arma Natural Hábil (Minotauro) que estava na pasta Trog → Arma Natural Hábil (Trog).
+- Lupa do Atlas → Lupa (Assistente Forense) (é diferente da Lupa de Heróis).
+- Medo de Altura do Ceratops: subtipo corrigido de Centauro para Ceratops.
+
+### Mantidos de propósito
+- Habilidades raciais com o mesmo nome em várias raças (Faro, Mordida, Garras, Chifres, Sentidos Selvagens etc.): cada raça tem a sua versão.
+- Itens com o mesmo nome mas regras diferentes: Boticário (origem × distinção), Presente dos Deuses e Punição Divina (clérigo × Sumo-Sacerdote), Magia Performática (arcanista × bardo), Asas, Veloz e Táticas de Matilha (truques do Melhor Amigo × raças/distinções), Natureza Vegetal, Inimigo dos Deuses, Senhor dos Céus, Arsenal do Oceano.
+
+### 1.9.3-c1: Correções
+
+### Efeitos
+- Lança da Dominação: `Ataque`/`Dano` → `ataque`/`dano` (antes não aplicava).
+- Espada Monástica: inscrituras formidável/magnífica com ataque e dano explícitos.
+- Alfange Dourado: efeitos renomeados para T$ 10/100/500/1.000 (como no livro); ataque +2..+5 somando a anulação da penalidade de –2, dano +2..+5 (antes somava a anulação também no dano).
+- Bola de Fogo Flamejante: "Sob o sol" agora soma no dano; descrição preenchida.
+- Barragem de Golpes: só no dano (antes ia para ataque e dano). Exército de um Grupo Só: só no ataque.
+- Freira: passa a treinar Cura.
+- Elmo Leve/Elmo Pesado: `init` → `inic` (Iniciativa) e "–2" → "-2".
+- Luva de Falcoaria: `system.pericia` → `system.pericias`.
+- Esquiva Sagaz: Reflexos como perícia, não atributo.
+- Pistola-Punhal / Lança de Fogo: `system.criticoM/X` → `criticoM/X`.
+- Montaria: Bulette: chaves com espaço corrigidas (deslocamento e escavação).
+- Mudanças vazias removidas (Bênção Fortalecedora, Uyzrrak Da'ukthra "Sagrado").
+
+### Classes
+- As 20 classes receberam o texto e o número de perícias (antes vazios / 2 fixo).
+- Melhor Amigo: PM por nível 100 → 0 (o melhor amigo não tem PM próprio).
+
+### Links
+- Natureza Vegetal, Protocolo Impecável, Rajada Divina: links apontavam para itens do mundo do autor; agora apontam para o compêndio.
+- Evasão, Conjurar Mortos-Vivos: links para condições inexistentes viraram texto.
+
+### Limpeza
+- `ownership` e `lastModifiedBy` com ids de usuários do autor removidos; `compendiumSource` apontando para mundos do autor zerado.
+
+### Pendente
+- Condicionamento Especial (`???`), Expurgo Sagrado (`Golpe Divino#dano`), descrições vazias de raças/classes, imagens no imgur, duplicatas, fontes faltando.

@@ -1,0 +1,369 @@
+{
+  "folder": "iGhsT6mLySZ7nItm",
+  "name": "Clava de Lava",
+  "type": "arma",
+  "_id": "jOTEtRlFLgayPQ5L",
+  "img": "icons/weapons/clubs/club-spiked-glowing.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Esta clava de madeira escura apresenta fendas que emitem calor e luz alaranjada. É uma <em>clava maciça flamejante formidável</em>; quando acerta um ataque com ela, você pode gastar 1 PM para aumentar o dano de fogo para +3d6.</p>",
+      "unidentified": ""
+    },
+    "source": "T20 - Heróis de Arton (pág. 257)",
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "automationtags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "carregado": true,
+    "espacos": 1,
+    "peso": 0,
+    "qtd": 1,
+    "preco": 45000,
+    "pv": {
+      "value": 0,
+      "max": 0
+    },
+    "rd": 0,
+    "ativacao": {
+      "custo": null,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "consume": {
+      "amount": 0,
+      "mpMultiplier": false,
+      "target": "",
+      "type": ""
+    },
+    "alcance": "",
+    "upgrades": {
+      "melhoria1": "massive",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": "",
+      "encanto1": "flaming",
+      "encanto2": "formidable",
+      "encanto3": ""
+    },
+    "enableAutoUpgrades": true,
+    "rolls": [
+      {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+          [
+            "1d20",
+            ""
+          ],
+          [
+            "luta",
+            ""
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+      },
+      {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "impacto"
+          ],
+          [
+            "@for",
+            ""
+          ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+      }
+    ],
+    "ataques": 0,
+    "equipado": 0,
+    "equipado2": {
+      "slot": 0,
+      "type": "hand"
+    },
+    "tipoUso": "sim",
+    "proficiencia": "simples",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "uma",
+    "criticoM": 20,
+    "criticoX": 2,
+    "propriedades": {
+      "ada": false,
+      "agi": false,
+      "alo": false,
+      "des": false,
+      "dup": false,
+      "ver": false,
+      "hib": false
+    },
+    "size": "normal"
+  },
+  "effects": [
+    {
+      "name": "Maciça",
+      "description": "A arma é feita com material denso, fazendo com que seus golpes tenham impacto terrível. O multiplicador de crítico da arma aumenta em 1 ponto. Uma arma não pode ser maciça e precisa.",
+      "tint": "#800080",
+      "changes": [
+        {
+          "key": "criticoX",
+          "value": "1",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "massive",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Compendium.world.herois-de-arton.Item.jOTEtRlFLgayPQ5L",
+      "img": "icons/svg/sword.svg",
+      "_id": "6A5S1adSTooJKmk7",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "createdTime": 1759431485558,
+        "modifiedTime": 1759431485558,
+        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+      },
+      "_key": "!items.effects!jOTEtRlFLgayPQ5L.6A5S1adSTooJKmk7"
+    },
+    {
+      "name": "Formidável",
+      "img": "icons/svg/upgrade.svg",
+      "origin": "Compendium.world.herois-de-arton.Item.jOTEtRlFLgayPQ5L",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "_id": "HVOA0oJNZl2V2oBz",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "createdTime": 1759431528517,
+        "modifiedTime": 1759431669534,
+        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+      },
+      "_key": "!items.effects!jOTEtRlFLgayPQ5L.HVOA0oJNZl2V2oBz"
+    },
+    {
+      "name": "Flamejante",
+      "img": "icons/svg/upgrade.svg",
+      "origin": "Compendium.world.herois-de-arton.Item.jOTEtRlFLgayPQ5L",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d6",
+          "priority": null
+        }
+      ],
+      "_id": "2FC3rYsHg1KfIJxr",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "createdTime": 1759431736996,
+        "modifiedTime": 1759431785234,
+        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+      },
+      "_key": "!items.effects!jOTEtRlFLgayPQ5L.2FC3rYsHg1KfIJxr"
+    },
+    {
+      "name": "Flamenjante + Clava de Lava",
+      "img": "icons/svg/upgrade.svg",
+      "origin": "Compendium.world.herois-de-arton.Item.jOTEtRlFLgayPQ5L",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "3d6",
+          "priority": null
+        }
+      ],
+      "_id": "1eRKtyQNOicGxjRE",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "createdTime": 1759431806805,
+        "modifiedTime": 1759431816394,
+        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+      },
+      "_key": "!items.effects!jOTEtRlFLgayPQ5L.1eRKtyQNOicGxjRE"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.012",
+    "createdTime": 1759431346189,
+    "modifiedTime": 1759431849608,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!jOTEtRlFLgayPQ5L"
+}

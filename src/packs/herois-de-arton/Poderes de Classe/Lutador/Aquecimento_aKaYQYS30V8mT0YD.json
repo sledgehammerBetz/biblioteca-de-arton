@@ -1,0 +1,136 @@
+{
+  "name": "Aquecimento",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/classes/lutador.webp",
+  "effects": [
+    {
+      "name": "Aquecimento (Dano)",
+      "img": "icons/skills/melee/unarmed-punch-fist-yellow-red.webp",
+      "origin": "Item.aKaYQYS30V8mT0YD",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "_id": "BXENJ5OYo0GtOQQP",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "(min(@nvl.lutador, @con))",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!aKaYQYS30V8mT0YD.BXENJ5OYo0GtOQQP"
+    }
+  ],
+  "folder": "nu7s8xEs0vFiVfOh",
+  "flags": {
+    "core": {}
+  },
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Em seu primeiro turno de um combate, você pode gastar uma ação completa para aquecer seus músculos. Você soma sua Constituição em seus testes de ataque desarmado (limitada pelo seu nível) e recebe uma quantidade de PV temporários igual a sua Constituição + seu nível. Ambos os bônus duram até o fim da cena.</p>",
+      "unidentified": ""
+    },
+    "source": "T20 - Heróis de Arton (pág. 72)",
+    "ativacao": {
+      "execucao": "full",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "sab",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [
+      {
+        "name": "PV Temporários",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "@con+@nvl.lutador",
+            "curatpv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "classe",
+    "subtipo": "Lutador",
+    "origin": "",
+    "tags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "compendiumSource": "Compendium.tormenta20.poderes.Item.a0EOYAygF4UMRl2O",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.345",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.002",
+    "createdTime": 1750618302663,
+    "modifiedTime": 1750618302663,
+    "lastModifiedBy": null
+  },
+  "_id": "aKaYQYS30V8mT0YD",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!aKaYQYS30V8mT0YD"
+}

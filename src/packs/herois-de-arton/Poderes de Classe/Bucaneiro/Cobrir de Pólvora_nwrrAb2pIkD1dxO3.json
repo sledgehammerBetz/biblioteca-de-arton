@@ -1,0 +1,231 @@
+{
+  "name": "Cobrir de Pólvora",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/classes/bucaneiro.webp",
+  "effects": [
+    {
+      "name": "Cego",
+      "origin": "Item.nwrrAb2pIkD1dxO3",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true,
+          "condition": true,
+          "childEffect": [
+            "desprevenido",
+            "lento"
+          ],
+          "category": "sentidos"
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/cego.svg",
+      "_id": "ypwflRAtkF29dAEG",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.acro.condi",
+          "value": "-5",
+          "mode": 3,
+          "priority": null
+        },
+        {
+          "key": "system.pericias.atle.condi",
+          "value": "-5",
+          "mode": 3,
+          "priority": null
+        },
+        {
+          "key": "system.pericias.cava.condi",
+          "value": "-5",
+          "mode": 3,
+          "priority": null
+        },
+        {
+          "key": "system.pericias.furt.condi",
+          "value": "-5",
+          "mode": 3,
+          "priority": null
+        },
+        {
+          "key": "system.pericias.inic.condi",
+          "value": "-5",
+          "mode": 3,
+          "priority": null
+        },
+        {
+          "key": "system.pericias.luta.condi",
+          "value": "-5",
+          "mode": 3,
+          "priority": null
+        },
+        {
+          "key": "system.pericias.pilo.condi",
+          "value": "-5",
+          "mode": 3,
+          "priority": null
+        },
+        {
+          "key": "system.pericias.pont.condi",
+          "value": "-5",
+          "mode": 3,
+          "priority": null
+        },
+        {
+          "key": "system.pericias.refl.condi",
+          "value": "-5",
+          "mode": 3,
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "cego"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!nwrrAb2pIkD1dxO3.ypwflRAtkF29dAEG"
+    },
+    {
+      "name": "Em Chamas",
+      "origin": "Item.nwrrAb2pIkD1dxO3",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/em-chamas.svg",
+      "_id": "1ewJHk1Gh4Dfgsa8",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "value": "1d6[fogo]",
+          "mode": 0,
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "emchamas"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!nwrrAb2pIkD1dxO3.1ewJHk1Gh4Dfgsa8"
+    }
+  ],
+  "folder": "jZHi3KOyouZwOQyV",
+  "flags": {
+    "core": {}
+  },
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Você pode gastar uma ação de movimento, 1 PM e uma bala de arma de fogo para cobrir uma criatura em alcance curto com uma pequena quantidade de pólvora. O alvo fica cego por 1 rodada (Ref CD Car evita) e, até o fim da cena, o próximo ataque contra ele causa +1d6 pontos de dano de fogo e deixa-o em chamas.</p>",
+      "unidentified": ""
+    },
+    "source": "T20 - Heróis de Arton (pág. 59)",
+    "ativacao": {
+      "execucao": "move",
+      "custo": 1,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "efeito": "",
+    "alcance": "short",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "sab",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [
+      {
+        "name": "Dano",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "fogo",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "classe",
+    "subtipo": "Bucaneiro",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "compendiumSource": "Compendium.tormenta20.poderes.Item.7Fpu8hgiSDENm9X2",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.345",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.002",
+    "createdTime": 1750618270061,
+    "modifiedTime": 1750618270061,
+    "lastModifiedBy": null
+  },
+  "_id": "nwrrAb2pIkD1dxO3",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!nwrrAb2pIkD1dxO3"
+}

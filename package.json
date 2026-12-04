@@ -1,0 +1,21 @@
+{
+  "name": "biblioteca-de-arton",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Ferramentas de build da Biblioteca de Arton (módulo Foundry VTT).",
+  "scripts": {
+    "backup": "node tools/backup.mjs",
+    "extract": "node tools/extract-all.mjs",
+    "build": "node tools/build.mjs",
+    "check": "node tools/check.mjs",
+    "zip": "node tools/zip.mjs",
+    "compare": "node tools/compare.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "3.0.5",
+    "archiver": "7.0.1",
+    "classic-level": "3.0.0"
+  }
+}

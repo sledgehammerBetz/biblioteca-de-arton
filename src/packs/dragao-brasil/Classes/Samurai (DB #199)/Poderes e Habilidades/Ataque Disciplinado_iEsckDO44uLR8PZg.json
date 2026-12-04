@@ -1,0 +1,133 @@
+{
+  "folder": "beJaDOK1P87oEve9",
+  "name": "Ataque Disciplinado",
+  "type": "poder",
+  "img": "icons/weapons/swords/sword-katana-purple.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Quando ataca com sua arma ancestral, você soma sua Sabedoria nas rolagens de dano (limitado pelo seu nível). <br /><em>Pré-requisito: Sab 1.</em></p>",
+      "unidentified": ""
+    },
+    "source": "Dragão Brasil #199 (pág. 92)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": 0,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "classe",
+    "subtipo": "Samurai",
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "automationtags": []
+  },
+  "effects": [
+    {
+      "name": "Ataque Disciplinado: soma Sabedoria nas rolagens de dano",
+      "img": "icons/svg/upgrade.svg",
+      "origin": "Compendium.world.guia-de-npcs-and-dbs.Item.iEsckDO44uLR8PZg",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "changes": [
+        {
+          "key": "system.modificadores.dano.cac",
+          "mode": 2,
+          "value": "(min(@nvl.samurai, @sab))",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.dano.ad",
+          "mode": 2,
+          "value": "(min(@nvl.samurai, @sab))",
+          "priority": null
+        }
+      ],
+      "_id": "A5nZ4vjltDOv7yw4",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "createdTime": 1758751885638,
+        "modifiedTime": 1758751978996,
+        "lastModifiedBy": "GQP2vhN0Okb2vXTH"
+      },
+      "_key": "!items.effects!iEsckDO44uLR8PZg.A5nZ4vjltDOv7yw4"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.012",
+    "createdTime": 1756641064857,
+    "modifiedTime": 1758751740947,
+    "lastModifiedBy": null
+  },
+  "_id": "iEsckDO44uLR8PZg",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!iEsckDO44uLR8PZg"
+}

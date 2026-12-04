@@ -1,0 +1,242 @@
+{
+  "name": "Acorde Místico",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/classes/bardo.webp",
+  "effects": [
+    {
+      "name": "Causa 1d6 de dano por círculo de magia que puder lançar.",
+      "origin": "Item.4N4sRigceZVIAHRx",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/svg/upgrade.svg",
+      "_id": "mlUGBZqj24dUvlmZ",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "1d6",
+          "priority": 0
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4N4sRigceZVIAHRx.mlUGBZqj24dUvlmZ"
+    },
+    {
+      "name": "Vulnerável",
+      "origin": "Item.4N4sRigceZVIAHRx",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/vulneravel.svg",
+      "_id": "mlbo93j8DJQklxbH",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.condi",
+          "value": "-2",
+          "mode": 3,
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "vulneravel"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4N4sRigceZVIAHRx.mlbo93j8DJQklxbH"
+    },
+    {
+      "name": "Desprevenido",
+      "origin": "Item.4N4sRigceZVIAHRx",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/desprevenido.svg",
+      "_id": "0PEZUNgQ2qyfsgcN",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.refl.condi",
+          "value": "-5",
+          "mode": 3,
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.condi",
+          "value": "-5",
+          "mode": 3,
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "desprevenido"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4N4sRigceZVIAHRx.0PEZUNgQ2qyfsgcN"
+    }
+  ],
+  "folder": "c32gfgWSA0SKdH80",
+  "flags": {
+    "core": {}
+  },
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Se estiver empunhando um instrumento musical, você pode gastar uma ação padrão para fazer um teste de Atuação oposto ao teste de Vontade de uma criatura em alcance curto. Se você vencer, a criatura sofre 1d6 pontos de dano de essência e fica vulnerável por 1 rodada. Esse dano aumenta em +1d6 para cada círculo de magia acima do 1º que você puder lançar. Quando faz um ataque como parte da execução de uma magia (como pelo aprimoramento de Toque Chocante), você pode usar este poder no lugar do ataque.</p>",
+      "unidentified": ""
+    },
+    "source": "T20 - Heróis de Arton (pág. 57)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "sab",
+      "bonus": 0,
+      "txt": "Vontade"
+    },
+    "rolls": [
+      {
+        "name": "Dano",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "0d6",
+            "essencia"
+          ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+      }
+    ],
+    "tipo": "classe",
+    "subtipo": "Bardo",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "compendiumSource": "Compendium.tormenta20.poderes.Item.Iy451ypKTxXIu337",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.012",
+    "createdTime": 1750618260568,
+    "modifiedTime": 1760222456602,
+    "lastModifiedBy": null
+  },
+  "_id": "4N4sRigceZVIAHRx",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!4N4sRigceZVIAHRx"
+}

@@ -1,0 +1,160 @@
+{
+  "folder": "huenTGqAobaMdfBi",
+  "name": "Armadilha: Mola",
+  "type": "poder",
+  "_id": "OmkMrU5qjo2B9Zez",
+  "img": "modules/biblioteca-de-arton/assets/imgur/RHdL3GE.png",
+  "system": {
+    "description": {
+      "value": "<p>A criatura é empurrada 9m na direção oposta ao centro da armadilha e fica caída (Reflexos CD Int evita o empurrão). Se colidir com algum obstáculo no caminho do empurrão, a vítima sofre 2d6 pontos de dano de impacto.</p><p><strong>Armadilhas - Regra Mestre Armadilheiro</strong><br />Esses poderes compartilham as seguintes regras.</p><p>• Preparar uma armadilha gasta uma ação completa e 3 PM.</p><p>• Uma armadilha afeta uma área de 3m de lado adjacente a você e é acionada pela primeira criatura que entrar na área.</p><p>• Uma criatura que o veja preparando a armadilha saberá que ela está lá.</p><p>• É possível aplicar veneno a uma armadilha, como se ela fosse uma arma.</p><p>Uma criatura que não o veja preparando a armadilha pode encontrá-la se gastar uma ação padrão procurando e passar em um teste de Investigação (CD Int).</p>",
+      "unidentified": ""
+    },
+    "source": "T20 - Heróis de Arton (pág. 117)",
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "automationtags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "passive",
+      "qtd": "",
+      "special": ""
+    },
+    "duracao": {
+      "units": "inst",
+      "value": 0,
+      "special": ""
+    },
+    "range": {
+      "units": "",
+      "value": 0
+    },
+    "alcance": "none",
+    "area": "",
+    "efeito": "empurrada 9m na direção oposta",
+    "resistencia": {
+      "txt": "Reflexos CD Int evita o empurrão",
+      "pericia": "",
+      "atributo": "int",
+      "bonus": 0
+    },
+    "rolls": [
+      {
+        "name": "Dano",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "2d6",
+            "impacto"
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+      }
+    ],
+    "tipo": "distincao",
+    "subtipo": "Armadilhas"
+  },
+  "effects": [
+    {
+      "name": "Caído",
+      "img": "systems/tormenta20/icons/conditions/caido.svg",
+      "origin": "Compendium.distincoes.distincoes.Item.OmkMrU5qjo2B9Zez",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "",
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "startTime": null,
+        "combat": null,
+        "seconds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.pericias.luta.condi",
+          "value": "-5",
+          "mode": 3,
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.outros",
+          "value": "-5",
+          "mode": 3,
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.*.base",
+          "value": "1.5",
+          "mode": 3,
+          "priority": null
+        }
+      ],
+      "_id": "3MBuXMPO5zMzAIeA",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "caido"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "createdTime": 1760754085357,
+        "modifiedTime": 1760754165847,
+        "lastModifiedBy": "GQP2vhN0Okb2vXTH"
+      },
+      "_key": "!items.effects!OmkMrU5qjo2B9Zez.3MBuXMPO5zMzAIeA"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.012",
+    "createdTime": 1760743073681,
+    "modifiedTime": 1760754167405,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!OmkMrU5qjo2B9Zez"
+}

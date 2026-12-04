@@ -1,0 +1,237 @@
+{
+  "name": "Fúria Primitiva",
+  "type": "poder",
+  "img": "icons/skills/melee/hand-grip-axe-strike-orange.webp",
+  "effects": [
+    {
+      "_id": "4qslmsqb7i46QNkE",
+      "flags": {
+        "t20": {},
+        "ActiveAuras": {
+          "isAura": false,
+          "ignoreSelf": false,
+          "hidden": false,
+          "height": false,
+          "aura": "None",
+          "radius": null
+        },
+        "tormenta20": {
+          "onuse": true,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "spell": false,
+          "consumable": false,
+          "aumenta": true,
+          "custo": "1",
+          "durationScene": false,
+          "items": "",
+          "equipment": false
+        }
+      },
+      "changes": [
+        {
+          "key": "system.modificadores.ataque.cac",
+          "mode": 2,
+          "value": "1",
+          "priority": 0
+        },
+        {
+          "key": "system.modificadores.dano.cac",
+          "mode": 2,
+          "value": "1",
+          "priority": 0
+        }
+      ],
+      "disabled": true,
+      "duration": {
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "rounds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "origin": "Item.7KsLp4tzmWDJJbTL",
+      "tint": "#ffffff",
+      "transfer": false,
+      "name": "aumentar os bônus em +1.",
+      "description": "",
+      "statuses": [],
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.344",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_key": "!items.effects!4O4aBz0g5003kji0.4qslmsqb7i46QNkE"
+    },
+    {
+      "origin": "Item.z6CRj0mD1F8fmXBV",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "_id": "ivFBBzT74mDJAAqK",
+      "changes": [
+        {
+          "key": "system.modificadores.ataque.cac",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.dano.cac",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "transfer": false,
+      "name": "Fúria Primitiva",
+      "description": "",
+      "statuses": [],
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.344",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "img": "icons/skills/melee/hand-grip-axe-strike-orange.webp",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_key": "!items.effects!4O4aBz0g5003kji0.ivFBBzT74mDJAAqK"
+    },
+    {
+      "name": "Fúria Primitiva (PV's Temporarios)",
+      "origin": "Item.1odjUZDA2HKlOteR",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "startTime": null,
+        "seconds": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "_id": "Ehmfr85h2GMMr8Op",
+      "changes": [
+        {
+          "key": "system.attributes.pv.temp",
+          "mode": 2,
+          "value": "(@nvl.machado-de-pedra+@con)",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.344",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "img": "icons/skills/melee/hand-grip-axe-strike-orange.webp",
+      "type": "base",
+      "system": {},
+      "sort": 0,
+      "_key": "!items.effects!4O4aBz0g5003kji0.Ehmfr85h2GMMr8Op"
+    }
+  ],
+  "folder": "86FN5D27L9ondiCM",
+  "flags": {
+    "core": {}
+  },
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">A partir do 2º nível, se não estiver usando armadura e estiver empunhando uma das armas de sua habilidade Machado de Pedra, o custo de sua Fúria é reduzido em –1 PM. Além disso, uma vez por cena, quando entra em fúria, você recebe uma quantidade de PV temporários igual ao seu nível + sua Constituição.</p><p style=\"text-align:justify\"><em>Nota: A Fúria Primitiva já está funcionando nesse poder, basta usar ele ao invés da Fúria com algum efeito a mais.</em></p>",
+      "unidentified": ""
+    },
+    "source": "T20 - Heróis de Arton (pág. 33)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 1,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 10,
+      "units": "round",
+      "special": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "sab",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "ability",
+    "subtipo": "Machado de Pedra",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.344",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.002",
+    "createdTime": 1749482237820,
+    "modifiedTime": 1749482266193,
+    "lastModifiedBy": null
+  },
+  "_id": "4O4aBz0g5003kji0",
+  "sort": 300000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!4O4aBz0g5003kji0"
+}
