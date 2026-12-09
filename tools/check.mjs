@@ -6,7 +6,8 @@
 // AVISOS (aparecem, mas não falham; com --estrito viram erro):
 //   nome repetido entre packs, fonte fora do padrão, tipo fora da pasta certa, subtipo vazio,
 //   PM no texto com custo 0, custo sem execução, links velhos (world.*, distincoes.*),
-//   imagem que não existe.
+//   imagem que não existe, lista-mestra (docs/listas) desatualizada.
+// LISTAS-MESTRAS: linha "entra" cujo item sumiu do pack e situação inválida são erro.
 //
 // Uso: npm run check                         (todos os packs)
 //      npm run check -- herois-de-arton      (só um pack; links e repetidos olham todos)
@@ -15,6 +16,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { ROOT, SRC, MODULE_ID, packNames, listJson, readModule } from "./lib.mjs";
+import { lerLista, itensDoPack, SITUACOES } from "./listas-lib.mjs";
 
 const args = process.argv.slice(2);
 const TUDO = args.includes("--tudo");
@@ -173,6 +175,30 @@ for (const d of docs) {
   }
 }
 
+// ---------- listas-mestras (docs/listas/<pack>.csv) ----------
+const pendentes = [];
+for (const pack of wanted) {
+  const lista = lerLista(pack);
+  if (!lista) { aviso("Lista-mestra ausente", `docs/listas/${pack}.csv não existe (rode npm run listas -- ${pack})`); continue; }
+  const atuais = new Map(itensDoPack(pack).map(i => [i.id, i]));
+  const naLista = new Set();
+  for (const r of lista) {
+    const onde = `docs/listas/${pack}.csv linha ${r._linha}`;
+    if (!SITUACOES.includes(r.situacao)) { erro("Lista-mestra: situação inválida", `${onde}: "${r.situacao}" (use ${SITUACOES.join(", ")})`); continue; }
+    if (!r.nome) erro("Lista-mestra: linha sem nome", onde);
+    if (r.situacao !== "entra") continue;
+    naLista.add(r.id);
+    const it = atuais.get(r.id);
+    if (!it) { erro("Lista-mestra: item sumiu do pack", `${onde}: "${r.nome}" [${r.id}] está como "entra" mas não existe no pack`); continue; }
+    const dif = ["nome", "tipo", "pasta", "fonte"].filter(c => (r[c] ?? "") !== (it[c] ?? ""));
+    if (dif.length) aviso("Lista-mestra desatualizada (rode npm run listas)", `${onde}: "${it.nome}" mudou ${dif.join(", ")}`);
+  }
+  for (const [id, it] of atuais) if (!naLista.has(id))
+    aviso("Item fora da lista-mestra (rode npm run listas)", `${pack}: "${it.nome}" [${id}] (${it.pasta})`);
+  const falta = lista.filter(r => r.situacao === "falta").length, decidir = lista.filter(r => r.situacao === "decidir").length;
+  if (falta || decidir) pendentes.push(`${pack}: ${falta} falta, ${decidir} para decidir`);
+}
+
 // ---------- relatório ----------
 const LIMITE = 10;
 let nErros = 0, nAvisos = 0;
@@ -190,12 +216,14 @@ const total = itens.filter(doPedido).length;
 const fim = nErros
   ? `✖ ${nErros} erro(s) e ${nAvisos} aviso(s) em ${total} itens.`
   : `✔ Sem erros em ${total} itens${nAvisos ? ` (${nAvisos} aviso(s))` : ""}.`;
+if (pendentes.length) console.log(`\nℹ Pendências nas listas-mestras: ${pendentes.join("; ")}.`);
 console.log("\n" + fim);
 
 // Resumo na página do GitHub Actions
 if (process.env.GITHUB_STEP_SUMMARY) {
   const md = [`### npm run check`, "", fim, ""];
   if (linhasResumo.length) md.push("| Nível | Regra | Casos |", "|---|---|---|", ...linhasResumo, "");
+  if (pendentes.length) md.push(`Pendências nas listas-mestras: ${pendentes.join("; ")}.`, "");
   fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, md.join("\n") + "\n");
 }
 process.exit(nErros ? 1 : 0);
