@@ -149,6 +149,9 @@ for (const d of docs) {
   if (!fonte) aviso("Fonte vazia", `${rel}`);
   else if (!reFonte.some(r => r.test(fonte))) aviso("Fonte fora do padrão", `${rel}: "${fonte}"`);
 
+  // descrição
+  if (!texto(s.description?.value ?? s.description).replace(/<[^>]*>|""/g, "").trim()) aviso("Descrição vazia", `${rel}`);
+
   // tipo x pasta
   const regraTipo = regras.tipos[tipo] ?? regras.tipos[doc.type];
   const livre = (regras.tiposPacksLivres ?? []).includes(pack);

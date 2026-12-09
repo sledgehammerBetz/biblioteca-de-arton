@@ -6,8 +6,12 @@ O repositório no GitHub é a **única fonte** do `src/packs`. O `src` do PC nã
 ## Passo a passo
 
 1. **Pedido.** Exemplo: "adiciona os itens X do livro Y".
-2. **Branch e PR.** O Claude edita `src/packs/<pack>/...` e o `CHANGELOG.md` (seção `## Não lançado`)
-   numa branch e abre um PR.
+2. **Branch e PR.** Numa branch, o Claude:
+   - cria cada item novo com `npm run novo` (id único, arquivo e pasta certos, modelo do tipo);
+   - edita `src/packs/<pack>/...`;
+   - roda `npm run listas -- <pack>` (a lista-mestra do livro acompanha);
+   - escreve a entrada no `CHANGELOG.md` (seção `## Não lançado`);
+   - abre o PR.
 3. **Conferência automática.** O GitHub Actions (workflow *Conferir*) roda:
    - `npm run check`: erros fazem o PR ficar vermelho; avisos aparecem no resumo da execução;
    - `npm run changelog`: o src mudou e o CHANGELOG não, ou sumiu linha de versão lançada → vermelho;
@@ -26,6 +30,8 @@ Ver "Publicar uma versão" no README.
 
 ## Onde ficam as regras
 
+- `templates/`: modelos de item (ver `templates/LEIAME.md`).
+- `docs/listas/`: lista-mestra de cada pack (ver `docs/listas/LEIAME.md`).
 - `tools/regras.json`: o que o `npm run check` exige (Toolkit, fonte, tipo × pasta, PM, exceções).
 - `tools/dados/tormenta20-1.5.015.json`: ids e ícones do sistema, para conferir links.
   Quando o sistema mudar de versão: `npm run ids-sistema -- <versão>`.
