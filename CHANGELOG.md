@@ -9,6 +9,26 @@ Da versão mais nova para a mais antiga.
 - **Listas-mestras por livro** (`docs/listas/<pack>.csv`, `npm run listas`): cada item do pack com tipo, pasta, fonte e id, mais o que falta, o que está para decidir e o que ficou de fora com o motivo (das revisões de 03/12 e das decisões de 04/12). O `npm run check` confere a lista contra o pack.
 - **Modelos de item** (`templates/`, `npm run novo`): cria o item com id único no módulo, nome de arquivo certo, tipo, ícone e fonte; cria as pastas que faltam com `--criar-pastas`. O check também avisa descrição vazia.
 - **Trava do CHANGELOG nos PRs** (`npm run changelog`): mudança em `src/packs` sem entrada no CHANGELOG, ou linha de versão já lançada que some, faz o PR falhar.
+- **Itens que estavam "para decidir"** (revisão de 09/12; 25 itens novos e 1 pasta nova por pack):
+  - **Dragão Brasil #151**: 10 condições do playtest, no formato das Condições (DB #219), na pasta nova Pré-Jogo do Ano (DB #145–#163) › Condições (DB #151): Amordaçado, Aquecido, Arrefecido (DB #151), Bêbado, Congelado (DB #151), Contundido, Desnorteado, Encharcado, Sonolento e Sufocado. Os 4 perigos da mesma matéria (Avalanche, Pântano Peçonhento, Passagem nas Geleiras, Zona de Mana Caótica) foram para Armadilhas (DB #151).
+  - **Dragão Brasil #181**: Pacto Elemental (DB #181), o poder de destino com as opções dos aliados elementais (Bolha, Surfar, Planar, Tunelar etc.), em Pré-Jogo do Ano (DB #166–#182) › Gênios (DB #181). No pack `distincoes`, pasta nova Dragão Brasil › Gigante Furioso (versão DB #181), com 7 poderes: Arremesso de Rochas (DB #181), Fome de Carnificina, Fúria Colossal, Fúria Indomável, Golpe Terremoto, Ímpeto Colérico e Mobilidade Titânica.
+  - **Dragão Brasil #188** (bestiário Final Fantasy): Fragmento de Bomba, Espinho de Cactuar e Tentáculo de Malboro (material especial), em Equipamentos (DB #183–#192) › Materiais, Melhorias e Modificações; Gigantuar (Parceiro), invocado, na pasta nova Parceiros › Bestiário Final Fantasy (DB #188).
+  - **Livro Básico**: a linha "Itens" das origens agora liga para os itens do sistema (Símbolo sagrado, Joia falsificada, Item Admirador, montarias etc.); clique para abrir e arraste para a ficha. Traje de plebeu liga para Andrajos de Aldeão. Amnésico e Seguidor ficam sem link (o item é escolhido com o mestre).
+  - **Correção**: Direcionar (Comandante, DB #222) tinha custo de 1 PM com execução "passiva"; agora a execução é "especial", e o sistema cobra o PM.
+
+### Efeitos
+- Condições (DB #151): Aquecido, Arrefecido (DB #151) e Encharcado (resistência 5 e vulnerabilidade), Bêbado (deslocamento à metade, –2 em Defesa, ataque e Reflexos), Contundido (–2 em testes e perícias de Força ou de Destreza, um efeito para cada) e Desnorteado (–2 em perícias), todos para ligar quando valer.
+- Gigante Furioso (DB #181): Fúria Colossal (+4 Força) e Fúria Indomável (+2 em resistências), para ligar durante a fúria; custo e execução preenchidos em Fúria Colossal, Arremesso de Rochas e Golpe Terremoto, com rolagem de 2d6 na rocha.
+- Pacto Elemental (DB #181): evocar custa ação de movimento e 2 PM.
+- Gigantuar (Parceiro): ação completa e 10 PM, com rolagem de 14d10 de perfuração e Reflexos CD 30.
+- Perigo: Avalanche com rolagem de 5d6 e Reflexos CD 18.
+
+### Ficou de fora (de propósito)
+- Amordaçado, Congelado (DB #151), Sonolento e Sufocado: só texto (condições em alvos e regras que o Foundry não acompanha).
+- Campeão das Guildas (#215) e os direcionamentos do Comandante (#222): já estavam no texto de Dádiva das Guildas e de Direcionar. Frutas-poção (#187): já existia como Fitopoção (fruta-poção).
+- Delícias na Arca (#189): regras de 3DeT Victory, não de Tormenta20.
+- Criaturas do bestiário Final Fantasy (#188): só os tesouros com regra e o parceiro entraram.
+- Itens de origem do Livro Básico: já estão no sistema 1.5.015; nenhum item novo.
 
 ## 2.1.0: Livro Básico, livros, aventuras e Dragão Brasil
 
