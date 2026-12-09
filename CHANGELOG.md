@@ -15,6 +15,8 @@ Da versão mais nova para a mais antiga.
   - **Dragão Brasil #188** (bestiário Final Fantasy): Fragmento de Bomba, Espinho de Cactuar e Tentáculo de Malboro (material especial), em Equipamentos (DB #183–#192) › Materiais, Melhorias e Modificações; Gigantuar (Parceiro), invocado, na pasta nova Parceiros › Bestiário Final Fantasy (DB #188).
   - **Livro Básico**: a linha "Itens" das origens agora liga para os itens do sistema (Símbolo sagrado, Joia falsificada, Item Admirador, montarias etc.); clique para abrir e arraste para a ficha. Traje de plebeu liga para Andrajos de Aldeão. Amnésico e Seguidor ficam sem link (o item é escolhido com o mestre).
   - **Correção**: Direcionar (Comandante, DB #222) tinha custo de 1 PM com execução "passiva"; agora a execução é "especial", e o sistema cobra o PM.
+- **Custo em PM preenchido em 102 poderes** (auditoria de 09/12) que diziam "gaste N PM" no texto mas tinham custo 0: ameacas-de-arton (5), bestiario-de-arton (6), deuses-de-arton (3), distincoes (35), dragao-brasil (38), herois-de-arton (11), revista-tormenta20 (3), uma-visita-a-vectora (1). Agora o sistema cobra o PM quando o poder é usado. A execução foi preenchida quando o texto diz qual é (reação, ação livre, ação de movimento); nos outros ficou "passiva".
+- **Conferência de PM** (`npm run check`): o aviso "PM no texto, custo 0" não aparece mais quando o PM já é cobrado por um efeito "ao usar" com custo (122 poderes, como Flechada de Impacto e Paradoxo da Extinção) nem para as 7 exceções aprovadas em `tools/regras.json` › `excecoes.pmTexto` (Poder Monetário, Vender Indulgências, Insanidade Controlada, Comunhão Suprema, Improvisação Arcana e Oficina Esotérica: o texto fala de PM, mas não é custo do poder).
 
 ### Efeitos
 - Condições (DB #151): Aquecido, Arrefecido (DB #151) e Encharcado (resistência 5 e vulnerabilidade), Bêbado (deslocamento à metade, –2 em Defesa, ataque e Reflexos), Contundido (–2 em testes e perícias de Força ou de Destreza, um efeito para cada) e Desnorteado (–2 em perícias), todos para ligar quando valer.
@@ -22,6 +24,7 @@ Da versão mais nova para a mais antiga.
 - Pacto Elemental (DB #181): evocar custa ação de movimento e 2 PM.
 - Gigantuar (Parceiro): ação completa e 10 PM, com rolagem de 14d10 de perfuração e Reflexos CD 30.
 - Perigo: Avalanche com rolagem de 5d6 e Reflexos CD 18.
+- Custo em PM e execução em 102 poderes (ver acima); por exemplo Guias Elementais (ação de movimento e 2 PM), Liderar pelo Exemplo e É Proibido Morrer (reação e 2 PM), Salto Trovejante (ação livre e 1 PM).
 
 ### Ficou de fora (de propósito)
 - Amordaçado, Congelado (DB #151), Sonolento e Sufocado: só texto (condições em alvos e regras que o Foundry não acompanha).

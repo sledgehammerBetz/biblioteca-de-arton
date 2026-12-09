@@ -164,7 +164,10 @@ for (const d of docs) {
   if (doc.type === "poder") {
     const desc = texto(s.description?.value ?? s.description);
     const custo = Number(s.ativacao?.custo ?? 0);
-    if (!custo && rePM.test(desc)) aviso("PM no texto, custo 0", `${rel}`);
+    // o PM pode já ser cobrado por um efeito "ao usar" com custo (seção 5, "Opções ao usar"),
+    // ou o item pode estar nas exceções aprovadas (regras.json › excecoes.pmTexto)
+    const efeitoCobra = (doc.effects ?? []).some(e => e.flags?.tormenta20?.onuse && !["", "0"].includes(String(e.flags.tormenta20.custo ?? "").trim()));
+    if (!custo && rePM.test(desc) && !efeitoCobra && !excecoes.pmTexto?.[doc._id]) aviso("PM no texto, custo 0", `${rel}`);
     if (custo && !s.ativacao?.execucao) aviso("Custo em PM sem execução", `${rel}: custo ${custo}`);
   }
 
