@@ -5,6 +5,7 @@ Da versão mais nova para a mais antiga.
 ## Não lançado
 
 - **Conferência automática mais completa** (`npm run check`, regras em `tools/regras.json`): agora também acusa `_id` repetido entre packs, links `@UUID` quebrados para o sistema Tormenta20 1.5.015 (lista de ids em `tools/dados/tormenta20-1.5.015.json`, gerada por `npm run ids-sistema`) e pack ou pasta que o T20 Toolkit usa e sumiu. Avisos, sem falhar: nome repetido entre packs, fonte fora do padrão (página única ou faixa, como `pág. 27–28`), tipo fora da pasta certa, subtipo vazio em poder concedido e distinção, PM no texto com custo 0, custo sem execução, links velhos e imagem que não existe. O `_stats` e o `origin` dos efeitos não contam como link.
+- **Fluxo por PR** descrito em `docs/fluxo.md`: o repositório é a única fonte do `src/packs`.
 - **Trava do CHANGELOG nos PRs** (`npm run changelog`): mudança em `src/packs` sem entrada no CHANGELOG, ou linha de versão já lançada que some, faz o PR falhar.
 
 ## 2.1.0: Livro Básico, livros, aventuras e Dragão Brasil

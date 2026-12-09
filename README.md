@@ -83,7 +83,8 @@ biblioteca-de-arton/
 ├── packs/             compêndios compilados (o que o Foundry lê; fora do git)
 ├── src/packs/<pack>/  um JSON por documento: a fonte de verdade
 ├── tools/             build, extract-all, check, compare, backup e zip (.mjs)
-└── docs/estrutura.md  padrão de pastas e tipos, gerado das fontes
+├── docs/estrutura.md  padrão de pastas e tipos, gerado das fontes
+└── docs/fluxo.md      como uma mudança entra (branch, PR, conferência, packs no PC)
 ```
 
 - `npm install` uma vez, depois `npm run build` compila todos os packs (ou `npm run build -- herois-de-arton` só um).
