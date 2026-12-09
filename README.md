@@ -87,7 +87,9 @@ biblioteca-de-arton/
 ```
 
 - `npm install` uma vez, depois `npm run build` compila todos os packs (ou `npm run build -- herois-de-arton` só um).
-- `npm run check` confere JSON, ids, pastas e links `@UUID`.
+- `npm run check` confere os itens (regras em `tools/regras.json`). **Erros** fazem o check falhar: JSON inválido, `_id` repetido (no pack ou entre packs), pasta inexistente, link `@UUID` quebrado para o módulo ou para o sistema Tormenta20 1.5.015, pack ou pasta que o T20 Toolkit usa. **Avisos** só aparecem: nome repetido entre packs, fonte fora do padrão, tipo fora da pasta certa, subtipo vazio, PM no texto com custo 0, custo sem execução, links velhos (`world.*`), imagem que não existe. `npm run check -- --tudo` lista todos os casos; `--estrito` faz os avisos falharem também.
+- `npm run changelog` (usado nos PRs) confere se a mudança em `src/packs` entrou no `CHANGELOG.md` e se nenhuma linha de versão já lançada sumiu. O que ainda não saiu vai num título `## Não lançado`, acima da última versão. Para corrigir de propósito uma versão antiga, ponha a etiqueta `changelog-antigo` no PR.
+- `npm run ids-sistema` atualiza `tools/dados/tormenta20-<versão>.json` (ids e ícones do sistema) quando o sistema mudar de versão.
 - `npm run zip` gera `dist/biblioteca-de-arton-<versão>.zip` para distribuir.
 - Edite sempre `src/packs` e compile; não edite os packs dentro do Foundry, porque a próxima compilação sobrescreve.
 

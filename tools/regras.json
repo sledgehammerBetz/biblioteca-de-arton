@@ -1,0 +1,42 @@
+{
+  "_sobre": "Regras do npm run check (seções 2, 4 e 5 do contexto do projeto). Editar aqui em vez de mexer no código do check.",
+
+  "toolkit": {
+    "_sobre": "O T20 Toolkit procura estes packs e estas pastas pelo nome. Mudar exige mudar o Toolkit junto.",
+    "packs": ["herois-de-arton", "ameacas-de-arton", "deuses-de-arton", "atlas-de-arton", "bestiario-de-arton", "jornadas-heroicas", "uma-visita-a-vectora", "so-aventuras", "revista-tormenta20", "distincoes"],
+    "packComDistin": true,
+    "pastas": ["Itens Mágicos", "Artefatos", "Itens Litúrgicos"]
+  },
+
+  "fonte": {
+    "_sobre": "Formato do system.source. Aceita página única (pág. 21) ou faixa (pág. 27–28).",
+    "padroes": [
+      "^T20 - [^()]+ \\(pág\\. \\d+(–\\d+)?\\)$",
+      "^[A-ZÁÉÍÓÚ][^()]+ \\(pág\\. \\d+(–\\d+)?\\)$",
+      "^Dragão Brasil #\\d+ \\(pág\\. \\d+(–\\d+)?\\)$",
+      "^Almanaque Dragão Brasil: [^()]+ \\(pág\\. \\d+(–\\d+)?\\)$"
+    ]
+  },
+
+  "tipos": {
+    "_sobre": "Tipo do item x pasta onde ele deve ficar. 'pasta' = uma das pastas do caminho precisa ter um destes nomes (ou começar com ele).",
+    "magia": { "pasta": ["Magias", "Magia"] },
+    "consumivel/food": { "pasta": ["Alimentação", "Culinária", "Receitas", "Comidas"] },
+    "consumivel/alchemy": { "pasta": ["Alquímicos", "Alquimia"] },
+    "poder/concedido": { "subtipoObrigatorio": true },
+    "poder/distincao": { "subtipoObrigatorio": true }
+  },
+
+  "tiposPacksLivres": ["dragao-brasil"],
+  "_tiposPacksLivres": "Packs em que tipo x pasta não é conferido: na Dragão Brasil os itens ficam numa subpasta por matéria da revista (decisão de 04/12).",
+
+  "pm": {
+    "_sobre": "Texto que indica custo em PM. Poder com isso no texto e ativacao.custo = 0 gera aviso.",
+    "regex": "(gast(a|ar|e|ando)|pag(a|ar|ue)|custo de|custa)\\s+(\\+?\\d+|X)\\s*PM"
+  },
+
+  "excecoes": {
+    "_sobre": "Itens aprovados que podem quebrar uma regra. Chave = _id do item; valor = regra ignorada e o motivo.",
+    "nomeRepetido": {}
+  }
+}

@@ -10,12 +10,17 @@
     "build": "node tools/build.mjs",
     "check": "node tools/check.mjs",
     "zip": "node tools/zip.mjs",
-    "compare": "node tools/compare.mjs"
+    "compare": "node tools/compare.mjs",
+    "ids-sistema": "node tools/gerar-ids-sistema.mjs",
+    "changelog": "node tools/check-changelog.mjs"
   },
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "devDependencies": {
     "@foundryvtt/foundryvtt-cli": "3.0.5",
     "archiver": "7.0.1",
-    "classic-level": "3.0.0"
+    "classic-level": "3.0.0",
+    "js-yaml": "5.5.0"
   }
 }
