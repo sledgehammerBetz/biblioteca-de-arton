@@ -47,7 +47,7 @@
   },
   "effects": [
     {
-      "name": "Armadura Especial (Marca)",
+      "name": "Armadura Especial (Marca): +1 Defesa",
       "img": "modules/biblioteca-de-arton/assets/imgur/zj9rT1e.jpeg",
       "origin": "Compendium.distincoes.distincoes.Item.wo05CVeacflZoZw3",
       "tint": "#ffffff",
@@ -80,12 +80,6 @@
       "disabled": false,
       "changes": [
         {
-          "key": "system.attributes.defesa.pda",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        },
-        {
           "key": "system.attributes.defesa.outros",
           "mode": 2,
           "value": "1",
@@ -111,6 +105,68 @@
         "lastModifiedBy": "GQP2vhN0Okb2vXTH"
       },
       "_key": "!items.effects!wo05CVeacflZoZw3.01ZKw0ycsWL6lY8Z"
+    },
+    {
+      "name": "Armadura Especial (Marca): penalidade de armadura –1 (ligar se o traje tiver penalidade)",
+      "img": "modules/biblioteca-de-arton/assets/imgur/zj9rT1e.jpeg",
+      "origin": "Item.wo05CVeacflZoZw3",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "disabled": true,
+      "changes": [
+        {
+          "key": "system.pericias.acro.bonus",
+          "mode": 2,
+          "value": "1"
+        },
+        {
+          "key": "system.pericias.furt.bonus",
+          "mode": 2,
+          "value": "1"
+        },
+        {
+          "key": "system.pericias.ladi.bonus",
+          "mode": 2,
+          "value": "1"
+        }
+      ],
+      "_id": "Y4iQ19SZTmtAzB9v",
+      "type": "base",
+      "system": {},
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.347",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.015",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!wo05CVeacflZoZw3.Y4iQ19SZTmtAzB9v"
     }
   ],
   "sort": 0,
