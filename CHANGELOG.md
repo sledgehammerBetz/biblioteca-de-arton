@@ -4,6 +4,7 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Errata da Wakizashi** (Supremo Tribunal Regreiro, DB #202): a Wakizashi (dragao-brasil › Classes › Samurai (DB #199)) agora é arma leve, não de uma mão; a descrição ganhou uma nota da errata. As súmulas do STR das DB #178–#212 foram conferidas: as outras respostas são esclarecimentos de regra ou erratas de itens que não estão no módulo (Livro Básico, criaturas).
 - **Conferência automática mais completa** (`npm run check`, regras em `tools/regras.json`): agora também acusa `_id` repetido entre packs, links `@UUID` quebrados para o sistema Tormenta20 1.5.015 (lista de ids em `tools/dados/tormenta20-1.5.015.json`, gerada por `npm run ids-sistema`) e pack ou pasta que o T20 Toolkit usa e sumiu. Avisos, sem falhar: nome repetido entre packs, fonte fora do padrão (página única ou faixa, como `pág. 27–28`), tipo fora da pasta certa, subtipo vazio em poder concedido e distinção, PM no texto com custo 0, custo sem execução, links velhos e imagem que não existe. O `_stats` e o `origin` dos efeitos não contam como link.
 - **Fluxo por PR** descrito em `docs/fluxo.md`: o repositório é a única fonte do `src/packs`.
 - **Listas-mestras por livro** (`docs/listas/<pack>.csv`, `npm run listas`): cada item do pack com tipo, pasta, fonte e id, mais o que falta, o que está para decidir e o que ficou de fora com o motivo (das revisões de 03/12 e das decisões de 04/12). O `npm run check` confere a lista contra o pack.
