@@ -4,6 +4,17 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Revisão com a nova fonte de textos (12/12)**: o módulo foi conferido contra os textos de Tormenta20 (Jogo do Ano primeiro, depois o conteúdo extra do Jogo do Ano, depois o T20 original).
+  - **Moreau (Herança do Urso e do Leão)** (ameacas-de-arton › Raças e Raças › Habilidades de Raça › Moreau): a mordida causa 1d8, não 1d6, como em Ameaças de Arton (pág. 305). Texto e rolagem das 2 Mordidas corrigidos.
+  - **Deuses Caídos (DB #203)** (dragao-brasil › Deuses Caídos (DB #203)): Desprezar Cura, Aura Bélica e Legião Tapistana agora seguem a versão de A Libertação de Valkaria e Guerra Artoniana. Desprezar Cura dá +2 em ataque e dano com armas e RD 2 (+1 por patamar acima de iniciante), num efeito ligado; Aura Bélica usa +5 contra código de não violência e a ação hostil contra a pior atitude; o soldado da Legião Tapistana tem For 3.
+  - **Novos: 4 poderes concedidos de Glórienn** (jornadas-heroicas › A Libertação de Valkaria › Poderes Concedidos): Arquearia de Outrora, Beleza Protetora (1 PM, reação), Esgrima do Povo Ancestral e Vingança Élfica (+1d6 de dano no cartão do chat ao atacar).
+  - **Novas: 3 melhorias** (herois-de-arton › Itens › Melhorias, Heróis de Arton pág. 239): Fósforo e Incendiária (munições) e Guarda (armas corpo a corpo).
+  - **Versões antigas trocadas pela de maior prioridade** (36 itens removidos; cada um tem linha "fora" em `docs/listas` dizendo qual versão usar):
+    - distincoes › Dragão Brasil: as pastas Caçador de Dragões (versão DB #201), Cavaleiro do Corvo (versão DB #202) e Gigante Furioso (versão DB #181) saíram; use as distinções do Heróis de Arton. Lobo Lunar (versão antiga, DB #196) saiu; a própria DB trocou pelo Andarilho do Ocaso (DB #232).
+    - dragao-brasil: Fósforo e Incendiária (melhorias de munição em teste da DB #192), Lançador Alquímico (DB #166), Martelo dos Trovões (DB #188), Capivara e Deinonico (parceiros da DB #178). Use as versões do Heróis de Arton, Coração de Rubi, Deuses de Arton e Ameaças de Arton (Montaria: Capivara e Montaria: Deinonico).
+    - revista-tormenta20: Guarda (melhoria, Revista #11); use a do Heróis de Arton.
+    - Quem tinha um desses itens numa ficha continua com a cópia na ficha; só o compêndio muda.
+
 - **Deslocamento, penalidade de armadura e condições (avaliação dos casos em dúvida, 10/12)**:
   - **Deslocamento que não funcionava** (124 itens, 61 deles parceiros e montarias, como Montaria: Capivara, Montaria: Serpe de Fogo, Botas de Alward e Nuvem de Al-Gazara): os efeitos usavam a chave `system.attributes.movement.<tipo>` sem `.base` ou `.bonus`, que o sistema 1.5.015 não lê. Agora "deslocamento Xm" muda o `.base` (montarias continuam substituindo o seu deslocamento; voo, natação, escalada e escavar usam "melhorar") e "+Xm" vai para o `.bonus`. Sucata (Golem) passou a reduzir o deslocamento para 6m, como Carne, Ferro, Gelo e Pedra.
   - **Parceiros e montarias com deslocamento sempre ligado** (Abelha-Grifo, Alce, Chacal, Corcel das Trevas, Grifo Celestial, Hipogrifo de Nimb, Montaria: Gamo, Montaria: Pégaso e Montaria: Pégaso de Khalmyr): o efeito agora vem desligado; ligue quando estiver montado. O mesmo para "+3m de Voo por PM" de Alcançar os Céus.
