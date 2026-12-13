@@ -4,6 +4,20 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Organização das pastas (13/12)**: a mesma coisa fica na mesma pasta em todos os packs. Nenhum item mudou de id, de texto ou de pack; os links `@UUID` continuam valendo. Nenhum pack mudou de nome.
+  - guia-de-npcs: `Itens › Artefatos` virou `Artefatos`; `Itens › Específicos › ...` virou `Itens Mágicos › ...`; `Itens › Comuns` virou `Itens › Armas`.
+  - uma-visita-a-vectora: a pasta `Itens › Equipamentos e Itens Mágicos` foi separada pelo que o livro diz de cada item: 8 em `Itens › Alquímicos`, 9 em `Itens › Equipamento de Aventura`, Pijama Hynne em `Itens › Vestuário` e Figurino Teatral (acessório mágico menor) em `Itens Mágicos › Acessórios Específicos`. Com isso o T20 Toolkit deixa de mostrar os 18 mundanos como mágicos na Loja.
+  - so-aventuras: `Armadilhas` virou `Armadilhas e Perigos › Armadilhas`.
+  - jornadas-heroicas: os itens soltos em `<aventura> › Itens` ganharam subpastas (Alimentação, Alquímicos, Vestuário, Tesouros); saiu a pasta vazia `Guerra Artoniana › Montarias`.
+  - herois-de-arton: `Itens › Mobílias de Base` virou `Bases › Mobílias`; os 14 pratos e bebidas da pág. 236 foram para `Itens › Alimentação › Comidas e Bebidas`; os 6 itens de montaria para `Itens › Animais › Equipamento de Montaria`; Ocultável e Surpreendente para `Itens › Melhorias`.
+  - ameacas-de-arton: Soro Supremo foi para `Itens › Alquímicos › Preparados`.
+  - bestiario-de-arton: `Itens Mágicos › Acessórios` virou `Acessórios Específicos`.
+  - deuses-de-arton: a pasta `Extras` saiu (Espada-Calibre em `Itens › Armas › Exóticas`; Incentivador da Economia e Guardei para Você em `Deuses Menores › Poderes Concedidos`; Devoção Ampla em `Poderes Concedidos`). Autoridades Divinas, Fundamentalistas, Feiticeiro Abençoado e Paladino de Marah saíram de `Classes` para `Opções de Classe`; Frade continua em `Classes`.
+  - atlas-de-arton: `Itens Regionais › Receitas` virou `Itens Regionais › Alimentação`, com Treckod.
+  - dragao-brasil: organizado por tipo, como os livros (25 → 16 pastas no topo). Raças em `Raças › <matéria> (DB #)`; classes variantes juntas em `Classes Variantes`; origens em `Origens`; poderes em `Poderes de Classe`, `Poderes Gerais` e `Poderes Concedidos`; `Condições` e `Magias` sem o número no nome; equipamentos em `Itens`; `Itens Mágicos › Acessórios` virou `Acessórios Específicos`; Ubani e Halak-Tûr divididos por tipo; as duas pastas de pré-Jogo do Ano viraram `Pré-Jogo do Ano (DB #145–#182)`. `Divinas Organizações (DB #228)` continua junta.
+  - Nomes: 26 parceiros do Bestiário e do Vectora passaram de "(parceiro)" para "(Parceiro)"; "Desprezar os Pequenos (marca)" passou a "(Marca)".
+  - Ferramentas: `npm run estrutura` gera `docs/estrutura.md`, com o que o T20 Toolkit usa de pack e pasta (conferido no código do Toolkit 0.16.0-beta.2).
+
 - **Revisão limpa, candidatos automáticos (13/12)**: os 440 candidatos da aba 2b foram conferidos um a um contra a fonte. Cerca de 180 já estavam no módulo (com sufixo como "(cômodo)", "(ativo)" ou "(encanto)"). A maior parte do resto era cena de aventura, regra, ficha de criatura ou cabeçalho de tabela. Entraram 194 itens novos:
   - jornadas-heroicas: 66 atividades em Valkaria e 10 atividades em Vectora (Fim dos Tempos › Atividades em Valkaria e Atividades em Vectora, com o preço em tibares), 14 honrarias de Candeh'ssa (A Libertação de Valkaria › Honrarias de Candeh'ssa), Caminho da Mão Vazia (Kasumi), Oficina de Escrita, Bênção de Megalokk (alterações monstruosas) e Barão Lothar (Guerra Artoniana), Penellope, Goro Okazaki, Artemis e Galix (Coração de Rubi › Parceiros), Vyrda, Paollus, Costas com Costas e Carregador (Fim dos Tempos › Parceiros).
   - deuses-de-arton: 20 versões de Autoridade Eclesiástica, uma por deus maior (Classes › Autoridades Divinas), e 36 opções Fundamentalista (21 sacerdotes, 6 druidas e 9 paladinos), cada uma com a regra geral da pág. 11 e os dogmas do seu deus (Classes › Fundamentalistas).
