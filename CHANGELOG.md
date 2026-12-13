@@ -4,6 +4,22 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Revisão limpa (13/12)**: o módulo foi conferido de novo, sem as regras antigas, contra `_TEXTO_T20` (prioridade: Jogo do Ano, extra do Jogo do Ano, T20 original, extra do T20 original). Entra tudo que não é criatura e faz sentido como item.
+  - **38 cópias exatas de itens do sistema saíram** (mesmo texto, mesmo tipo, sem efeito a mais): habilidades de classes variantes do Heróis de Arton (Alquimista, Duelista, Magimarcialista, Machado de Pedra, Ventanista, Ermitão, Necromante, Vassalo, Seteiro, Atleta, Santo), do Frade (deuses-de-arton) e da Miragem (DB #199), e habilidades de raça de Ameaças de Arton (Faro, Mordida, Chifres, Sangue Frio, Preço da Não Vida, Natureza Esquelética). As raças agora ligam direto ao item do compêndio do Tormenta20, e cada classe ganhou no fim do texto um parágrafo "Habilidades iguais às do sistema" com os links.
+  - **Versões antigas e fontes**: saíram Arrefecido e Congelado (DB #151; fica a versão da DB #219), Galhada (Parceiro) (DB #178; fica Montaria: Galhada de Ameaças) e Montaria: Dai-kabuto de jornadas-heroicas (fica a de Ameaças). Coração de Dragão e Quitina Razza passaram a citar Ameaças de Arton; os 9 poderes de Deuses Caídos (DB #203) citam A Libertação de Valkaria ou Guerra Artoniana, de onde vem o texto.
+  - **10 nomes corrigidos**: Poder do Vínculo, Mordida de Víbora, Ofício do Mosteiro, Estudante Diligente, Ossos Dracônicos (Devoto), Vinho Élfico, Afinidade Elemental (Vegetação), Sentidos Rapinantes, Presentes de Sszzaas e Atributos - Moreau Búfalo.
+  - **Novos itens (cerca de 490)**:
+    - herois-de-arton: 76 encantos (Itens Mágicos › Encantos) e 31 maldições de item (Itens Mágicos › Maldições), habilidades de arma Ocultável e Surpreendente, mercenários (Parceiros › Mercenários), 6 serviços, tipos de base e cômodos (Bases), construções de domínio (Domínios › Construções), Rajada de Flechas (Seteiro) e O Grande Golpe (Ventanista).
+    - deuses-de-arton: Herança de Drashantyr (Suraggel), Mensagem de Paz (Paladino de Marah), 16 dádivas de deuses menores, Paladino Único e Devotos Fervorosos.
+    - ameacas-de-arton: 19 armadilhas (12 do capítulo de perigos e 7 kobolds), 7 perigos, 7 fenômenos rubros, 5 maldições e 10 perigos complexos (Armadilhas e Perigos), 12 doenças (Doenças), Lancinante Revisado (encanto opcional) e Soro Supremo.
+    - distincoes: Andarilho do Horizonte (Jornadas Heroicas) e Gladiador, Mortífice e Bufão (Dragão Brasil #223).
+    - jornadas-heroicas: ativos de negócio (Fim dos Tempos › Negócios › Ativos), Pássaro de Fogo, pratos e bebidas (Libertação, Fim dos Tempos), presentes de Gatal, O Tibar de Prata, Furoshiki, Lágrimas do Carrasco, Armadura do Cavaleiro Morto, Vassoura do Contra, Essência de Mana Especial, Seiva Rubra e Sementes Carmesim.
+    - revista-tormenta20: 11 preparados do Empório Purpúrea (Encartes), Bolo de Linhaça, Licor de Lágrimas e Treckodimm.
+    - so-aventuras: Bálsamo da Drogadora, Virote Envenenado e 4 armadilhas vivas (Armadilhas).
+    - uma-visita-a-vectora: 17 serviços e ofertas do Mercado Voador (Itens › Serviços).
+    - dragao-brasil: Mahoujutsu (Lutador), Mahoujutsu Rápido e Superior, Terceira Mão e suas 4 variantes (DB #190), Sangue Humano (DB #212), Churrasco, Feijoada, Hambúrguer de Deheon e Sushi (DB #145), Matador de Gigantes e Ataque com Escudo (DB #180), Magistral e Obra-prima (DB #168).
+  - O que ficou de fora nesta revisão tem linha "fora" com o motivo em `docs/listas` (versões em teste do Místico, talentos de Tormenta RPG/3D&T, melhorias e materiais que o sistema já tem etc.).
+
 - **Revisão com a nova fonte de textos (12/12)**: o módulo foi conferido contra os textos de Tormenta20 (Jogo do Ano primeiro, depois o conteúdo extra do Jogo do Ano, depois o T20 original).
   - **Moreau (Herança do Urso e do Leão)** (ameacas-de-arton › Raças e Raças › Habilidades de Raça › Moreau): a mordida causa 1d8, não 1d6, como em Ameaças de Arton (pág. 305). Texto e rolagem das 2 Mordidas corrigidos.
   - **Deuses Caídos (DB #203)** (dragao-brasil › Deuses Caídos (DB #203)): Desprezar Cura, Aura Bélica e Legião Tapistana agora seguem a versão de A Libertação de Valkaria e Guerra Artoniana. Desprezar Cura dá +2 em ataque e dano com armas e RD 2 (+1 por patamar acima de iniciante), num efeito ligado; Aura Bélica usa +5 contra código de não violência e a ação hostil contra a pior atitude; o soldado da Legião Tapistana tem For 3.
