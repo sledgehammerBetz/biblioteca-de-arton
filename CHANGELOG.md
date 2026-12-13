@@ -4,6 +4,10 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+Nada ainda.
+
+## 2.2.0: Revisão limpa, 690 itens novos e organização das pastas
+
 - **Organização das pastas (13/12)**: a mesma coisa fica na mesma pasta em todos os packs. Nenhum item mudou de id, de texto ou de pack; os links `@UUID` continuam valendo. Nenhum pack mudou de nome.
   - guia-de-npcs: `Itens › Artefatos` virou `Artefatos`; `Itens › Específicos › ...` virou `Itens Mágicos › ...`; `Itens › Comuns` virou `Itens › Armas`.
   - uma-visita-a-vectora: a pasta `Itens › Equipamentos e Itens Mágicos` foi separada pelo que o livro diz de cada item: 8 em `Itens › Alquímicos`, 9 em `Itens › Equipamento de Aventura`, Pijama Hynne em `Itens › Vestuário` e Figurino Teatral (acessório mágico menor) em `Itens Mágicos › Acessórios Específicos`. Com isso o T20 Toolkit deixa de mostrar os 18 mundanos como mágicos na Loja.

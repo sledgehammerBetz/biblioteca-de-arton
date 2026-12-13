@@ -1,6 +1,6 @@
 # Biblioteca de Arton
 
-![Foundry v13](https://img.shields.io/badge/foundry-v13-green) ![Tormenta20 1.5](https://img.shields.io/badge/tormenta20-1.5.x-orange) ![versão 2.1.0](https://img.shields.io/badge/vers%C3%A3o-2.1.0-blue)
+![Foundry v13](https://img.shields.io/badge/foundry-v13-green) ![Tormenta20 1.5](https://img.shields.io/badge/tormenta20-1.5.x-orange) ![versão 2.2.0](https://img.shields.io/badge/vers%C3%A3o-2.2.0-blue)
 
 Conteúdo dos suplementos de **Tormenta20** para o [Foundry VTT](https://foundryvtt.com/), no [sistema Tormenta20](https://gitlab.com/vizael/Tormenta20/): raças, classes, poderes, magias, itens, origens, parceiros e distinções, com efeitos automatizados sempre que possível.
 
