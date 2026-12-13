@@ -12,13 +12,13 @@ Da versão mais nova para a mais antiga.
     - herois-de-arton: 76 encantos (Itens Mágicos › Encantos) e 31 maldições de item (Itens Mágicos › Maldições), habilidades de arma Ocultável e Surpreendente, mercenários (Parceiros › Mercenários), 6 serviços, tipos de base e cômodos (Bases), construções de domínio (Domínios › Construções), Rajada de Flechas (Seteiro) e O Grande Golpe (Ventanista).
     - deuses-de-arton: Herança de Drashantyr (Suraggel), Mensagem de Paz (Paladino de Marah), 16 dádivas de deuses menores, Paladino Único e Devotos Fervorosos.
     - ameacas-de-arton: 19 armadilhas (12 do capítulo de perigos e 7 kobolds), 7 perigos, 7 fenômenos rubros, 5 maldições e 10 perigos complexos (Armadilhas e Perigos), 12 doenças (Doenças), Lancinante Revisado (encanto opcional) e Soro Supremo.
-    - distincoes: Andarilho do Horizonte (Jornadas Heroicas) e Gladiador, Mortífice e Bufão (Dragão Brasil #223).
+    - distincoes: Andarilho do Horizonte (Jornadas Heroicas).
     - jornadas-heroicas: ativos de negócio (Fim dos Tempos › Negócios › Ativos), Pássaro de Fogo, pratos e bebidas (Libertação, Fim dos Tempos), presentes de Gatal, O Tibar de Prata, Furoshiki, Lágrimas do Carrasco, Armadura do Cavaleiro Morto, Vassoura do Contra, Essência de Mana Especial, Seiva Rubra e Sementes Carmesim.
     - revista-tormenta20: 11 preparados do Empório Purpúrea (Encartes), Bolo de Linhaça, Licor de Lágrimas e Treckodimm.
     - so-aventuras: Bálsamo da Drogadora, Virote Envenenado e 4 armadilhas vivas (Armadilhas).
     - uma-visita-a-vectora: 17 serviços e ofertas do Mercado Voador (Itens › Serviços).
     - dragao-brasil: Mahoujutsu (Lutador), Mahoujutsu Rápido e Superior, Terceira Mão e suas 4 variantes (DB #190), Sangue Humano (DB #212), Churrasco, Feijoada, Hambúrguer de Deheon e Sushi (DB #145), Matador de Gigantes e Ataque com Escudo (DB #180), Magistral e Obra-prima (DB #168).
-  - O que ficou de fora nesta revisão tem linha "fora" com o motivo em `docs/listas` (versões em teste do Místico, talentos de Tormenta RPG/3D&T, melhorias e materiais que o sistema já tem etc.).
+  - O que ficou de fora nesta revisão tem linha "fora" com o motivo em `docs/listas` (distinções de Ghanor da DB #223, versões em teste do Místico, talentos de Tormenta RPG/3D&T, melhorias e materiais que o sistema já tem etc.).
 
 - **Revisão com a nova fonte de textos (12/12)**: o módulo foi conferido contra os textos de Tormenta20 (Jogo do Ano primeiro, depois o conteúdo extra do Jogo do Ano, depois o T20 original).
   - **Moreau (Herança do Urso e do Leão)** (ameacas-de-arton › Raças e Raças › Habilidades de Raça › Moreau): a mordida causa 1d8, não 1d6, como em Ameaças de Arton (pág. 305). Texto e rolagem das 2 Mordidas corrigidos.
