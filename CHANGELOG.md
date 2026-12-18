@@ -4,6 +4,13 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Versões Jogo do Ano de itens que o sistema já tinha (18/12)**: estes itens tinham ficado de fora por "já existem no sistema", mas o sistema Tormenta20 1.5.015 tem outra versão (mais antiga ou mais curta). Pela Regra 3 (pelo menos 1 diferença) e pela Regra 1 (Jogo do Ano primeiro), entraram:
+  - Liberdade Irrestrita (deuses-de-arton › Deuses Menores › Poderes Concedidos, subtipo Gwendolynn, a Deusa da Liberdade; Deuses de Arton pág. 231, mesmo texto do Guia de NPCs JdA pág. 17). O sistema tem a versão do Guia de NPCs 1ª ed. (rola de novo contra medo, paralisia e petrificação, +1 cumulativo); a JdA dá +2 contra agarrar e efeitos mentais, de medo, de metamorfose e de movimento, com +2 cumulativo. Efeito "opção ao usar": +2 em ataque/manobra e testes, que pode aumentar a cada nova tentativa.
+  - Veleiro (herois-de-arton › Itens › Veículos, Heróis pág. 243): tripulação, tamanho Colossal, natação 12m, 220 PV, RD 5 e carga. O do sistema só tem a frase do Livro Básico.
+  - Besta de Carga (Parceiro) (jornadas-heroicas › Fim dos Tempos › Parceiros, Fim dos Tempos Arco 2 pág. 273): igual à de Ameaças, mais o aumento do nível de ruído do grupo e o preço de contratação no Labirinto Liberto. Mesmos 3 efeitos de carga.
+  - Armadilhas kobold Fosso Profundo, Rede e Tronco de Árvore (so-aventuras › Armadilhas e Perigos › Armadilhas, Só Aventuras pág. 63), com "(kobold)" no nome: CDs, dano e ND diferentes das do Livro Básico e de Ameaças.
+  - Só a redação muda (regra igual): Maça de Guerra e Cajado de Batalha (guia-de-npcs › Itens › Armas, Guia de NPCs JdA pág. 63 e 17) e Preparação de Batalha (guia-de-npcs › Magias › Universais, pasta nova, pág. 17). Números e rolagens copiados do sistema.
+  - Continuam fora (mesma regra e mesmos números): Montaria: Trobo (Ameaças pág. 221), Hippion (Guerra Artoniana), Coração de Dragão (Ameaças pág. 67 = DB #200). Bomba de Fumaça do Guia de NPCs já está como a versão de Ameaças pág. 396.
 - **Custos em PM (18/12)**: os poderes foram conferidos contra o texto dos livros (`_TEXTO_T20`). 40 poderes mudaram em `system.ativacao`:
   - **Custo que faltava** (o sistema não cobrava): Manifestação Divina (deuses-de-arton › Deuses Menores › Dádivas, 1 PM, movimento), Honraria: Biblioteca (jornadas-heroicas, 1 PM), Ataque com Escudo (dragao-brasil, DB #180, 1 PM), Rolar como uma Pedra (2 PM), Pique-Esconde (3 PM) e Voo Veloz (1 PM) (dragao-brasil › Raças › Hyrule (DB #190)).
   - **Custo errado**: Impostor (herois-de-arton, 3 → 2 PM, Heróis pág. 80), Duelista Lendário (2 → 1 PM), Rainha Euphana (Parceiro) (guia-de-npcs, 1 → 2 PM).
