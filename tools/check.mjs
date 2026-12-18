@@ -2,10 +2,11 @@
 //
 // ERROS (o check falha, o PR fica vermelho):
 //   JSON inválido, _id/_key, _id repetido (no pack ou entre packs), pasta inexistente,
-//   link @UUID quebrado para item do módulo ou do sistema, pack/pasta que o T20 Toolkit usa.
+//   link @UUID quebrado para item do módulo ou do sistema, pack/pasta que o T20 Toolkit usa,
+//   item repetido sem nenhuma diferença (Regra 3).
 // AVISOS (aparecem, mas não falham; com --estrito viram erro):
 //   nome repetido entre packs, fonte fora do padrão, tipo fora da pasta certa, subtipo vazio,
-//   PM no texto com custo 0, custo sem execução, links velhos (world.*, distincoes.*),
+//   PM no texto com custo 0, custo sem execução, custo sem PM no texto, links velhos (world.*, distincoes.*),
 //   imagem que não existe, lista-mestra (docs/listas) desatualizada.
 // LISTAS-MESTRAS: linha "entra" cujo item sumiu do pack e situação inválida são erro.
 //
@@ -91,6 +92,28 @@ for (const d of itens) {
   else donoDoId.set(d.doc._id, d);
 }
 
+// ---------- item repetido (Regra 3: um item só é novo se tiver pelo menos 1 diferença) ----------
+// Compara tudo o que muda no jogo: nome, tipo, texto (sem HTML), campos do system (menos fonte) e
+// efeitos (chaves, valores, condições). Não contam: _id, pasta, imagem, ordem, flags e metadados.
+const semHtml = v => String(v ?? "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim().toLowerCase();
+const ordena = v => Array.isArray(v) ? v.map(ordena) : (v && typeof v === "object")
+  ? Object.fromEntries(Object.keys(v).sort().map(k => [k, ordena(v[k])])) : v;
+const assinatura = doc => {
+  const { description, source, ...resto } = doc.system ?? {};
+  const efeitos = (doc.effects ?? []).map(e => JSON.stringify([e.name, e.transfer, e.disabled, e.statuses ?? [],
+    (e.changes ?? []).map(c => [c.key, c.mode, String(c.value)])])).sort();
+  return JSON.stringify([String(doc.name).trim().toLowerCase(), doc.type, semHtml(description?.value ?? description), ordena(resto), efeitos]);
+};
+const porAssinatura = new Map();
+for (const d of itens) {
+  const k = assinatura(d.doc);
+  if (!porAssinatura.has(k)) porAssinatura.set(k, []);
+  porAssinatura.get(k).push(d);
+}
+for (const lista of porAssinatura.values())
+  if (lista.length > 1 && lista.some(doPedido))
+    erro("Item repetido (nenhuma diferença)", `"${lista[0].doc.name}": ${lista.map(d => `${d.pack} [${d.doc._id}]`).join(", ")}`);
+
 // ---------- nome + tipo repetido entre packs ----------
 const porNome = new Map();
 for (const d of itens) {
@@ -168,7 +191,10 @@ for (const d of docs) {
     // ou o item pode estar nas exceções aprovadas (regras.json › excecoes.pmTexto)
     const efeitoCobra = (doc.effects ?? []).some(e => e.flags?.tormenta20?.onuse && !["", "0"].includes(String(e.flags.tormenta20.custo ?? "").trim()));
     if (!custo && rePM.test(desc) && !efeitoCobra && !excecoes.pmTexto?.[doc._id]) aviso("PM no texto, custo 0", `${rel}`);
-    if (custo && !s.ativacao?.execucao) aviso("Custo em PM sem execução", `${rel}: custo ${custo}`);
+    // execução "" é o padrão do próprio sistema (446 poderes do T20 1.5.015) para PM pago junto com
+    // outra ação ("quando faz um ataque, pode gastar 1 PM"); só avisa se o campo nem existe.
+    if (custo && s.ativacao?.execucao === undefined) aviso("Custo em PM sem execução", `${rel}: custo ${custo}`);
+    if (custo && !/\bPM\b/.test(desc) && !efeitoCobra && !excecoes.custoSemTexto?.[doc._id]) aviso("Custo em PM, mas o texto não fala em PM", `${rel}: custo ${custo}`);
   }
 
   // imagem

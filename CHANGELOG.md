@@ -4,7 +4,16 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
-Nada ainda.
+- **Custos em PM (18/12)**: os poderes foram conferidos contra o texto dos livros (`_TEXTO_T20`). 40 poderes mudaram em `system.ativacao`:
+  - **Custo que faltava** (o sistema não cobrava): Manifestação Divina (deuses-de-arton › Deuses Menores › Dádivas, 1 PM, movimento), Honraria: Biblioteca (jornadas-heroicas, 1 PM), Ataque com Escudo (dragao-brasil, DB #180, 1 PM), Rolar como uma Pedra (2 PM), Pique-Esconde (3 PM) e Voo Veloz (1 PM) (dragao-brasil › Raças › Hyrule (DB #190)).
+  - **Custo errado**: Impostor (herois-de-arton, 3 → 2 PM, Heróis pág. 80), Duelista Lendário (2 → 1 PM), Rainha Euphana (Parceiro) (guia-de-npcs, 1 → 2 PM).
+  - **Custo que não existe no livro** (o sistema cobrava PM à toa; passou a 0): Mestre do Disparo, Tiro de Abate, Bravura Indômita, Bombardeio Sequencial, Citadino Abastado, Padeiro e Rei Mercenário (herois-de-arton); os 6 capangas (herois-de-arton › Parceiros › Capangas); Besta de Carga, Cavalo de Carga e Hiena (ameacas-de-arton); Alikunhá (atlas-de-arton); Brucutu, Go Blinn, Mestre Luriel e Molosso Deheoni (guia-de-npcs).
+  - **Execução** igual à do texto: Espírito Animal e Dança Marcial (movimento), Sermão da Égide, Mais Lá do que Aqui e Maldição (Duende) (padrão), Firula Inspiradora, Pose Assustadora e Sombra dos Ermos (movimento), Metamorfose Animal (completa), Surto Reptiliano (livre).
+  - Poderes em que o PM do texto não é o custo do poder (Presença Divina, Autoridade Eclesiástica de Marah e de Oceano, Bênção de Megalokk, Domínio de Terreno) entraram nas exceções de `tools/regras.json`.
+- **Efeitos**: 12 poderes e magias que aplicam condição ganharam o botão da condição no cartão do chat: Mari Labareda (Parceira) (fraco e lento), O Sol Que Nos Aquece (vulnerável), Mensagem de Paz (pasmo), Matar ou Morrer (desprevenido), Necrofogo (sangrando), Explosão Óssea (fraco), Truque da Mão Lesta (desprevenido), Desfazer Engenhoca (fraco e vulnerável), Açoite Flamejante (em chamas), Conjuração Magibélica e Conhecimento Obscuro (fatigado), Gênio da Lâmpada (inconsciente).
+- **Itens repetidos (Regra 3)**: o módulo foi comparado com ele mesmo e com o sistema Tormenta20 1.5.015. Nenhum item ficou sem pelo menos 1 diferença (nome, raça/classe, número, efeito ou texto), então nada saiu. O `npm run check` passou a dar **erro** quando dois itens do módulo são iguais em tudo (nome, tipo, texto, campos e efeitos).
+- **Ferramentas**: o aviso "Custo em PM sem execução" só aparece quando o campo nem existe (execução vazia é o padrão do próprio sistema para PM pago junto com outra ação, como "quando ataca, pode gastar 1 PM"). Aviso novo: "Custo em PM, mas o texto não fala em PM" (exceções em `regras.json › excecoes.custoSemTexto`: sacrários do Frade e poses do Herói Henshin, cujo custo vem da regra geral).
+- **Ficou de fora (de propósito)**: botão de condição em poderes passivos, em condições que dependem de crítico, de morte do familiar ou de outra habilidade (Super Choque, Ossos de Adamante, Acorde Poderoso), e no "envolto em chamas" do poder Em Chamas (não é a condição em chamas).
 
 ## 2.2.0: Revisão limpa, 690 itens novos e organização das pastas
 
