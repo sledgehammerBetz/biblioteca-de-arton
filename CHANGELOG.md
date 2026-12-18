@@ -4,6 +4,7 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Poder novo (18/12)**: Liberdade Irrestrita (deuses-de-arton › Deuses Menores › Poderes Concedidos, subtipo Gwendolynn, a Deusa da Liberdade; Deuses de Arton pág. 231, mesmo texto do Guia de NPCs JdA pág. 17). O sistema Tormenta20 1.5.015 só tem a versão antiga (Guia de NPCs 1ª ed.: rola de novo contra medo, paralisia e petrificação, +1 cumulativo); a versão Jogo do Ano dá +2 contra agarrar e efeitos mentais, de medo, de metamorfose e de movimento, com +2 cumulativo. Efeito "opção ao usar" (+2 em ataque/manobra e testes, pode aumentar a cada nova tentativa).
 - **Custos em PM (18/12)**: os poderes foram conferidos contra o texto dos livros (`_TEXTO_T20`). 40 poderes mudaram em `system.ativacao`:
   - **Custo que faltava** (o sistema não cobrava): Manifestação Divina (deuses-de-arton › Deuses Menores › Dádivas, 1 PM, movimento), Honraria: Biblioteca (jornadas-heroicas, 1 PM), Ataque com Escudo (dragao-brasil, DB #180, 1 PM), Rolar como uma Pedra (2 PM), Pique-Esconde (3 PM) e Voo Veloz (1 PM) (dragao-brasil › Raças › Hyrule (DB #190)).
   - **Custo errado**: Impostor (herois-de-arton, 3 → 2 PM, Heróis pág. 80), Duelista Lendário (2 → 1 PM), Rainha Euphana (Parceiro) (guia-de-npcs, 1 → 2 PM).
