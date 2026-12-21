@@ -4,6 +4,14 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Guerra Artoniana completo (21/12)**: o livro foi relido inteiro contra o módulo. 24 itens novos em jornadas-heroicas › Guerra Artoniana (págs. impressas):
+  - **Parceiros** (7): Rainha-Imperatriz Shivara (148), Lady Ayleth (77), Kadeen (81), Capitão Nargom Mandíbula (95), Alyssa (112), Dondala (150) e Knox Quíron (189). Tinham ficado de fora junto com os parceiros genéricos ("conta como parceiro X"), mas têm benefício próprio. Efeitos desligados por padrão, um por benefício.
+  - **Montarias** (4, pasta nova `Montarias`): Trebuchet (107, cavalo mestre que morre no lugar do dono), Grifo dos Montes Nublados e Serpe do Bosque dos Centauros (200), Gárgula do Templo Hippionte (201).
+  - **Itens Mágicos** (7): Braço das Uivantes e Doutrinadora (119, as armas do Coronel Wortric), Braço Metálico (184, de Ivan Zogarov), Ódio, Violência e Muralha (206, os equipamentos de Rark) e Lâmina de Sangue (337). A Sinergia Braçal (184) ficou dentro dos dois braços, como efeito e texto.
+  - **Artefatos** (2): Carthalkan, a Espada Cristalina (152; indestrutível, o que a versão do Guia de NPCs não diz) e Artefato de Cross (Guerra Artoniana) (138; desbalanceado, o que a versão do Guia de NPCs não diz).
+  - **Itens** (4): Medalha do Torneio dos Lordes (92, `Itens › Vestuário`), Frango Assado Mágico (80) e Rubromel (173) (pasta nova `Itens › Alimentação`), Espada da Galáxia (311, pasta nova `Itens › Armas`).
+  - Linhas "fora" novas em `docs/listas/jornadas-heroicas.csv`: parceiros genéricos, itens iguais aos de Ameaças e do Guia de NPCs (Regra 3), Sinergia Braçal e equipamento que só existe na ficha do NPC.
+  - Os 3 PM de Shivara e os 5 PM da Serpe (mestre) são de usos opcionais: entraram nas exceções de `tools/regras.json`.
 - **Versões Jogo do Ano de itens que o sistema já tinha (18/12)**: estes itens tinham ficado de fora por "já existem no sistema", mas o sistema Tormenta20 1.5.015 tem outra versão (mais antiga ou mais curta). Pela Regra 3 (pelo menos 1 diferença) e pela Regra 1 (Jogo do Ano primeiro), entraram:
   - Liberdade Irrestrita (deuses-de-arton › Deuses Menores › Poderes Concedidos, subtipo Gwendolynn, a Deusa da Liberdade; Deuses de Arton pág. 231, mesmo texto do Guia de NPCs JdA pág. 17). O sistema tem a versão do Guia de NPCs 1ª ed. (rola de novo contra medo, paralisia e petrificação, +1 cumulativo); a JdA dá +2 contra agarrar e efeitos mentais, de medo, de metamorfose e de movimento, com +2 cumulativo. Efeito "opção ao usar": +2 em ataque/manobra e testes, que pode aumentar a cada nova tentativa.
   - Veleiro (herois-de-arton › Itens › Veículos, Heróis pág. 243): tripulação, tamanho Colossal, natação 12m, 220 PV, RD 5 e carga. O do sistema só tem a frase do Livro Básico.
