@@ -1,0 +1,188 @@
+{
+  "name": "Braço Metálico",
+  "type": "equipamento",
+  "img": "icons/equipment/hand/gauntlet-armored-steel-grey.webp",
+  "system": {
+    "description": {
+      "value": "<p>Item mágico que substitui o braço esquerdo de Ivan Zogarov, recompensa de Klinsmann. Se os heróis matarem Zogarov, a prótese se desprende do corpo e pode ser levada como espólio.</p><p>O braço metálico pode substituir o braço esquerdo de um personagem com uma cirurgia: um teste de Cura, ou Ofício (artesão) para um recipiente golem, contra CD 30. O braço concede ao usuário redução de dano 5, +2 em testes de ataque e rolagens de dano corpo a corpo e aumenta seu dano desarmado em um passo. Devido ao seu peso, o braço conta como um item vestido e ocupa 2 espaços.</p><p><strong>Sinergia Braçal (pág. 184).</strong> Se o mesmo personagem também usar o @UUID[Compendium.biblioteca-de-arton.jornadas-heroicas.Item.huUSWMkdUTS69FdS]{Braço das Uivantes} (no braço direito), o aumento no dano desarmado passa a ser de dois passos, e o bônus em Força do braço de gelo eterno aumenta para +4.</p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Guerra Artoniana (pág. 184)",
+    "tipo": "acessorio",
+    "espacos": 2,
+    "equipado2": {
+      "slot": 0,
+      "type": "body"
+    }
+  },
+  "effects": [
+    {
+      "name": "Braço Metálico: RD 5, +2 ataque e dano corpo a corpo",
+      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.KF3mF8lNak4BExQX",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/svg/upgrade.svg",
+      "_id": "HOhA3XHpt5jyv8mB",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.dano.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.ataque.cac",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.dano.cac",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_key": "!items.effects!KF3mF8lNak4BExQX.HOhA3XHpt5jyv8mB"
+    },
+    {
+      "name": "Braço Metálico: dano desarmado +1 passo",
+      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.KF3mF8lNak4BExQX",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/svg/upgrade.svg",
+      "_id": "q86N973VancQWLnp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "passos",
+          "mode": 0,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_key": "!items.effects!KF3mF8lNak4BExQX.q86N973VancQWLnp"
+    },
+    {
+      "name": "Sinergia Braçal: dano desarmado +2 passos",
+      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.KF3mF8lNak4BExQX",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/svg/upgrade.svg",
+      "_id": "zq3Yefuz8t6kFDFi",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "passos",
+          "mode": 0,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_key": "!items.effects!KF3mF8lNak4BExQX.zq3Yefuz8t6kFDFi"
+    }
+  ],
+  "folder": "C3amYY0pidPSBoyD",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "KF3mF8lNak4BExQX",
+  "_key": "!items!KF3mF8lNak4BExQX"
+}

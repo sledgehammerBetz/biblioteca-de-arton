@@ -1,0 +1,105 @@
+{
+  "name": "Capitão Nargom Mandíbula (Parceiro)",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+  "system": {
+    "description": {
+      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Nargom é um parceiro veterano que fornece +2 em Enganação, Pilotagem e testes de resistência (por seu famoso instinto de preservação).</p><p>Mas, sempre que os personagens entram em combate, há 50% de chance dele sumir misteriosamente. Se isso acontecer, ele volta depois, dando alguma desculpa.</p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Guerra Artoniana (pág. 95)",
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0
+    },
+    "rolls": [
+      {
+        "name": "Nargom some? (1–50: some)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d100",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ]
+  },
+  "effects": [
+    {
+      "name": "Nargom: +2 Enganação, Pilotagem e resistência",
+      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.cy3YniaePFbRNgem",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/svg/upgrade.svg",
+      "_id": "F3m13odo6Rs2AM5p",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.enga.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.pilo.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.resistencia",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_key": "!items.effects!cy3YniaePFbRNgem.F3m13odo6Rs2AM5p"
+    }
+  ],
+  "folder": "eOpv0mcWAasAzs3Q",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "cy3YniaePFbRNgem",
+  "_key": "!items!cy3YniaePFbRNgem"
+}

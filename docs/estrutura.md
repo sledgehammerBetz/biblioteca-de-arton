@@ -1,6 +1,6 @@
 # Estrutura dos compêndios
 
-Gerado por `npm run estrutura` a partir de `src/packs` (versão 2.1.0). Entre parênteses, quantos itens há na pasta (com subpastas); até 3 níveis. As pastas aparecem em ordem alfabética, como no Foundry.
+Gerado por `npm run estrutura` a partir de `src/packs` (versão 2.2.0). Entre parênteses, quantos itens há na pasta (com subpastas); até 3 níveis. As pastas aparecem em ordem alfabética, como no Foundry.
 
 ## Padrões
 
@@ -149,14 +149,14 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Salamandra (5)
     - Vampiro (16)
 
-## Deuses de Arton (`deuses-de-arton`, 388 itens)
+## Deuses de Arton (`deuses-de-arton`, 389 itens)
 
 - Classes (32)
   - Frade (32)
     - Poderes (26)
-- Deuses Menores (18)
+- Deuses Menores (19)
   - Dádivas (16)
-  - Poderes Concedidos (2)
+  - Poderes Concedidos (3)
 - Itens (74)
   - Alimentação (20)
   - Alquímicos (13)
@@ -213,7 +213,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Golem (1)
     - Variantes de Suraggel (22)
 
-## Heróis de Arton (`herois-de-arton`, 1526 itens)
+## Heróis de Arton (`herois-de-arton`, 1527 itens)
 
 - Bases (72)
   - Cômodos (41)
@@ -274,7 +274,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
   - Gerais (33)
 - Domínios (81)
   - Construções (81)
-- Itens (251)
+- Itens (252)
   - Alimentação (61)
     - Comidas e Bebidas (14)
     - Ingredientes (20)
@@ -303,7 +303,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Instrumentos Musicais (11)
   - Melhorias (13)
   - Serviços (6)
-  - Veículos (4)
+  - Veículos (5)
   - Vestuário (25)
 - Itens Mágicos (202)
   - Acessórios Específicos (64)
@@ -405,7 +405,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Complicações de Idade (19)
     - Faixas Etárias (9)
 
-## Jornadas Heroicas (`jornadas-heroicas`, 237 itens)
+## Jornadas Heroicas (`jornadas-heroicas`, 262 itens)
 
 - A Libertação de Valkaria (51)
   - Artefatos (2)
@@ -424,7 +424,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Equipamento de Aventura (1)
   - Itens Mágicos (6)
   - Parceiros (8)
-- Fim dos Tempos (144)
+- Fim dos Tempos (145)
   - Atividades em Valkaria (66)
   - Atividades em Vectora (10)
   - Itens (17)
@@ -434,16 +434,19 @@ Só o que o sistema Tormenta20 1.5 não tem.
   - Itens Mágicos (1)
   - Negócios (45)
     - Ativos (45)
-  - Parceiros (5)
-- Guerra Artoniana (20)
-  - Artefatos (3)
-  - Itens (10)
+  - Parceiros (6)
+- Guerra Artoniana (44)
+  - Artefatos (5)
+  - Itens (14)
+    - Alimentação (2)
     - Alquímicos (2)
+    - Armas (1)
     - Tesouros (3)
     - Veículos (3)
-    - Vestuário (2)
-  - Itens Mágicos (3)
-  - Parceiros (1)
+    - Vestuário (3)
+  - Itens Mágicos (10)
+  - Montarias (4)
+  - Parceiros (8)
   - Perigos (1)
   - Poderes (1)
   - Serviços (1)
@@ -461,10 +464,10 @@ Só o que o sistema Tormenta20 1.5 não tem.
   - Acessórios Específicos (1)
 - Parceiros (4)
 
-## Só Aventuras (`so-aventuras`, 11 itens)
+## Só Aventuras (`so-aventuras`, 14 itens)
 
-- Armadilhas e Perigos (5)
-  - Armadilhas (5)
+- Armadilhas e Perigos (8)
+  - Armadilhas (8)
 - Itens (3)
   - Alimentação (1)
   - Alquímicos (1)
@@ -500,15 +503,17 @@ Só o que o sistema Tormenta20 1.5 não tem.
 
 - Poderes Concedidos (60)
 
-## Guia de NPCs (`guia-de-npcs`, 29 itens)
+## Guia de NPCs (`guia-de-npcs`, 32 itens)
 
 - Artefatos (7)
-- Itens (2)
-  - Armas (2)
+- Itens (4)
+  - Armas (4)
 - Itens Mágicos (11)
   - Acessórios Específicos (2)
   - Armaduras & Escudos Específicos (2)
   - Armas Específicas (7)
+- Magias (1)
+  - Universais (1)
 - Montarias (1)
 - Parceiros (6)
 - Poderes (2)
