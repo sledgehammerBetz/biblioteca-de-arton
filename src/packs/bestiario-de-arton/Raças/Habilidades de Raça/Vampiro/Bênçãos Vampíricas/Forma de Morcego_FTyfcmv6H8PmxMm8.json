@@ -6,13 +6,16 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/tBxVWSK.png",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Você pode gastar uma ação padrão e 3 PM para se transformar em um morcego. Isso funciona como o efeito básico da Forma Selvagem Veloz (Tormenta20, p. 63); exceto que você se torna Minúsculo, seu deslocamento se torna 3m, você recebe deslocamento de voo 12m e não recebe uma arma natural. Por fim, a transformação termina caso você faça um ataque, lance uma magia ou sofra dano.</p><p style=\"text-align:justify\"><em>Bênçãos Vampíricas: escolha uma delas ao criar o personagem. Você pode escolher outras no lugar de poderes de classe.</em></p>",
-      "unidentified": ""
+      "value": "<p style=\"text-align:justify\">Você pode gastar uma ação padrão e 3 PM para se transformar em um morcego. Isso funciona como o efeito básico da @UUID[Compendium.tormenta20.poderes.Item.vfR7gweTOfgnna8G]{Forma Selvagem} Veloz (Tormenta20, p. 63); exceto que você se torna Minúsculo, seu deslocamento se torna 3m, você recebe deslocamento de voo 12m e não recebe uma arma natural. Por fim, a transformação termina caso você faça um ataque, lance uma magia ou sofra dano.</p><p style=\"text-align:justify\"><em>Bênçãos Vampíricas: escolha uma delas ao criar o personagem. Você pode escolher outras no lugar de poderes de classe.</em></p>",
+      "unidentified": "",
+      "chat": ""
     },
-    "source": "Bestiário de Arton (pág. 163)",
+    "source": "Bestiário de Arton (pág. 162)",
     "origin": "",
     "tags": [],
-    "rolltags": [],
+    "rolltags": [
+      "Bencao"
+    ],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
@@ -43,42 +46,53 @@
     },
     "rolls": [],
     "tipo": "geral",
-    "subtipo": ""
+    "subtipo": "Raça (Vampiro)",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Forma de Morcego",
-      "img": "modules/biblioteca-de-arton/assets/imgur/tBxVWSK.png",
-      "origin": "Compendium.world.guia-de-npcs-and-dbs.Item.FTyfcmv6H8PmxMm8",
+      "name": "Forma de Morcego: Destreza +2, Minúsculo, deslocamento 3m, voo 12m",
+      "origin": "Item.FTyfcmv6H8PmxMm8",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/tBxVWSK.png",
+      "_id": "Owp34prvRb31yQz4",
+      "type": "base",
+      "system": {},
       "changes": [
+        {
+          "key": "system.atributos.des.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
         {
           "key": "system.tracos.tamanho",
           "mode": 5,
@@ -86,21 +100,18 @@
           "priority": null
         },
         {
-          "key": "system.attributes.movement.fly.base",
-          "mode": 2,
-          "value": "12",
+          "key": "system.attributes.movement.walk.base",
+          "mode": 5,
+          "value": "3",
           "priority": null
         },
         {
-          "key": "system.attributes.movement.walk.base",
-          "mode": 4,
-          "value": "3",
+          "key": "system.attributes.movement.fly.base",
+          "mode": 5,
+          "value": "12",
           "priority": null
         }
       ],
-      "_id": "Jemecjh02dIoDwbR",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": false,
       "statuses": [],
@@ -109,14 +120,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762374092692,
-        "modifiedTime": 1763338993144,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!FTyfcmv6H8PmxMm8.Jemecjh02dIoDwbR"
+      "_key": "!items.effects!FTyfcmv6H8PmxMm8.Owp34prvRb31yQz4"
     }
   ],
   "sort": 800000,

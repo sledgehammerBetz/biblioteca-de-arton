@@ -7,12 +7,15 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Você recebe +5 em testes de Furtividade e não sofre penalidade de armadura nesta perícia.</p><p style=\"text-align:justify\"><em>Bênçãos Vampíricas: escolha uma delas ao criar o personagem. Você pode escolher outras no lugar de poderes de classe.</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Bestiário de Arton (pág. 162)",
     "origin": "",
     "tags": [],
-    "rolltags": [],
+    "rolltags": [
+      "Bencao"
+    ],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
@@ -43,11 +46,24 @@
     },
     "rolls": [],
     "tipo": "geral",
-    "subtipo": ""
+    "subtipo": "Raça (Vampiro)",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Predador Sorrateiro: +5 Furtividade",
+      "name": "Predador Sorrateiro",
       "origin": "Item.WMZRe76LdOGVTWYa",
       "tint": "#ffffff",
       "flags": {
@@ -57,41 +73,47 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "ni4gWBZ1NVDGD6DY",
+      "img": "modules/biblioteca-de-arton/assets/imgur/tBxVWSK.png",
+      "_id": "5abI2WCGywBBJsI7",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.pericias.furt.bonus",
           "mode": 2,
           "value": "5",
           "priority": null
+        },
+        {
+          "key": "system.pericias.furt.pda",
+          "mode": 5,
+          "value": "false",
+          "priority": null
         }
       ],
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!WMZRe76LdOGVTWYa.ni4gWBZ1NVDGD6DY"
+      "_key": "!items.effects!WMZRe76LdOGVTWYa.5abI2WCGywBBJsI7"
     }
   ],
   "sort": 0,

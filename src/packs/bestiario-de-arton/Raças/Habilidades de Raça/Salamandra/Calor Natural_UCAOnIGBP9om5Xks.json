@@ -6,7 +6,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Você recebe +2 em Ofício (ferreiro) e pode gastar 2 PM para causar +1d6 pontos de dano de fogo com seus ataques até o fim da cena.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Bestiário de Arton (pág. 151)",
     "ativacao": {
@@ -42,17 +43,88 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Calor Natural: +1d6 de fogo nos ataques (cena)",
+      "name": "Calor Natural: +2 em Ofício (ferreiro)",
       "origin": "Item.UCAOnIGBP9om5Xks",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "_id": "LX0gXFyC5u2uVpH7",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!UCAOnIGBP9om5Xks.LX0gXFyC5u2uVpH7"
+    },
+    {
+      "name": "Calor Natural: +1d6 de fogo nos ataques",
+      "origin": "Item.UCAOnIGBP9om5Xks",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": true,
           "self": false,
           "attack": true,
           "skill": false,
@@ -67,41 +139,99 @@
         }
       },
       "duration": {
-        "startTime": null,
+        "rounds": 1,
         "seconds": null,
+        "startTime": null,
         "combat": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "_id": "dQvtbyQS6KJC7p7D",
+      "disabled": false,
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "_id": "RgiBUg8eod3jlixq",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "dano:fogo",
-          "mode": 0,
-          "value": "1d6",
+          "key": "dano",
+          "mode": 2,
+          "value": "1d6[fogo]",
           "priority": null
         }
       ],
       "description": "",
       "transfer": false,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
+      "_key": "!items.effects!UCAOnIGBP9om5Xks.RgiBUg8eod3jlixq"
+    },
+    {
+      "name": "Alma da Fornalha: +2d6 de fogo nos ataques (+2 PM)",
+      "origin": "Item.UCAOnIGBP9om5Xks",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": true,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "_id": "L0T4JPAJQiudiqSk",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2d6[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!UCAOnIGBP9om5Xks.dQvtbyQS6KJC7p7D"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!UCAOnIGBP9om5Xks.L0T4JPAJQiudiqSk"
     }
   ],
   "flags": {},

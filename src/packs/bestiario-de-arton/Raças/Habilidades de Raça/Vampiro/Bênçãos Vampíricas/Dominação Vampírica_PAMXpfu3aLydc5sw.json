@@ -7,12 +7,15 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Você pode gastar uma ação completa e 3 PM para sussurrar palavras de controle para um humanoide em alcance curto. O alvo fica confuso, enfeitiçado ou fascinado até o final da cena ou perde suas memórias da última hora, à sua escolha (Vontade CD Car evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena. Pré-requisito: Presença Majestosa.</p><p style=\"text-align:justify\"><em>Bênçãos Vampíricas: escolha uma delas ao criar o personagem. Você pode escolher outras no lugar de poderes de classe.</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Bestiário de Arton (pág. 162)",
     "origin": "",
     "tags": [],
-    "rolltags": [],
+    "rolltags": [
+      "Bencao"
+    ],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
@@ -32,58 +35,102 @@
       "units": "",
       "value": 0
     },
-    "alcance": "none",
+    "alcance": "short",
     "area": "",
     "efeito": "",
     "resistencia": {
-      "txt": "Vontade Evita",
+      "txt": "Vontade evita",
       "pericia": "",
       "atributo": "car",
       "bonus": 0
     },
     "rolls": [],
     "tipo": "geral",
-    "subtipo": ""
+    "subtipo": "Raça (Vampiro)",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Enfeitiçado",
-      "img": "systems/tormenta20/icons/conditions/enfeiticado.svg",
-      "origin": "Compendium.world.guia-de-npcs-and-dbs.Item.PAMXpfu3aLydc5sw",
+      "name": "Confuso",
+      "origin": "Item.PAMXpfu3aLydc5sw",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
           "durationScene": true,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "",
-          "condition": true,
-          "category": "mental"
+          "condition": true
         }
       },
       "duration": {
         "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "FEaz7Wsq64qhd10F",
+      "img": "systems/tormenta20/icons/conditions/confuso.svg",
+      "_id": "nntOIj9FpSM1q3bR",
       "type": "base",
       "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "confuso"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!PAMXpfu3aLydc5sw.nntOIj9FpSM1q3bR"
+    },
+    {
+      "name": "Enfeitiçado",
+      "origin": "Item.PAMXpfu3aLydc5sw",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/enfeiticado.svg",
+      "_id": "wxb609OzwmuMbiVq",
+      "type": "base",
+      "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
@@ -94,60 +141,39 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762373766267,
-        "modifiedTime": 1762373767146,
-        "lastModifiedBy": "kb3DAg2oEyOAvsQI"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!PAMXpfu3aLydc5sw.FEaz7Wsq64qhd10F"
+      "_key": "!items.effects!PAMXpfu3aLydc5sw.wxb609OzwmuMbiVq"
     },
     {
       "name": "Fascinado",
-      "img": "systems/tormenta20/icons/conditions/fascinado.svg",
-      "origin": "Compendium.world.guia-de-npcs-and-dbs.Item.PAMXpfu3aLydc5sw",
+      "origin": "Item.PAMXpfu3aLydc5sw",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
           "durationScene": true,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "",
-          "condition": true,
-          "category": "mental"
+          "condition": true
         }
       },
       "duration": {
         "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [
-        {
-          "key": "system.pericias.perc.condi",
-          "value": "-5",
-          "mode": 3,
-          "priority": null
-        }
-      ],
-      "_id": "smDuZwPoUfVoAOoJ",
+      "img": "systems/tormenta20/icons/conditions/fascinado.svg",
+      "_id": "MVzBpo4Zpu4CVVN0",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
@@ -158,48 +184,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762373772420,
-        "modifiedTime": 1762373774192,
-        "lastModifiedBy": "kb3DAg2oEyOAvsQI"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!PAMXpfu3aLydc5sw.smDuZwPoUfVoAOoJ"
-    },
-    {
-      "name": "Confuso",
-      "img": "systems/tormenta20/icons/conditions/confuso.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [],
-      "_id": "XyJbhxM4pALQmhR5",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": false,
-      "statuses": [
-        "confuso"
-      ],
-      "sort": 0,
-      "_key": "!items.effects!PAMXpfu3aLydc5sw.XyJbhxM4pALQmhR5"
+      "_key": "!items.effects!PAMXpfu3aLydc5sw.MVzBpo4Zpu4CVVN0"
     }
   ],
   "sort": 1100000,

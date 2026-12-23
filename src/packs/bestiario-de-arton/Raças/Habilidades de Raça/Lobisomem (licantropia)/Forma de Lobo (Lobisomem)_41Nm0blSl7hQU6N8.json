@@ -4,13 +4,14 @@
   "img": "icons/creatures/mammals/wolf-howl-moon-gray.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">O lobisomem assume a forma de um lobo comum. Nessa forma, ele não pode falar, empunhar itens ou lançar magias. Seu equipamento desaparece, mas ele mantém os efeitos de quaisquer itens vestidos. Seu tamanho se torna Médio, seu deslocamento se torna 15m, ele recebe +2 na Força e uma arma natural de mordida (dano 1d6). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, ele pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida. Além disso, quando acerta um ataque com sua mordida, ele pode gastar 1 PM para fazer a manobra derrubar contra o alvo desse ataque. Por fim, outras criaturas podem fazer um teste de Percepção oposto pelo seu teste de Enganação para perceber que ele não é um animal comum (ele recebe +10 nesse teste).</p><p style=\"text-align:justify\"><em>Um lobisomem transformado involuntariamente por sua maldição assume sempre a forma híbrida. Se puder controlar a transformação (como pelo poder Controlar Licantropia), ele pode escolher entre a forma híbrida ou de lobo a cada transformação. Em todos os casos, um lobisomem morto ou inconsciente reverte à forma humanoide.</em></p>",
-      "unidentified": ""
+      "value": "<p style=\"text-align:justify\">O lobisomem assume a forma de um lobo comum. Nessa forma, ele não pode falar, empunhar itens ou lançar magias. Seu equipamento desaparece, mas ele mantém os efeitos de quaisquer itens vestidos. Seu tamanho se torna Médio, seu deslocamento se torna 15m, ele recebe +2 na Força e uma arma natural de mordida (dano 1d6). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, ele pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida. Além disso, quando acerta um ataque com sua mordida, ele pode gastar 1 PM para fazer a manobra derrubar contra o alvo desse ataque. Por fim, outras criaturas podem fazer um teste de Percepção oposto pelo seu teste de Enganação para perceber que ele não é um animal comum (ele recebe +10 nesse teste).</p><p style=\"text-align:justify\"><em>Um lobisomem transformado involuntariamente por sua maldição assume sempre a forma híbrida. Se puder controlar a transformação (como pelo poder Controlar Licantropia), ele pode escolher entre a forma híbrida ou de lobo a cada transformação. Em todos os casos, um lobisomem morto ou inconsciente reverte à forma humanoide.</em></p><p style=\"text-align:justify\"><em>A transformação involuntária não custa PM; com Controlar Licantropia, use o botão daquele poder (3 PM) e depois este. O ataque extra com arma natural custa 1 PM.</em></p>",
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Bestiário de Arton (pág. 111)",
     "ativacao": {
-      "execucao": "passive",
-      "custo": 1,
+      "execucao": "free",
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -33,7 +34,44 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+          [
+            "1d20",
+            "",
+            ""
+          ],
+          [
+            "luta",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Dano (mordida)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6+@for",
+            "perfuracao",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "racial",
     "subtipo": "Lobisomem",
     "origin": "",
@@ -41,11 +79,24 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Forma de Lobo: +2 Força, Médio, 15m",
+      "name": "Forma de Lobo: +2 em Força, Médio, deslocamento 15m",
       "origin": "Item.41Nm0blSl7hQU6N8",
       "tint": "#ffffff",
       "flags": {
@@ -55,16 +106,19 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "_id": "rQCQ55LjqBPFtoxW",
+      "disabled": false,
+      "img": "icons/creatures/mammals/wolf-howl-moon-gray.webp",
+      "_id": "UsDQmQzPUmyPTXWV",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.atributos.for.bonus",
@@ -80,28 +134,83 @@
         },
         {
           "key": "system.attributes.movement.walk.base",
-          "mode": 4,
+          "mode": 5,
           "value": "15",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!41Nm0blSl7hQU6N8.UsDQmQzPUmyPTXWV"
+    },
+    {
+      "name": "Forma de Lobo: +10 para se passar por um lobo comum",
+      "origin": "Item.41Nm0blSl7hQU6N8",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Enganação",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/creatures/mammals/wolf-howl-moon-gray.webp",
+      "_id": "HAWvhyEowOO4Rb1g",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "10",
           "priority": null
         }
       ],
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/creatures/mammals/wolf-howl-moon-gray.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!41Nm0blSl7hQU6N8.rQCQ55LjqBPFtoxW"
+      "_key": "!items.effects!41Nm0blSl7hQU6N8.HAWvhyEowOO4Rb1g"
     }
   ],
   "flags": {},

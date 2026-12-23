@@ -6,9 +6,10 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Você possui uma arma natural de cascos (dano 1d8, crítico x2, impacto). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com os cascos.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
-    "source": "Bestiário de Arton (pág. 112)",
+    "source": "Bestiário de Arton (pág. 113)",
     "ativacao": {
       "execucao": "free",
       "custo": 1,
@@ -34,7 +35,44 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+          [
+            "1d20",
+            "",
+            ""
+          ],
+          [
+            "luta",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d8+@for",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "racial",
     "subtipo": "Manotauro",
     "origin": "",
@@ -42,7 +80,20 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [],
   "flags": {},
