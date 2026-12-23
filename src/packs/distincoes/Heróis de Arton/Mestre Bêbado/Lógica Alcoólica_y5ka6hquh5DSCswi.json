@@ -44,23 +44,317 @@
     },
     "rolls": [
       {
-        "name": "Dano",
-        "key": "dano0",
-        "type": "dano",
+        "name": "Benefício da rodada",
+        "key": "formula0",
+        "type": "formula",
         "parts": [
           [
             "1d6",
+            "",
             ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
     "tipo": "distincao",
     "subtipo": "Mestre Bêbado"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "1) testes de ataque",
+      "origin": "Item.y5ka6hquh5DSCswi",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/tea-jug-gourd-brown.webp",
+      "_id": "ZTfbgBjd9C9Fnl0R",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.ataque.geral",
+          "mode": 2,
+          "value": "@Mestreb2 + 2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!y5ka6hquh5DSCswi.ZTfbgBjd9C9Fnl0R"
+    },
+    {
+      "name": "2) rolagens de dano",
+      "origin": "Item.y5ka6hquh5DSCswi",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/tea-jug-gourd-brown.webp",
+      "_id": "hlrMreO4LSlErGAF",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.dano.geral",
+          "mode": 2,
+          "value": "@Mestreb2 + 2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!y5ka6hquh5DSCswi.hlrMreO4LSlErGAF"
+    },
+    {
+      "name": "3) deslocamento",
+      "origin": "Item.y5ka6hquh5DSCswi",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/tea-jug-gourd-brown.webp",
+      "_id": "DtxvBMrNVnA2Tc0I",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk.bonus",
+          "mode": 2,
+          "value": "@Mestreb2 * 1.5 + 3",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!y5ka6hquh5DSCswi.DtxvBMrNVnA2Tc0I"
+    },
+    {
+      "name": "4) Defesa",
+      "origin": "Item.y5ka6hquh5DSCswi",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/tea-jug-gourd-brown.webp",
+      "_id": "2AL0pV0XSZDHOi1h",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "@Mestreb2 + 2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!y5ka6hquh5DSCswi.2AL0pV0XSZDHOi1h"
+    },
+    {
+      "name": "5) margem de ameaça desarmado: +2 (clique 2 vezes, +1 para cada dois outros poderes da distinção)",
+      "origin": "Item.y5ka6hquh5DSCswi",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": true,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/tea-jug-gourd-brown.webp",
+      "_id": "ptrMuLHip5MQfiNZ",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "criticoM",
+          "mode": 2,
+          "value": "-1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!y5ka6hquh5DSCswi.ptrMuLHip5MQfiNZ"
+    },
+    {
+      "name": "6) testes de resistência",
+      "origin": "Item.y5ka6hquh5DSCswi",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/tea-jug-gourd-brown.webp",
+      "_id": "UU2ae4rNNccImTt7",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.resistencia",
+          "mode": 2,
+          "value": "@Mestreb2 + 2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!y5ka6hquh5DSCswi.UU2ae4rNNccImTt7"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

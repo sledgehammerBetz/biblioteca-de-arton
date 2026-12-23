@@ -19,9 +19,9 @@
     "chatFlavor": "",
     "chatGif": "",
     "ativacao": {
-      "custo": 0,
+      "custo": 2,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "free",
       "qtd": "",
       "special": ""
     },
@@ -43,70 +43,25 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Jogatina (no lugar da outra perícia)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.joga.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
     "subtipo": "Carteador"
   },
-  "effects": [
-    {
-      "name": "Ás na Manga",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.pmNfrLL0drlip5Mr",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 5,
-          "value": "system.pericias.joga.bonus",
-          "priority": null
-        }
-      ],
-      "_id": "5eeagXNZP6G1yo7f",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.348",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!pmNfrLL0drlip5Mr.5eeagXNZP6G1yo7f"
-    }
-  ],
+  "effects": [],
   "sort": 0,
   "ownership": {
     "default": 0

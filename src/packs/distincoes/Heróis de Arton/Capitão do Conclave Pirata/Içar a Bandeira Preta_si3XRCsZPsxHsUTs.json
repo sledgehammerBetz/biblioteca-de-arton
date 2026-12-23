@@ -9,7 +9,7 @@
       "value": "<p>Uma vez por cena, você pode gastar uma ação de movimento e 5 PM para motivar seus aliados e assustar seus inimigos. Aliados em alcance curto recebem 5 PV e 1 PM temporários para cada poder da distinção que você possui, que duram até o fim da cena. Inimigos em alcance curto ficam abalados por 1d4 rodadas (Vontade CD Car evita). Caso sua bandeira já esteja visível no começo da cena, você pode usar este poder gastando apenas uma ação livre e 3 PM. <em>Pré-requisitos:</em> treinado em Intimidação e Pilotagem, Audácia.</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 132)",
+    "source": "T20 - Heróis de Arton (pág. 135)",
     "origin": "",
     "tags": [],
     "rolltags": [
@@ -34,7 +34,7 @@
       "units": "",
       "value": 0
     },
-    "alcance": "none",
+    "alcance": "short",
     "area": "",
     "efeito": "",
     "resistencia": {
@@ -45,42 +45,42 @@
     },
     "rolls": [
       {
-        "name": "Abalado",
-        "key": "formula0",
-        "type": "formula",
+        "name": "PV temporários (aliados)",
+        "key": "dano0",
+        "type": "dano",
         "parts": [
           [
-            "1d4",
+            "5 * @Pirata",
+            "curatpv",
             ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       },
       {
-        "name": "Pv Temporários",
+        "name": "PM temporários (aliados)",
         "key": "dano1",
         "type": "dano",
         "parts": [
           [
-            "5",
-            "curatpv"
+            "@Pirata",
+            "curatpm",
+            ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       },
       {
-        "name": "Pm Temporários",
-        "key": "dano2",
-        "type": "dano",
+        "name": "Rodadas de abalado",
+        "key": "formula2",
+        "type": "formula",
         "parts": [
           [
-            "1",
-            "curatpm"
+            "1d4",
+            "",
+            ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
@@ -150,6 +150,64 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!si3XRCsZPsxHsUTs.MQXoVqdM7XrglxDC"
+    },
+    {
+      "name": "Bandeira já visível no começo da cena: ação livre, –2 PM",
+      "origin": "Item.si3XRCsZPsxHsUTs",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "-2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/8b4NNUp.png",
+      "_id": "32xk7gwaeIOLSDwu",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "execucao",
+          "mode": 5,
+          "value": "livre",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!si3XRCsZPsxHsUTs.32xk7gwaeIOLSDwu"
     }
   ],
   "sort": 0,

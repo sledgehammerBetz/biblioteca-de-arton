@@ -6,7 +6,7 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/j6CEKbB.jpeg",
   "system": {
     "description": {
-      "value": "<blockquote><p style=\"text-align:justify\">As técnicas do Mago de Batalha tornam suas magias devastadoras, mas cobram um preço de seu corpo.</p></blockquote><p style=\"text-align:justify\">Escolha uma técnica de conjuração magibélica (veja o texto abaixo). Uma vez feita, essa escolha não pode ser mudada. Para cada outro poder da distinção diferente (exceto Conjurador Encouraçado), você pode escolher uma técnica diferente.</p><p style=\"text-align:justify\"><em>Pré-requisito: </em>Conjurador Encouraçado.</p><p></p><p><em><strong>Importante: os aumentos para cada dois outros poderes da distinção dos efeitos de Expandir, Fortalecer e Intensificar devem ser aumentados manualmente nos efeitos de uso dentro da ficha.</strong></em></p><p></p><h3>Conjuração Magibélica</h3><p style=\"text-align:justify\">Desenvolvidas pelos Magos de Batalha de Wynlla, estas técnicas permitem modificar magias de formas únicas. Para fazer uma conjuração magibélica, ao lançar uma magia faça um teste de Misticismo (CD 10 + custo em PM da magia +5 por teste anterior na mesma cena). Se passar, você aplica uma de suas técnicas conhecidas à magia. Se falhar, fica fatigado até o fim da cena (essa condição é cumulativa e o afeta mesmo que você seja imune a ela).</p><p style=\"text-align:justify\">Lançar uma magia com conjuração magibélica é mais demorado; o tempo de conjuração da magia aumenta em um passo (de livre para movimento, de movimento para padrão e de padrão para completa). Não é possível aplicar uma conjuração magibélica a magias com tempo de conjuração de reação ou maior que padrão, e esse aumento é aplicado após quaisquer reduções (como a de Magia Acelerada).</p>",
+      "value": "<blockquote><p style=\"text-align:justify\">As técnicas do Mago de Batalha tornam suas magias devastadoras, mas cobram um preço de seu corpo.</p></blockquote><p style=\"text-align:justify\">Escolha uma técnica de conjuração magibélica (veja o texto abaixo). Uma vez feita, essa escolha não pode ser mudada. Para cada outro poder da distinção diferente (exceto Conjurador Encouraçado), você pode escolher uma técnica diferente.</p><p style=\"text-align:justify\"><em>Pré-requisito: </em>Conjurador Encouraçado.</p><h3>Conjuração Magibélica</h3><p style=\"text-align:justify\">Desenvolvidas pelos Magos de Batalha de Wynlla, estas técnicas permitem modificar magias de formas únicas. Para fazer uma conjuração magibélica, ao lançar uma magia faça um teste de Misticismo (CD 10 + custo em PM da magia +5 por teste anterior na mesma cena). Se passar, você aplica uma de suas técnicas conhecidas à magia. Se falhar, fica fatigado até o fim da cena (essa condição é cumulativa e o afeta mesmo que você seja imune a ela).</p><p style=\"text-align:justify\">Lançar uma magia com conjuração magibélica é mais demorado; o tempo de conjuração da magia aumenta em um passo (de livre para movimento, de movimento para padrão e de padrão para completa). Não é possível aplicar uma conjuração magibélica a magias com tempo de conjuração de reação ou maior que padrão, e esse aumento é aplicado após quaisquer reduções (como a de Magia Acelerada).</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 180)",
@@ -43,9 +43,23 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Misticismo (CD 10 + custo da magia, +5 por teste anterior na cena)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.mist.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Mago de batalha de Wynlla"
+    "subtipo": "Mago de Batalha de Wynlla"
   },
   "effects": [
     {

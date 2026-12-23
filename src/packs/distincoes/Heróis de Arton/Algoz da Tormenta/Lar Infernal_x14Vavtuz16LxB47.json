@@ -49,7 +49,7 @@
   },
   "effects": [
     {
-      "name": "Lar Infernal: +5 em teste de perícias feitas em áreas de Tormenta",
+      "name": "Lar Infernal: +5 em testes de perícia em áreas de Tormenta",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.distincoes.distincoes.Item.x14Vavtuz16LxB47",
       "tint": "#ffffff",
@@ -58,7 +58,7 @@
           "onuse": true,
           "durationScene": false,
           "self": false,
-          "attack": false,
+          "attack": true,
           "skill": true,
           "ability": false,
           "power": false,
@@ -77,9 +77,16 @@
       "disabled": true,
       "changes": [
         {
-          "key": "system.modificadores.pericias.geral",
+          "key": "ataque",
           "mode": 2,
-          "value": "5"
+          "value": "5",
+          "priority": null
+        },
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
+          "priority": null
         }
       ],
       "_id": "pnZqksrdr8R74xVN",

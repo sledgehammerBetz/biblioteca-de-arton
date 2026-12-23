@@ -33,7 +33,7 @@
       "units": "",
       "value": 0
     },
-    "alcance": "none",
+    "alcance": "touch",
     "area": "",
     "efeito": "",
     "resistencia": {
@@ -44,24 +44,16 @@
     },
     "rolls": [
       {
-        "name": "Ataque",
-        "key": "ataque0",
-        "type": "ataque",
+        "name": "Cura (CD 30): ressuscita com 1 PV",
+        "key": "formula0",
+        "type": "formula",
         "parts": [
           [
-            "1d20",
-            ""
-          ],
-          [
-            "cura",
-            "@sab"
-          ],
-          [
+            "1d20 + @pericias.cura.value",
             "",
             ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],

@@ -43,27 +43,13 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [
-      {
-        "name": "Dano",
-        "key": "dano0",
-        "type": "dano",
-        "parts": [
-          [
-            "1d6",
-            "dano"
-          ]
-        ],
-        "adaptavel": "",
-        "versatil": ""
-      }
-    ],
+    "rolls": [],
     "tipo": "distincao",
     "subtipo": "Algoz da Tormenta"
   },
   "effects": [
     {
-      "name": "Ataque Corrupto",
+      "name": "Ataque Corrupto: +1d6 de dano, +1d6 para cada dois outros poderes da distinção",
       "img": "icons/svg/upgrade.svg",
       "origin": "Item.V1BGgkeFlEDrqj7t",
       "tint": "#ffffff",
@@ -98,7 +84,13 @@
         {
           "key": "dano",
           "mode": 2,
-          "value": "roll",
+          "value": "1d6",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "(@Algoz2)d6",
           "priority": null
         }
       ],

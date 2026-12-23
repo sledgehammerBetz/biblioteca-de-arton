@@ -9,7 +9,7 @@
       "value": "<blockquote><p style=\"text-align:justify\">“É uma mentira da Legião Imperial! Mentira da Legião Imperial! Mentira!”</p></blockquote><p style=\"text-align:justify\">Quando falha em um teste de resistência, você pode gastar 2 PM para rolar novamente, usando Nobreza em vez da perícia original, com um bônus igual ao total de poderes da distinção que você possui.<br /><em>Pré-requisito: Um Minotauro de Bem.</em></p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 209)",
+    "source": "T20 - Heróis de Arton (pág. 210)",
     "origin": "",
     "tags": [],
     "rolltags": [
@@ -21,7 +21,7 @@
     "ativacao": {
       "custo": 2,
       "condicao": "",
-      "execucao": "free",
+      "execucao": "reaction",
       "qtd": "",
       "special": ""
     },
@@ -43,7 +43,21 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Nobreza (no lugar da resistência)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.nobr.value + @Senador",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
     "subtipo": "Senador"
   },

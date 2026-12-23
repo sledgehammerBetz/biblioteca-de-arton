@@ -34,7 +34,7 @@
       "units": "",
       "value": 0
     },
-    "alcance": "none",
+    "alcance": "short",
     "area": "",
     "efeito": "",
     "resistencia": {
@@ -47,7 +47,136 @@
     "tipo": "distincao",
     "subtipo": "Cavaleiro do Corvo"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Ferramenta de Morte: +1 no ataque, no dano e na margem contra o alvo (clique 1 vez por PM gasto)",
+      "origin": "Item.mfizJabqAfT2zVPh",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": true,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/zC2EICE.png",
+      "_id": "bb1o01BnqNDwXwiM",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "criticoM",
+          "mode": 2,
+          "value": "-1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!mfizJabqAfT2zVPh.bb1o01BnqNDwXwiM"
+    },
+    {
+      "name": "Ferramenta de Morte: gasta +1 PM (total até a Inteligência)",
+      "origin": "Item.mfizJabqAfT2zVPh",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/zC2EICE.png",
+      "_id": "jWf5b0zQ7DNTzgLv",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "alvo",
+          "mode": 5,
+          "value": "1 oponente",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!mfizJabqAfT2zVPh.jWf5b0zQ7DNTzgLv"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

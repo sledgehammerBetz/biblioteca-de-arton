@@ -43,13 +43,27 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Aumento da CD",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Gambiarra"
   },
   "effects": [
     {
-      "name": "Bateria Potente: A CD para resistir à engenhoca aumenta em +1d4.",
+      "name": "Bateria Potente: +1 na CD (clique o resultado do 1d4)",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.distincoes.Item.az2gn5NrmsNEi1C9",
       "tint": "#ffffff",
@@ -66,7 +80,7 @@
           "spell": true,
           "consumable": false,
           "items": "",
-          "aumenta": false,
+          "aumenta": true,
           "custo": ""
         }
       },
@@ -77,9 +91,10 @@
       "disabled": true,
       "changes": [
         {
-          "key": "system.attributes.cd",
+          "key": "cd",
           "mode": 2,
-          "value": "1d4"
+          "value": "1",
+          "priority": null
         }
       ],
       "_id": "D2QIvwHvTfMbbabc",

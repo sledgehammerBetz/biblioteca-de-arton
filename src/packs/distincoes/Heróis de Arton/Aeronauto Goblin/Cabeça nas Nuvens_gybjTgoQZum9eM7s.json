@@ -49,7 +49,7 @@
   },
   "effects": [
     {
-      "name": "Cabeça nas Nuvens",
+      "name": "Cabeça nas Nuvens: pilotando uma aeronave (perícias e dano)",
       "img": "modules/biblioteca-de-arton/assets/imgur/uvSIJv9.png",
       "origin": "Item.gybjTgoQZum9eM7s",
       "tint": "#ffffff",
@@ -79,7 +79,7 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
+      "disabled": true,
       "changes": [
         {
           "key": "system.modificadores.pericias.geral",
@@ -89,12 +89,6 @@
         },
         {
           "key": "system.modificadores.dano.geral",
-          "mode": 2,
-          "value": "1+(@Aeronauta2)",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.cd",
           "mode": 2,
           "value": "1+(@Aeronauta2)",
           "priority": null
@@ -117,6 +111,64 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!gybjTgoQZum9eM7s.RP5NJtgZaeplsule"
+    },
+    {
+      "name": "Cabeça nas Nuvens: +1 na CD, pilotando uma aeronave (clique 1 vez, +1 para cada dois outros poderes da distinção)",
+      "origin": "Item.gybjTgoQZum9eM7s",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": true,
+          "spell": true,
+          "consumable": true,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/uvSIJv9.png",
+      "_id": "b5ChRUMDG2QxQKel",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gybjTgoQZum9eM7s.b5ChRUMDG2QxQKel"
     }
   ],
   "sort": 425000,

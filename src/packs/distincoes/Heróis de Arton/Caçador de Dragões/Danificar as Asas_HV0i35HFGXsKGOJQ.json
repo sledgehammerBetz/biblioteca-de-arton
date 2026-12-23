@@ -6,7 +6,7 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/0PVQvSC.png",
   "system": {
     "description": {
-      "value": "<p>Quando você faz um ataque, pode gastar 2 PM para machucar as asas ou outro membro locomotor do alvo. Se você acertar o ataque, o alvo fica caído e lento (Fort CD For ou Des reduz para lento por 1 rodada e a criatura não pode mais ser afetada por este poder nessa cena). Para cada poder da distinção, a CD aumenta em +1. Esse aumento é dobrado contra dragões. <em>Pré-requisito:</em> Destemor Inflamado</p>",
+      "value": "<p>Quando você faz um ataque, pode gastar 2 PM para machucar as asas ou outro membro locomotor do alvo. Se você acertar o ataque, o alvo fica caído e lento (Fortitude CD For ou Des reduz para lento por 1 rodada e a criatura não pode mais ser afetada por este poder nessa cena). Para cada poder da distinção, a CD aumenta em +1. Esse aumento é dobrado contra dragões. <em>Pré-requisito:</em> Destemor Inflamado</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 129)",
@@ -38,9 +38,9 @@
     "area": "",
     "efeito": "",
     "resistencia": {
-      "txt": "",
+      "txt": "Fortitude parcial",
       "pericia": "",
-      "atributo": "",
+      "atributo": "for",
       "bonus": 0
     },
     "rolls": [],
@@ -49,7 +49,7 @@
   },
   "effects": [
     {
-      "name": "Danificar as Asas",
+      "name": "Danificar as Asas: se acertar, alvo caído e lento (teste no cartão do poder)",
       "img": "icons/svg/upgrade.svg",
       "origin": "Item.HV0i35HFGXsKGOJQ",
       "tint": "#ffffff",
@@ -166,6 +166,64 @@
       ],
       "sort": 0,
       "_key": "!items.effects!HV0i35HFGXsKGOJQ.6o2dLe88uAYWJPW5"
+    },
+    {
+      "name": "Danificar as Asas: +1 na CD por poder da distinção (o dobro contra dragões)",
+      "origin": "Item.HV0i35HFGXsKGOJQ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/0PVQvSC.png",
+      "_id": "VHNwoPPQ5VIOfvx7",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!HV0i35HFGXsKGOJQ.VHNwoPPQ5VIOfvx7"
     }
   ],
   "sort": 100000,

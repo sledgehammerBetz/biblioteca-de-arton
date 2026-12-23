@@ -41,13 +41,27 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Punhados encontrados em um dia inteiro",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d3 + 1",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
     "subtipo": "Mago da Ordem do Vazio"
   },
   "effects": [
     {
-      "name": "Componente Especial",
+      "name": "Componente Especial: +2 na CD",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.distincoes.Item.1F2RT3UrQdOpUUO6",
       "tint": "#ffffff",
@@ -75,9 +89,10 @@
       "disabled": true,
       "changes": [
         {
-          "key": "system.attributes.cd",
+          "key": "cd",
           "mode": 2,
-          "value": "2"
+          "value": "2",
+          "priority": null
         }
       ],
       "_id": "kADuUAhij6JUYi8s",

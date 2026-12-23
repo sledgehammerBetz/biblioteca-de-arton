@@ -21,7 +21,7 @@
     "ativacao": {
       "custo": 2,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "reaction",
       "qtd": "",
       "special": ""
     },
@@ -43,11 +43,73 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Pilotagem (subtraia do dano sofrido)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.pilo.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
     "subtipo": "Aeronauta Goblin"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Manobras Defensivas: + Inteligência na Defesa (Defesa da aeronave)",
+      "origin": "Item.QdszZ25bdjozuNIV",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/uvSIJv9.png",
+      "_id": "ORcZ4GTQLTdOYXmK",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "@int",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!QdszZ25bdjozuNIV.ORcZ4GTQLTdOYXmK"
+    }
+  ],
   "sort": 450000,
   "ownership": {
     "default": 0

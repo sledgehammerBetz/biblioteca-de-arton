@@ -6,7 +6,7 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/Rn1UyCf.png",
   "system": {
     "description": {
-      "value": "<blockquote><p style=\"text-align:justify\">O engenhoqueiro conhece muito bem a dor de uma explosão na cara. E está mais do que disposto a compartilhar esse conhecimento.</p></blockquote><p style=\"text-align:justify\">Você pode gastar uma ação completa e uma quantidade de PM limitada pelo total de poderes da distinção que possui para forçar uma falha crítica em uma engenhoca (veja Engenhocaria Goblnoide) e arremessá-la em um ponto em alcance curto para que exploda. A explosão atinge uma esfera com 1d4 x 1,5m de raio e seu dano aumenta em +2d6 pontos por PM gasto. <br /><em>Pré-requisito: Abandonar Geringonça.</em></p>",
+      "value": "<blockquote><p style=\"text-align:justify\">O engenhoqueiro conhece muito bem a dor de uma explosão na cara. E está mais do que disposto a compartilhar esse conhecimento.</p></blockquote><p style=\"text-align:justify\">Você pode gastar uma ação completa e uma quantidade de PM limitada pelo total de poderes da distinção que possui para forçar uma falha crítica em uma engenhoca (veja Engenhocaria Goblinoide) e arremessá-la em um ponto em alcance curto para que exploda. A explosão atinge uma esfera com 1d4 x 1,5m de raio e seu dano aumenta em +2d6 pontos por PM gasto. <br /><em>Pré-requisito: Abandonar Geringonça.</em></p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 159)",
@@ -21,7 +21,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "full",
       "qtd": "",
       "special": ""
     },
@@ -34,7 +34,7 @@
       "units": "",
       "value": 0
     },
-    "alcance": "none",
+    "alcance": "short",
     "area": "",
     "efeito": "",
     "resistencia": {
@@ -43,13 +43,27 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Raio da explosão em metros",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4 * 1.5",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
     "subtipo": "Engenhoqueiro Goblin"
   },
   "effects": [
     {
-      "name": "Autodestruição",
+      "name": "Autodestruição: +2d6 de dano por PM (até o total de poderes da distinção)",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.distincoes.Item.gQevjdy4aodqLBo5",
       "tint": "#ffffff",

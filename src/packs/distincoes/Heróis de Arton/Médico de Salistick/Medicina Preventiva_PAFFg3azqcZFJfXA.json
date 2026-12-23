@@ -20,7 +20,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "hour",
       "qtd": "",
       "special": ""
     },
@@ -44,16 +44,16 @@
     },
     "rolls": [
       {
-        "name": "Dano",
+        "name": "PV temporários",
         "key": "dano0",
         "type": "dano",
         "parts": [
           [
-            "5",
-            "curatpv"
+            "5 * @Medsaulis",
+            "curatpv",
+            ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
@@ -62,64 +62,51 @@
   },
   "effects": [
     {
-      "name": "Medicina Preventiva: +5PV temporários",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.PAFFg3azqcZFJfXA",
+      "name": "Medicina Preventiva: +1 em resistência por poder da distinção (1 dia)",
+      "origin": "Item.PAFFg3azqcZFJfXA",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": ""
+          "onuse": false,
+          "durationScene": true
         }
       },
       "duration": {
+        "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/gVl5Pv2.png",
+      "_id": "pvRdJpJMrXajdKA9",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "dano",
+          "key": "system.modificadores.pericias.resistencia",
           "mode": 2,
-          "value": "5",
+          "value": "@Medsaulis",
           "priority": null
         }
       ],
-      "_id": "KcpEv0JafpKGUeyi",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762219589692,
-        "modifiedTime": 1762219599083,
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!PAFFg3azqcZFJfXA.KcpEv0JafpKGUeyi"
+      "_key": "!items.effects!PAFFg3azqcZFJfXA.pvRdJpJMrXajdKA9"
     }
   ],
   "flags": {},

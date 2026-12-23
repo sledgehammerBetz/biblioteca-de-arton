@@ -6,7 +6,7 @@
   "img": "icons/sundries/gaming/playing-cards.webp",
   "system": {
     "description": {
-      "value": "<p>Você pode gastar uma ação completa para fazer uma aposta com uma entidade sobrenatural. Escolha uma magia de 1º círculo, arcana ou divina, e faça um teste de Jogatina (CD 20 + o custo em PM da magia). Se passar, até o fim da cena, ou até usar este poder novamente, você pode lançar essa magia (atributo- -chave Carisma) e pode usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um bardo do seu nível. Se falhar, você perde 2 PM para cada círculo da magia. A cada dois outros poderes da distinção, você pode escolher magias de um círculo acima do 1º. <em>Pré-requisitos:</em> treinado em Misticismo, Ás na Manga</p>",
+      "value": "<p>Você pode gastar uma ação completa para fazer uma aposta com uma entidade sobrenatural. Escolha uma magia de 1º círculo, arcana ou divina, e faça um teste de Jogatina (CD 20 + o custo em PM da magia). Se passar, até o fim da cena, ou até usar este poder novamente, você pode lançar essa magia (atributo-chave Carisma) e pode usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um bardo do seu nível. Se falhar, você perde 2 PM para cada círculo da magia. A cada dois outros poderes da distinção, você pode escolher magias de um círculo acima do 1º. <em>Pré-requisitos:</em> treinado em Misticismo, Ás na Manga</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 138)",
@@ -43,9 +43,23 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
-    "tipo": "geral",
-    "subtipo": ""
+    "rolls": [
+      {
+        "name": "Jogatina (CD 20 + custo da magia em PM)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.joga.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "distincao",
+    "subtipo": "Carteador"
   },
   "effects": [],
   "sort": 0,

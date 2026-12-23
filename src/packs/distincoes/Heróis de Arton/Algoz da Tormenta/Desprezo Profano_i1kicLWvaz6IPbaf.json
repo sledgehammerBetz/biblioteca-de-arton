@@ -6,7 +6,7 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/pyJwhF8.png",
   "system": {
     "description": {
-      "value": "<p>Você recebe resistência a magia +1 para cada poder da distinção e pode lançar <em>Dissipar Magia</em>, substituindo o teste de Misticismo por Vontade. Esta não é uma habilidade mágica e provém de seu desprezo pela Criação (veja “Magias Simuladas”, p. 44). <em>Pré-requisitos:</em> treinado em Vontade, Ataque Corrupto, não ser devoto (exceto de Aharadak).</p>",
+      "value": "<p>Você recebe resistência a magia +1 para cada poder da distinção e pode lançar <em>@UUID[Compendium.tormenta20.magias.Item.rfTGYwrXLjcIAIP5]{Dissipar Magia}</em>, substituindo o teste de Misticismo por Vontade. Esta não é uma habilidade mágica e provém de seu desprezo pela Criação (veja “Magias Simuladas”, p. 44). <em>Pré-requisitos:</em> treinado em Vontade, Ataque Corrupto, não ser devoto (exceto de Aharadak).</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 111)",
@@ -43,54 +43,68 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Vontade (no lugar de Misticismo, em Dissipar Magia)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.vont.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
     "subtipo": "Algoz da Tormenta"
   },
   "effects": [
     {
-      "name": "Desprezo Profano",
-      "img": "modules/biblioteca-de-arton/assets/imgur/pyJwhF8.png",
-      "origin": "Compendium.distincoes.distincoes.Item.i1kicLWvaz6IPbaf",
+      "name": "Desprezo Profano: resistência a magia (+1 por poder da distinção)",
+      "origin": "Item.i1kicLWvaz6IPbaf",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
           "self": false,
           "attack": false,
-          "skill": false,
+          "skill": true,
           "ability": false,
           "power": false,
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Fortitude;Reflexos;Vontade",
           "aumenta": false,
           "custo": ""
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/pyJwhF8.png",
+      "_id": "yD2pwfxT5MOsF6kH",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "system.modificadores.pericias.resistencia",
+          "key": "roll",
           "mode": 2,
-          "value": "(@Algoz)",
+          "value": "@Algoz",
           "priority": null
         }
       ],
-      "_id": "hvyAv6EYY0LBTiss",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -99,14 +113,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1760742310515,
-        "modifiedTime": 1760742354588,
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!i1kicLWvaz6IPbaf.hvyAv6EYY0LBTiss"
+      "_key": "!items.effects!i1kicLWvaz6IPbaf.yD2pwfxT5MOsF6kH"
     }
   ],
   "sort": 400000,

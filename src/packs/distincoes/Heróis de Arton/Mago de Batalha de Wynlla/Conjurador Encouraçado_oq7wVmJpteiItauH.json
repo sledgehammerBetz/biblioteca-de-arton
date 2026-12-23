@@ -6,7 +6,7 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/j6CEKbB.jpeg",
   "system": {
     "description": {
-      "value": "<blockquote><p style=\"text-align:justify\">Como uma fortaleza móvel, o Mago de Batalha avança implacável, despejando morte e destruição.</p></blockquote><p style=\"text-align:justify\">Você recebe proficiência com armaduras pesadas e pode lançar magias arcanas de armadura sem fazer testes de Misticismo. Para cada outro poder da distinção que possui, você recebe +1 na Defesa com armaduras pesadas.</p><p style=\"text-align:justify\"><em>Pré-requisitos: </em>habilidade de classe Magias, lançar magias arcanas de 2º círculo, treinado em Misticismo, Arcano de Batalha.</p><p></p><p><em>Note que mesmo sem estar com uma armadura equipada, o poder vai estar funcionando, se quiser não se preocupar com isso, exclua o efeito passivo da ficha e adicione manualmente o bônus em suas armaduras pesadas.</em></p>",
+      "value": "<blockquote><p style=\"text-align:justify\">Como uma fortaleza móvel, o Mago de Batalha avança implacável, despejando morte e destruição.</p></blockquote><p style=\"text-align:justify\">Você recebe proficiência com armaduras pesadas e pode lançar magias arcanas de armadura sem fazer testes de Misticismo. Para cada outro poder da distinção que possui, você recebe +1 na Defesa com armaduras pesadas.</p><p style=\"text-align:justify\"><em>Pré-requisitos: </em>habilidade de classe Magias, lançar magias arcanas de 2º círculo, treinado em Misticismo, Arcano de Batalha.</p><p></p><p><em></p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 180)",
@@ -45,11 +45,11 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Mago de batalha de Wynlla"
+    "subtipo": "Mago de Batalha de Wynlla"
   },
   "effects": [
     {
-      "name": "Conjurador Encouraçado (Defesa bônus com armaduras pesadas)",
+      "name": "Conjurador Encouraçado: com armadura pesada, +1 na Defesa por outro poder da distinção",
       "img": "modules/biblioteca-de-arton/assets/imgur/j6CEKbB.jpeg",
       "origin": "Compendium.world.distincoes.Item.oq7wVmJpteiItauH",
       "tint": "#ffffff",
@@ -79,7 +79,7 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
+      "disabled": true,
       "changes": [
         {
           "key": "system.attributes.defesa.bonus",
@@ -106,6 +106,53 @@
         "modifiedTime": 1762785814251
       },
       "_key": "!items.effects!oq7wVmJpteiItauH.NLCXny0aX1Wd2Y9G"
+    },
+    {
+      "name": "Conjurador Encouraçado: proficiência com armaduras pesadas",
+      "origin": "Item.oq7wVmJpteiItauH",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/j6CEKbB.jpeg",
+      "_id": "k1ldK7E5b3Nn1vLG",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.profArmaduras.value",
+          "mode": 2,
+          "value": "pes",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!oq7wVmJpteiItauH.k1ldK7E5b3Nn1vLG"
     }
   ],
   "sort": 0,

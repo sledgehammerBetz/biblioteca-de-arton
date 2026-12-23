@@ -12,14 +12,16 @@
     "source": "T20 - Heróis de Arton (pág. 123)",
     "origin": "",
     "tags": [],
-    "rolltags": [],
+    "rolltags": [
+      "Bruxotorm"
+    ],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "reaction",
       "qtd": "",
       "special": ""
     },
@@ -47,7 +49,7 @@
   },
   "effects": [
     {
-      "name": "Escudo Rubro: +2 em teste de resistências por PI",
+      "name": "Escudo Rubro: +2 no teste por PI (o dobro contra a Tormenta)",
       "img": "icons/svg/upgrade.svg",
       "origin": "Item.qotNt4DTdUoJ8Vib",
       "tint": "#ffffff",
@@ -63,7 +65,7 @@
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Fortitude;Reflexos;Vontade",
           "aumenta": true,
           "custo": ""
         }
@@ -80,7 +82,7 @@
       "disabled": true,
       "changes": [
         {
-          "key": "system.modificadores.pericias.resistencia",
+          "key": "roll",
           "mode": 2,
           "value": "2",
           "priority": null
@@ -106,19 +108,65 @@
       "_key": "!items.effects!qotNt4DTdUoJ8Vib.1e2MEDE4G9eT8jnK"
     },
     {
-      "name": "Escudo Rubro: 5 de RD por PI",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Escudo Rubro: RD 5 contra este dano (desligue depois)",
+      "origin": "Item.qotNt4DTdUoJ8Vib",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/twY6xPe.png",
+      "_id": "qgKdH8zYC3OmMOWA",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.dano.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!qotNt4DTdUoJ8Vib.qgKdH8zYC3OmMOWA"
+    },
+    {
+      "name": "Escudo Rubro: +5 de RD por PI além do primeiro (o dobro contra a Tormenta)",
       "origin": "Item.qotNt4DTdUoJ8Vib",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
+          "self": true,
           "attack": false,
           "skill": false,
           "ability": false,
-          "power": true,
+          "power": false,
           "equipment": false,
           "spell": false,
           "consumable": false,
@@ -128,15 +176,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/twY6xPe.png",
+      "_id": "uCse6YAOERp9ty44",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.tracos.resistencias.dano.bonus",
@@ -145,24 +197,20 @@
           "priority": null
         }
       ],
-      "_id": "iu13zCIMcur7mgrb",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH",
-        "modifiedTime": 1760753051118
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!qotNt4DTdUoJ8Vib.iu13zCIMcur7mgrb"
+      "_key": "!items.effects!qotNt4DTdUoJ8Vib.uCse6YAOERp9ty44"
     }
   ],
   "sort": 0,

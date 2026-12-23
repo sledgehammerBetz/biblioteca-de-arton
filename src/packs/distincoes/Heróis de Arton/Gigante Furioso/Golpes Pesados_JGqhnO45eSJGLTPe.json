@@ -5,12 +5,12 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/PnDl6L6.png",
   "system": {
     "description": {
-      "value": "<p>Quando faz um ataque corpo a corpo em fúria, você pode gastar 1 PM. Se fizer isso e acertar o ataque, além do dano você faz uma manobra empurrar contra o alvo como uma ação livre (use o resultado do ataque como o teste de manobra). Se houver uma parede ou outro objeto sólido (não uma criatura) no caminho do alvo, ele sofre 1d12 pontos de dano de impacto para cada 3m que for empurrado. Se você possuir o poder Ataque Pesado e usá-lo nesse ataque para empurrar, você executa uma única manobra, mas recebe +5 no teste de manobra. Pré-requisito: Fúria dos Gigantes</p>",
+      "value": "<p>Quando faz um ataque corpo a corpo em fúria, você pode gastar 1 PM. Se fizer isso e acertar o ataque, além do dano você faz uma manobra empurrar contra o alvo como uma ação livre (use o resultado do ataque como o teste de manobra). Se houver uma parede ou outro objeto sólido (não uma criatura) no caminho do alvo, ele sofre 1d12 pontos de dano de impacto para cada 3m que for empurrado. Se você possuir o poder @UUID[Compendium.tormenta20.poderes.Item.r32ztAcvXnq3LFMp]{Ataque Pesado} e usá-lo nesse ataque para empurrar, você executa uma única manobra, mas recebe +5 no teste de manobra. Pré-requisito: Fúria dos Gigantes</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 165)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 1,
       "qtd": "",
       "condicao": "",
@@ -34,19 +34,35 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Dano por colisão (3m)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d12",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
     "subtipo": "Gigante Furioso",
     "origin": "",
     "tags": [],
-    "rolltags": [],
+    "rolltags": [
+      "Gigfurioso"
+    ],
     "chatFlavor": "",
     "chatGif": "",
     "automationtags": []
   },
   "effects": [
     {
-      "name": "manobra empurrar contra o alvo como uma ação livre",
+      "name": "Golpes Pesados: se acertar, manobra empurrar como ação livre",
       "origin": "Item.JGqhnO45eSJGLTPe",
       "tint": "#ffffff",
       "flags": {
@@ -62,8 +78,8 @@
           "spell": false,
           "consumable": false,
           "items": "",
-          "aumenta": true,
-          "custo": ""
+          "aumenta": false,
+          "custo": "1"
         }
       },
       "duration": {
@@ -95,6 +111,64 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!JGqhnO45eSJGLTPe.fcy6MOtVifJt2IRl"
+    },
+    {
+      "name": "Golpes Pesados: +1d12 a cada 3m empurrado além dos primeiros",
+      "origin": "Item.JGqhnO45eSJGLTPe",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PnDl6L6.png",
+      "_id": "nJwvlw2IWK0qePuu",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d12",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!JGqhnO45eSJGLTPe.nJwvlw2IWK0qePuu"
     }
   ],
   "flags": {},

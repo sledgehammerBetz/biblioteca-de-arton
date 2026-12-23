@@ -47,48 +47,48 @@
   },
   "effects": [
     {
-      "name": "Raízes Curativas: +1d4 no próximo teste de resistência (desligue depois)",
-      "img": "modules/biblioteca-de-arton/assets/imgur/MGAs3zm.png",
-      "origin": "Compendium.world.distincoes.Item.YXuCOrLmPg9XlBSu",
+      "name": "Raízes Curativas: 1d4 no teste, +1 passo por outro poder da distinção",
+      "origin": "Item.YXuCOrLmPg9XlBSu",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
           "self": false,
           "attack": false,
-          "skill": false,
+          "skill": true,
           "ability": false,
           "power": false,
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Fortitude;Reflexos;Vontade",
           "aumenta": false,
           "custo": ""
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/MGAs3zm.png",
+      "_id": "Lp3DeDHDQ0zq75Nt",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "system.modificadores.pericias.resistencia",
+          "key": "roll",
           "mode": 2,
-          "value": "1d4",
+          "value": "1d(2 * @Mestrecoz - (0 - 2))",
           "priority": null
         }
       ],
-      "_id": "XcZjbXE9uhBr2NCn",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -97,12 +97,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!YXuCOrLmPg9XlBSu.XcZjbXE9uhBr2NCn"
+      "_key": "!items.effects!YXuCOrLmPg9XlBSu.Lp3DeDHDQ0zq75Nt"
     }
   ],
   "sort": 0,
