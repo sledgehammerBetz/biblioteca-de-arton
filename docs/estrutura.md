@@ -30,7 +30,7 @@ Conferido no código do Toolkit 0.16.0-beta.2:
 - **Tabelas de tesouro**: ficam fora os itens com "mágic", "artefato", "litúrgic", "avatar", "aliment", "animais" ou "montaria" no caminho da pasta; armadura só entra com "armadura" ou "escudo" no caminho.
 - Mudar esses nomes exige mudar o Toolkit junto.
 
-## Livro Básico (`livro-basico`, 89 itens)
+## Livro Básico (`livro-basico`, 101 itens)
 
 Só o que o sistema Tormenta20 1.5 não tem.
 
@@ -40,8 +40,9 @@ Só o que o sistema Tormenta20 1.5 não tem.
   - Perigos Complexos (4)
 - Artefatos (5)
 - Doenças (8)
-- Itens (3)
+- Itens (15)
   - Animais (3)
+  - Serviços (12)
 - Itens Mágicos (1)
   - Armas Específicas (1)
     - Simples (1)

@@ -120,16 +120,15 @@
   },
   "effects": [
     {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.biblioteca-de-arton.livro-basico.Item.0eXDQ4diLdGtFBx7",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.0eXDQ4diLdGtFBx7",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -142,16 +141,17 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "qIbkYHQb1jkugFLL",
+      "img": "icons/weapons/daggers/dagger-glowing-white.webp",
+      "_id": "2pSQISihJcl95n5s",
       "type": "base",
       "system": {},
       "changes": [
@@ -169,22 +169,30 @@
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!0eXDQ4diLdGtFBx7.qIbkYHQb1jkugFLL"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!0eXDQ4diLdGtFBx7.2pSQISihJcl95n5s"
     },
     {
-      "name": "Tumular: +1d8 de trevas extra (2 PM; você sofre 1d8 de trevas)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.biblioteca-de-arton.livro-basico.Item.0eXDQ4diLdGtFBx7",
+      "name": "Tumular: +1d8 de trevas extra (você sofre 1d8 de trevas)",
+      "origin": "Item.0eXDQ4diLdGtFBx7",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -197,23 +205,82 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "LNn0J3ZsMGRajchF",
+      "img": "icons/weapons/daggers/dagger-glowing-white.webp",
+      "_id": "tNTVC3CzBwtcViIN",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "1d8",
+          "value": "1d8[trevas]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!0eXDQ4diLdGtFBx7.tNTVC3CzBwtcViIN"
+    },
+    {
+      "name": "Adaga da Tormenta: +5 para resistir a desarmar",
+      "origin": "Item.0eXDQ4diLdGtFBx7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Luta",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/daggers/dagger-glowing-white.webp",
+      "_id": "nHNnX2H4hhXyvHWu",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
           "priority": null
         }
       ],
@@ -221,7 +288,16 @@
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!0eXDQ4diLdGtFBx7.LNn0J3ZsMGRajchF"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!0eXDQ4diLdGtFBx7.nHNnX2H4hhXyvHWu"
     }
   ],
   "sort": 0,
