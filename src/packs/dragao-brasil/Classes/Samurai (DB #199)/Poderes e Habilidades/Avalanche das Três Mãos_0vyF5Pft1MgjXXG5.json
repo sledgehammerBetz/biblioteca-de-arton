@@ -46,9 +46,8 @@
   },
   "effects": [
     {
-      "name": "Avalanche das Três Mãos: soma Constituição nas rolagens de dano",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-npcs-and-dbs.Item.0vyF5Pft1MgjXXG5",
+      "name": "Avalanche das Três Mãos: Constituição no dano (arma ancestral)",
+      "origin": "Item.0vyF5Pft1MgjXXG5",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -68,25 +67,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "system.modificadores.dano.cac",
-          "mode": 2,
-          "value": "(min(@nvl.samurai, @con))"
-        },
-        {
-          "key": "system.modificadores.dano.ad",
-          "mode": 2,
-          "value": "(min(@nvl.samurai, @con))"
-        }
-      ],
-      "_id": "97d69CuqhmUJxD2f",
+      "img": "icons/weapons/swords/sword-katana-purple.webp",
+      "_id": "asVOfUwhfySCmbiH",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "min(@nvl.samurai, @con)",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -95,14 +96,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1758751962516,
-        "modifiedTime": 1758751962516,
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!0vyF5Pft1MgjXXG5.97d69CuqhmUJxD2f"
+      "_key": "!items.effects!0vyF5Pft1MgjXXG5.asVOfUwhfySCmbiH"
     }
   ],
   "flags": {},

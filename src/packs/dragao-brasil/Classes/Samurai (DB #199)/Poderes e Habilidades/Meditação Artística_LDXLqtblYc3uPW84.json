@@ -10,7 +10,7 @@
     },
     "source": "Dragão Brasil #199 (pág. 93)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "full",
       "custo": 5,
       "qtd": "",
       "condicao": "",
@@ -34,7 +34,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Dado de concentração",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d6",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Samurai",
     "origin": "",
@@ -44,7 +58,124 @@
     "chatGif": "",
     "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Meditação Artística: gastar um dado de concentração",
+      "origin": "Item.LDXLqtblYc3uPW84",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/swords/sword-katana-purple.webp",
+      "_id": "Ef2TgJzoCs0nLVMF",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "1d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LDXLqtblYc3uPW84.Ef2TgJzoCs0nLVMF"
+    },
+    {
+      "name": "Meditação Artística: dado de concentração no ataque",
+      "origin": "Item.LDXLqtblYc3uPW84",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/swords/sword-katana-purple.webp",
+      "_id": "hhkOfewplDkNud76",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "1d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LDXLqtblYc3uPW84.hhkOfewplDkNud76"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

@@ -45,7 +45,113 @@
     "tipo": "geral",
     "subtipo": "Dracônico"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Asas do Dragão: voo igual à metade do deslocamento",
+      "origin": "Item.WY0rAMiuMw5FYdVO",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/creatures/reptiles/dragon-horned-blue.webp",
+      "_id": "dsQt8VCyKzwxTzJm",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.fly.bonus",
+          "mode": 2,
+          "value": "floor(@attributes.movement.walk.base/2)",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!WY0rAMiuMw5FYdVO.dsQt8VCyKzwxTzJm"
+    },
+    {
+      "name": "Asas do Dragão: –1 contra habilidades de dragões",
+      "origin": "Item.WY0rAMiuMw5FYdVO",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Fortitude;Reflexos;Vontade",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/creatures/reptiles/dragon-horned-blue.webp",
+      "_id": "s5eyfXkXgtc9RDrn",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "-1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!WY0rAMiuMw5FYdVO.s5eyfXkXgtc9RDrn"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

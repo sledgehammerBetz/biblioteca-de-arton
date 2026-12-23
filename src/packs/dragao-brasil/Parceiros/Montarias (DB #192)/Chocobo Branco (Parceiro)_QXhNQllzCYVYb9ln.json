@@ -54,6 +54,159 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!QXhNQllzCYVYb9ln.yPsmRCvnaSA5sLxF"
+    },
+    {
+      "name": "Cura, iniciante",
+      "origin": "Item.QXhNQllzCYVYb9ln",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "lwsJzeehp2MZWYb5",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!QXhNQllzCYVYb9ln.lwsJzeehp2MZWYb5"
+    },
+    {
+      "name": "Cura, veterano",
+      "origin": "Item.QXhNQllzCYVYb9ln",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "3"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "bvzoUltLfxzAO0bG",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!QXhNQllzCYVYb9ln.bvzoUltLfxzAO0bG"
+    },
+    {
+      "name": "Cura, mestre",
+      "origin": "Item.QXhNQllzCYVYb9ln",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "4"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "qWetzpBCK68HNCO0",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!QXhNQllzCYVYb9ln.qWetzpBCK68HNCO0"
     }
   ],
   "system": {
@@ -64,8 +217,8 @@
     },
     "source": "Dragão Brasil #192 (pág. 40)",
     "ativacao": {
-      "execucao": "passive",
-      "custo": null,
+      "execucao": "move",
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -92,7 +245,7 @@
       "mpMultiplier": false
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "alvo": "",
     "area": "",
     "resistencia": {
@@ -101,7 +254,47 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Iniciante (2 PM)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "2d6 + 2",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Veterano (3 PM)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "3d6 + 3",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Mestre (4 PM)",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "4d6 + 4",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Parceiros",
     "origin": "",
