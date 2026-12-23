@@ -4,6 +4,11 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Deuses de Arton, categoria 1, Raças (23/12)**: revisadas as 22 heranças de suraggel e o Chassi Dourado. Os textos estavam certos.
+  - Automação nova: Drashantyr (+1 PM e as seis reduções), Al-Gazara (sorteio e atributo), Deathok, Pelágia, Pyra, Skerry e Werra (proficiência); Arbória e Chacina ganharam as formas em botões, com custo e dano.
+  - Corrigido: o dano de luz do Chassi Dourado não funcionava; Solaris e Sombria davam o bônus o tempo todo e agora se ligam de dia ou à noite, com a versão de +2; a redução de custo de Arbória e Chacina só aparece em Forma Selvagem.
+  - Serena até Werra agora citam a pág. 37.
+
 - **Ameaças de Arton, categoria 10, Montarias (23/12)**: revisadas as 40 montarias e os 4 poderes de montaria. Com isso termina a revisão do Ameaças de Arton.
   - Nova: Montaria: Mamute (pág. 351), que faltava.
   - Cada nível (Iniciante, Veterano, Mestre) virou um efeito completo: basta ligar o do seu nível ao montar. Antes alguns somavam entre si (Cavalo Glacial dava redução de frio 15 em vez de 10) e outros exigiam ligar dois ou três.
