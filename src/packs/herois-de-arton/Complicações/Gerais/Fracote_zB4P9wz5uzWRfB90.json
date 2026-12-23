@@ -5,10 +5,10 @@
   "img": "icons/magic/control/voodoo-doll-pain-damage-purple.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Você cresceu dentro dos muros de um palácio ou enfurnado na torre de um mago e nunca praticou atividades físicas. Fica permanentemente fraco</p>",
+      "value": "<p style=\"text-align:justify\">Você cresceu dentro dos muros de um palácio ou enfurnado na torre de um mago e nunca praticou atividades físicas. Você está permanentemente fraco (mesmo que seja imune a essa condição).</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 276)",
+    "source": "T20 - Heróis de Arton (pág. 284)",
     "ativacao": {
       "execucao": "passive",
       "custo": 0,
@@ -44,7 +44,129 @@
     "chatGif": "",
     "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Fracote: permanentemente fraco",
+      "origin": "Item.zB4P9wz5uzWRfB90",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/control/voodoo-doll-pain-damage-purple.webp",
+      "_id": "9KWFGUdFJDxj2GJA",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.atributos.for",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.atributos.des",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.atributos.con",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.acro.condi",
+          "mode": 3,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.atle.condi",
+          "mode": 3,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.cava.condi",
+          "mode": 3,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.fort.condi",
+          "mode": 3,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.furt.condi",
+          "mode": 3,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.inic.condi",
+          "mode": 3,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.luta.condi",
+          "mode": 3,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.pilo.condi",
+          "mode": 3,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.pont.condi",
+          "mode": 3,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.refl.condi",
+          "mode": 3,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [
+        "fraco"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!zB4P9wz5uzWRfB90.9KWFGUdFJDxj2GJA"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

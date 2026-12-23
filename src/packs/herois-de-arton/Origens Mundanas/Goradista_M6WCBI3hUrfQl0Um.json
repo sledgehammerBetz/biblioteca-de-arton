@@ -2,17 +2,123 @@
   "name": "Goradista",
   "type": "poder",
   "img": "icons/skills/trades/construction-mason-stonecutter-sculpture.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Goradista - Perícias Treinadas",
+      "origin": "Item.M6WCBI3hUrfQl0Um",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/skills/trades/construction-mason-stonecutter-sculpture.webp",
+      "_id": "GWZs03BFDk0Sbc18",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.cozi.treinado",
+          "mode": 5,
+          "value": "true",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!M6WCBI3hUrfQl0Um.GWZs03BFDk0Sbc18"
+    },
+    {
+      "name": "+2 PM temporários por patamar do comensal acima de iniciante",
+      "origin": "Item.M6WCBI3hUrfQl0Um",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/trades/construction-mason-stonecutter-sculpture.webp",
+      "_id": "pxj9yEYb7210rSpt",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!M6WCBI3hUrfQl0Um.pxj9yEYb7210rSpt"
+    }
+  ],
   "flags": {
     "core": {}
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify;\">Você é treinado em Ofício (cozinheiro) e, quando prepara um prato especial, pode gastar T$ 10 a mais para adicionar cobertura de gorad a ele. Além de seus benefícios normais, um prato especial com cobertura de gorad fornece 2 PM temporários por patamar do comensal.</p>",
+      "value": "<p style=\"text-align: justify;\">Você é treinado em Ofício (cozinheiro) e, quando prepara um prato especial, pode gastar T$ 10 a mais para adicionar cobertura de gorad a ele. Além de seus benefícios normais, um prato especial com cobertura de gorad fornece 2 PM temporários por patamar do comensal.</p><p style=\"text-align:justify\"><strong>Itens.</strong> @UUID[Compendium.tormenta20.equipamentos.Item.mMPUi2VjdE3rNGkg]{Instrumentos de ofício} (cozinheiro) e T$ 36 em ingredientes para @UUID[Compendium.tormenta20.equipamentos.Item.MdkgD1o9m4WHNZJs]{gorad quente}.</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 47)",
+    "source": "T20 - Heróis de Arton (pág. 51)",
     "ativacao": {
       "execucao": "passive",
       "custo": null,
@@ -51,7 +157,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "PM temporários da cobertura de gorad",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "2",
+            "curatpm",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "origem",
     "subtipo": "Mundana",
     "chatFlavor": "",

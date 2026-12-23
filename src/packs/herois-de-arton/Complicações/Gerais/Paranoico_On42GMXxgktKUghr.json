@@ -8,7 +8,7 @@
       "value": "<p style=\"text-align:justify\">Você não confia em ninguém, nem em seus aliados. Você precisa passar em um teste de Vontade (CD 20 + seu nível) para aceitar qualquer ajuda — até cura! Se falhar no teste, não vai querer ser ajudado e, se for mesmo assim (contra sua vontade), fica alquebrado até o fim da cena. Além disso, não dorme direito: sua condição de descanso é sempre uma categoria pior do que seria pelas circunstâncias (se já era ruim, você recupera apenas 1 PV e 1 PM, independentemente do seu nível).</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 276)",
+    "source": "T20 - Heróis de Arton (pág. 284)",
     "ativacao": {
       "execucao": "passive",
       "custo": 0,
@@ -34,7 +34,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Vontade para aceitar ajuda (CD 20 + nível)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.vont.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "complicacao",
     "subtipo": "",
     "origin": "",
@@ -44,7 +58,51 @@
     "chatGif": "",
     "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Alquebrado",
+      "origin": "Item.On42GMXxgktKUghr",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/control/voodoo-doll-pain-damage-purple.webp",
+      "_id": "d3Z0mfxa2KTrJJLT",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "alquebrado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!On42GMXxgktKUghr.d3Z0mfxa2KTrJJLT"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

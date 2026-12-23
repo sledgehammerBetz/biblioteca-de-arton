@@ -1,14 +1,14 @@
 {
-  "folder": "x8oOrP3AAS1r2D8c",
-  "name": "Criado na Cidade",
+  "folder": "Y9mJtV6DyWootHM4",
+  "name": "Limitado a (Criatura)",
   "type": "poder",
-  "img": "icons/magic/control/voodoo-doll-pain-damage-purple.webp",
+  "img": "icons/magic/control/voodoo-doll-pain-damage-pink.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Você não se dá bem no mato. Você sofre –5 em Sobrevivência e, quando descansa nos ermos, sua recuperação é uma categoria pior (se já era ruim, você recupera apenas 1 PV e 1 PM, independentemente do seu nível).</p>",
+      "value": "<p style=\"text-align:justify\">Você se especializou contra um inimigo específico — e só. Escolha um tipo de criatura do poder Inimigo de (Criatura). O custo base para usar @UUID[Compendium.tormenta20.poderes.Item.KCcnANguX0TehmNR]{Marca da Presa} contra criaturas de outros tipos muda para 3 PM.</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 283)",
+    "source": "T20 - Heróis de Arton (pág. 286)",
     "ativacao": {
       "execucao": "passive",
       "custo": 0,
@@ -36,7 +36,7 @@
     },
     "rolls": [],
     "tipo": "complicacao",
-    "subtipo": "",
+    "subtipo": "Caçador",
     "origin": "",
     "tags": [],
     "rolltags": [],
@@ -46,71 +46,75 @@
   },
   "effects": [
     {
-      "name": "Criado na Cidade: –5 em Sobrevivência",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.2OOYxC9HJs7pf62k",
+      "name": "Limitado a (Criatura): Marca da Presa contra outro tipo de criatura (custo base 3 PM)",
+      "origin": "Item.jxbcArQ2mu0Wcbgh",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
           "self": false,
           "attack": false,
           "skill": false,
           "ability": false,
-          "power": false,
+          "power": true,
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Marca da Presa",
           "aumenta": false,
-          "custo": ""
+          "custo": "2"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.pericias.sobr.bonus",
-          "mode": 2,
-          "value": "-5",
-          "priority": null
-        }
-      ],
-      "_id": "TuHMWXcyqeIjLeOO",
+      "disabled": true,
+      "img": "icons/magic/control/voodoo-doll-pain-damage-pink.webp",
+      "_id": "pj7UEOwH5F2NKSLe",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!2OOYxC9HJs7pf62k.TuHMWXcyqeIjLeOO"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jxbcArQ2mu0Wcbgh.pj7UEOwH5F2NKSLe"
     }
   ],
-  "flags": {},
+  "flags": {
+    "core": {}
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
     "coreVersion": "13.348",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.015",
-    "createdTime": 1796342400000,
-    "modifiedTime": 1796342400000,
+    "systemVersion": "1.5.012",
+    "createdTime": 1756640357095,
+    "modifiedTime": 1759509180642,
     "lastModifiedBy": null
   },
-  "_id": "2OOYxC9HJs7pf62k",
+  "_id": "jxbcArQ2mu0Wcbgh",
   "sort": 0,
   "ownership": {
     "default": 0
   },
-  "_key": "!items!2OOYxC9HJs7pf62k"
+  "_key": "!items!jxbcArQ2mu0Wcbgh"
 }

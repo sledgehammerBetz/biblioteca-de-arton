@@ -8,7 +8,7 @@
       "value": "<p style=\"text-align:justify\">No início do seu turno, em cenas envolvendo qualquer risco ou perigo, role 1d4. Em um resultado 1, você precisa gastar uma ação de movimento para tomar um gole de bebida. Se não puder, fica pasmo pela rodada (mesmo se for imune a isso). Hic!</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 280)",
+    "source": "T20 - Heróis de Arton (pág. 286)",
     "ativacao": {
       "execucao": "passive",
       "custo": 0,
@@ -36,16 +36,16 @@
     },
     "rolls": [
       {
-        "name": "Formula",
+        "name": "Gole de bebida (1 = gaste uma ação de movimento)",
         "key": "formula0",
         "type": "formula",
         "parts": [
           [
             "1d4",
+            "",
             ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
@@ -58,7 +58,51 @@
     "chatGif": "",
     "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Pasmo",
+      "origin": "Item.YqTxWmU7f0oyh3E0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/control/voodoo-doll-pain-damage-pink.webp",
+      "_id": "SFr7JWlASJLOubqj",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "pasmo"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!YqTxWmU7f0oyh3E0.SFr7JWlASJLOubqj"
+    }
+  ],
   "flags": {
     "core": {}
   },

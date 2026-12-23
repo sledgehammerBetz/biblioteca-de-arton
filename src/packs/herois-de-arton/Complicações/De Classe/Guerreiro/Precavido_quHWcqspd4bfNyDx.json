@@ -5,10 +5,10 @@
   "img": "icons/magic/control/voodoo-doll-pain-damage-pink.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Enquanto não conhece as capacidades do inimigo, você prefere lutar de maneira cautelosa. Tanta preocupação causa –2 em testes de ataque e resistência. Você pode se livrar desta penalidade até o final da cena gastando uma ação de movimento e passando em um teste de Guerra (CD 15 + ND do inimigo mais poderoso na cena).</p>",
+      "value": "<p style=\"text-align:justify\">Enquanto não conhece as capacidades do inimigo, você prefere lutar de maneira cautelosa. Tanta preocupação causa –2 em testes de ataque e resistência. A partir da segunda rodada de combate, você pode se livrar dessa penalidade até o final da cena gastando uma ação de movimento e passando em um teste de Guerra (CD 15 + ND do inimigo mais poderoso na cena).</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 280)",
+    "source": "T20 - Heróis de Arton (pág. 287)",
     "ativacao": {
       "execucao": "passive",
       "custo": 0,
@@ -34,7 +34,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Guerra (CD 15 + ND do inimigo mais poderoso)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.guer.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "complicacao",
     "subtipo": "Guerreiro",
     "origin": "",

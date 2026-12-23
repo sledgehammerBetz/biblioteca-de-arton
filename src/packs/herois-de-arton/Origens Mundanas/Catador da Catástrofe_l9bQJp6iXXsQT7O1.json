@@ -64,11 +64,11 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify;\">Você é treinado em Fortitude e Percepção. No início de cada aventura, pode fazer um teste de Percepção (CD 15 + metade do seu nível). Se passar, encontra um tesouro correspondente a seu próprio ND, escolhido pelo mestre ou rolado nas colunas <em>Dinheiro e Itens da Tabela 8-1: Tesouro por Nível de Desafio (Tormenta20, p. 328).</em></p>",
+      "value": "<p style=\"text-align: justify;\">Você é treinado em Fortitude e Percepção. No início de cada aventura, pode fazer um teste de Percepção (CD 15 + metade do seu nível). Se passar, encontra um tesouro correspondente a seu próprio ND, escolhido pelo mestre ou rolado nas colunas <em>Dinheiro e Itens da Tabela 8-1: Tesouro por Nível de Desafio (Tormenta20, p. 328).</em></p><p style=\"text-align:justify\"><strong>Itens.</strong> Dois equipamentos de aventura de até T$ 150 cada a sua escolha.</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 47)",
+    "source": "T20 - Heróis de Arton (pág. 48)",
     "ativacao": {
       "execucao": "passive",
       "custo": 0,
@@ -107,7 +107,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Percepção (CD 15 + metade do nível)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.perc.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "origem",
     "subtipo": "Mundana",
     "chatFlavor": "",

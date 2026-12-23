@@ -8,7 +8,7 @@
       "value": "<p style=\"text-align:justify\">Você se preocupa com o bem-estar do seu grupo e faz questão de estar perto de seus companheiros — mesmo que isso não seja a melhor estratégia! Durante qualquer cena envolvendo qualquer tipo de risco ou perigo, você sempre deve terminar seu turno adjacente a um aliado. Se não fizer isso, fica alquebrado e sofre –2 em seus testes por uma rodada.</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 280)",
+    "source": "T20 - Heróis de Arton (pág. 286)",
     "ativacao": {
       "execucao": "passive",
       "custo": 0,
@@ -46,7 +46,7 @@
   },
   "effects": [
     {
-      "name": "Superprotetor: sofre –2 em seus testes por uma rodada.",
+      "name": "Superprotetor: –2 em testes por 1 rodada",
       "origin": "Item.qg5ZqHankN9egq7Z",
       "tint": "#ffffff",
       "flags": {
@@ -54,7 +54,7 @@
           "onuse": true,
           "durationScene": false,
           "self": false,
-          "attack": false,
+          "attack": true,
           "skill": true,
           "ability": false,
           "power": false,
@@ -79,10 +79,16 @@
       "_id": "4w9mwfc8H4xdFZKm",
       "changes": [
         {
+          "key": "ataque",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
           "key": "roll",
           "mode": 2,
           "value": "-2",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
@@ -102,6 +108,49 @@
       "system": {},
       "sort": 0,
       "_key": "!items.effects!qg5ZqHankN9egq7Z.4w9mwfc8H4xdFZKm"
+    },
+    {
+      "name": "Alquebrado",
+      "origin": "Item.qg5ZqHankN9egq7Z",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/control/voodoo-doll-pain-damage-pink.webp",
+      "_id": "E04nvUoaRXut7rob",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "alquebrado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!qg5ZqHankN9egq7Z.E04nvUoaRXut7rob"
     }
   ],
   "flags": {

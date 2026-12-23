@@ -53,7 +53,7 @@
       "_key": "!items.effects!OzO4Nk0o061p3XUW.biKVxMFMUvQBj1Gv"
     },
     {
-      "name": "Freira: quando usa um efeito de cura, pode gastar 1 PM para aumentar esse efeito em +1 dado do mesmo tipo.",
+      "name": "Freira: efeito de cura, +1 dado do mesmo tipo (1 PM)",
       "origin": "Compendium.world.herois-de-arton.Item.OzO4Nk0o061p3XUW",
       "tint": "#ffffff",
       "flags": {
@@ -67,7 +67,7 @@
           "power": true,
           "equipment": false,
           "spell": true,
-          "consumable": false,
+          "consumable": true,
           "items": "",
           "aumenta": false,
           "custo": "1"
@@ -90,8 +90,8 @@
       "changes": [
         {
           "key": "dano",
-          "mode": 0,
-          "value": "d*1",
+          "mode": 2,
+          "value": "1d",
           "priority": 0
         }
       ],
@@ -118,11 +118,11 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify;\">Você é treinada em Cura. Quando faz um teste para ajudar, você pode gastar 1 PM para aumentar o bônus da ajuda em +1d4 e, quando usa um efeito de cura, pode gastar 1 PM para aumentar esse efeito em +1 dado do mesmo tipo.</p>",
+      "value": "<p style=\"text-align: justify;\">Você é treinada em Cura. Quando faz um teste para ajudar, você pode gastar 1 PM para aumentar o bônus da ajuda em +1d4 e, quando usa um efeito de cura, pode gastar 1 PM para aumentar esse efeito em +1 dado do mesmo tipo.</p><p style=\"text-align:justify\"><strong>Itens.</strong> @UUID[Compendium.tormenta20.equipamentos.Item.MJkN9zjZCSzauSy4]{Maleta de medicamentos}, @UUID[Compendium.tormenta20.equipamentos.Item.ZtzSpOyjFyUrPRPk]{manto eclesiástico} e @UUID[Compendium.tormenta20.equipamentos.Item.GN5S9awu41thdvCn]{símbolo sagrado}.</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 47)",
+    "source": "T20 - Heróis de Arton (pág. 51)",
     "ativacao": {
       "execucao": "passive",
       "custo": 1,
@@ -161,7 +161,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Ajudar: aumento do bônus (1 PM)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "origem",
     "subtipo": "Mundana",
     "chatFlavor": "",
