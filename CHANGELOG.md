@@ -4,6 +4,13 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Bestiário de Arton, parceiros, montarias e familiares (23/12)**: os 22 parceiros e os 3 familiares do pack `bestiario-de-arton` foram conferidos com o livro.
+  - Parceiros e montarias com níveis agora têm um efeito completo por nível (ligue só um): Abelha-Grifo, Chacal, Corcel das Trevas, Coruja-Gigante, Grifo Celestial e Hipogrifo.
+  - Corrigidos: Cão Engenhoca (o +1 no ataque não funcionava), a redução de dano do Aspecto de Azgher, do Corcel das Trevas e do Lagarto-Elétrico (não funcionava) e a página de vários itens.
+  - Novas opções ao usar: bônus em investida (Alce, Grifilho), dano uma vez por rodada (Alce, Chacal, Corcel das Trevas, Golfinho, Grifo Celestial), Aspecto de Thwor (1 PM, +1d12), Texugo, resistência a magia (Coruja-Gigante), desconto de PM (Aspecto de Tenebra, Canifado, Hipogrifo de Nimb, Lagarto-Elétrico, Vestígios).
+  - Golfinho e Lagarto-Elétrico rolam o próprio dano e cobram 1 PM.
+  - Links para as magias e os poderes citados.
+
 - **Bestiário de Arton, categoria 1, Raças e habilidades de raça (23/12)**: 5 raças e 41 habilidades revisadas com o texto do livro.
   - **Armas naturais que não rolavam nada**: Cascos, Chifres, Cauda, Toque Psíquico, Forma Híbrida e as Formas de Lobo agora rolam ataque e dano com Força.
   - **Elfo-do-gelo**: a redução de frio 10 não somava na ficha e o +1d4 de frio não aparecia na janela de ataque; agora vale para ataques (já vem marcado), magias, poderes e consumíveis.

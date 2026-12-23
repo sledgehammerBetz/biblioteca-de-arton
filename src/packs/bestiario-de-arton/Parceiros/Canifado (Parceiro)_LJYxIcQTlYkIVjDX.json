@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "effects": [
     {
-      "name": "Canifado: +2 Percepção e Sobrevivência",
+      "name": "Canifado: +2 em Percepção e Sobrevivência",
       "origin": "Item.LJYxIcQTlYkIVjDX",
       "tint": "#ffffff",
       "flags": {
@@ -14,16 +14,19 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "FVII77dNKTg6eigt",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "BMkc5p6zy5kxkjAt",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.pericias.perc.bonus",
@@ -41,31 +44,80 @@
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
+      "_key": "!items.effects!LJYxIcQTlYkIVjDX.BMkc5p6zy5kxkjAt"
+    },
+    {
+      "name": "Canifado: já conhece Leque Cromático, –1 PM (familiar)",
+      "origin": "Item.LJYxIcQTlYkIVjDX",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Leque Cromático",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "rWwPCpA6JEwYEixT",
       "type": "base",
       "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!LJYxIcQTlYkIVjDX.FVII77dNKTg6eigt"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LJYxIcQTlYkIVjDX.rWwPCpA6JEwYEixT"
     }
   ],
   "flags": {},
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">O canifado é um parceiro especial (vigilante) que fornece os benefícios a seguir.</p><p style=\"text-align:justify\"><strong>Iniciante.</strong> +2 em Percepção e Sobrevivência.</p><p style=\"text-align:justify\"><strong>Veterano.</strong> você pode lançar a magia Leque Cromático (atributo-chave Carisma).</p><p style=\"text-align:justify\"><strong>Mestre.</strong> uma vez por rodada, você pode aumentar para curto o alcance de uma de suas habilidades com alcance de toque que tenha como alvo um aliado.</p><p style=\"text-align:justify\"><strong>Familiar.</strong> Um canifado familiar permite que você lance Leque Cromático. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.</p><p style=\"text-align:justify\"><em>Parceiro do Bestiário de Arton (Apêndice A, Tabela A-2). Segue as regras de parceiros de Tormenta20, p. 260.</em></p>",
-      "unidentified": ""
+      "value": "<p style=\"text-align:justify\">O canifado é um parceiro especial (vigilante) que fornece os benefícios a seguir.</p><p style=\"text-align:justify\"><strong>Iniciante.</strong> +2 em Percepção e Sobrevivência.</p><p style=\"text-align:justify\"><strong>Veterano.</strong> Você pode lançar a magia @UUID[Compendium.tormenta20.magias.Item.g48EeeYhek5Wh5Ll]{Leque Cromático} (atributo-chave Carisma).</p><p style=\"text-align:justify\"><strong>Mestre.</strong> Uma vez por rodada, você pode aumentar para curto o alcance de uma de suas habilidades com alcance de toque que tenha como alvo um aliado.</p><p style=\"text-align:justify\"><strong>Familiar.</strong> Um canifado familiar permite que você lance Leque Cromático. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.</p><p style=\"text-align:justify\"><em>Parceiro do Bestiário de Arton (Apêndice A, Tabela A-2). Segue as regras de parceiros de Tormenta20, p. 260.</em></p>",
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Bestiário de Arton (pág. 39)",
     "ativacao": {
-      "execucao": "",
+      "execucao": "passive",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -79,7 +131,8 @@
     "target": {
       "value": null,
       "width": null,
-      "type": ""
+      "type": "",
+      "units": ""
     },
     "range": {
       "value": null,
@@ -107,7 +160,9 @@
     "chatFlavor": "",
     "origin": "",
     "tags": [],
-    "chatGif": ""
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": null,

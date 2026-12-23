@@ -2,16 +2,122 @@
   "name": "Aspecto de Tenebra (Parceiro)",
   "type": "poder",
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Aspecto de Tenebra: familiar gato (visão no escuro, +2 em Furtividade)",
+      "origin": "Item.wltsnpALS77dyfaS",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "n8l4avXqaVHgnWmK",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.sentidos.value",
+          "mode": 2,
+          "value": "escuro",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.furt.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!wltsnpALS77dyfaS.n8l4avXqaVHgnWmK"
+    },
+    {
+      "name": "Aspecto de Tenebra: já conhece a magia, –1 PM",
+      "origin": "Item.wltsnpALS77dyfaS",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Escuridão;Toque Vampírico",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "oQE3Go0irlp01jbg",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!wltsnpALS77dyfaS.oQE3Go0irlp01jbg"
+    }
+  ],
   "flags": {},
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">O aspecto de Tenebra é um parceiro veterano que atua como um familiar gato (Tormenta20, p. 38) e permite lançar as magias Escuridão e Toque Vampírico. Caso você já conheça essas magias, o custo delas diminui em –1 PM (cumulativo com reduções fornecidas por poderes concedidos de Tenebra). Se você violar as Obrigações &amp; Restrições de Tenebra, o aspecto deixará de apoiá-lo.</p><p style=\"text-align:justify\"><em>Parceiro do Bestiário de Arton (Apêndice A, Tabela A-2). Segue as regras de parceiros de Tormenta20, p. 260.</em></p>",
-      "unidentified": ""
+      "value": "<p style=\"text-align:justify\">O aspecto de Tenebra é um parceiro veterano que atua como um familiar gato (Tormenta20, p. 38) e permite lançar as magias @UUID[Compendium.tormenta20.magias.Item.Bt364TPpNUI1QVPP]{Escuridão} e @UUID[Compendium.tormenta20.magias.Item.6KvwDBikOdbzhRGv]{Toque Vampírico}. Caso você já conheça essas magias, o custo delas diminui em –1 PM (cumulativo com reduções fornecidas por poderes concedidos de Tenebra). Se você violar as Obrigações &amp; Restrições de Tenebra, o aspecto deixará de apoiá-lo.</p><p style=\"text-align:justify\"><em>Parceiro do Bestiário de Arton (Apêndice A, Tabela A-2). Segue as regras de parceiros de Tormenta20, p. 260.</em></p>",
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Bestiário de Arton (pág. 33)",
     "ativacao": {
-      "execucao": "",
+      "execucao": "passive",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -25,7 +131,8 @@
     "target": {
       "value": null,
       "width": null,
-      "type": ""
+      "type": "",
+      "units": ""
     },
     "range": {
       "value": null,
@@ -53,7 +160,9 @@
     "chatFlavor": "",
     "origin": "",
     "tags": [],
-    "chatGif": ""
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": null,
