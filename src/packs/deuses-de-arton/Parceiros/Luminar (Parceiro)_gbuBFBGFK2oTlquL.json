@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena (para fazer isso com um animal, você precisa ser treinado em Adestramento).</p><p>Um luminar parceiro fornece os benefícios a seguir.</p><p style=\"text-align:justify\"><strong>Iniciante</strong>: uma vez por rodada, você pode gastar 1 PM para curar 2d4 PV por luz ou causar 2d4 pontos de dano não letal de luz em uma criatura em alcance curto.</p><p style=\"text-align:justify\"><strong>Veterano</strong>: como acima, mas você também pode gastar 2 PM para conceder um bônus de +2 em seus testes de ataque e de resistência, e nos de seus aliados em alcance curto, por 1 rodada.</p><p style=\"text-align:justify\"><strong>Mestre</strong>: como acima, mas você pode gastar 3 PM para curar 6d4 PV ou causar 6d4 pontos de dano não letal de luz.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 275)",
     "origin": "",
@@ -17,9 +18,9 @@
     "chatFlavor": "",
     "chatGif": "",
     "ativacao": {
-      "custo": 0,
+      "custo": 1,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "free",
       "qtd": "",
       "special": ""
     },
@@ -32,7 +33,7 @@
       "units": "",
       "value": 0
     },
-    "alcance": "none",
+    "alcance": "short",
     "area": "",
     "efeito": "",
     "resistencia": {
@@ -43,62 +44,188 @@
     },
     "rolls": [
       {
-        "name": "Dano/Cura",
+        "name": "Cura ou dano não letal de luz",
         "key": "dano0",
         "type": "dano",
         "parts": [
           [
             "2d4",
-            "luz"
+            "luz",
+            ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
     "tipo": "geral",
-    "subtipo": "Parceiro"
+    "subtipo": "Parceiro",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Luminar (Veterano): pode gastar 2 PM para conceder um bônus de +2 em seus testes de ataque e de resistência, e nos de seus aliados em alcance curto, por 1 rodada.",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.deuses-de-arton.Item.gbuBFBGFK2oTlquL",
+      "name": "Luminar: cura no lugar do dano",
+      "origin": "Item.gbuBFBGFK2oTlquL",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
-          "skill": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
           "ability": false,
           "power": false,
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "Fortitude;Reflexos;Vontade",
+          "items": "",
           "aumenta": false,
-          "custo": "2"
+          "custo": ""
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "LBoceWWg8rF1TYur",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "roll",
-          "mode": 2,
-          "value": "2",
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "curapv",
           "priority": null
-        },
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gbuBFBGFK2oTlquL.LBoceWWg8rF1TYur"
+    },
+    {
+      "name": "Luminar Mestre: 6d4 (total 3 PM)",
+      "origin": "Item.gbuBFBGFK2oTlquL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "xuw5E8mzUmtfrifd",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "4d4",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gbuBFBGFK2oTlquL.xuw5E8mzUmtfrifd"
+    },
+    {
+      "name": "Luminar Veterano: +2 por 1 rodada (ataque; os 2 PM são pagos uma vez)",
+      "origin": "Item.gbuBFBGFK2oTlquL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "VyxcfLHXjp13C13y",
+      "type": "base",
+      "system": {},
+      "changes": [
         {
           "key": "ataque",
           "mode": 2,
@@ -106,9 +233,6 @@
           "priority": null
         }
       ],
-      "_id": "P9KTHby32nr9Pf7O",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -117,14 +241,70 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759839167108,
-        "modifiedTime": 1759839182998,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!gbuBFBGFK2oTlquL.P9KTHby32nr9Pf7O"
+      "_key": "!items.effects!gbuBFBGFK2oTlquL.VyxcfLHXjp13C13y"
+    },
+    {
+      "name": "Luminar Veterano: +2 por 1 rodada (resistência; os 2 PM são pagos uma vez)",
+      "origin": "Item.gbuBFBGFK2oTlquL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Fortitude;Reflexos;Vontade",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "BUunlcDVtYhYj9cE",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gbuBFBGFK2oTlquL.BUunlcDVtYhYj9cE"
     }
   ],
   "sort": 200000,

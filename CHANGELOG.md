@@ -4,6 +4,11 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Deuses de Arton, categoria 8, Parceiros (23/12)**: revisados os 8 parceiros e incluídos os 10 que faltavam.
+  - Itens novos (pasta Parceiros): Aspecto de Allihanna, de Khalmyr, de Marah e de Valkaria, Montaria: Aspecto de Lin-Wu, e os gênios Yazzu, Jairuan, Gizzehi, Allaraz e Kemooz (p. 265 a 304).
+  - Um efeito completo por nível nas montarias, no Pilly e no Paladino Único; antes o Pégaso Mestre já vinha ligado e o Gamo cobrava 10 PM ao ser usado em qualquer nível.
+  - Automação nova: Luminar (cura, dano e bônus), Dragonete (alcance), Devotos Fervorosos (dano) e Paladino Único. Inoculadora (categoria 7) agora rola a perda de vida do veneno.
+
 - **Deuses de Arton, categoria 7, Itens litúrgicos (23/12)**: revisados os 61 itens das p. 55 a 59 e os itens dos Avatares.
   - Armas refeitas pela tabela do livro básico: dano, crítico, empunhadura, tipo de dano, propriedades e melhorias (ex.: Alfange Dourado 18, Cimitarra Solar uma mão, Machado Lamnoriano 1d12 x3 em duas mãos, Machado da Bravura 1d8, Maça Monstruosa 1d8, 1d12 e 4d6). Quatro delas foram da pasta Simples para Marciais.
   - Corrigido: Dente do Leviatã e Raio de Sol somavam um valor negativo no ataque; Tridente Aquoso e Espada Imaculada cobravam 2 PM em todo ataque; Machado da Bravura dava PM por nível; Cajado das Matas (Campeão) +2 em vez de +4; Armadura do Julgamento com Defesa 11, 13 e 15 e penalidade –6; Vestido Noturno somava em todas as perícias; Véu do Desejo não mudava a CD; Labareda com ameaça 14 (cimitarra ameaçadora e precisa).
