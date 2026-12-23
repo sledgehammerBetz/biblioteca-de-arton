@@ -47,9 +47,8 @@
   },
   "effects": [
     {
-      "name": "Arsenal do Deserto: +2 nas rolagens de dano com azagaias, cimitarras e lanças",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-npcs-and-dbs.Item.JCOtjMvzdGUIGkfs",
+      "name": "Arsenal do Deserto: +2 no dano (azagaias, cimitarras e lanças)",
+      "origin": "Item.JCOtjMvzdGUIGkfs",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -63,31 +62,33 @@
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "Azagaia; Cimitarra; Lança",
+          "items": "Azagaia;Cimitarra;Lança",
           "aumenta": false,
           "custo": ""
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "system.modificadores.dano.cac",
-          "mode": 2,
-          "value": "2"
-        },
-        {
-          "key": "system.modificadores.dano.ad",
-          "mode": 2,
-          "value": "2"
-        }
-      ],
-      "_id": "0IxveJ0A9IrskW4H",
+      "img": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+      "_id": "NiAmAh1uzj5CT8u6",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -96,14 +97,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1758750086510,
-        "modifiedTime": 1758750086510,
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!JCOtjMvzdGUIGkfs.0IxveJ0A9IrskW4H"
+      "_key": "!items.effects!JCOtjMvzdGUIGkfs.NiAmAh1uzj5CT8u6"
     }
   ],
   "sort": 50000,

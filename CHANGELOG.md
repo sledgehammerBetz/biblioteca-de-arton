@@ -4,6 +4,15 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Dragão Brasil #201 a #221 e Dobrador do Almanaque (23/12)**: 3 itens novos, 114 corrigidos ou automatizados.
+  - Novos: Romper Fluxo de Mana e Inimigo Meu (distincoes › Heróis de Arton › Caçador de Dragões), que só existem na DB #201, e a arma mágica Agulha (Hornet), da DB #219.
+  - Condições da DB #219: vulnerabilidades, imunidades e efeitos que faltavam em Abençoado, Arrefecido, Congelado, Eletrizado, Molhado, Intrépido, Leve, Veloz e Relaxado. Poderoso não reduzia o custo em PM.
+  - Cartas Clow: opção de –1 PM para quem já conhece a magia da carta; custos das cartas ativas; a descrição da Balança tinha um trecho da carta Bolhas.
+  - Dobrador: Dano Elemental por nível, tipos de dano de cada dobra, todos os efeitos de Golpe Elemental, Defesa Elemental e Modelo Avatar.
+  - Despertar Ancestral: Essência Gélida, Fulgor Púrpura, Perfeição Marcial, Corte do Vácuo e outros 13 poderes.
+  - Coração Derretido de Shou Lao: a margem de ameaça valia para todas as armas; agora só para ataque desarmado, e os outros efeitos do punho existem.
+  - Arsenal do Deserto, Arma de Morte (dano de trevas), Legião Tapistana, dragões de Westeros, Arsenal da Alvorada e poderes raciais da DB #212.
+
 - **Dragão Brasil #191 a #200 (23/12)**: 200 itens conferidos com as revistas, 104 corrigidos ou automatizados.
   - Cristais de Invocação (14, DB #192): dano e cura de cada nível, custo em PM das conjurações, voo, natação, deslocamento, redução de dano e bônus prontos.
   - Samurai: Espírito Incisivo aumentava a margem de ameaça em vez do multiplicador de crítico. Ataque Disciplinado e Avalanche das Três Mãos usavam um bônus que não entrava no ataque. Shogun, Kyudo, Ira Gentil, Honra dos Ancestrais e os Kiai ganharam opções prontas.

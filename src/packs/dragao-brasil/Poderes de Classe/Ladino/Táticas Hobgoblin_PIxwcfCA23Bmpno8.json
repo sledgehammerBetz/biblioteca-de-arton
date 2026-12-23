@@ -2,7 +2,51 @@
   "name": "Táticas Hobgoblin",
   "type": "poder",
   "img": "systems/tormenta20/icons/classes/ladino.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Desprevenido",
+      "origin": "Item.PIxwcfCA23Bmpno8",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/desprevenido.svg",
+      "_id": "6sFNKM8AjYhNtJhW",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "desprevenido"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!PIxwcfCA23Bmpno8.6sFNKM8AjYhNtJhW"
+    }
+  ],
   "folder": "HK0Mlq5phixmhp53",
   "flags": {},
   "system": {
@@ -31,7 +75,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Guerra (analisar terreno)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.guer.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Ladino",
     "chatFlavor": "",

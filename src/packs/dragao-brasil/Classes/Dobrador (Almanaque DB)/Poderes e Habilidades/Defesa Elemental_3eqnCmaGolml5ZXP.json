@@ -2,7 +2,66 @@
   "name": "Defesa Elemental",
   "type": "poder",
   "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Defesa Elemental: +2 contra o seu elemento",
+      "origin": "Item.3eqnCmaGolml5ZXP",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Misticismo",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
+      "_id": "Q9mUd1nlIvNv3Tne",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!3eqnCmaGolml5ZXP.Q9mUd1nlIvNv3Tne"
+    }
+  ],
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">A partir do 3º nível, quando é atacado e tem seu elemento à disposição, você pode usar uma reação e 2 PM para se defender com o elemento: faça um teste de Dobra (Misticismo) oposto ao teste de Luta ou Pontaria do atacante. Se passar, reduz o dano à metade; se passar por 10 ou mais, evita o dano. Você recebe +2 em testes de Dobra contra dano elemental do tipo que dobra. <em>(*) Exige liberdade total de movimentos: não pode ser usada com os membros amarrados, enredado, inconsciente, lento, paralisado, de armadura pesada ou com escudo.</em></p>",
@@ -11,8 +70,8 @@
     },
     "source": "Almanaque Dragão Brasil: O Dobrador (pág. 16)",
     "ativacao": {
-      "execucao": "passive",
-      "custo": 0,
+      "execucao": "reaction",
+      "custo": 2,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -48,7 +107,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Dobra (oposto por Luta ou Pontaria)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.mist.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "ability",
     "subtipo": "Dobrador",
     "origin": "",

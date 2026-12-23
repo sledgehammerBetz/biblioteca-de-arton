@@ -46,62 +46,51 @@
   },
   "effects": [
     {
-      "name": "Essência Gélida: redução de frio = nível + Sab até o fim da cena",
+      "name": "Essência Gélida: redução de frio (nível + Sab)",
       "origin": "Item.edJ3SUrQsHjWQefj",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": true,
-          "durationScene": true,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "onuse": false,
+          "durationScene": true
         }
       },
       "duration": {
-        "startTime": null,
+        "rounds": 1,
         "seconds": null,
+        "startTime": null,
         "combat": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "_id": "DLHUM7rRRFr3WyfX",
+      "disabled": false,
+      "img": "icons/weapons/swords/sword-katana-purple.webp",
+      "_id": "1Ills1O4MzxmOqMv",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.tracos.resistencias.frio.bonus",
           "mode": 2,
-          "value": "@nivel+@sab",
+          "value": "@nivel + @sab",
           "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!edJ3SUrQsHjWQefj.DLHUM7rRRFr3WyfX"
+      "_key": "!items.effects!edJ3SUrQsHjWQefj.1Ills1O4MzxmOqMv"
     }
   ],
   "flags": {},

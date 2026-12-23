@@ -124,8 +124,8 @@
       "_key": "!items.effects!5uL4PLknm0OMKdZw.G0u9tyQL7VUQIiqq"
     },
     {
-      "name": "Punho de Ferro (+1 PM): +2 margem de ameaça",
-      "origin": "Compendium.biblioteca-de-arton.dragao-brasil.Item.5uL4PLknm0OMKdZw",
+      "name": "Punho de Ferro: dano desarmado +1 passo",
+      "origin": "Item.5uL4PLknm0OMKdZw",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -139,7 +139,65 @@
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Ataque Desarmado;Desarmado",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+      "_id": "A0AOoGERux79uP3l",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "passos",
+          "mode": 0,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!5uL4PLknm0OMKdZw.A0AOoGERux79uP3l"
+    },
+    {
+      "name": "Punho de Ferro (código de honra): +2 na margem de ameaça e +1 passo",
+      "origin": "Item.5uL4PLknm0OMKdZw",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Ataque Desarmado;Desarmado",
           "aumenta": false,
           "custo": "1"
         }
@@ -153,9 +211,9 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "dKelt5M0lNDTdh9R",
+      "disabled": true,
+      "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+      "_id": "y2OsFkvZmG1uJkYw",
       "type": "base",
       "system": {},
       "changes": [
@@ -163,6 +221,12 @@
           "key": "criticoM",
           "mode": 2,
           "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "passos",
+          "mode": 0,
+          "value": "1",
           "priority": null
         }
       ],
@@ -174,14 +238,70 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!5uL4PLknm0OMKdZw.dKelt5M0lNDTdh9R"
+      "_key": "!items.effects!5uL4PLknm0OMKdZw.y2OsFkvZmG1uJkYw"
+    },
+    {
+      "name": "Punho de Ferro (Briga ou Estilo Desarmado): +1 dado (é dano de essência)",
+      "origin": "Item.5uL4PLknm0OMKdZw",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Ataque Desarmado;Desarmado",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+      "_id": "AwQs4jxf20X77r3q",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!5uL4PLknm0OMKdZw.AwQs4jxf20X77r3q"
     }
   ],
   "system": {
@@ -207,9 +327,9 @@
     },
     "rd": 0,
     "ativacao": {
-      "custo": 0,
+      "custo": 1,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "move",
       "qtd": "",
       "special": ""
     },
