@@ -4,6 +4,12 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Bestiário de Arton, itens e materiais (23/12)**: os 8 itens do pack `bestiario-de-arton` foram conferidos com o livro.
+  - Corrigidos: redução de dano da Carapaça de Ankthyr e do Amuleto de Neruíte (não funcionava); Mel de Abelha-Grifo aumentava o total de PM, mas o livro aumenta o limite de PM por uso (agora é um lembrete no botão do chat).
+  - Língua Amaldiçoada ganhou a opção de –2 PM em Rogar Maldição; Veneno Ósseo rola a perda de PV; Cera de Abelha-Grifo tem efeito para ignorar a penalidade de armadura em Furtividade; Penas de Fênix têm link para Dom da Ressurreição.
+- **Bestiário de Arton, magias (23/12)**: Conjurar Noggs e Megalon ganharam os aprimoramentos com custo em PM; Megalon tem botões no chat para o alvo (Força e redução de dano) e para o dono do parceiro (Defesa, dano e redução de dano).
+- **Bestiário de Arton, itens novos (23/12)**: pasta nova `Itens › Tesouros de Criaturas` com 19 itens que o livro manda extrair de criaturas: Ovo de Euríade, Lascas de Mitral, Couro de Crocodilo, Couro de Fobossuco, Liga Drolem, Centelha Elemental, Cinzas de Fênix, Essência de Morte, Pena Gélida, Destroços Recicláveis, Glândula Salivar, Glândula Salivar Monstruosa, Peças Reaproveitáveis, Centelha Onírica, Centelha Onírica Real, Âmbar Dourado, Orbe de Essência, Espinhos Putrefatos e Coração Ressecado de Quimera.
+
 - **Bestiário de Arton, parceiros, montarias e familiares (23/12)**: os 22 parceiros e os 3 familiares do pack `bestiario-de-arton` foram conferidos com o livro.
   - Parceiros e montarias com níveis agora têm um efeito completo por nível (ligue só um): Abelha-Grifo, Chacal, Corcel das Trevas, Coruja-Gigante, Grifo Celestial e Hipogrifo.
   - Corrigidos: Cão Engenhoca (o +1 no ataque não funcionava), a redução de dano do Aspecto de Azgher, do Corcel das Trevas e do Lagarto-Elétrico (não funcionava) e a página de vários itens.

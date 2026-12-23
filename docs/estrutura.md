@@ -130,14 +130,15 @@ Só o que o sistema Tormenta20 1.5 não tem.
 - Perigos (1)
 - Poderes Gerais (1)
 
-## Bestiário de Arton (`bestiario-de-arton`, 81 itens)
+## Bestiário de Arton (`bestiario-de-arton`, 100 itens)
 
 - Familiares (3)
-- Itens (6)
+- Itens (25)
   - Alimentação (1)
   - Alquímicos (2)
   - Animais (1)
   - Materiais Especiais (2)
+  - Tesouros de Criaturas (19)
 - Itens Mágicos (2)
   - Acessórios Específicos (2)
 - Magias (2)
