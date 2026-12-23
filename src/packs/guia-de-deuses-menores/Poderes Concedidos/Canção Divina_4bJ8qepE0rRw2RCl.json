@@ -5,7 +5,8 @@
   "system": {
     "description": {
       "value": "<p>Você pode usar Sabedoria para Atuação (em vez de Carisma) e como atributo-chave de suas magias de bardo (se as tiver). Além disso, aprende e pode lançar a magia @UUID[Compendium.tormenta20.magias.Item.I177NeKSwiAn8vz5]{Despedaçar}. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 14)",
     "ativacao": {
@@ -36,13 +37,77 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
   "effects": [
     {
-      "name": "Canção Divina: Caso aprenda Despedaçar novamente, seu custo diminui em –1 PM",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.4bJ8qepE0rRw2RCl",
+      "name": "Canção Divina: Sabedoria em Atuação",
+      "origin": "Item.4bJ8qepE0rRw2RCl",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/classes/bardo.webp",
+      "_id": "f9j86Ma7XmH5CRIe",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.atua.atributo",
+          "mode": 5,
+          "value": "sab",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4bJ8qepE0rRw2RCl.f9j86Ma7XmH5CRIe"
+    },
+    {
+      "name": "Canção Divina: já conhece a magia, –1 PM",
+      "origin": "Item.4bJ8qepE0rRw2RCl",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -56,25 +121,26 @@
           "equipment": false,
           "spell": true,
           "consumable": false,
-          "items": "",
+          "items": "Despedaçar",
           "aumenta": false,
           "custo": "-1"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
-      "_id": "ZVkAL7wJFfgDzMoI",
+      "img": "systems/tormenta20/icons/classes/bardo.webp",
+      "_id": "1JLxfxgx1S0oiih4",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -83,14 +149,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759354746735,
-        "modifiedTime": 1759354755425,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!4bJ8qepE0rRw2RCl.ZVkAL7wJFfgDzMoI"
+      "_key": "!items.effects!4bJ8qepE0rRw2RCl.1JLxfxgx1S0oiih4"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

@@ -5,7 +5,8 @@
   "system": {
     "description": {
       "value": "<p>Se descansar (dormindo) em condições normais ou melhores, você pode melhorar sua recuperação de PV ou PM em um passo. Alternativamente, você pode ter um sonho inspirador: ao despertar, recebe +1d6 em um teste de perícia a sua escolha realizado até o fim do dia.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 36)",
     "ativacao": {
@@ -36,13 +37,30 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
   "effects": [
     {
-      "name": "Sono Reparador: recebe +1d6 em um teste de perícia a sua escolha realizado até o fim do dia.",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.WALuAk4MlJOfVkgN",
+      "name": "Sono Reparador: sonho inspirador, +1d6 (um teste no dia)",
+      "origin": "Item.WALuAk4MlJOfVkgN",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -50,7 +68,7 @@
           "durationScene": false,
           "self": false,
           "attack": false,
-          "skill": false,
+          "skill": true,
           "ability": false,
           "power": false,
           "equipment": false,
@@ -62,20 +80,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "system.modificadores.pericias.geral",
-          "mode": 2,
-          "value": "1d6"
-        }
-      ],
-      "_id": "sxqxn0vhmBd0SaIL",
+      "img": "icons/magic/control/hypnosis-mesmerism-eye-tan.webp",
+      "_id": "puKeHG05H6RaK7n8",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "1d6",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -84,14 +109,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759358154138,
-        "modifiedTime": 1759358154138,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!WALuAk4MlJOfVkgN.sxqxn0vhmBd0SaIL"
+      "_key": "!items.effects!WALuAk4MlJOfVkgN.puKeHG05H6RaK7n8"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

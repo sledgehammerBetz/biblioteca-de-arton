@@ -5,7 +5,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Você recebe resistência a magia divina +5 e, contra devotos de outros deuses, recebe +2 em testes de ataque e na CD de suas habilidades.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 42)",
     "ativacao": {
@@ -36,13 +37,30 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
   "effects": [
     {
-      "name": "Inimigo dos Deuses: Resistência a Magia Divina +5",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.zPSHi0xtrp5WWYiU",
+      "name": "Inimigo dos Deuses: resistência a magia divina +5",
+      "origin": "Item.zPSHi0xtrp5WWYiU",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -62,15 +80,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/skills/social/intimidation-impressing.webp",
+      "_id": "q4nIh5iV4ublFP0w",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "roll",
@@ -79,9 +101,6 @@
           "priority": null
         }
       ],
-      "_id": "rZ2sVs0PQfv8iJY9",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -90,19 +109,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759358617396,
-        "modifiedTime": 1759358641871,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!zPSHi0xtrp5WWYiU.rZ2sVs0PQfv8iJY9"
+      "_key": "!items.effects!zPSHi0xtrp5WWYiU.q4nIh5iV4ublFP0w"
     },
     {
-      "name": "Inimigo dos Deuses: contra devotos de outros deuses, recebe +2 em testes de ataque e na CD de suas habilidades.",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.zPSHi0xtrp5WWYiU",
+      "name": "Inimigo dos Deuses: +2 no ataque contra devoto de outro deus",
+      "origin": "Item.zPSHi0xtrp5WWYiU",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -110,6 +126,64 @@
           "durationScene": false,
           "self": false,
           "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/social/intimidation-impressing.webp",
+      "_id": "xanM8FCHEYlHMaKq",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!zPSHi0xtrp5WWYiU.xanM8FCHEYlHMaKq"
+    },
+    {
+      "name": "Inimigo dos Deuses: +2 na CD contra devoto de outro deus (poder)",
+      "origin": "Item.zPSHi0xtrp5WWYiU",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": true,
@@ -122,22 +196,20 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/skills/social/intimidation-impressing.webp",
+      "_id": "VkSTyMfbUVpZ6Qf7",
+      "type": "base",
+      "system": {},
       "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
         {
           "key": "cd",
           "mode": 2,
@@ -145,9 +217,6 @@
           "priority": null
         }
       ],
-      "_id": "mx1CdlgUR4KYFa1K",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -156,14 +225,70 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759358674957,
-        "modifiedTime": 1759358811057,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!zPSHi0xtrp5WWYiU.mx1CdlgUR4KYFa1K"
+      "_key": "!items.effects!zPSHi0xtrp5WWYiU.VkSTyMfbUVpZ6Qf7"
+    },
+    {
+      "name": "Inimigo dos Deuses: +2 na CD contra devoto de outro deus (magia)",
+      "origin": "Item.zPSHi0xtrp5WWYiU",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/social/intimidation-impressing.webp",
+      "_id": "uVzArFW7BmQ7Tm1H",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!zPSHi0xtrp5WWYiU.uVzArFW7BmQ7Tm1H"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

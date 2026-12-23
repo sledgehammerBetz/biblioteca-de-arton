@@ -4,13 +4,13 @@
   "img": "systems/tormenta20/icons/magias/projetar-consciencia.webp",
   "system": {
     "description": {
-      "value": "<p>Você pode gastar 2 PM para evocar o poder da criatividade. Até o fim da cena, sempre que fizer um teste de perícia, você recebe um bônus cumulativo de +1 nesse teste (ou seja, +1 no primeiro teste, +2 no segundo teste,+3 no terceiro e assim por diante). Esse bônus dura até o fim da cena ou até você fazer um teste de uma perícia que já tenha usado nesta cena.</p>",
+      "value": "<p>Você pode gastar 2 PM para evocar o poder da criatividade. Até o fim da cena, sempre que fizer um teste de perícia, você recebe um bônus cumulativo de +1 nesse teste (ou seja, +1 no primeiro teste, +2 no segundo teste, +3 no terceiro e assim por diante). Esse bônus dura até o fim da cena ou até você fazer um teste de uma perícia que já tenha usado nesta cena.</p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Guia de Deuses Menores (pág. 7)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 2,
       "qtd": "",
       "condicao": "",
@@ -54,13 +54,13 @@
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Inspiração Concedida: Até o fim da cena, sempre que fizer um teste de perícia, você recebe um bônus cumulativo de +1 nesse teste (ou seja, +1 no primeiro teste, +2 no segundo teste,+3 no terceiro e assim por diante)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.xIZ9OZ7pzBO5SSy1",
+      "name": "Inspiração Concedida: +1 por teste já feito na cena (perícia)",
+      "origin": "Item.xIZ9OZ7pzBO5SSy1",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -80,26 +80,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/magias/projetar-consciencia.webp",
+      "_id": "BeDrTqBwJFlYIRBa",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "system.modificadores.pericias.geral",
+          "key": "roll",
           "mode": 2,
           "value": "1",
           "priority": null
         }
       ],
-      "_id": "9LcoQF1o9tdcnr0n",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -108,14 +109,70 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759353719461,
-        "modifiedTime": 1759353816431,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!xIZ9OZ7pzBO5SSy1.9LcoQF1o9tdcnr0n"
+      "_key": "!items.effects!xIZ9OZ7pzBO5SSy1.BeDrTqBwJFlYIRBa"
+    },
+    {
+      "name": "Inspiração Concedida: +1 por teste já feito na cena (ataque)",
+      "origin": "Item.xIZ9OZ7pzBO5SSy1",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/magias/projetar-consciencia.webp",
+      "_id": "npNSxclg2NGuRrxG",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!xIZ9OZ7pzBO5SSy1.npNSxclg2NGuRrxG"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

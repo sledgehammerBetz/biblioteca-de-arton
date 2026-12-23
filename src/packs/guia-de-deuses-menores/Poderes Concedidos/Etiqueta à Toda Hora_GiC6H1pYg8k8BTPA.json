@@ -5,7 +5,8 @@
   "system": {
     "description": {
       "value": "<p>Uma vez por cena, você pode gastar uma ação de movimento e 1 PM para fazer um teste de Nobreza para ajudar. Cada aliado em alcance curto pode usar o bônus de ajuda fornecido por este teste em um de seus testes de perícia feito até o fim da cena.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 29)",
     "ativacao": {
@@ -21,14 +22,28 @@
       "special": ""
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "resistencia": {
       "pericia": "",
       "atributo": "",
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Nobreza para ajudar",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.nobr.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "concedido",
     "subtipo": "Jandra, a Deusa das Boas Maneiras",
     "origin": "",
@@ -36,9 +51,86 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Etiqueta: +1 no teste de perícia (clique até o bônus de ajuda; um teste)",
+      "origin": "Item.GiC6H1pYg8k8BTPA",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": true,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/commodities/treasure/crown-gold-satin-gems-red.webp",
+      "_id": "2AaTdgmLDJXxNO5v",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GiC6H1pYg8k8BTPA.2AaTdgmLDJXxNO5v"
+    }
+  ],
   "folder": "tIYrkOjA47ak410s",
   "flags": {},
   "_stats": {

@@ -4,8 +4,9 @@
   "img": "icons/skills/toxins/symbol-poison-drop-skull-green.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Você aprende e pode lançar Infligir Ferimentos e, quando você usa essa magia, se o alvo falhar no teste de resistência, ele também é exposto à doença maldição pegajosa (Tormenta20, p. 318) e sofre seu efeito inicial imediatamente. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.</p>",
-      "unidentified": ""
+      "value": "<p style=\"text-align:justify\">Você aprende e pode lançar @UUID[Compendium.tormenta20.magias.Item.AQaBKvwWmWE4vmu3]{Infligir Ferimentos} e, quando você usa essa magia, se o alvo falhar no teste de resistência, ele também é exposto à doença maldição pegajosa (Tormenta20, p. 318) e sofre seu efeito inicial imediatamente. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.</p>",
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 34)",
     "ativacao": {
@@ -36,9 +37,79 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Toque Pestilento: já conhece a magia, –1 PM",
+      "origin": "Item.Uqtir8L7D6CAjPxJ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Infligir Ferimentos",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/toxins/symbol-poison-drop-skull-green.webp",
+      "_id": "JGpn5hTuewFvOZh4",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Uqtir8L7D6CAjPxJ.JGpn5hTuewFvOZh4"
+    }
+  ],
   "folder": "tIYrkOjA47ak410s",
   "flags": {},
   "_stats": {

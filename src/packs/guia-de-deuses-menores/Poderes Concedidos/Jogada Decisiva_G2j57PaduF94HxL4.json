@@ -5,12 +5,13 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Uma vez por dia, quando faz um teste, você pode gastar 1 PM para somar +2 por patamar no teste.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 16)",
     "ativacao": {
       "execucao": "passive",
-      "custo": 1,
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -36,13 +37,30 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
   "effects": [
     {
-      "name": "Jogada Decisiva: Uma vez por dia, quando faz um teste, você pode gastar 1 PM para somar +2 por patamar no teste.",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.G2j57PaduF94HxL4",
+      "name": "Jogada Decisiva: +2 por patamar (1 vez por dia) (perícia)",
+      "origin": "Item.G2j57PaduF94HxL4",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -62,24 +80,25 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "dC7vnNHxIKUafV3M",
+      "img": "icons/skills/trades/gaming-gambling-dice-gray.webp",
+      "_id": "rMEPcNm7OxWgOEMU",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.modificadores.pericias.geral",
+          "key": "roll",
           "mode": 2,
-          "value": "@patamar",
-          "priority": 0
+          "value": "2 * @patamar",
+          "priority": null
         }
       ],
       "description": "",
@@ -90,14 +109,128 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1749063334489,
-        "modifiedTime": 1759354874087,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!G2j57PaduF94HxL4.dC7vnNHxIKUafV3M"
+      "_key": "!items.effects!G2j57PaduF94HxL4.rMEPcNm7OxWgOEMU"
+    },
+    {
+      "name": "Jogada Decisiva: +2 por patamar (1 vez por dia) (ataque)",
+      "origin": "Item.G2j57PaduF94HxL4",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/trades/gaming-gambling-dice-gray.webp",
+      "_id": "7GDubM2GyNfCFpZC",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2 * @patamar",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!G2j57PaduF94HxL4.7GDubM2GyNfCFpZC"
+    },
+    {
+      "name": "Jogada Decisiva: +2 por patamar (1 vez por dia; atributo)",
+      "origin": "Item.G2j57PaduF94HxL4",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": true,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/trades/gaming-gambling-dice-gray.webp",
+      "_id": "yHZ1ugSuZ7ZBL8PQ",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "2 * @patamar",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!G2j57PaduF94HxL4.yHZ1ugSuZ7ZBL8PQ"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

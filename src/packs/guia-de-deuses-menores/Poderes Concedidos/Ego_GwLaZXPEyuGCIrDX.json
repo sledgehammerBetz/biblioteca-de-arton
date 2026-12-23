@@ -5,12 +5,13 @@
   "system": {
     "description": {
       "value": "<p>Quando faz um teste, você pode gastar 1 PM para receber +5 nesse teste. Se fizer isso e falhar no teste, até o fim da cena você sofre uma penalidade de –2 em testes e não pode usar este poder.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 43)",
     "ativacao": {
       "execucao": "passive",
-      "custo": 1,
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -36,13 +37,30 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
   "effects": [
     {
-      "name": "Ego - Perícia",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.GwLaZXPEyuGCIrDX",
+      "name": "Ego: +5 no teste (perícia)",
+      "origin": "Item.GwLaZXPEyuGCIrDX",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -58,25 +76,26 @@
           "consumable": false,
           "items": "",
           "aumenta": false,
-          "custo": ""
+          "custo": "1"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "kAHBX5m5iJ52q4GF",
+      "img": "icons/sundries/flags/banner-skull-red.webp",
+      "_id": "W9PYoQ4hoZqQvPr8",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.modificadores.pericias.geral",
+          "key": "roll",
           "mode": 2,
           "value": "5",
           "priority": null
@@ -90,79 +109,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
         "systemVersion": "1.5.002",
-        "createdTime": 1749564971796,
-        "modifiedTime": 1749565679335,
-        "lastModifiedBy": "m4L6HpvCyTrpt8Q3"
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!GwLaZXPEyuGCIrDX.kAHBX5m5iJ52q4GF"
+      "_key": "!items.effects!GwLaZXPEyuGCIrDX.W9PYoQ4hoZqQvPr8"
     },
     {
-      "name": "Ego - Atributo",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.GwLaZXPEyuGCIrDX",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": true,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "_id": "zONGz8bcEIkobjpa",
-      "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.modificadores.atributos.geral",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        }
-      ],
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.344",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
-        "createdTime": 1749565582577,
-        "modifiedTime": 1749565630592,
-        "lastModifiedBy": "m4L6HpvCyTrpt8Q3"
-      },
-      "_key": "!items.effects!GwLaZXPEyuGCIrDX.zONGz8bcEIkobjpa"
-    },
-    {
-      "name": "Ego - Ataque",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.GwLaZXPEyuGCIrDX",
+      "name": "Ego: +5 no teste (ataque)",
+      "origin": "Item.GwLaZXPEyuGCIrDX",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -178,20 +134,21 @@
           "consumable": false,
           "items": "",
           "aumenta": false,
-          "custo": ""
+          "custo": "1"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "0XN1BGSasNVpymM7",
+      "img": "icons/sundries/flags/banner-skull-red.webp",
+      "_id": "9Ejd3zkAPVOQ7MlR",
       "type": "base",
       "system": {},
       "changes": [
@@ -210,14 +167,123 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
         "systemVersion": "1.5.002",
-        "createdTime": 1749565633118,
-        "modifiedTime": 1749565657717,
-        "lastModifiedBy": "m4L6HpvCyTrpt8Q3"
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!GwLaZXPEyuGCIrDX.0XN1BGSasNVpymM7"
+      "_key": "!items.effects!GwLaZXPEyuGCIrDX.9Ejd3zkAPVOQ7MlR"
+    },
+    {
+      "name": "Ego: +5 no teste (atributo)",
+      "origin": "Item.GwLaZXPEyuGCIrDX",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": true,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/sundries/flags/banner-skull-red.webp",
+      "_id": "V9ZRGakzVGGDRHnn",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GwLaZXPEyuGCIrDX.V9ZRGakzVGGDRHnn"
+    },
+    {
+      "name": "Ego: falhou, –2 em testes até o fim da cena",
+      "origin": "Item.GwLaZXPEyuGCIrDX",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/sundries/flags/banner-skull-red.webp",
+      "_id": "CM4Ch2Q6HMGPZG4M",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.geral",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.atributos.geral",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GwLaZXPEyuGCIrDX.CM4Ch2Q6HMGPZG4M"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

@@ -43,22 +43,22 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "",
+      "atributo": "sab",
       "bonus": 0,
-      "txt": "Fortitude CD Sab reduz à metade"
+      "txt": "Reflexos reduz à metade"
     },
     "rolls": [
       {
-        "name": "Dano",
+        "name": "Enxame (fim do seu turno)",
         "key": "dano0",
         "type": "dano",
         "parts": [
           [
             "2d6",
-            "perfuracao"
+            "perfuracao",
+            ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
@@ -68,22 +68,23 @@
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Chamado da Colmeia",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.IO7PLUGWSCHpNb9r",
+      "name": "Cada PM a mais: +2d6 de dano (1 por patamar acima de iniciante)",
+      "origin": "Item.IO7PLUGWSCHpNb9r",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
+          "self": true,
           "attack": false,
           "skill": false,
           "ability": false,
-          "power": true,
+          "power": false,
           "equipment": false,
           "spell": false,
           "consumable": false,
@@ -103,33 +104,31 @@
       },
       "disabled": true,
       "img": "systems/tormenta20/icons/poderes/classes/conjuradores/magias-a.webp",
-      "_id": "xpq9UewfQ2e48Exc",
+      "_id": "iIThWJbzigH63m8q",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
-          "mode": 2,
+          "mode": 0,
           "value": "2d6",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1748355942758,
-        "modifiedTime": 1748356121658,
-        "lastModifiedBy": "m4L6HpvCyTrpt8Q3",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!IO7PLUGWSCHpNb9r.xpq9UewfQ2e48Exc"
+      "_key": "!items.effects!IO7PLUGWSCHpNb9r.iIThWJbzigH63m8q"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

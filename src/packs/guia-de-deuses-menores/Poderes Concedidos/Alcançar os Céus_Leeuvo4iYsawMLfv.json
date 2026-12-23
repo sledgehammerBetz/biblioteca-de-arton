@@ -5,11 +5,12 @@
   "system": {
     "description": {
       "value": "<p>Você pode gastar uma quantidade de PM limitada por sua Sabedoria (mínimo de 1) para receber deslocamento de voo até o fim do seu turno. Esse deslocamento é igual a 12m, +3m para cada PM gasto além do primeiro.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 27)",
     "ativacao": {
-      "execucao": "action",
+      "execucao": "passive",
       "custo": 1,
       "qtd": "",
       "condicao": "",
@@ -36,48 +37,55 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
   "effects": [
     {
-      "name": "Alcançar os Céus",
-      "img": "icons/creatures/birds/dove-pigeon-flying-white.webp",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.Leeuvo4iYsawMLfv",
+      "name": "Alcançar os Céus: voo 12m (até o fim do turno)",
+      "origin": "Item.Leeuvo4iYsawMLfv",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
         "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "TeKXafOGHaHPTz3t",
+      "img": "icons/creatures/birds/dove-pigeon-flying-white.webp",
+      "_id": "hPmXflJpRXSyvazl",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "system.attributes.movement.fly.base",
-          "mode": 4,
+          "mode": 2,
           "value": "12",
           "priority": null
         }
@@ -90,29 +98,26 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
         "systemVersion": "1.5.002",
-        "createdTime": 1749420708157,
-        "modifiedTime": 1749420859699,
-        "lastModifiedBy": "m4L6HpvCyTrpt8Q3"
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!Leeuvo4iYsawMLfv.TeKXafOGHaHPTz3t"
+      "_key": "!items.effects!Leeuvo4iYsawMLfv.hPmXflJpRXSyvazl"
     },
     {
-      "name": "+3m de Voo por PM",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.Leeuvo4iYsawMLfv",
+      "name": "Cada PM além do primeiro: +3m de voo (limite: Sabedoria)",
+      "origin": "Item.Leeuvo4iYsawMLfv",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
+          "self": true,
           "attack": false,
           "skill": false,
           "ability": false,
-          "power": true,
+          "power": false,
           "equipment": false,
           "spell": false,
           "consumable": false,
@@ -122,42 +127,41 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "414fDF8tKERTC2Gn",
+      "img": "icons/creatures/birds/dove-pigeon-flying-white.webp",
+      "_id": "yfZoWQpH07aR1h4X",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.attributes.movement.fly.bonus",
+          "key": "system.attributes.movement.fly.base",
           "mode": 2,
           "value": "3",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
         "systemVersion": "1.5.002",
-        "createdTime": 1749420733713,
-        "modifiedTime": 1749420818917,
-        "lastModifiedBy": "m4L6HpvCyTrpt8Q3"
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!Leeuvo4iYsawMLfv.414fDF8tKERTC2Gn"
+      "_key": "!items.effects!Leeuvo4iYsawMLfv.yfZoWQpH07aR1h4X"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

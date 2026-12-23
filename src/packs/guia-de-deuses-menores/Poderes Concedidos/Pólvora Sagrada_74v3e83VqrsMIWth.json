@@ -5,7 +5,8 @@
   "system": {
     "description": {
       "value": "<p>Você recebe proficiência com armas de fogo. Além disso, pode gastar 1 PM para abençoar até 10 balas. Até o fim da cena, estas balas fornecem +1 na margem de ameaça e +2 nas rolagens de dano (cumulativo com outros bônus de itens).</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 21)",
     "ativacao": {
@@ -36,13 +37,77 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
   "effects": [
     {
-      "name": "Pólvora Sagrada",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.74v3e83VqrsMIWth",
+      "name": "Pólvora Sagrada: proficiência com armas de fogo",
+      "origin": "Item.74v3e83VqrsMIWth",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/componentes-materiais.webp",
+      "_id": "AZVuNmXmA5S7ATy9",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.profArmas.value",
+          "mode": 2,
+          "value": "fogo",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!74v3e83VqrsMIWth.AZVuNmXmA5S7ATy9"
+    },
+    {
+      "name": "Pólvora Sagrada: balas abençoadas, +2 no dano e +1 na margem de ameaça",
+      "origin": "Item.74v3e83VqrsMIWth",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -62,16 +127,17 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "ZaM34Yfs5U3EvR8G",
+      "img": "systems/tormenta20/icons/itens/gerais/componentes-materiais.webp",
+      "_id": "boluQx35iTuwyMtv",
       "type": "base",
       "system": {},
       "changes": [
@@ -96,14 +162,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
         "systemVersion": "1.5.002",
-        "createdTime": 1749216452803,
-        "modifiedTime": 1749216509033,
-        "lastModifiedBy": "m4L6HpvCyTrpt8Q3"
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!74v3e83VqrsMIWth.ZaM34Yfs5U3EvR8G"
+      "_key": "!items.effects!74v3e83VqrsMIWth.boluQx35iTuwyMtv"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

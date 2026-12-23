@@ -5,7 +5,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Você recebe +2 em Intimidação e na CD de seus efeitos de medo, e pode escolher poderes relacionados a efeitos de medo sem necessidade de cumprir pré-requisitos de classe ou devoção. Por fim, pode aprender magias de medo como magias divinas.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 39)",
     "ativacao": {
@@ -36,23 +37,87 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
   "effects": [
     {
-      "name": "Medo Verdadeiro",
-      "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.6lj7RtlumygX1Ug9",
+      "name": "Medo Verdadeiro: +2 em Intimidação",
+      "origin": "Item.6lj7RtlumygX1Ug9",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
+      "_id": "bUd83o7fjtI68Lq5",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.inti.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!6lj7RtlumygX1Ug9.bUd83o7fjtI68Lq5"
+    },
+    {
+      "name": "Medo Verdadeiro: +2 na CD de efeito de medo (poder)",
+      "origin": "Item.6lj7RtlumygX1Ug9",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
           "durationScene": false,
           "self": false,
           "attack": false,
           "skill": false,
           "ability": false,
-          "power": false,
+          "power": true,
           "equipment": false,
           "spell": false,
           "consumable": false,
@@ -62,20 +127,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.pericias.inti.bonus",
-          "mode": 2,
-          "value": "2"
-        }
-      ],
-      "_id": "g8B3XegXHEZKkdgm",
+      "disabled": true,
+      "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
+      "_id": "SPTXdr5LRW8R0yfq",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -84,14 +156,70 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759359353930,
-        "modifiedTime": 1759359353930,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!6lj7RtlumygX1Ug9.g8B3XegXHEZKkdgm"
+      "_key": "!items.effects!6lj7RtlumygX1Ug9.SPTXdr5LRW8R0yfq"
+    },
+    {
+      "name": "Medo Verdadeiro: +2 na CD de efeito de medo (magia)",
+      "origin": "Item.6lj7RtlumygX1Ug9",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
+      "_id": "mX7hgwwy27pAw878",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!6lj7RtlumygX1Ug9.mX7hgwwy27pAw878"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

@@ -5,7 +5,8 @@
   "system": {
     "description": {
       "value": "<p>Você pode gastar uma ação de movimento e 1 PM para cobrir sua mão com luz e tocar uma criatura em alcance corpo a corpo. A criatura recupera 2d6+2 PV. Além disso, aprende e pode lançar a magia @UUID[Compendium.tormenta20.magias.Item.m9jubp5PK3j2nCFC]{Purificação}. Se aprender essa magia novamente, o custo dela diminui em –1 PM.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 13)",
     "ativacao": {
@@ -21,7 +22,7 @@
       "special": ""
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "touch",
     "resistencia": {
       "pericia": "",
       "atributo": "",
@@ -36,10 +37,10 @@
         "parts": [
           [
             "2d6+2",
-            "curapv"
+            "curapv",
+            ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
@@ -50,13 +51,30 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
   "effects": [
     {
-      "name": "Pureza Corporal: se aprender Purificação novamente, o custo dela diminui em –1 PM.",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.xhbwjCSQdh5SfYWm",
+      "name": "Pureza Corporal: já conhece a magia, –1 PM",
+      "origin": "Item.xhbwjCSQdh5SfYWm",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -70,25 +88,26 @@
           "equipment": false,
           "spell": true,
           "consumable": false,
-          "items": "",
+          "items": "Purificação",
           "aumenta": false,
           "custo": "-1"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
-      "_id": "ZIho1esdcMri1g6F",
+      "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+      "_id": "Pff8bJcHiBdSKlvW",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -97,14 +116,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759354589183,
-        "modifiedTime": 1759354594948,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!xhbwjCSQdh5SfYWm.ZIho1esdcMri1g6F"
+      "_key": "!items.effects!xhbwjCSQdh5SfYWm.Pff8bJcHiBdSKlvW"
     }
   ],
   "folder": "tIYrkOjA47ak410s",
