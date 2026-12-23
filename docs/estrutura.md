@@ -503,10 +503,10 @@ Só o que o sistema Tormenta20 1.5 não tem.
   - Parceiros (1)
   - Tesouros de Criaturas (1)
 
-## Revista Tormenta20 (`revista-tormenta20`, 77 itens)
+## Revista Tormenta20 (`revista-tormenta20`, 78 itens)
 
 - Artefatos (2)
-- Bênçãos (1)
+- Bênçãos (2)
 - Encartes (11)
   - Empório Purpúrea (11)
 - Itens (17)

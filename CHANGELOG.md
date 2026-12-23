@@ -4,6 +4,8 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Marca de Arsenal (23/12)**: item novo no pack `revista-tormenta20`, pasta Bênçãos (Revista Tormenta20 #21, campanha Fulgor dos Deuses, pág. 24). Tem opções ao usar de +2 no ataque (primeiro turno do combate) e +2 em testes sociais com devotos ou simpatizantes de Arsenal, e as mesmas opções com +5 para a versão aprimorada da #25.
+
 - **Dragão Brasil, revisão do pré-Jogo do Ano (#145 a #182) (23/12)**: última parte da revisão do pack `dragao-brasil`, com texto conferido, automação e 19 itens novos.
   - **Itens novos, parceiros**: Celene, Daeniel, Lauss, Sho Manuke, Sinistro, Noah, Grakgran Khore e Vondo Benthoneri (Arco da Fé, #177), Rei Tonberry (#180), Sir Lucian (#181) e Gorr (#182).
   - **Itens novos, equipamentos e poderes**: Espada Dorcha (#181), Lanterna da Culpa e Necroespada (#182), Bastão Mágico e Nuvem Voadora (Artefatos › Sun Wukong, #204), e os poderes Especialista em Itens Mágicos, Maestria em Itens Mágicos e Afinidade com Magia (#175).
