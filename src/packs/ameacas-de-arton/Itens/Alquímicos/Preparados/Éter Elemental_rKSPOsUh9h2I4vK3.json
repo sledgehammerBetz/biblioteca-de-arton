@@ -27,7 +27,7 @@
     },
     "rd": 0,
     "ativacao": {
-      "execucao": "",
+      "execucao": "action",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -56,7 +56,7 @@
     },
     "efeito": "",
     "alcance": "none",
-    "alvo": "",
+    "alvo": "1 arma corpo a corpo ou 20 munições",
     "area": "",
     "resistencia": {
       "pericia": "",
@@ -91,13 +91,13 @@
   },
   "effects": [
     {
-      "name": "Éter Elemental",
-      "origin": "Compendium.world.ameacas-de-arton.Item.rKSPOsUh9h2I4vK3",
+      "name": "Éter Elemental do ar: eletricidade (+1d4, até o fim da cena, na arma coberta)",
+      "origin": "Item.rKSPOsUh9h2I4vK3",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
-          "durationScene": true,
+          "durationScene": false,
           "self": false,
           "attack": true,
           "skill": false,
@@ -112,7 +112,7 @@
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
         "seconds": null,
         "startTime": null,
         "combat": null,
@@ -121,34 +121,206 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "JORjeZQq03uzAq2i",
+      "img": "icons/consumables/drinks/coconut-fruit-milk.webp",
+      "_id": "JZ1cCKCNbRXJ516s",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "1d4",
-          "priority": 0
+          "value": "1d4[eletricidade]",
+          "priority": null
         }
       ],
       "description": "",
-      "transfer": false,
+      "transfer": true,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1747837415191,
-        "modifiedTime": 1747837443438,
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!rKSPOsUh9h2I4vK3.JORjeZQq03uzAq2i"
+      "_key": "!items.effects!rKSPOsUh9h2I4vK3.JZ1cCKCNbRXJ516s"
+    },
+    {
+      "name": "Éter Elemental da água: frio (+1d4, até o fim da cena, na arma coberta)",
+      "origin": "Item.rKSPOsUh9h2I4vK3",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/consumables/drinks/coconut-fruit-milk.webp",
+      "_id": "zq7cWthaZGECA7Yw",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d4[frio]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!rKSPOsUh9h2I4vK3.zq7cWthaZGECA7Yw"
+    },
+    {
+      "name": "Éter Elemental do fogo: fogo (+1d4, até o fim da cena, na arma coberta)",
+      "origin": "Item.rKSPOsUh9h2I4vK3",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/consumables/drinks/coconut-fruit-milk.webp",
+      "_id": "IbewAzAb18nkYb5e",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d4[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!rKSPOsUh9h2I4vK3.IbewAzAb18nkYb5e"
+    },
+    {
+      "name": "Éter Elemental da terra: impacto (+1d4, até o fim da cena, na arma coberta)",
+      "origin": "Item.rKSPOsUh9h2I4vK3",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/consumables/drinks/coconut-fruit-milk.webp",
+      "_id": "GHaZ6jc38SYYKnB9",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d4[impacto]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!rKSPOsUh9h2I4vK3.GHaZ6jc38SYYKnB9"
     }
   ],
   "flags": {},

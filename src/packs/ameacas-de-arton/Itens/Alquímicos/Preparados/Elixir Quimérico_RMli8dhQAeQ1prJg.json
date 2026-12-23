@@ -5,7 +5,7 @@
   "img": "icons/consumables/drinks/tea-jug-gourd-brown.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify;\">Beber este elixir é uma ação padrão; até o fim da cena, você ganha uma arma natural de mordida (dano 1d6, crítico x2, perfuração). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida. Se já possui uma mordida, seu dano aumenta em um passo.</p>",
+      "value": "<p style=\"text-align: justify;\">Beber este elixir é uma ação padrão; até o fim da cena, você ganha uma arma natural de @UUID[Compendium.tormenta20.poderes.Item.2z58hpmL9p4VNyPW]{mordida} (dano 1d6, crítico x2, perfuração). Uma vez por rodada, quando usa a ação agredir para atacar com outra arma, pode gastar 1 PM para fazer um ataque corpo a corpo extra com a mordida. Se já possui uma mordida, seu dano aumenta em um passo.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -27,8 +27,8 @@
     },
     "rd": 0,
     "ativacao": {
-      "execucao": "",
-      "custo": 1,
+      "execucao": "action",
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -126,7 +126,66 @@
     "subtipo": "",
     "enableAutoUpgrades": false
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Já possui mordida: +1 passo no dano dela",
+      "origin": "Item.RMli8dhQAeQ1prJg",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/consumables/drinks/tea-jug-gourd-brown.webp",
+      "_id": "7l4jeSeNrzADxDAj",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "passos",
+          "mode": 0,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!RMli8dhQAeQ1prJg.7l4jeSeNrzADxDAj"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,
