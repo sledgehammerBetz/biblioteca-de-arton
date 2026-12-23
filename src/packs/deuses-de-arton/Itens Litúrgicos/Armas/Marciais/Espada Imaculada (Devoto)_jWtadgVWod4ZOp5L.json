@@ -26,9 +26,9 @@
     },
     "rd": 0,
     "ativacao": {
-      "custo": 2,
+      "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -67,7 +67,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -104,8 +104,8 @@
     "tipoUso": "sim",
     "proficiencia": "marcial",
     "proposito": "corpo-a-corpo",
-    "empunhadura": "leve",
-    "criticoM": 20,
+    "empunhadura": "uma",
+    "criticoM": 19,
     "criticoX": 2,
     "propriedades": {
       "ada": false,
@@ -114,7 +114,17 @@
       "des": false,
       "dup": false,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
@@ -142,9 +152,9 @@
       },
       "disabled": false,
       "transfer": false,
-      "origin": "Item.dC6l8ZavCKlCTMfO",
-      "img": "icons/weapons/swords/greatsword-guard-gem-blue.webp",
-      "_id": "rYTx85CdJcRcAln6",
+      "origin": "Item.jWtadgVWod4ZOp5L",
+      "img": "icons/svg/sword.svg",
+      "_id": "1Z1lcQphydJnpsRO",
       "type": "base",
       "system": {},
       "duration": {
@@ -162,12 +172,11 @@
         "systemVersion": "1.5.012",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!jWtadgVWod4ZOp5L.rYTx85CdJcRcAln6"
+      "_key": "!items.effects!jWtadgVWod4ZOp5L.1Z1lcQphydJnpsRO"
     },
     {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.dC6l8ZavCKlCTMfO",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.jWtadgVWod4ZOp5L",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -187,15 +196,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
+      "disabled": false,
+      "img": "icons/weapons/swords/greatsword-guard-gem-blue.webp",
+      "_id": "b74fbzJgecOw4tGQ",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -210,23 +223,172 @@
           "priority": null
         }
       ],
-      "_id": "VkWLaCzO3W1DQAsc",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!jWtadgVWod4ZOp5L.VkWLaCzO3W1DQAsc"
+      "_key": "!items.effects!jWtadgVWod4ZOp5L.b74fbzJgecOw4tGQ"
+    },
+    {
+      "name": "Acender a lâmina de plasma (2 PM): ataque +4 no total, dano +2 passos, fogo não letal, ignora RD 20",
+      "origin": "Item.jWtadgVWod4ZOp5L",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/swords/greatsword-guard-gem-blue.webp",
+      "_id": "nTXDvmVjZboUXm2T",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "passos",
+          "mode": 0,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "fogo",
+          "priority": null
+        },
+        {
+          "key": "ignoraRD",
+          "mode": 2,
+          "value": "20",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jWtadgVWod4ZOp5L.nTXDvmVjZboUXm2T"
+    },
+    {
+      "name": "Lâmina de plasma já acesa nesta cena (sem custo)",
+      "origin": "Item.jWtadgVWod4ZOp5L",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/swords/greatsword-guard-gem-blue.webp",
+      "_id": "Jvn4q5gVIMvjfb3Z",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "passos",
+          "mode": 0,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "fogo",
+          "priority": null
+        },
+        {
+          "key": "ignoraRD",
+          "mode": 2,
+          "value": "20",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jWtadgVWod4ZOp5L.Jvn4q5gVIMvjfb3Z"
     }
   ],
   "flags": {},

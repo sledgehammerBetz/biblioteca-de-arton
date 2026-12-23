@@ -28,7 +28,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -40,12 +40,12 @@
     },
     "alcance": "",
     "upgrades": {
-      "melhoria1": "pungent",
-      "melhoria2": "precise",
+      "melhoria1": "precise",
+      "melhoria2": "pungent",
       "melhoria3": "",
       "melhoria4": "",
       "material": "",
-      "encanto1": "",
+      "encanto1": "magnificent",
       "encanto2": "",
       "encanto3": ""
     },
@@ -67,7 +67,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -108,62 +108,27 @@
     "criticoM": 19,
     "criticoX": 2,
     "propriedades": {
-      "ada": false,
-      "agi": false,
+      "ada": true,
+      "agi": true,
       "alo": false,
       "des": false,
       "dup": false,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "adaptavel": true,
+      "agil": true,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
   "effects": [
-    {
-      "name": "Pungente",
-      "description": "Temperada diversas vezes para adquirir o fio ou o equilíbrio perfeito, a arma fornece +2 nos testes de ataque. Pré-requisito: Certeira.",
-      "tint": "#ffffff",
-      "changes": [
-        {
-          "key": "ataque",
-          "value": "2",
-          "mode": 2,
-          "priority": 0
-        }
-      ],
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "upgrade": "pungent",
-          "self": true,
-          "items": ""
-        }
-      },
-      "disabled": false,
-      "transfer": false,
-      "origin": "Compendium.world.itens-magicos.Item.Gq7ivEMxCjnjQGV1",
-      "img": "icons/svg/sword.svg",
-      "_id": "zAiJrgvKsTCblo7q",
-      "type": "base",
-      "system": {},
-      "duration": {
-        "startTime": null,
-        "combat": null
-      },
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.348",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!R8RhFx1aYOgMNBXt.zAiJrgvKsTCblo7q"
-    },
     {
       "name": "Precisa",
       "description": "Cuidado especial foi tomado ao temperar o aço desta arma, para que seu fio se mantenha sempre como uma navalha. A margem de ameaça aumenta em 1 ponto. Uma arma não pode ser precisa e maciça.",
@@ -187,9 +152,9 @@
       },
       "disabled": false,
       "transfer": false,
-      "origin": "Compendium.world.itens-magicos.Item.Gq7ivEMxCjnjQGV1",
+      "origin": "Item.R8RhFx1aYOgMNBXt",
       "img": "icons/svg/sword.svg",
-      "_id": "yXWHJswFvstJIWuU",
+      "_id": "xTBLHiMQXvAlGqDo",
       "type": "base",
       "system": {},
       "duration": {
@@ -207,12 +172,56 @@
         "systemVersion": "1.5.012",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!R8RhFx1aYOgMNBXt.yXWHJswFvstJIWuU"
+      "_key": "!items.effects!R8RhFx1aYOgMNBXt.xTBLHiMQXvAlGqDo"
     },
     {
-      "name": "Magnífica",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Actor.cNmniv0z9cSs4LT8.Item.NqEFDpTUQeLqke0t",
+      "name": "Pungente",
+      "description": "Temperada diversas vezes para adquirir o fio ou o equilíbrio perfeito, a arma fornece +2 nos testes de ataque. Pré-requisito: Certeira.",
+      "tint": "#ffffff",
+      "changes": [
+        {
+          "key": "ataque",
+          "value": "2",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "pungent",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Item.R8RhFx1aYOgMNBXt",
+      "img": "icons/svg/sword.svg",
+      "_id": "HLzg3hRLErJHQNoI",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!R8RhFx1aYOgMNBXt.HLzg3hRLErJHQNoI"
+    },
+    {
+      "name": "Magnífica: +4 no ataque e no dano",
+      "origin": "Item.R8RhFx1aYOgMNBXt",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -232,56 +241,56 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/skills/melee/sword-damaged-bent.webp",
+      "_id": "t39AUlCZ5yBSxpQ8",
+      "type": "base",
+      "system": {},
       "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "4",
-          "priority": null
-        },
         {
           "key": "ataque",
           "mode": 2,
           "value": "4",
           "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "4",
+          "priority": null
         }
       ],
-      "_id": "mN0iSiOYUiBCJrnm",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!R8RhFx1aYOgMNBXt.mN0iSiOYUiBCJrnm"
+      "_key": "!items.effects!R8RhFx1aYOgMNBXt.t39AUlCZ5yBSxpQ8"
     },
     {
-      "name": "Derrotar Lefeu",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Actor.cNmniv0z9cSs4LT8.Item.NqEFDpTUQeLqke0t",
+      "name": "Derrotou um lefeu: +2 no dano (1 vez para cada lefeu, até o fim da cena; cura 2d8+2 PV)",
+      "origin": "Item.R8RhFx1aYOgMNBXt",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
-          "durationScene": true,
+          "durationScene": false,
           "self": true,
           "attack": false,
           "skill": false,
@@ -296,15 +305,19 @@
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/skills/melee/sword-damaged-bent.webp",
+      "_id": "857uc2p1PCNgm2Te",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
@@ -313,23 +326,20 @@
           "priority": null
         }
       ],
-      "_id": "pITEZetMMPrYL6Ju",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!R8RhFx1aYOgMNBXt.pITEZetMMPrYL6Ju"
+      "_key": "!items.effects!R8RhFx1aYOgMNBXt.857uc2p1PCNgm2Te"
     }
   ],
   "flags": {},

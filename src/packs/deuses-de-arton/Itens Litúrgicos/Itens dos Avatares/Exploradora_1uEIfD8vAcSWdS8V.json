@@ -4,50 +4,37 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/PWAyUmW.png",
   "effects": [
     {
-      "name": "Exploradora - Defensora",
-      "img": "modules/biblioteca-de-arton/assets/imgur/PWAyUmW.png",
-      "origin": "Item.2mumDYVOs2BAiHHR",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
+      "name": "Precisa",
+      "description": "Cuidado especial foi tomado ao temperar o aço desta arma, para que seu fio se mantenha sempre como uma navalha. A margem de ameaça aumenta em 1 ponto. Uma arma não pode ser precisa e maciça.",
+      "tint": "#808080",
       "changes": [
         {
-          "key": "system.attributes.defesa.bonus",
+          "key": "criticoM",
+          "value": "-1",
           "mode": 2,
-          "value": "2",
-          "priority": null
+          "priority": 0
         }
       ],
-      "_id": "FVwF1WjdtVt7yCSq",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "precise",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Item.1uEIfD8vAcSWdS8V",
+      "img": "icons/svg/sword.svg",
+      "_id": "4MMli14ExiDnOy9C",
       "type": "base",
       "system": {},
-      "description": "",
-      "transfer": true,
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
       "statuses": [],
       "sort": 0,
       "_stats": {
@@ -56,16 +43,14 @@
         "exportSource": null,
         "coreVersion": "13.348",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "lastModifiedBy": "2I3o7B9HYXos3h4G",
-        "modifiedTime": 1761782112224
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!1uEIfD8vAcSWdS8V.FVwF1WjdtVt7yCSq"
+      "_key": "!items.effects!1uEIfD8vAcSWdS8V.4MMli14ExiDnOy9C"
     },
     {
-      "name": "Magnífica",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.2mumDYVOs2BAiHHR",
+      "name": "Magnífica: +4 no ataque e no dano",
+      "origin": "Item.1uEIfD8vAcSWdS8V",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -85,15 +70,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PWAyUmW.png",
+      "_id": "8qJjiz2VWRjbAU8H",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -108,28 +97,24 @@
           "priority": null
         }
       ],
-      "_id": "qvsw3aBq9I3RMq5n",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!1uEIfD8vAcSWdS8V.qvsw3aBq9I3RMq5n"
+      "_key": "!items.effects!1uEIfD8vAcSWdS8V.8qJjiz2VWRjbAU8H"
     },
     {
-      "name": "Veloz",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.2mumDYVOs2BAiHHR",
+      "name": "Veloz: um ataque extra (Ataque Extra, 1 vez por rodada; –1 PM se já tem a habilidade)",
+      "origin": "Item.1uEIfD8vAcSWdS8V",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -149,19 +134,67 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
-      "_id": "XSrbdMMdz7c82krh",
+      "img": "modules/biblioteca-de-arton/assets/imgur/PWAyUmW.png",
+      "_id": "cSAIKouFXRA8u2IN",
       "type": "base",
       "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1uEIfD8vAcSWdS8V.cSAIKouFXRA8u2IN"
+    },
+    {
+      "name": "Exploradora (defensora): +2 na Defesa",
+      "origin": "Item.1uEIfD8vAcSWdS8V",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PWAyUmW.png",
+      "_id": "6ulLVFecDMaj5sBM",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -170,12 +203,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!1uEIfD8vAcSWdS8V.XSrbdMMdz7c82krh"
+      "_key": "!items.effects!1uEIfD8vAcSWdS8V.6ulLVFecDMaj5sBM"
     }
   ],
   "folder": "nnTApGTs2VP0WO4r",
@@ -195,7 +228,7 @@
     "peso": 2,
     "espacos": 1,
     "qtd": 1,
-    "preco": 15,
+    "preco": 0,
     "pv": {
       "value": 0,
       "max": 0
@@ -209,13 +242,16 @@
         "parts": [
           [
             "1d20",
+            "",
             ""
           ],
           [
             "luta",
+            "",
             ""
           ],
           [
+            "0",
             "",
             ""
           ]
@@ -230,10 +266,12 @@
         "parts": [
           [
             "1d8",
-            "corte"
+            "corte",
+            ""
           ],
           [
-            "@for",
+            "padrao",
+            "",
             ""
           ]
         ],
@@ -241,7 +279,7 @@
         "versatil": ""
       }
     ],
-    "criticoM": 16,
+    "criticoM": 17,
     "criticoX": 2,
     "alcance": "",
     "tipoUso": "sim",
@@ -265,7 +303,7 @@
       "hib": false
     },
     "ativacao": {
-      "custo": null,
+      "custo": 0,
       "condicao": "",
       "execucao": "",
       "qtd": "",
@@ -282,14 +320,14 @@
     "tags": [],
     "chatGif": "",
     "upgrades": {
-      "melhoria1": "",
+      "melhoria1": "precise",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
       "material": "",
-      "encanto1": "",
-      "encanto2": "",
-      "encanto3": ""
+      "encanto1": "keen",
+      "encanto2": "defending",
+      "encanto3": "lancinating"
     },
     "ataques": 0,
     "proficiencia": "marcial",

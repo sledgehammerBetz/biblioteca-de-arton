@@ -116,16 +116,15 @@
   },
   "effects": [
     {
-      "name": "Espada-Calibre (Corpo a Corpo): +2d6 de dano com disparo da arma de fogo.",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.deuses-de-arton.Item.z5unflbARaEMNMic",
+      "name": "Dispara a bala no ataque: +2d6 de perfuração",
+      "origin": "Item.z5unflbARaEMNMic",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -138,42 +137,41 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/weapons/guns/rifle-bayonet.webp",
+      "_id": "UCQJep3CYRMcNh6x",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "2d6",
+          "value": "2d6[perfuracao]",
           "priority": null
         }
       ],
-      "_id": "PFX2oQ2hSRAibwQ7",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759798991444,
-        "modifiedTime": 1759798999810,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!z5unflbARaEMNMic.PFX2oQ2hSRAibwQ7"
+      "_key": "!items.effects!z5unflbARaEMNMic.UCQJep3CYRMcNh6x"
     }
   ],
   "sort": 0,

@@ -15,7 +15,7 @@
     "chatFlavor": "",
     "chatGif": "",
     "carregado": true,
-    "espacos": 0,
+    "espacos": 1,
     "peso": 0,
     "qtd": 1,
     "preco": 0,
@@ -27,7 +27,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -39,14 +39,14 @@
     },
     "alcance": "short",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "",
+      "melhoria1": "cruel",
+      "melhoria2": "pungent",
       "melhoria3": "",
       "melhoria4": "",
       "material": "",
-      "encanto1": "",
-      "encanto2": "",
-      "encanto3": ""
+      "encanto1": "magnificent",
+      "encanto2": "shock",
+      "encanto3": "throwable"
     },
     "enableAutoUpgrades": true,
     "rolls": [
@@ -57,13 +57,16 @@
         "parts": [
           [
             "1d20",
+            "",
             ""
           ],
           [
             "luta",
+            "",
             ""
           ],
           [
+            "0",
             "",
             ""
           ]
@@ -78,15 +81,13 @@
         "parts": [
           [
             "1d8",
-            "dano"
-          ],
-          [
-            "@for",
+            "impacto",
             ""
           ],
           [
-            "1d6",
-            "eletricidade"
+            "padrao",
+            "",
+            ""
           ]
         ],
         "adaptavel": "",
@@ -100,9 +101,9 @@
       "type": "hand"
     },
     "tipoUso": "sim",
-    "proficiencia": "simples",
+    "proficiencia": "marcial",
     "proposito": "corpo-a-corpo-arremesso",
-    "empunhadura": "leve",
+    "empunhadura": "uma",
     "criticoM": 20,
     "criticoX": 3,
     "propriedades": {
@@ -112,15 +113,114 @@
       "des": false,
       "dup": false,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
   "effects": [
     {
-      "name": "Magnífico",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.aETdFEJG6bP00yRI",
+      "name": "Cruel",
+      "description": "Rebarbas, espinhos e até mesmo lâminas adicionais compõem uma arma cruel. Ela fornece +1 nas rolagens de dano.",
+      "tint": "#ff0000",
+      "changes": [
+        {
+          "key": "dano",
+          "value": "1",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "cruel",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Item.QuagnTRBmGeMLV2z",
+      "img": "icons/svg/sword.svg",
+      "_id": "ODWncYSM9blNhT89",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!QuagnTRBmGeMLV2z.ODWncYSM9blNhT89"
+    },
+    {
+      "name": "Pungente",
+      "description": "Temperada diversas vezes para adquirir o fio ou o equilíbrio perfeito, a arma fornece +2 nos testes de ataque. Pré-requisito: Certeira.",
+      "tint": "#ffffff",
+      "changes": [
+        {
+          "key": "ataque",
+          "value": "2",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "pungent",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Item.QuagnTRBmGeMLV2z",
+      "img": "icons/svg/sword.svg",
+      "_id": "5TCjlUZ8BWFD4CT9",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!QuagnTRBmGeMLV2z.5TCjlUZ8BWFD4CT9"
+    },
+    {
+      "name": "Magnífica: +4 no ataque e no dano",
+      "origin": "Item.QuagnTRBmGeMLV2z",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -140,15 +240,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PkD1yGc.png",
+      "_id": "cPqwJRmMhSBgmPkm",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -163,28 +267,24 @@
           "priority": null
         }
       ],
-      "_id": "SxBNnI1D4gvy6RKs",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!QuagnTRBmGeMLV2z.SxBNnI1D4gvy6RKs"
+      "_key": "!items.effects!QuagnTRBmGeMLV2z.cPqwJRmMhSBgmPkm"
     },
     {
-      "name": "Pungente",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.aETdFEJG6bP00yRI",
+      "name": "Elétrico: +1d6 de eletricidade",
+      "origin": "Item.QuagnTRBmGeMLV2z",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -204,103 +304,45 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        }
-      ],
-      "_id": "CduxiEvMq5pN2ZSR",
+      "img": "modules/biblioteca-de-arton/assets/imgur/PkD1yGc.png",
+      "_id": "b4GWmkS0BP891qTt",
       "type": "base",
       "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.348",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!QuagnTRBmGeMLV2z.CduxiEvMq5pN2ZSR"
-    },
-    {
-      "name": "Cruel",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.aETdFEJG6bP00yRI",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "2",
+          "value": "1d6[eletricidade]",
           "priority": null
         }
       ],
-      "_id": "BcWZWyNSViL0rU5K",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!QuagnTRBmGeMLV2z.BcWZWyNSViL0rU5K"
+      "_key": "!items.effects!QuagnTRBmGeMLV2z.b4GWmkS0BP891qTt"
     },
     {
-      "name": "Raio",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.aETdFEJG6bP00yRI",
+      "name": "Raio em outra criatura em alcance curto: 3d8 de eletricidade (some só a ela; 1 vez por rodada)",
+      "origin": "Item.QuagnTRBmGeMLV2z",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -320,45 +362,45 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PkD1yGc.png",
+      "_id": "1v1Anbv5eKtivmAB",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "3d8",
+          "value": "3d8[eletricidade]",
           "priority": null
         }
       ],
-      "_id": "mVTlNmNWrsh3qkYY",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!QuagnTRBmGeMLV2z.mVTlNmNWrsh3qkYY"
+      "_key": "!items.effects!QuagnTRBmGeMLV2z.1v1Anbv5eKtivmAB"
     },
     {
-      "name": "Arremesso",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.aETdFEJG6bP00yRI",
+      "name": "Arremesso: empurra o alvo 4,5m",
+      "origin": "Item.QuagnTRBmGeMLV2z",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -378,33 +420,34 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
-      "_id": "a4bTNRD3en9oErfx",
+      "img": "modules/biblioteca-de-arton/assets/imgur/PkD1yGc.png",
+      "_id": "dQoPeH6e0h6UF2EP",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!QuagnTRBmGeMLV2z.a4bTNRD3en9oErfx"
+      "_key": "!items.effects!QuagnTRBmGeMLV2z.dQoPeH6e0h6UF2EP"
     }
   ],
   "folder": "nnTApGTs2VP0WO4r",

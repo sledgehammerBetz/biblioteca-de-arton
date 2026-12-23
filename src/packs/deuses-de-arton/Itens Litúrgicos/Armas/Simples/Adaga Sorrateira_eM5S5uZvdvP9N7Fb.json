@@ -28,7 +28,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -38,7 +38,7 @@
       "target": "",
       "type": ""
     },
-    "alcance": "",
+    "alcance": "short",
     "upgrades": {
       "melhoria1": "",
       "melhoria2": "",
@@ -67,7 +67,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -82,7 +82,7 @@
         "parts": [
           [
             "1d4",
-            "dano",
+            "perfuracao",
             ""
           ],
           [
@@ -105,82 +105,36 @@
     "proficiencia": "simples",
     "proposito": "corpo-a-corpo",
     "empunhadura": "leve",
-    "criticoM": 20,
+    "criticoM": 19,
     "criticoX": 2,
     "propriedades": {
       "ada": false,
-      "agi": true,
+      "agi": false,
       "alo": false,
       "des": false,
       "dup": false,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "arr": true,
+      "dst": false,
+      "mun": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": true,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": true,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
   "effects": [
     {
-      "name": "Adaga Sorrateira",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.itens-magicos.Item.poBcpka4mikjBwge",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": true,
-          "ability": true,
-          "power": true,
-          "equipment": true,
-          "spell": true,
-          "consumable": true,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        }
-      ],
-      "_id": "4cpf786AL8aD2cVc",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.348",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!eM5S5uZvdvP9N7Fb.4cpf786AL8aD2cVc"
-    },
-    {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.itens-magicos.Item.poBcpka4mikjBwge",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.eM5S5uZvdvP9N7Fb",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -200,32 +154,97 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/weapons/daggers/dagger-jeweled-black.webp",
+      "_id": "xUdfRa6quT0BlsvS",
+      "type": "base",
+      "system": {},
       "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
         {
           "key": "ataque",
           "mode": 2,
           "value": "2",
           "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
         }
       ],
-      "_id": "cOn0XrxuafpDEDl2",
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!eM5S5uZvdvP9N7Fb.xUdfRa6quT0BlsvS"
+    },
+    {
+      "name": "Adaga Sorrateira: +5 em um teste (depois de passar em Enganação ou Furtividade, 1 vez por cena)",
+      "origin": "Item.eM5S5uZvdvP9N7Fb",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/daggers/dagger-jeweled-black.webp",
+      "_id": "ed1avBT8DJUpKl5u",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        },
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -234,12 +253,70 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!eM5S5uZvdvP9N7Fb.cOn0XrxuafpDEDl2"
+      "_key": "!items.effects!eM5S5uZvdvP9N7Fb.ed1avBT8DJUpKl5u"
+    },
+    {
+      "name": "Adaga Sorrateira: +5 em uma rolagem de dano (no lugar do teste)",
+      "origin": "Item.eM5S5uZvdvP9N7Fb",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/daggers/dagger-jeweled-black.webp",
+      "_id": "cEABnIknnCfvpfNI",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!eM5S5uZvdvP9N7Fb.cEABnIknnCfvpfNI"
     }
   ],
   "flags": {},

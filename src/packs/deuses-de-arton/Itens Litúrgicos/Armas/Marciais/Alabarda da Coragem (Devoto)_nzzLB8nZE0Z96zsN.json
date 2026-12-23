@@ -28,7 +28,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -45,7 +45,7 @@
       "melhoria3": "",
       "melhoria4": "",
       "material": "",
-      "encanto1": "",
+      "encanto1": "formidable",
       "encanto2": "",
       "encanto3": ""
     },
@@ -67,7 +67,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -82,7 +82,7 @@
         "parts": [
           [
             "1d10",
-            "dano",
+            "corte",
             ""
           ],
           [
@@ -104,7 +104,7 @@
     "tipoUso": "sim",
     "proficiencia": "marcial",
     "proposito": "corpo-a-corpo",
-    "empunhadura": "leve",
+    "empunhadura": "duas",
     "criticoM": 20,
     "criticoX": 3,
     "propriedades": {
@@ -114,56 +114,53 @@
       "des": false,
       "dup": false,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": true,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": true,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
   "effects": [
     {
-      "name": "Alabarda da Coragem (Devoto)",
-      "img": "icons/weapons/polearms/spear-hooked-spike.webp",
-      "origin": "Actor.cNmniv0z9cSs4LT8.Item.2Ow76ARYEiEWOTdv",
+      "name": "Certeira",
+      "description": "Fabricada para ser mais precisa e balanceada, a arma fornece +1 nos testes de ataque.",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
       "changes": [
         {
-          "key": "system.pericias.inic.bonus",
+          "key": "ataque",
+          "value": "1",
           "mode": 2,
-          "value": "5",
-          "priority": null
+          "priority": 0
         }
       ],
-      "_id": "RZvdK6y52weegyGk",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "accurate",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Item.nzzLB8nZE0Z96zsN",
+      "img": "icons/svg/sword.svg",
+      "_id": "xfbWsIMEmBYmmQh6",
       "type": "base",
       "system": {},
-      "description": "",
-      "transfer": true,
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
       "statuses": [],
       "sort": 0,
       "_stats": {
@@ -175,12 +172,56 @@
         "systemVersion": "1.5.012",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!nzzLB8nZE0Z96zsN.RZvdK6y52weegyGk"
+      "_key": "!items.effects!nzzLB8nZE0Z96zsN.xfbWsIMEmBYmmQh6"
     },
     {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.itens-magicos.Item.xBYlpIOaOtHWXixz",
+      "name": "Precisa",
+      "description": "Cuidado especial foi tomado ao temperar o aço desta arma, para que seu fio se mantenha sempre como uma navalha. A margem de ameaça aumenta em 1 ponto. Uma arma não pode ser precisa e maciça.",
+      "tint": "#808080",
+      "changes": [
+        {
+          "key": "criticoM",
+          "value": "-1",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "precise",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Item.nzzLB8nZE0Z96zsN",
+      "img": "icons/svg/sword.svg",
+      "_id": "Yz6c8mxWroAJf0DV",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!nzzLB8nZE0Z96zsN.Yz6c8mxWroAJf0DV"
+    },
+    {
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.nzzLB8nZE0Z96zsN",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -200,32 +241,80 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/weapons/polearms/spear-hooked-spike.webp",
+      "_id": "YhJ30GEcnWEl3RZ1",
+      "type": "base",
+      "system": {},
       "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
         {
           "key": "ataque",
           "mode": 2,
           "value": "2",
           "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
         }
       ],
-      "_id": "OnIUWnkniWXf2CWT",
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!nzzLB8nZE0Z96zsN.YhJ30GEcnWEl3RZ1"
+    },
+    {
+      "name": "Alabarda da Coragem: +5 em Iniciativa",
+      "origin": "Item.nzzLB8nZE0Z96zsN",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/polearms/spear-hooked-spike.webp",
+      "_id": "Qa2wzAwwWMDMERIq",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.inic.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -234,12 +323,59 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!nzzLB8nZE0Z96zsN.OnIUWnkniWXf2CWT"
+      "_key": "!items.effects!nzzLB8nZE0Z96zsN.Qa2wzAwwWMDMERIq"
+    },
+    {
+      "name": "Alabarda da Coragem: 2 PM temporários por nível (primeiro a agir)",
+      "origin": "Item.nzzLB8nZE0Z96zsN",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/polearms/spear-hooked-spike.webp",
+      "_id": "z4Wkn8YpWJCaEo1j",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pm.temp",
+          "mode": 2,
+          "value": "@nivel * 2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!nzzLB8nZE0Z96zsN.z4Wkn8YpWJCaEo1j"
     }
   ],
   "flags": {},

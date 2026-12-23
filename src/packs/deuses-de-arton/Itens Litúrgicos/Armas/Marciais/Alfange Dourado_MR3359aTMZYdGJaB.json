@@ -28,7 +28,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -40,7 +40,7 @@
     },
     "alcance": "",
     "upgrades": {
-      "melhoria1": "",
+      "melhoria1": "massive",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
@@ -67,7 +67,7 @@
             ""
           ],
           [
-            "-2",
+            "0",
             "",
             ""
           ]
@@ -82,7 +82,7 @@
         "parts": [
           [
             "2d6",
-            "dano",
+            "corte",
             ""
           ],
           [
@@ -105,7 +105,7 @@
     "proficiencia": "marcial",
     "proposito": "corpo-a-corpo",
     "empunhadura": "duas",
-    "criticoM": 20,
+    "criticoM": 18,
     "criticoX": 2,
     "propriedades": {
       "ada": false,
@@ -114,22 +114,76 @@
       "des": false,
       "dup": false,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": true,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
   "effects": [
     {
-      "name": "Lâmina Dourada (T$ 10)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.itens-magicos.Item.KkRPBaVMEuJ5kDS3",
+      "name": "Maciça",
+      "description": "A arma é feita com material denso, fazendo com que seus golpes tenham impacto terrível. O multiplicador de crítico da arma aumenta em 1 ponto. Uma arma não pode ser maciça e precisa.",
+      "tint": "#800080",
+      "changes": [
+        {
+          "key": "criticoX",
+          "value": "1",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "massive",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Item.MR3359aTMZYdGJaB",
+      "img": "icons/weapons/staves/staff-ornate-red.webp",
+      "_id": "HMhS0jA3DzCVIvpS",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!MR3359aTMZYdGJaB.HMhS0jA3DzCVIvpS"
+    },
+    {
+      "name": "Lâmina de ouro: –2 no ataque (desmarque com a Lâmina Dourada ativa)",
+      "origin": "Item.MR3359aTMZYdGJaB",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -142,20 +196,82 @@
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/polearms/spear-flared-gold.webp",
+      "_id": "0iYGt0juaQH6R6l9",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!MR3359aTMZYdGJaB.0iYGt0juaQH6R6l9"
+    },
+    {
+      "name": "Lâmina Dourada (devoto de Azgher, T$ 10): +2 no ataque e no dano até o fim do dia",
+      "origin": "Item.MR3359aTMZYdGJaB",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
         "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/weapons/polearms/spear-flared-gold.webp",
+      "_id": "szZKWqQkHfymUt2w",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
           "mode": 2,
-          "value": "4",
+          "value": "2",
           "priority": null
         },
         {
@@ -165,35 +281,31 @@
           "priority": null
         }
       ],
-      "_id": "1wdUO0qblITJpnOO",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!MR3359aTMZYdGJaB.1wdUO0qblITJpnOO"
+      "_key": "!items.effects!MR3359aTMZYdGJaB.szZKWqQkHfymUt2w"
     },
     {
-      "name": "Lâmina Dourada (T$ 100)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.itens-magicos.Item.KkRPBaVMEuJ5kDS3",
+      "name": "Lâmina Dourada (devoto de Azgher, T$ 100): +3 no ataque e no dano até o fim do dia",
+      "origin": "Item.MR3359aTMZYdGJaB",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -206,20 +318,24 @@
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/weapons/polearms/spear-flared-gold.webp",
+      "_id": "guDHfzP0nP6HC6Gm",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
           "mode": 2,
-          "value": "5",
+          "value": "3",
           "priority": null
         },
         {
@@ -229,35 +345,31 @@
           "priority": null
         }
       ],
-      "_id": "AzZjZjs0GfDb4NNJ",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!MR3359aTMZYdGJaB.AzZjZjs0GfDb4NNJ"
+      "_key": "!items.effects!MR3359aTMZYdGJaB.guDHfzP0nP6HC6Gm"
     },
     {
-      "name": "Lâmina Dourada (T$ 500)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.itens-magicos.Item.KkRPBaVMEuJ5kDS3",
+      "name": "Lâmina Dourada (devoto de Azgher, T$ 500): +4 no ataque e no dano até o fim do dia",
+      "origin": "Item.MR3359aTMZYdGJaB",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -270,20 +382,24 @@
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/weapons/polearms/spear-flared-gold.webp",
+      "_id": "8I0PLLBrUxqvI7vR",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
           "mode": 2,
-          "value": "6",
+          "value": "4",
           "priority": null
         },
         {
@@ -293,35 +409,31 @@
           "priority": null
         }
       ],
-      "_id": "yAxSb5Yk9zQ9TRtE",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!MR3359aTMZYdGJaB.yAxSb5Yk9zQ9TRtE"
+      "_key": "!items.effects!MR3359aTMZYdGJaB.8I0PLLBrUxqvI7vR"
     },
     {
-      "name": "Lâmina Dourada (T$ 1.000)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.itens-magicos.Item.KkRPBaVMEuJ5kDS3",
+      "name": "Lâmina Dourada (devoto de Azgher, T$ 1.000): +5 no ataque e no dano até o fim do dia",
+      "origin": "Item.MR3359aTMZYdGJaB",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -334,20 +446,24 @@
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/weapons/polearms/spear-flared-gold.webp",
+      "_id": "tZMhXpEGEh0S768c",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
           "mode": 2,
-          "value": "7",
+          "value": "5",
           "priority": null
         },
         {
@@ -357,23 +473,20 @@
           "priority": null
         }
       ],
-      "_id": "RhYgFU9rJo3hxZdu",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!MR3359aTMZYdGJaB.RhYgFU9rJo3hxZdu"
+      "_key": "!items.effects!MR3359aTMZYdGJaB.tZMhXpEGEh0S768c"
     }
   ],
   "flags": {},

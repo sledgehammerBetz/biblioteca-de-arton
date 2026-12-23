@@ -59,42 +59,37 @@
   },
   "effects": [
     {
-      "name": "Botas Inquietas",
-      "img": "icons/equipment/feet/boots-armored-steel-gold.webp",
-      "origin": "Compendium.world.itens-liturgicos.Item.h6NuwSuBhWk8UZ6t",
+      "name": "Botas Inquietas: +1 em Constituição (devoto de Valkaria, após 1 dia de uso)",
+      "origin": "Item.h6NuwSuBhWk8UZ6t",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": false,
+      "img": "icons/equipment/feet/boots-armored-steel-gold.webp",
+      "_id": "009F0NaydNG8gGrV",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.atributos.con.bonus",
           "mode": 2,
-          "value": "1"
+          "value": "1",
+          "priority": null
         }
       ],
-      "_id": "AVmAZgPVxEWP9Wzh",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -103,12 +98,117 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!h6NuwSuBhWk8UZ6t.AVmAZgPVxEWP9Wzh"
+      "_key": "!items.effects!h6NuwSuBhWk8UZ6t.009F0NaydNG8gGrV"
+    },
+    {
+      "name": "Botas Inquietas: +5 contra marcha forçada",
+      "origin": "Item.h6NuwSuBhWk8UZ6t",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Fortitude",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/feet/boots-armored-steel-gold.webp",
+      "_id": "etWYPDWUVHesA9Dc",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!h6NuwSuBhWk8UZ6t.etWYPDWUVHesA9Dc"
+    },
+    {
+      "name": "Investida: 1 PM temporário (máximo 3 por patamar por dia)",
+      "origin": "Item.h6NuwSuBhWk8UZ6t",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/equipment/feet/boots-armored-steel-gold.webp",
+      "_id": "x1XJM3qQPGcFbuHK",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pm.temp",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!h6NuwSuBhWk8UZ6t.x1XJM3qQPGcFbuHK"
     }
   ],
   "sort": 0,

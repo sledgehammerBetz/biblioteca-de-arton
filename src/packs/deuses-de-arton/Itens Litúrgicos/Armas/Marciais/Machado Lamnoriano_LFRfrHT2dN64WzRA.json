@@ -1,5 +1,5 @@
 {
-  "folder": "VRl7xJLMvMRf7kiX",
+  "folder": "J93JiofoNH7o3P7Y",
   "name": "Machado Lamnoriano",
   "type": "arma",
   "_id": "LFRfrHT2dN64WzRA",
@@ -29,7 +29,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -41,7 +41,7 @@
     },
     "alcance": "",
     "upgrades": {
-      "melhoria1": "",
+      "melhoria1": "atrocious",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
@@ -68,7 +68,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -82,8 +82,8 @@
         "type": "dano",
         "parts": [
           [
-            "1d6",
-            "dano",
+            "1d12",
+            "corte",
             ""
           ],
           [
@@ -103,11 +103,11 @@
       "type": "hand"
     },
     "tipoUso": "sim",
-    "proficiencia": "simples",
+    "proficiencia": "marcial",
     "proposito": "corpo-a-corpo",
-    "empunhadura": "leve",
+    "empunhadura": "duas",
     "criticoM": 20,
-    "criticoX": 2,
+    "criticoX": 3,
     "propriedades": {
       "ada": false,
       "agi": false,
@@ -115,11 +115,67 @@
       "des": false,
       "dup": false,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": true,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Atroz",
+      "description": "A arma é um amontoado de pontas, ganchos e protuberâncias. É difícil empunhá-la sem se machucar, mas ela fornece +2 nas rolagens de dano. Pré-requisito: Cruel.",
+      "tint": "#ff0000",
+      "changes": [
+        {
+          "key": "dano",
+          "value": "2",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "atrocious",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Item.LFRfrHT2dN64WzRA",
+      "img": "icons/weapons/axes/axe-broad-jagged.webp",
+      "_id": "zs4v8waRMRWoVbbk",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LFRfrHT2dN64WzRA.zs4v8waRMRWoVbbk"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

@@ -28,7 +28,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -40,8 +40,8 @@
     },
     "alcance": "",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "",
+      "melhoria1": "accurate",
+      "melhoria2": "cruel",
       "melhoria3": "",
       "melhoria4": "",
       "material": "",
@@ -67,7 +67,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -114,15 +114,114 @@
       "des": false,
       "dup": false,
       "ver": true,
-      "hib": false
+      "hib": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": true
     },
     "size": "normal"
   },
   "effects": [
     {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.dxsB4Yo6szHzIbQH",
+      "name": "Certeira",
+      "description": "Fabricada para ser mais precisa e balanceada, a arma fornece +1 nos testes de ataque.",
+      "tint": "#ffffff",
+      "changes": [
+        {
+          "key": "ataque",
+          "value": "1",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "accurate",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Item.CofnbXbYsCa0MncC",
+      "img": "icons/svg/sword.svg",
+      "_id": "KMQDCo72iC7QDzYa",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!CofnbXbYsCa0MncC.KMQDCo72iC7QDzYa"
+    },
+    {
+      "name": "Cruel",
+      "description": "Rebarbas, espinhos e até mesmo lâminas adicionais compõem uma arma cruel. Ela fornece +1 nas rolagens de dano.",
+      "tint": "#ff0000",
+      "changes": [
+        {
+          "key": "dano",
+          "value": "1",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "cruel",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Item.CofnbXbYsCa0MncC",
+      "img": "icons/svg/sword.svg",
+      "_id": "rjxSfFLRomOmOmVe",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!CofnbXbYsCa0MncC.rjxSfFLRomOmOmVe"
+    },
+    {
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.CofnbXbYsCa0MncC",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -142,15 +241,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
+      "disabled": false,
+      "img": "icons/weapons/maces/flail-studded-grey.webp",
+      "_id": "Q1A0yJBpMHZXKmu4",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -165,28 +268,75 @@
           "priority": null
         }
       ],
-      "_id": "uV91UMCDvxIXr0AH",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!CofnbXbYsCa0MncC.uV91UMCDvxIXr0AH"
+      "_key": "!items.effects!CofnbXbYsCa0MncC.Q1A0yJBpMHZXKmu4"
     },
     {
-      "name": "Efeito extra: Aumento de 2 passos",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.dxsB4Yo6szHzIbQH",
+      "name": "Dançarina: flutua e ataca em alcance curto (ação de movimento, sustentada)",
+      "origin": "Item.CofnbXbYsCa0MncC",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/maces/flail-studded-grey.webp",
+      "_id": "qKOdaNmppDMzMrbj",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!CofnbXbYsCa0MncC.qKOdaNmppDMzMrbj"
+    },
+    {
+      "name": "Lugar onde nunca esteve: dano +2 passos",
+      "origin": "Item.CofnbXbYsCa0MncC",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -206,15 +356,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/weapons/maces/flail-studded-grey.webp",
+      "_id": "9FgYMF48XQLsIxO9",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "passos",
@@ -223,23 +377,20 @@
           "priority": null
         }
       ],
-      "_id": "IU8I9NUZ0yVSmQhS",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!CofnbXbYsCa0MncC.IU8I9NUZ0yVSmQhS"
+      "_key": "!items.effects!CofnbXbYsCa0MncC.9FgYMF48XQLsIxO9"
     }
   ],
   "flags": {},

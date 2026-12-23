@@ -28,7 +28,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -67,7 +67,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -114,7 +114,17 @@
       "des": false,
       "dup": true,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": true,
+      "dupla": true,
+      "leve": false,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
@@ -142,9 +152,9 @@
       },
       "disabled": false,
       "transfer": false,
-      "origin": "Item.w9EASgdT5pE9oQQm",
+      "origin": "Item.5PT1LcA7z5IqjaBi",
       "img": "icons/weapons/staves/staff-ornate-red.webp",
-      "_id": "g61ZaQF8gIjmeE1R",
+      "_id": "yH8OwIlwzzAih7o5",
       "type": "base",
       "system": {},
       "duration": {
@@ -162,12 +172,11 @@
         "systemVersion": "1.5.012",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!5PT1LcA7z5IqjaBi.g61ZaQF8gIjmeE1R"
+      "_key": "!items.effects!5PT1LcA7z5IqjaBi.yH8OwIlwzzAih7o5"
     },
     {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.w9EASgdT5pE9oQQm",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.5PT1LcA7z5IqjaBi",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -187,51 +196,51 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/weapons/staves/staff-ornate-red.webp",
+      "_id": "hAbUltLcIiWIIuNz",
+      "type": "base",
+      "system": {},
       "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
         {
           "key": "ataque",
           "mode": 2,
           "value": "2",
           "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
         }
       ],
-      "_id": "H4KeMs32iY0b7Xh2",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!5PT1LcA7z5IqjaBi.H4KeMs32iY0b7Xh2"
+      "_key": "!items.effects!5PT1LcA7z5IqjaBi.hAbUltLcIiWIIuNz"
     },
     {
-      "name": "Conselho do Sabichão",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.w9EASgdT5pE9oQQm",
+      "name": "Piedosa: +1d8 de dano, todo o dano é não letal (1 PM desativa ou ativa)",
+      "origin": "Item.5PT1LcA7z5IqjaBi",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -240,6 +249,64 @@
           "self": true,
           "attack": false,
           "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/staves/staff-ornate-red.webp",
+      "_id": "qn724Znh8rALM1Ry",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d8",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!5PT1LcA7z5IqjaBi.qn724Znh8rALM1Ry"
+    },
+    {
+      "name": "Conselho do Bordão Sabichão: soma Sabedoria no teste de perícia",
+      "origin": "Item.5PT1LcA7z5IqjaBi",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
           "ability": false,
           "power": false,
           "equipment": false,
@@ -251,26 +318,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/weapons/staves/staff-ornate-red.webp",
+      "_id": "YTkJjip9sajiW4wY",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "ataque",
+          "key": "roll",
           "mode": 2,
           "value": "@sab",
           "priority": null
         }
       ],
-      "_id": "LaLR3qYdLkoBNhpu",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -279,70 +347,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!5PT1LcA7z5IqjaBi.LaLR3qYdLkoBNhpu"
-    },
-    {
-      "name": "Piedosa",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.w9EASgdT5pE9oQQm",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d8",
-          "priority": null
-        }
-      ],
-      "_id": "fJBGfiwc4wdfM24k",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.348",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!5PT1LcA7z5IqjaBi.fJBGfiwc4wdfM24k"
+      "_key": "!items.effects!5PT1LcA7z5IqjaBi.YTkJjip9sajiW4wY"
     }
   ],
   "flags": {},

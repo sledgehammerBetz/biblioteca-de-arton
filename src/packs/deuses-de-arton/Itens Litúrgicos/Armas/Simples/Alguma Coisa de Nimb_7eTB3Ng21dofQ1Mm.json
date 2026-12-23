@@ -6,7 +6,7 @@
   "img": "icons/skills/targeting/target-glowing-yellow.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Uma frigideira. Um salame. Uma pluma de avestruz prateada. Todos esses objetos, e quaisquer outros, podem ser itens litúrgicos de Nimb. Esse itens só aparecem para devotos do Caos e sempre em momentos inesperados. O devoto sabe instintivamente que a adaga na bota do guarda, a espiga de milho caída no campo ou a panela do cozinheiro goblin é um item sagrado de seu deus. Nas mãos de um devoto de Nimb, o item funciona como uma arma corpo a corpo simples de uma mão formidável veloz. Independente da forma do item, causa 3d8 pontos de dano (se necessário, role 1d3 para cada ataque, sendo 1 = corte, 2 = impacto e 3 = perfuração), com crítico x2. Quando faz um ataque com o item litúrgico, você pode gastar 1 PM. Se fizer isso e acertar, para cada resultado ímpar que rolar em um dado de dano, rola um dado extra de dano do mesmo tipo, repetindo o processo a cada resultado ímpar.</p>",
+      "value": "<p style=\"text-align:justify\">Uma frigideira. Um salame. Uma pluma de avestruz prateada. Todos esses objetos, e quaisquer outros, podem ser itens litúrgicos de Nimb. Esses itens só aparecem para devotos do Caos e sempre em momentos inesperados. O devoto sabe instintivamente que a adaga na bota do guarda, a espiga de milho caída no campo ou a panela do cozinheiro goblin é um item sagrado de seu deus. Nas mãos de um devoto de Nimb, o item funciona como uma arma corpo a corpo simples de uma mão formidável veloz. Independente da forma do item, causa 3d8 pontos de dano (se necessário, role 1d3 para cada ataque, sendo 1 = corte, 2 = impacto e 3 = perfuração), com crítico x2. Quando faz um ataque com o item litúrgico, você pode gastar 1 PM. Se fizer isso e acertar, para cada resultado ímpar que rolar em um dado de dano, rola um dado extra de dano do mesmo tipo, repetindo o processo a cada resultado ímpar.</p>",
       "unidentified": ""
     },
     "source": "T20 - Deuses de Arton (pág. 58)",
@@ -29,7 +29,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -46,8 +46,8 @@
       "melhoria3": "",
       "melhoria4": "",
       "material": "",
-      "encanto1": "",
-      "encanto2": "",
+      "encanto1": "formidable",
+      "encanto2": "speed",
       "encanto3": ""
     },
     "enableAutoUpgrades": true,
@@ -68,7 +68,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -83,7 +83,7 @@
         "parts": [
           [
             "3d8",
-            "dano",
+            "corte",
             ""
           ],
           [
@@ -105,7 +105,7 @@
     "tipoUso": "sim",
     "proficiencia": "simples",
     "proposito": "corpo-a-corpo",
-    "empunhadura": "leve",
+    "empunhadura": "uma",
     "criticoM": 20,
     "criticoX": 2,
     "propriedades": {
@@ -119,7 +119,339 @@
     },
     "size": "normal"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.7eTB3Ng21dofQ1Mm",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/skills/targeting/target-glowing-yellow.webp",
+      "_id": "IdlsJbqqVChe0gam",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!7eTB3Ng21dofQ1Mm.IdlsJbqqVChe0gam"
+    },
+    {
+      "name": "Veloz: um ataque extra (Ataque Extra, 1 vez por rodada; –1 PM se já tem a habilidade)",
+      "origin": "Item.7eTB3Ng21dofQ1Mm",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/targeting/target-glowing-yellow.webp",
+      "_id": "sPoAt5tUKflG0GX3",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!7eTB3Ng21dofQ1Mm.sPoAt5tUKflG0GX3"
+    },
+    {
+      "name": "Caos: cada resultado ímpar rola um dado extra do mesmo tipo, e assim por diante",
+      "origin": "Item.7eTB3Ng21dofQ1Mm",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/targeting/target-glowing-yellow.webp",
+      "_id": "B9cWqdMmyxoClmJ2",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "x1",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "x3",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "x5",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "x7",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "x1",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "x3",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "x5",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "x7",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!7eTB3Ng21dofQ1Mm.B9cWqdMmyxoClmJ2"
+    },
+    {
+      "name": "1d3 = 2: dano de impacto",
+      "origin": "Item.7eTB3Ng21dofQ1Mm",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/targeting/target-glowing-yellow.webp",
+      "_id": "UXQHfumxD26AeRq4",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "impacto",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!7eTB3Ng21dofQ1Mm.UXQHfumxD26AeRq4"
+    },
+    {
+      "name": "1d3 = 3: dano de perfuração",
+      "origin": "Item.7eTB3Ng21dofQ1Mm",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/targeting/target-glowing-yellow.webp",
+      "_id": "lEI2Z1kyRVr1cF7P",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "perfuracao",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!7eTB3Ng21dofQ1Mm.lEI2Z1kyRVr1cF7P"
+    }
+  ],
   "sort": 2100000,
   "ownership": {
     "default": 0

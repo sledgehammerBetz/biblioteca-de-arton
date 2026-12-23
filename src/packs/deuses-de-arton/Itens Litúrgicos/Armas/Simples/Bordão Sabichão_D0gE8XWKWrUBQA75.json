@@ -29,7 +29,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -41,7 +41,7 @@
     },
     "alcance": "",
     "upgrades": {
-      "melhoria1": "",
+      "melhoria1": "massive",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
@@ -68,7 +68,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -115,11 +115,67 @@
       "des": false,
       "dup": true,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": true,
+      "dupla": true,
+      "leve": false,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Maciça",
+      "description": "A arma é feita com material denso, fazendo com que seus golpes tenham impacto terrível. O multiplicador de crítico da arma aumenta em 1 ponto. Uma arma não pode ser maciça e precisa.",
+      "tint": "#800080",
+      "changes": [
+        {
+          "key": "criticoX",
+          "value": "1",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "massive",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Item.D0gE8XWKWrUBQA75",
+      "img": "icons/weapons/staves/staff-ornate-red.webp",
+      "_id": "DyrGQqSJEg9PYd5k",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!D0gE8XWKWrUBQA75.DyrGQqSJEg9PYd5k"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

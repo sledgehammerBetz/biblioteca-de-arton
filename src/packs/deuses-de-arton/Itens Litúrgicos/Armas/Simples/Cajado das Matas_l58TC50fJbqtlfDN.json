@@ -27,7 +27,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -66,7 +66,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -85,7 +85,7 @@
             ""
           ],
           [
-            "@for",
+            "padrao",
             "",
             ""
           ]
@@ -113,73 +113,24 @@
       "des": false,
       "dup": true,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": true,
+      "dupla": true,
+      "leve": false,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
   "effects": [
     {
-      "name": "Cajado das Matas",
-      "img": "icons/weapons/staves/staff-forest-gold.webp",
-      "origin": "Compendium.world.itens-magicos.Item.ue6vv9txkh2hftO6",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        }
-      ],
-      "_id": "BmwhLoQE1hceEp0Q",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.348",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!l58TC50fJbqtlfDN.BmwhLoQE1hceEp0Q"
-    },
-    {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.itens-magicos.Item.ue6vv9txkh2hftO6",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.l58TC50fJbqtlfDN",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -199,32 +150,80 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/weapons/staves/staff-forest-gold.webp",
+      "_id": "IF6ioBGIwCKihi4x",
+      "type": "base",
+      "system": {},
       "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
         {
           "key": "ataque",
           "mode": 2,
           "value": "2",
           "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
         }
       ],
-      "_id": "IZ2uw34Qw2LdmOHG",
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!l58TC50fJbqtlfDN.IF6ioBGIwCKihi4x"
+    },
+    {
+      "name": "Cajado das Matas: +2 na Defesa (ao ar livre, pisando em terra)",
+      "origin": "Item.l58TC50fJbqtlfDN",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/staves/staff-forest-gold.webp",
+      "_id": "7azuYdFs3kH0D69r",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -233,12 +232,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!l58TC50fJbqtlfDN.IZ2uw34Qw2LdmOHG"
+      "_key": "!items.effects!l58TC50fJbqtlfDN.7azuYdFs3kH0D69r"
     }
   ],
   "folder": "VRl7xJLMvMRf7kiX",

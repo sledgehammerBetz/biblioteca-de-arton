@@ -15,7 +15,7 @@
     "chatFlavor": "",
     "chatGif": "",
     "carregado": true,
-    "espacos": 0,
+    "espacos": 1,
     "peso": 0,
     "qtd": 1,
     "preco": 0,
@@ -27,7 +27,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -39,14 +39,14 @@
     },
     "alcance": "",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "",
+      "melhoria1": "atrocious",
+      "melhoria2": "precise",
       "melhoria3": "",
       "melhoria4": "",
       "material": "",
-      "encanto1": "",
-      "encanto2": "",
-      "encanto3": ""
+      "encanto1": "keen",
+      "encanto2": "bane",
+      "encanto3": "magnificent"
     },
     "enableAutoUpgrades": true,
     "rolls": [
@@ -57,13 +57,16 @@
         "parts": [
           [
             "1d20",
+            "",
             ""
           ],
           [
             "luta",
+            "",
             ""
           ],
           [
+            "0",
             "",
             ""
           ]
@@ -78,15 +81,13 @@
         "parts": [
           [
             "1d6",
-            "dano"
-          ],
-          [
-            "@for",
+            "corte",
             ""
           ],
           [
-            "6d6",
-            "fogo"
+            "padrao",
+            "",
+            ""
           ]
         ],
         "adaptavel": "",
@@ -102,8 +103,8 @@
     "tipoUso": "sim",
     "proficiencia": "marcial",
     "proposito": "corpo-a-corpo",
-    "empunhadura": "leve",
-    "criticoM": 16,
+    "empunhadura": "uma",
+    "criticoM": 15,
     "criticoX": 2,
     "propriedades": {
       "ada": false,
@@ -112,15 +113,114 @@
       "des": false,
       "dup": false,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "adaptavel": false,
+      "agil": true,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
   "effects": [
     {
       "name": "Atroz",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.CVM5zR6MMcG2c141",
+      "description": "A arma é um amontoado de pontas, ganchos e protuberâncias. É difícil empunhá-la sem se machucar, mas ela fornece +2 nas rolagens de dano. Pré-requisito: Cruel.",
+      "tint": "#ff0000",
+      "changes": [
+        {
+          "key": "dano",
+          "value": "2",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "atrocious",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Item.anBRwwbn6hq0fxI3",
+      "img": "icons/weapons/axes/axe-broad-jagged.webp",
+      "_id": "Nq0NKajh0634qpuL",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!anBRwwbn6hq0fxI3.Nq0NKajh0634qpuL"
+    },
+    {
+      "name": "Precisa",
+      "description": "Cuidado especial foi tomado ao temperar o aço desta arma, para que seu fio se mantenha sempre como uma navalha. A margem de ameaça aumenta em 1 ponto. Uma arma não pode ser precisa e maciça.",
+      "tint": "#808080",
+      "changes": [
+        {
+          "key": "criticoM",
+          "value": "-1",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "precise",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Item.anBRwwbn6hq0fxI3",
+      "img": "icons/svg/sword.svg",
+      "_id": "yB8yQXm3fkPQFohC",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!anBRwwbn6hq0fxI3.yB8yQXm3fkPQFohC"
+    },
+    {
+      "name": "Magnífica: +4 no ataque e no dano",
+      "origin": "Item.anBRwwbn6hq0fxI3",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -140,45 +240,109 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/p9bUsRh.png",
+      "_id": "jPlIaGyEJXdeXvPJ",
+      "type": "base",
+      "system": {},
       "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        },
         {
           "key": "dano",
           "mode": 2,
-          "value": "2",
+          "value": "4",
           "priority": null
         }
       ],
-      "_id": "awSvQN3zqMMjsHSk",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!anBRwwbn6hq0fxI3.awSvQN3zqMMjsHSk"
+      "_key": "!items.effects!anBRwwbn6hq0fxI3.jPlIaGyEJXdeXvPJ"
     },
     {
-      "name": "Anticriatura - Mortos-Vivos",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.CVM5zR6MMcG2c141",
+      "name": "Labareda: +6d6 de fogo",
+      "origin": "Item.anBRwwbn6hq0fxI3",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/p9bUsRh.png",
+      "_id": "N2yDWdA6mxL97Ypf",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "6d6[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!anBRwwbn6hq0fxI3.N2yDWdA6mxL97Ypf"
+    },
+    {
+      "name": "Anticriatura (mortos-vivos): se acertar, +4d8 de dano (1 vez por rodada)",
+      "origin": "Item.anBRwwbn6hq0fxI3",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -198,15 +362,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/p9bUsRh.png",
+      "_id": "15lWuhOfFj9knGYA",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
@@ -215,23 +383,20 @@
           "priority": null
         }
       ],
-      "_id": "Ae1EyZTIOwvkQCVf",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!anBRwwbn6hq0fxI3.Ae1EyZTIOwvkQCVf"
+      "_key": "!items.effects!anBRwwbn6hq0fxI3.15lWuhOfFj9knGYA"
     }
   ],
   "folder": "nnTApGTs2VP0WO4r",
