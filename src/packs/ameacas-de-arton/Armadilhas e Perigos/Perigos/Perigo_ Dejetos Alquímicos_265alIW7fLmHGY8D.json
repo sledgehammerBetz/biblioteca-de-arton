@@ -13,10 +13,337 @@
     "subtipo": "Perigo",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "fort",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Fortitude CD 20 reduz à metade e evita a condição"
+    },
+    "rolls": [
+      {
+        "name": "Dano",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "4d4",
+            "acido",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Condição: 1 abalado, 2 alquebrado, 3 cego, 4 enjoado, 5 fatigado, 6 lento",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d6",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Abalado",
+      "origin": "Item.265alIW7fLmHGY8D",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/abalado.svg",
+      "_id": "tjCpsILa5SBxXjxU",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "abalado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!265alIW7fLmHGY8D.tjCpsILa5SBxXjxU"
+    },
+    {
+      "name": "Alquebrado",
+      "origin": "Item.265alIW7fLmHGY8D",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/alquebrado.svg",
+      "_id": "7i3AM9cj2r4ZxFmh",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "alquebrado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!265alIW7fLmHGY8D.7i3AM9cj2r4ZxFmh"
+    },
+    {
+      "name": "Cego",
+      "origin": "Item.265alIW7fLmHGY8D",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/cego.svg",
+      "_id": "LE5din21IlcIK1Dx",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "cego"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!265alIW7fLmHGY8D.LE5din21IlcIK1Dx"
+    },
+    {
+      "name": "Enjoado",
+      "origin": "Item.265alIW7fLmHGY8D",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/enjoado.svg",
+      "_id": "oNz91j00uKU5psUh",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "enjoado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!265alIW7fLmHGY8D.oNz91j00uKU5psUh"
+    },
+    {
+      "name": "Fatigado",
+      "origin": "Item.265alIW7fLmHGY8D",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/fatigado.svg",
+      "_id": "H1JRNpBXkFM7I3b4",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "fatigado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!265alIW7fLmHGY8D.H1JRNpBXkFM7I3b4"
+    },
+    {
+      "name": "Lento",
+      "origin": "Item.265alIW7fLmHGY8D",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/lento.svg",
+      "_id": "YFy1MKwBTxwuCaYp",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "lento"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!265alIW7fLmHGY8D.YFy1MKwBTxwuCaYp"
+    }
+  ],
   "folder": "AzFnHTH1uhG9fiYE",
   "sort": 0,
   "flags": {},

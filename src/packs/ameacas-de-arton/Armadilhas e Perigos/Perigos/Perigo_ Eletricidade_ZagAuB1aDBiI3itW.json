@@ -4,7 +4,7 @@
   "img": "icons/magic/air/wind-tornado-cyclone-white.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Embora não seja comumente empregada em Arton, eletricidade pode ser encontrada em certos lugares, sobretudo naqueles que abrigam tecnologias experimentais, como laboratórios de inventores. A cada rodada de contato com uma fonte de eletricidade, uma criatura sofre 2d6 pontos de dano e fica atordoada por 1 rodada (Fort CD 20 reduz o dano à metade e evita a condição; uma criatura molhada e/ou usando armadura de metal sofre -5 em seu teste de Fortitude). Sempre que o resultado de um dado de dano for o valor máximo, role um dado adicional de dano.</p>",
+      "value": "<p style=\"text-align:justify\">Embora não seja comumente empregada em Arton, eletricidade pode ser encontrada em certos lugares, sobretudo naqueles que abrigam tecnologias experimentais, como laboratórios de inventores. A cada rodada de contato com uma fonte de eletricidade, uma criatura sofre 2d6 pontos de dano e fica atordoada por 1 rodada (Fort CD 20 reduz o dano à metade e evita a condição; uma criatura molhada e/ou usando armadura de metal sofre –5 em seu teste de Fortitude). Sempre que o resultado de um dado de dano for o valor máximo, role um dado adicional de dano.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -13,10 +13,109 @@
     "subtipo": "Perigo",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "fort",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Fortitude CD 20 reduz à metade e evita a condição (–5 se molhado ou com armadura de metal)"
+    },
+    "rolls": [
+      {
+        "name": "Dano por rodada de contato",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "2d6x",
+            "eletricidade",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Atordoado",
+      "origin": "Item.ZagAuB1aDBiI3itW",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/atordoado.svg",
+      "_id": "R0S5wbIph6u8exQR",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "atordoado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ZagAuB1aDBiI3itW.R0S5wbIph6u8exQR"
+    }
+  ],
   "folder": "AzFnHTH1uhG9fiYE",
   "sort": 0,
   "flags": {},
