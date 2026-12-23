@@ -4,7 +4,7 @@
   "img": "icons/sundries/documents/document-official-capital.webp",
   "system": {
     "description": {
-      "value": "<p>Uma simples tabuleta de madeira com um pergaminho, no qual o usuário pode fingir escrever alguma coisa. Alguém que carrega uma pran cheta é imediatamente identificado como uma figura de autoridade — talvez um inspetor de alguma guilda, ou um enviado de um nobre. Você pode fazer testes de Nobreza para etiqueta mesmo sem ser treinado.</p>",
+      "value": "<p>Uma simples tabuleta de madeira com um pergaminho, no qual o usuário pode fingir escrever alguma coisa. Alguém que carrega uma prancheta é imediatamente identificado como uma figura de autoridade — talvez um inspetor de alguma guilda, ou um enviado de um nobre. Você pode fazer testes de Nobreza para etiqueta mesmo sem ser treinado.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 230)",
@@ -61,7 +61,21 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Nobreza (etiqueta)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.nobr.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "container": false
   },
   "effects": [],

@@ -7,7 +7,7 @@
       "value": "<p> Dois discos de aço costurados rebitados na armadura. Aumentam o bônus na Defesa de sua armadura em +1 (cumulativo com outros bônus de itens), mas afetam seus movimentos, impondo –2 em testes de ataque. Se você tiver proficiência com armaduras pesadas, anula essa penalidade.</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 232)",
+    "source": "T20 - Heróis de Arton (pág. 233)",
     "equipado": false,
     "equipado2": {
       "slot": 0,
@@ -26,7 +26,7 @@
     "tipo": "traje",
     "armadura": {
       "value": 1,
-      "penalidade": -2,
+      "penalidade": 0,
       "maxAtr": 0
     },
     "origin": "",
@@ -55,7 +55,55 @@
     "rolls": [],
     "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Rondel: –2 em testes de ataque (desligue se tem proficiência com armaduras pesadas)",
+      "origin": "Item.7HTxuQQfZ9S3i8I6",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/commodities/metal/clasp-steel-green.webp",
+      "_id": "IDaWnT0pCqYdpqQ2",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.ataque",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!7HTxuQQfZ9S3i8I6.IDaWnT0pCqYdpqQ2"
+    }
+  ],
   "flags": {
     "tormenta20": {
       "needCommit": true

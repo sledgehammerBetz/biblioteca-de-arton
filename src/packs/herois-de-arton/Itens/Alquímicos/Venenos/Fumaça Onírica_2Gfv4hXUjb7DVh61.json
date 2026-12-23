@@ -6,7 +6,7 @@
   "img": "icons/consumables/potions/flask-decorated-label-pink.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Este gás de cores variadas afeta a mente, fazendo a vítima experimentar ilusões encantadoras. </p><p><strong>Tipo.</strong> <em>Inalação</em>.</p><p><strong>Efeito. </strong><em>vítima fica fascinada por 3 rodadas, apenas uma vez por cena (ofuscada por 1 rodada). Este veneno é resistido com Vontade.</em></p>",
+      "value": "<p style=\"text-align:justify\">Este gás de cores variadas afeta a mente, fazendo a vítima experimentar ilusões encantadoras.</p><p style=\"text-align:justify\"><strong>Tipo:</strong> <em>Inalação.</em></p><p style=\"text-align:justify\"><strong>Efeito:</strong> <em>Vítima fica fascinada por 3 rodadas, apenas uma vez por cena (ofuscada por 1 rodada). Este veneno é resistido com Vontade.</em></p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 235)",
@@ -76,49 +76,30 @@
   "effects": [
     {
       "name": "Fascinado",
-      "img": "systems/tormenta20/icons/conditions/fascinado.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.2Gfv4hXUjb7DVh61",
+      "origin": "Item.2Gfv4hXUjb7DVh61",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": true,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "",
-          "condition": true,
-          "category": "mental"
+          "durationScene": false,
+          "condition": true
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": 3,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [
-        {
-          "key": "system.pericias.perc.condi",
-          "mode": 3,
-          "value": "-5",
-          "priority": null
-        }
-      ],
-      "_id": "XG10ZayrXK2W7FUz",
+      "img": "icons/consumables/potions/flask-decorated-label-pink.webp",
+      "_id": "vf0LYxT10PF0loy7",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
@@ -129,14 +110,55 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1758664141412,
-        "modifiedTime": 1758664142499,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!2Gfv4hXUjb7DVh61.XG10ZayrXK2W7FUz"
+      "_key": "!items.effects!2Gfv4hXUjb7DVh61.vf0LYxT10PF0loy7"
+    },
+    {
+      "name": "Ofuscado",
+      "origin": "Item.2Gfv4hXUjb7DVh61",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/potions/flask-decorated-label-pink.webp",
+      "_id": "luc9VytoBCDWf3ob",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "ofuscado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2Gfv4hXUjb7DVh61.luc9VytoBCDWf3ob"
     }
   ],
   "sort": 0,

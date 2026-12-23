@@ -9,7 +9,7 @@
       "value": "<p style=\"text-align:justify\">De sabor complexo, aguça a mente, fornecendo +1 na CD para resistir a suas habilidades. <em>CD 20.</em></p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 236)",
+    "source": "T20 - Heróis de Arton (pág. 237)",
     "origin": "",
     "tags": [],
     "rolltags": [],
@@ -69,15 +69,28 @@
       "encanto3": ""
     },
     "enableAutoUpgrades": true,
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Fortitude contra embriaguez (CD 20, +5 por dose adicional no dia)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.fort.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "food",
     "subtipo": ""
   },
   "effects": [
     {
-      "name": "Vinho Elfico: fornecendo +1 na CD para resistir a suas habilidades",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.un3FNGoDN8YjRSJO",
+      "name": "Vinho Élfico: +1 na CD das suas habilidades",
+      "origin": "Item.un3FNGoDN8YjRSJO",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -97,15 +110,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/consumables/drinks/tea-jug-gourd-brown.webp",
+      "_id": "6dtd0BGN59b8c6sV",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "cd",
@@ -114,9 +131,6 @@
           "priority": null
         }
       ],
-      "_id": "ifj3s015044x0wUi",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -125,14 +139,182 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759786974842,
-        "modifiedTime": 1759786980083,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!un3FNGoDN8YjRSJO.ifj3s015044x0wUi"
+      "_key": "!items.effects!un3FNGoDN8YjRSJO.6dtd0BGN59b8c6sV"
+    },
+    {
+      "name": "Vinho Élfico: +1 na CD das suas habilidades",
+      "origin": "Item.un3FNGoDN8YjRSJO",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/consumables/drinks/tea-jug-gourd-brown.webp",
+      "_id": "sk923CnX9a2yn3OE",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!un3FNGoDN8YjRSJO.sk923CnX9a2yn3OE"
+    },
+    {
+      "name": "Embriagado: –2 em testes de Destreza e Carisma",
+      "origin": "Item.un3FNGoDN8YjRSJO",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/tea-jug-gourd-brown.webp",
+      "_id": "Bkfjsw3IDEaxnIX8",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.atr.des",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!un3FNGoDN8YjRSJO.Bkfjsw3IDEaxnIX8"
+    },
+    {
+      "name": "Bebum: desprevenido, –5 em testes de Destreza e Carisma",
+      "origin": "Item.un3FNGoDN8YjRSJO",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/tea-jug-gourd-brown.webp",
+      "_id": "Rt8RrfMgZKC8QNtu",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.des",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!un3FNGoDN8YjRSJO.Rt8RrfMgZKC8QNtu"
     }
   ],
   "sort": 0,

@@ -75,7 +75,7 @@
   },
   "effects": [
     {
-      "name": "Batata Valkariana: +1d6 em um teste",
+      "name": "Batata Valkariana: +1d6 em um teste (até o fim do dia)",
       "img": "icons/svg/upgrade.svg",
       "origin": "Item.VWY4EIKfd31QvTJD",
       "tint": "#ffffff",
@@ -84,7 +84,7 @@
           "onuse": true,
           "durationScene": false,
           "self": false,
-          "attack": false,
+          "attack": true,
           "skill": true,
           "ability": false,
           "power": false,
@@ -107,6 +107,12 @@
       },
       "disabled": true,
       "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "1d6",
+          "priority": null
+        },
         {
           "key": "roll",
           "mode": 2,

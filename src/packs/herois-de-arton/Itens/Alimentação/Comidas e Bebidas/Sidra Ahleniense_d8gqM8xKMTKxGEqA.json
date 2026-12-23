@@ -9,7 +9,7 @@
       "value": "<p style=\"text-align:justify\">Esta bebida doce deixa qualquer um mais falante, fornecendo +2 em testes de perícias originalmente baseadas em Carisma. <em>CD 15.</em></p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 236)",
+    "source": "T20 - Heróis de Arton (pág. 237)",
     "origin": "",
     "tags": [],
     "rolltags": [],
@@ -69,70 +69,183 @@
       "encanto3": ""
     },
     "enableAutoUpgrades": true,
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Fortitude contra embriaguez (CD 15, +5 por dose adicional no dia)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.fort.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "food",
     "subtipo": ""
   },
   "effects": [
     {
-      "name": "Sidra Ahleniense:  fornecendo +2 em testes de perícias originalmente baseadas em Carisma",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.d8gqM8xKMTKxGEqA",
+      "name": "Sidra Ahleniense: +2 em perícias de Carisma",
+      "origin": "Item.d8gqM8xKMTKxGEqA",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "onuse": false,
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
+      "disabled": false,
+      "img": "icons/consumables/drinks/alcohol-jug-spirits-brown.webp",
+      "_id": "Q4pAzEFfoHlnVOpb",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "roll",
+          "key": "system.modificadores.pericias.atr.car",
           "mode": 2,
           "value": "2",
           "priority": null
         }
       ],
-      "_id": "h9IYkBCB0bN9CTOI",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759786922048,
-        "modifiedTime": 1759786928586,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!d8gqM8xKMTKxGEqA.h9IYkBCB0bN9CTOI"
+      "_key": "!items.effects!d8gqM8xKMTKxGEqA.Q4pAzEFfoHlnVOpb"
+    },
+    {
+      "name": "Embriagado: –2 em testes de Destreza e Carisma",
+      "origin": "Item.d8gqM8xKMTKxGEqA",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/alcohol-jug-spirits-brown.webp",
+      "_id": "05Nti0VfFZrFTiLn",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.atr.des",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!d8gqM8xKMTKxGEqA.05Nti0VfFZrFTiLn"
+    },
+    {
+      "name": "Bebum: desprevenido, –5 em testes de Destreza e Carisma",
+      "origin": "Item.d8gqM8xKMTKxGEqA",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/alcohol-jug-spirits-brown.webp",
+      "_id": "2KPVmiPm9nxps7Qv",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.des",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!d8gqM8xKMTKxGEqA.2KPVmiPm9nxps7Qv"
     }
   ],
   "sort": 0,

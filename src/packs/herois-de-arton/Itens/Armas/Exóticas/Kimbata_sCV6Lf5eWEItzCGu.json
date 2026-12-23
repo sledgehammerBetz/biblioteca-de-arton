@@ -5,7 +5,7 @@
   "img": "icons/weapons/sickles/sickle-blue-purple.webp",
   "system": {
     "description": {
-      "value": "<p>Esta pequena faca em formato de meia lua possui uma pequena argola na extremidade do cabo. Nas mãos de alguém treinado, essa argola permite movimentos rápidos e discretos, capazes de surpreender qualquer oponente. A kimbata é uma arma <em>discreta</em> e <em>surpreendente</em>, mas é muito pequena para ser usada efetivamente sem treinamento adequado, por isso é uma arma exótica. Quando ataca uma criatura surpreendida com esta arma, você pode usar Furtividade no lugar de Luta para o teste de ataque.</p>",
+      "value": "<p>Esta pequena faca em formato de meia lua possui uma pequena argola na extremidade do cabo. Nas mãos de alguém treinado, essa argola permite movimentos rápidos, capazes de surpreender qualquer oponente. A kimbata é uma arma <em>@UUID[Compendium.biblioteca-de-arton.herois-de-arton.Item.buPUnXDs7Y7qoY0p]{ocultável}</em> e <em>@UUID[Compendium.biblioteca-de-arton.herois-de-arton.Item.X9HVfaojOGNBsw6T]{surpreendente}</em>, mas é muito pequena para ser usada efetivamente sem treinamento adequado, por isso é uma arma exótica. Quando ataca uma criatura desprevenida com esta arma, você pode usar Furtividade no lugar de Luta para o teste de ataque.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 219)",
@@ -115,7 +115,7 @@
   },
   "effects": [
     {
-      "name": "Alvo Desprevenido",
+      "name": "Alvo desprevenido: usa Furtividade no lugar de Luta",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.herois-de-arton.Item.sCV6Lf5eWEItzCGu",
       "tint": "#ffffff",
@@ -173,6 +173,115 @@
         "lastModifiedBy": "kb3DAg2oEyOAvsQI"
       },
       "_key": "!items.effects!sCV6Lf5eWEItzCGu.93bkM7VrkUk0FKIK"
+    },
+    {
+      "name": "Kimbata (ocultável): +5 para ocultar a arma",
+      "origin": "Item.sCV6Lf5eWEItzCGu",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Ladinagem",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/sickles/sickle-blue-purple.webp",
+      "_id": "F7wKS6BsDCCAaRpX",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!sCV6Lf5eWEItzCGu.F7wKS6BsDCCAaRpX"
+    },
+    {
+      "name": "Surpreendente: alvo desprevenido contra este ataque (1 vez por cena, sacando como ação livre)",
+      "origin": "Item.sCV6Lf5eWEItzCGu",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/sickles/sickle-blue-purple.webp",
+      "_id": "Wlil065I75lpGTk9",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!sCV6Lf5eWEItzCGu.Wlil065I75lpGTk9"
     }
   ],
   "flags": {},

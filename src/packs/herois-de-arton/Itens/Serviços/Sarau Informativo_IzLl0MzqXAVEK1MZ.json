@@ -1,16 +1,92 @@
 {
   "name": "Sarau Informativo",
   "type": "tesouro",
-  "img": "systems/tormenta20/icons/itens/gerais/veleiro.webp",
+  "img": "icons/sundries/scrolls/scroll-bound-sealed-red-tan.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Em alguns lugares, é comum viajantes ou eruditos se reunirem para compartilhar as notícias da região. Passar algumas horas em um destes encontros permite se manter informado a respeito dos últimos acontecimentos. Role 1d4; você recebe o resultado dessa rolagem em d4 de auxílio. Até o fim da aventura, quando faz um teste de Conhecimento ou Nobreza, você pode gastar 1d4 e adicionar o resultado como bônus no teste (cumulativo com bônus de outros itens). Itens Superiores Novas Melhorias</p>",
+      "value": "<p style=\"text-align:justify\">Em alguns lugares, é comum viajantes ou eruditos se reunirem para compartilhar as notícias da região. Passar algumas horas em um destes encontros permite se manter informado a respeito dos últimos acontecimentos. Role 1d4; você recebe o resultado dessa rolagem em d4 de auxílio. Até o fim da aventura, quando faz um teste de Conhecimento ou Nobreza, você pode gastar 1d4 e adicionar o resultado como bônus no teste (cumulativo com bônus de outros itens).</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 239)"
+    "source": "T20 - Heróis de Arton (pág. 239)",
+    "preco": 150,
+    "espacos": 0,
+    "rolls": [
+      {
+        "name": "Quantidade de d4 de auxílio",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ]
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Sarau Informativo: +1d4 (gasta um dado de auxílio)",
+      "origin": "Item.IzLl0MzqXAVEK1MZ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Conhecimento;Nobreza",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/sundries/scrolls/scroll-bound-sealed-red-tan.webp",
+      "_id": "jMWQAbDYrtC08MFA",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "1d4",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!IzLl0MzqXAVEK1MZ.jMWQAbDYrtC08MFA"
+    }
+  ],
   "folder": "XtzSbGwhVpT82v3O",
   "sort": 0,
   "flags": {},

@@ -75,7 +75,7 @@
   },
   "effects": [
     {
-      "name": "Baba de Troll: Fornece +1d4 em um teste a sua escolha até o fim do dia.",
+      "name": "Baba de Troll: +1d4 em um teste (até o fim do dia)",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.herois-de-arton.Item.xNvPSSf7VpRqhm9f",
       "tint": "#ffffff",
@@ -84,7 +84,7 @@
           "onuse": true,
           "durationScene": false,
           "self": false,
-          "attack": false,
+          "attack": true,
           "skill": true,
           "ability": false,
           "power": false,
@@ -107,6 +107,12 @@
       },
       "disabled": true,
       "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "1d4",
+          "priority": null
+        },
         {
           "key": "roll",
           "mode": 2,
