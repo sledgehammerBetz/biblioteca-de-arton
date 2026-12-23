@@ -124,7 +124,7 @@
       "_key": "!items.effects!JHUrechE8lhSRyGQ.ZrtInOkmuWetzeSr"
     },
     {
-      "name": "(Apenas Devotos de Thwor): se o ataque for um acerto\ncrítico naturalmente, em vez do normal ele causa o efeito de um golpe de misericórdia (Tormenta20, p. 235).\nRequer 5º círculo.",
+      "name": "(Apenas Devotos de Thwor): se o ataque for um acerto crítico naturalmente, em vez do normal ele causa o efeito de um golpe de misericórdia (Tormenta20, p. 235). Requer 5º círculo.",
       "origin": "Item.JHUrechE8lhSRyGQ",
       "tint": "#ffffff",
       "flags": {
@@ -177,14 +177,14 @@
       "_key": "!items.effects!JHUrechE8lhSRyGQ.i45uDLW6QDYflsq6"
     },
     {
-      "name": "Execução de Thwor: Se for um crítico naturalmente, em vez disso seu multiplicador aumenta em +1.",
-      "origin": "Compendium.world.deuses-de-arton.Item.JHUrechE8lhSRyGQ",
+      "name": "Execução de Thwor: o próximo ataque no alvo é crítico",
+      "origin": "Item.JHUrechE8lhSRyGQ",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": true,
+          "self": false,
           "attack": true,
           "skill": false,
           "ability": false,
@@ -194,64 +194,11 @@
           "consumable": false,
           "items": "",
           "aumenta": false,
-          "custo": "0"
+          "custo": ""
         }
       },
       "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "BZX5YxHHe2fLzyD3",
-      "type": "base",
-      "system": {},
-      "changes": [],
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "coreVersion": "13.344",
-        "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1747865602868,
-        "modifiedTime": 1747866181952,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8",
-        "exportSource": null
-      },
-      "_key": "!items.effects!JHUrechE8lhSRyGQ.BZX5YxHHe2fLzyD3"
-    },
-    {
-      "name": "Execução de Thwor: Se acertar seu próximo ataque no alvo, ele se torna um acerto crítico.",
-      "origin": "Compendium.world.deuses-de-arton.Item.JHUrechE8lhSRyGQ",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": true,
-          "self": true,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "0"
-        }
-      },
-      "duration": {
-        "rounds": 1,
+        "rounds": null,
         "seconds": null,
         "startTime": null,
         "combat": null,
@@ -260,8 +207,8 @@
         "startTurn": null
       },
       "disabled": false,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "RjxnfAteWUXZLMeB",
+      "img": "icons/magic/death/skeleton-glow-yellow-black.webp",
+      "_id": "sWLJpV8xXuD477ZP",
       "type": "base",
       "system": {},
       "changes": [
@@ -269,7 +216,7 @@
           "key": "criticoM",
           "mode": 2,
           "value": "-20",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
@@ -279,15 +226,71 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1747865792304,
-        "modifiedTime": 1747866068601,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!JHUrechE8lhSRyGQ.RjxnfAteWUXZLMeB"
+      "_key": "!items.effects!JHUrechE8lhSRyGQ.sWLJpV8xXuD477ZP"
+    },
+    {
+      "name": "Execução de Thwor: foi crítico naturalmente (+1 no multiplicador)",
+      "origin": "Item.JHUrechE8lhSRyGQ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/death/skeleton-glow-yellow-black.webp",
+      "_id": "BkdCX4I7RdbjQzfl",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "criticoX",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!JHUrechE8lhSRyGQ.BkdCX4I7RdbjQzfl"
     }
   ],
   "folder": "r7V8hsgXfZeaNA03",
@@ -302,7 +305,7 @@
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Deuses de Arton (pág. 60)",
+    "source": "T20 - Deuses de Arton (pág. 61)",
     "ativacao": {
       "execucao": "move",
       "custo": 1,

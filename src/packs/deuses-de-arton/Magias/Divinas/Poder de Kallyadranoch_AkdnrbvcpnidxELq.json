@@ -17,11 +17,11 @@
           "ability": false,
           "power": false,
           "equipment": false,
-          "spell": true,
+          "spell": false,
           "consumable": false,
           "items": "",
           "aumenta": true,
-          "custo": ""
+          "custo": "2"
         }
       },
       "duration": {
@@ -40,11 +40,11 @@
           "key": "cd",
           "mode": 2,
           "value": "1",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "_stats": {
         "compendiumSource": null,
@@ -64,7 +64,7 @@
       "_key": "!items.effects!AkdnrbvcpnidxELq.uY2CxKP8uCGCC8WG"
     },
     {
-      "name": "(Apenas Devotos de Kallyadranoch): além do normal, criaturas que falhem nos testes de resistência contra suas habilidades mágicas sofrem uma condição baseada no tipo de dano. Ácido: vulnerável até o fim da cena. Eletricidade: atordoado por 1 rodada (apenas uma vez por cena). Fogo: em chamas e vulnerável enquanto estiver em chamas. Frio: lento até o fim da cena. Requer\n2° círculo.",
+      "name": "(Apenas Devotos de Kallyadranoch): além do normal, criaturas que falhem nos testes de resistência contra suas habilidades mágicas sofrem uma condição baseada no tipo de dano. Ácido: vulnerável até o fim da cena. Eletricidade: atordoado por 1 rodada (apenas uma vez por cena). Fogo: em chamas e vulnerável enquanto estiver em chamas. Frio: lento até o fim da cena. Requer 2° círculo.",
       "origin": "Item.AkdnrbvcpnidxELq",
       "tint": "#ffffff",
       "flags": {
@@ -95,7 +95,32 @@
       },
       "disabled": true,
       "_id": "mztYexoF4c1rAayZ",
-      "changes": [],
+      "changes": [
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "vulneravel",
+          "priority": null
+        },
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "atordoado",
+          "priority": null
+        },
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "emchamas",
+          "priority": null
+        },
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "lento",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": false,
       "statuses": [],
@@ -117,17 +142,28 @@
       "_key": "!items.effects!AkdnrbvcpnidxELq.mztYexoF4c1rAayZ"
     },
     {
-      "name": "Poder de Kallyadranoch",
-      "origin": "Compendium.world.deuses-de-arton.Item.AkdnrbvcpnidxELq",
+      "name": "Poder de Kallyadranoch: CD maior em magia de ácido, eletricidade, fogo ou frio",
+      "origin": "Item.AkdnrbvcpnidxELq",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
-          "durationScene": false
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
         "seconds": null,
         "startTime": null,
         "combat": null,
@@ -137,12 +173,12 @@
       },
       "disabled": false,
       "img": "icons/magic/symbols/rune-sigil-red-orange.webp",
-      "_id": "4gNpGbE4lSyUN7X7",
+      "_id": "YWazQPOkoSfeoao4",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.attributes.cd",
+          "key": "cd",
           "mode": 2,
           "value": "2",
           "priority": null
@@ -155,15 +191,71 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1747867962606,
-        "modifiedTime": 1747868061964,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!AkdnrbvcpnidxELq.4gNpGbE4lSyUN7X7"
+      "_key": "!items.effects!AkdnrbvcpnidxELq.YWazQPOkoSfeoao4"
+    },
+    {
+      "name": "Poder de Kallyadranoch: CD maior em poder de ácido, eletricidade, fogo ou frio",
+      "origin": "Item.AkdnrbvcpnidxELq",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/symbols/rune-sigil-red-orange.webp",
+      "_id": "SKjLnnUT61ZlcBc4",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!AkdnrbvcpnidxELq.SKjLnnUT61ZlcBc4"
     }
   ],
   "folder": "r7V8hsgXfZeaNA03",
@@ -178,7 +270,7 @@
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Deuses de Arton (pág. 60)",
+    "source": "T20 - Deuses de Arton (pág. 63)",
     "ativacao": {
       "execucao": "move",
       "custo": 1,
@@ -189,7 +281,7 @@
     "duracao": {
       "value": 1,
       "units": "turn",
-      "special": "cena, até ser descarregada"
+      "special": ""
     },
     "target": {
       "value": null,

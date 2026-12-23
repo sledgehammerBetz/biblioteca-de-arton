@@ -4,6 +4,10 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Deuses de Arton, categoria 5, Magias (23/12)**: revisadas as 29 magias.
+  - Corrigido: a página de 25 magias (61 a 65); Poder de Kallyadranoch não mudava a CD e o aprimoramento não cobrava PM; Fúria dos Antepassados não aumentava o dano; Instante Estoico não subia para RD 20; Infortúnio de Sszzaas não aumentava a penalidade; Escapatória de Hyninn somava +10 com o aprimoramento de cena; Toque de Megalokk anulava o próprio bônus em Intimidação; Execução de Thwor, Toque de Megalokk, Couraça de Allihanna, Escapatória e Frescor de Lena tinham opções que não chegavam a aparecer.
+  - Automação nova: condições dos aprimoramentos, imunidade a medo de Euforia de Valkaria, dois dados em Sorriso da Fortuna, PM temporário de Magia Dadivosa, luz e cone em Siroco de Azgher, dano por círculo em Traição Mágica.
+
 - **Deuses de Arton, categoria 4, Poderes concedidos e deuses menores (23/12)**: revisados os 63 poderes concedidos do livro, os 3 do Guia de Deuses Menores, as 16 dádivas e a Devoção Ampla.
   - Corrigido: Palavra de Poder não descontava o PM; Ferramentas da Guerra dava RD 2 o tempo todo; os bônus de dano de Armas da Selvageria, Imolação Sagrada e Ferramentas da Guerra não chegavam a ninguém; Exaltar Honra não reduzia Enganação; Adaga Noturna cobrava 1 PM por ataque em vez de por cena; Nimb rolava 2d6 em vez de 1d6 em cada coluna.
   - Automação nova: rolagens, botões e opções nos poderes que não tinham nenhum, entre eles Magia Caótica, O Dobro ou Nada, Barreira de Coral, Poder do Vínculo, Júbilo na Dor, Estouro da Trobada e quase todas as dádivas (as que crescem com o status divino têm um efeito por status).
