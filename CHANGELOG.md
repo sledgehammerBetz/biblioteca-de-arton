@@ -4,6 +4,11 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Deuses de Arton, categoria 4, Poderes concedidos e deuses menores (23/12)**: revisados os 63 poderes concedidos do livro, os 3 do Guia de Deuses Menores, as 16 dádivas e a Devoção Ampla.
+  - Corrigido: Palavra de Poder não descontava o PM; Ferramentas da Guerra dava RD 2 o tempo todo; os bônus de dano de Armas da Selvageria, Imolação Sagrada e Ferramentas da Guerra não chegavam a ninguém; Exaltar Honra não reduzia Enganação; Adaga Noturna cobrava 1 PM por ataque em vez de por cena; Nimb rolava 2d6 em vez de 1d6 em cada coluna.
+  - Automação nova: rolagens, botões e opções nos poderes que não tinham nenhum, entre eles Magia Caótica, O Dobro ou Nada, Barreira de Coral, Poder do Vínculo, Júbilo na Dor, Estouro da Trobada e quase todas as dádivas (as que crescem com o status divino têm um efeito por status).
+  - Links para os parceiros e familiares citados.
+
 - **Deuses de Arton, categoria 3, Opções de classe (23/12)**: revisadas as 20 Autoridades Eclesiásticas, os 36 fundamentalistas, a Linhagem Abençoada e a Mensagem de Paz.
   - Automação nova: as Autoridades não tinham nenhum efeito e ganharam bônus, opções, rolagens e botões conforme o deus; Mensagem de Paz ganhou o teste, as penalidades e os gastos de PM.
   - Item novo: Ícone da Fênix (Itens, Esotéricos), entregue pela Autoridade de Thyatis, pág. 23.

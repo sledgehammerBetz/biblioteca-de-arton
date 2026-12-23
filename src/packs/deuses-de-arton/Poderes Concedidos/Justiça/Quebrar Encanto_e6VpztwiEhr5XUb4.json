@@ -6,13 +6,13 @@
   "img": "systems/tormenta20/icons/poderes/concedidos-justica.webp",
   "system": {
     "description": {
-      "value": "<p>Você recebe +2 em testes de ataque para quebrar. Quando usa essa manobra, você pode gastar 2 PM. Se você acertar o ataque, o item e seu portador sofrem o efeito de Dissipar Magia, usando o resultado do teste de quebrar como teste de Misticismo e CD para resistir. [Magia]</p><p></p>",
+      "value": "<p>Você recebe +2 em testes de ataque para quebrar. Quando usa essa manobra, você pode gastar 2 PM. Se você acertar o ataque, o item e seu portador sofrem o efeito de @UUID[Compendium.tormenta20.magias.Item.rfTGYwrXLjcIAIP5]{Dissipar Magia}, usando o resultado do teste de quebrar como teste de Misticismo e CD para resistir. [Magia]</p><p></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "T20 - Deuses de Arton (pág. 47)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 2,
       "qtd": "",
       "condicao": "",
@@ -56,11 +56,12 @@
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Quebrar Encanto",
+      "name": "Quebrar Encanto: +2 no ataque para quebrar",
       "origin": "Item.e6VpztwiEhr5XUb4",
       "tint": "#ffffff",
       "flags": {
@@ -78,23 +79,6 @@
           "items": "",
           "aumenta": false,
           "custo": ""
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
         }
       },
       "duration": {
@@ -107,16 +91,16 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "D8ULFoN97qScgINe",
+      "img": "systems/tormenta20/icons/poderes/concedidos-justica.webp",
+      "_id": "wmqZM3Q1FLsakFQM",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.modificadores.ataque.cac",
+          "key": "ataque",
           "mode": 2,
           "value": "2",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
@@ -126,15 +110,13 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!e6VpztwiEhr5XUb4.D8ULFoN97qScgINe"
+      "_key": "!items.effects!e6VpztwiEhr5XUb4.wmqZM3Q1FLsakFQM"
     }
   ],
   "sort": 0,

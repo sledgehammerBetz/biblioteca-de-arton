@@ -56,11 +56,12 @@
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "(Apenas magias de fogo) criaturas que falhem na resistência ficam em chamas e lentas até apagarem as chamas.",
+      "name": "Proeminência Solar: quem falhar fica em chamas e lento (magia de fogo com resistência)",
       "origin": "Item.s0PHVCAgibfqGVOP",
       "tint": "#ffffff",
       "flags": {
@@ -78,23 +79,6 @@
           "items": "",
           "aumenta": false,
           "custo": "1"
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
         }
       },
       "duration": {
@@ -107,8 +91,8 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "cqe8Vg3mKLw5XpUD",
+      "img": "systems/tormenta20/icons/poderes/concedidos-deus-sol.webp",
+      "_id": "hrhfEO2BL8SmiJuw",
       "type": "base",
       "system": {},
       "changes": [],
@@ -119,15 +103,99 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!s0PHVCAgibfqGVOP.cqe8Vg3mKLw5XpUD"
+      "_key": "!items.effects!s0PHVCAgibfqGVOP.hrhfEO2BL8SmiJuw"
+    },
+    {
+      "name": "Em Chamas",
+      "origin": "Item.s0PHVCAgibfqGVOP",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/em-chamas.svg",
+      "_id": "8kJjfbWD9JZVNZky",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "emchamas"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!s0PHVCAgibfqGVOP.8kJjfbWD9JZVNZky"
+    },
+    {
+      "name": "Lento",
+      "origin": "Item.s0PHVCAgibfqGVOP",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/lento.svg",
+      "_id": "rXy1UDjfxYLktGWO",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "lento"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!s0PHVCAgibfqGVOP.rXy1UDjfxYLktGWO"
     }
   ],
   "sort": 0,

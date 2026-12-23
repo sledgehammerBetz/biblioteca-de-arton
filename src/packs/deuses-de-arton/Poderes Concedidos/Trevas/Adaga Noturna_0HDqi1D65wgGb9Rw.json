@@ -12,15 +12,15 @@
     },
     "source": "T20 - Deuses de Arton (pág. 42)",
     "ativacao": {
-      "execucao": "",
-      "custo": 0,
+      "execucao": "free",
+      "custo": 1,
       "qtd": "",
       "condicao": "",
       "special": ""
     },
     "duracao": {
       "value": 0,
-      "units": "",
+      "units": "scene",
       "special": ""
     },
     "target": {
@@ -56,17 +56,18 @@
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Adaga Noturna",
+      "name": "Adaga Noturna: +1d6 de frio com a arma de perfuração",
       "origin": "Item.0HDqi1D65wgGb9Rw",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
-          "durationScene": false,
+          "durationScene": true,
           "self": false,
           "attack": true,
           "skill": false,
@@ -77,28 +78,11 @@
           "consumable": false,
           "items": "",
           "aumenta": false,
-          "custo": "1"
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
+          "custo": ""
         }
       },
       "duration": {
-        "rounds": null,
+        "rounds": 1,
         "seconds": null,
         "startTime": null,
         "combat": null,
@@ -106,35 +90,33 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "EF2dnR3sdIhffrLa",
+      "disabled": false,
+      "img": "systems/tormenta20/icons/poderes/concedidos-trevas.webp",
+      "_id": "ul44LzPED8DqCHUP",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "1d6",
-          "priority": 0
+          "value": "1d6[frio]",
+          "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!0HDqi1D65wgGb9Rw.EF2dnR3sdIhffrLa"
+      "_key": "!items.effects!0HDqi1D65wgGb9Rw.ul44LzPED8DqCHUP"
     }
   ],
   "sort": 0,

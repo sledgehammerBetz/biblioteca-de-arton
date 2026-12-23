@@ -20,7 +20,7 @@
     },
     "duracao": {
       "value": 0,
-      "units": "",
+      "units": "scene",
       "special": ""
     },
     "target": {
@@ -51,13 +51,26 @@
     },
     "rolls": [
       {
-        "name": "Dano",
+        "name": "PV temporários",
         "key": "dano0",
         "type": "dano",
         "parts": [
           [
             "10",
             "curatpv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Dano da arma natural (trocar para corte ou perfuração se for o caso)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6 + @for",
+            "impacto",
             ""
           ]
         ],
@@ -70,11 +83,12 @@
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "+5 PV temporarios",
+      "name": "+5 PV temporários (custo total até sua Sabedoria)",
       "origin": "Item.TBNP8w61zBNETp8M",
       "tint": "#ffffff",
       "flags": {
@@ -92,23 +106,6 @@
           "items": "",
           "aumenta": true,
           "custo": "1"
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
         }
       },
       "duration": {
@@ -121,16 +118,16 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "asOoQ5tth2sd2kjC",
+      "img": "systems/tormenta20/icons/poderes/concedidos-natureza.webp",
+      "_id": "pW3dy8UrRQoLDHD9",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "dano",
-          "mode": 0,
+          "key": "dano0",
+          "mode": 2,
           "value": "5",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
@@ -140,15 +137,13 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!TBNP8w61zBNETp8M.asOoQ5tth2sd2kjC"
+      "_key": "!items.effects!TBNP8w61zBNETp8M.pW3dy8UrRQoLDHD9"
     }
   ],
   "sort": 300000,
