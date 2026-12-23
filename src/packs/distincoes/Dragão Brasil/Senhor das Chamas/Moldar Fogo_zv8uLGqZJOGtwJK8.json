@@ -5,14 +5,14 @@
   "img": "icons/magic/fire/flame-burning-campfire-red.webp",
   "system": {
     "description": {
-      "value": "<p><em>Para o senhor das chamas, o fogo pode assumir qualquer forma.</em></p><p>Você pode lançar Explosão de Chamas e Bola de Fogo como magias simuladas. Se tiver cinco poderes da distinção, também pode lançar Muralha Elemental (somente fogo) como uma magia simulada. Caso já tenha aprendido essas magias, seus custos diminuem em –1 PM (cumulativo com outros redutores de custo). Requisito: Labaredas.</p>",
+      "value": "<p><em>Para o senhor das chamas, o fogo pode assumir qualquer forma.</em></p><p>Você pode lançar @UUID[Compendium.tormenta20.magias.Item.PXR8dRhDk8Z0mtck]{Explosão de Chamas} e @UUID[Compendium.tormenta20.magias.Item.gcjCsjzpk2OtClSt]{Bola de Fogo} como magias simuladas. Se tiver cinco poderes da distinção, também pode lançar @UUID[Compendium.tormenta20.magias.Item.VqsjzRkQ9nA11XRD]{Muralha Elemental} (somente fogo) como uma magia simulada. Caso já tenha aprendido essas magias, seus custos diminuem em –1 PM (cumulativo com outros redutores de custo). Requisito: Labaredas.</p>",
       "unidentified": ""
     },
     "source": "Dragão Brasil #233 (pág. 43)",
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "SenhorChamas"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -44,9 +44,74 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Senhor das Chamas"
+    "subtipo": "Senhor das Chamas",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Moldar Fogo: já conhece a magia, –1 PM",
+      "origin": "Item.zv8uLGqZJOGtwJK8",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Explosão de Chamas;Bola de Fogo;Muralha Elemental",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+      "_id": "Wwio3l83xDygpSdj",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!zv8uLGqZJOGtwJK8.Wwio3l83xDygpSdj"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

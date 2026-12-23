@@ -13,13 +13,13 @@
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "CampeaoGuildas"
     ],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
     "ativacao": {
-      "custo": 2,
+      "custo": 0,
       "condicao": "",
       "execucao": "passive",
       "qtd": "",
@@ -43,11 +43,191 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Guilda dos Nobres: Nobreza (CD 20, custa 1 PM)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.nobr.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Campeão das Guildas"
+    "subtipo": "Campeão das Guildas",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Guerreiros: RD com armadura pesada",
+      "origin": "Item.31ZGvKR9XASsrqZt",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/metal/ingot-hammered-silver.webp",
+      "_id": "zqJ16s5Yr5EgSvdd",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.dano.bonus",
+          "mode": 2,
+          "value": "2 + @CampeaoGuildas2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!31ZGvKR9XASsrqZt.zqJ16s5Yr5EgSvdd"
+    },
+    {
+      "name": "Mineradores: escavação (metade do deslocamento)",
+      "origin": "Item.31ZGvKR9XASsrqZt",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/metal/ingot-hammered-silver.webp",
+      "_id": "DRvurbqSlFEB0s1C",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.burrow.bonus",
+          "mode": 2,
+          "value": "floor(@attributes.movement.walk.base/2)",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!31ZGvKR9XASsrqZt.DRvurbqSlFEB0s1C"
+    },
+    {
+      "name": "Mineradores: +2 em perícias no subterrâneo",
+      "origin": "Item.31ZGvKR9XASsrqZt",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/metal/ingot-hammered-silver.webp",
+      "_id": "6WFMSXR5EWQSfIIw",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!31ZGvKR9XASsrqZt.6WFMSXR5EWQSfIIw"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

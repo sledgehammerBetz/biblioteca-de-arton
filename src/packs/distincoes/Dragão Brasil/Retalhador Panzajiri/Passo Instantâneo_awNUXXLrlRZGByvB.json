@@ -12,7 +12,7 @@
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "RetalhadorPanzajiri"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -20,7 +20,7 @@
     "ativacao": {
       "custo": 1,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "free",
       "qtd": "",
       "special": ""
     },
@@ -42,11 +42,92 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Finta com Furtividade",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.furt.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Retalhador Panzajiri"
+    "subtipo": "Retalhador Panzajiri",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Passo Instantâneo: deslocamento +3m, +2 em Acrobacia",
+      "origin": "Item.awNUXXLrlRZGByvB",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/perception/silhouette-stealth-shadow.webp",
+      "_id": "D12uNtI6IN3jt6Wl",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk.bonus",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.acro.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!awNUXXLrlRZGByvB.D12uNtI6IN3jt6Wl"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

@@ -12,7 +12,7 @@
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "SenhorChamas"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -20,7 +20,7 @@
     "ativacao": {
       "custo": 1,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "free",
       "qtd": "",
       "special": ""
     },
@@ -33,7 +33,7 @@
       "units": "",
       "value": 0
     },
-    "alcance": "none",
+    "alcance": "short",
     "area": "",
     "efeito": "",
     "resistencia": {
@@ -42,11 +42,252 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Rajada: ataque (alcance curto)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.pont.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Rajada",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "2d6",
+            "fogo",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Rajada (dois outros poderes)",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "2d8",
+            "fogo",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Rajada (quatro outros poderes)",
+        "key": "dano3",
+        "type": "dano",
+        "parts": [
+          [
+            "2d10",
+            "fogo",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Senhor das Chamas"
+    "subtipo": "Senhor das Chamas",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Labaredas: +1d6 de fogo",
+      "origin": "Item.A47wN387T6mPuzWO",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+      "_id": "Ee4Lqv67mZZBYK3N",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d6[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!A47wN387T6mPuzWO.Ee4Lqv67mZZBYK3N"
+    },
+    {
+      "name": "Labaredas: +1d8 de fogo (dois outros poderes)",
+      "origin": "Item.A47wN387T6mPuzWO",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+      "_id": "PZyq2E2pNOeDCpCZ",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d8[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!A47wN387T6mPuzWO.PZyq2E2pNOeDCpCZ"
+    },
+    {
+      "name": "Labaredas: +1d10 de fogo (quatro outros poderes)",
+      "origin": "Item.A47wN387T6mPuzWO",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+      "_id": "ot000oDfYoYhpkCv",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d10[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!A47wN387T6mPuzWO.ot000oDfYoYhpkCv"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

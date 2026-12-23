@@ -13,13 +13,13 @@
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "IrmaoInseparavel"
     ],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
     "ativacao": {
-      "custo": 2,
+      "custo": 0,
       "condicao": "",
       "execucao": "passive",
       "qtd": "",
@@ -45,9 +45,81 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Irmão Inseparável"
+    "subtipo": "Irmão Inseparável",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Que Gracinha: soma a Sabedoria",
+      "origin": "Item.vPAOqYiKP4ZTUJ1F",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Enganação;Diplomacia",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/creatures/mammals/dog-husky-white-blue.webp",
+      "_id": "Em2Te7wtTIVo33Rq",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "@sab + @IrmaoInseparavel2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vPAOqYiKP4ZTUJ1F.Em2Te7wtTIVo33Rq"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

@@ -6,14 +6,14 @@
   "img": "icons/creatures/mammals/dog-husky-white-blue.webp",
   "system": {
     "description": {
-      "value": "<p><em>Seu companheiro age para ajudá-lo sempre que possível.</em></p><p style=\"text-align:justify\">O custo de seu poder Surto Heroico é reduzido em -2 PM. Além disso, você pode usar este poder duas vezes por rodada. Se fizer isso, uma das ações adicionais deve ser executada por seu companheiro inseparável. Ele usa as suas estatísticas, mas está limitado ao que uma criatura de sua espécie conseguiria fazer (por exemplo, um lobo não poderia arrombar uma fechadura ou lançar uma magia, mas poderia fazer um ataque corpo a corpo). Pré-requisitos: Elo Eterno, Surto Heroico.</p>",
+      "value": "<p><em>Seu companheiro age para ajudá-lo sempre que possível.</em></p><p style=\"text-align:justify\">O custo de seu poder @UUID[Compendium.tormenta20.poderes.Item.pGwlyl63wgYeqwrQ]{Surto Heroico} é reduzido em –2 PM. Além disso, você pode usar este poder duas vezes por rodada. Se fizer isso, uma das ações adicionais deve ser executada por seu companheiro inseparável. Ele usa as suas estatísticas, mas está limitado ao que uma criatura de sua espécie conseguiria fazer (por exemplo, um lobo não poderia arrombar uma fechadura ou lançar uma magia, mas poderia fazer um ataque corpo a corpo). Pré-requisitos: Elo Eterno, Surto Heroico.</p>",
       "unidentified": ""
     },
     "source": "Dragão Brasil #187 (pág. 68)",
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "IrmaoInseparavel"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -45,9 +45,74 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Irmão Inseparável"
+    "subtipo": "Irmão Inseparável",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Ação Fraterna: Surto Heroico, –2 PM",
+      "origin": "Item.YU3ov8c9vwA6xqPf",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Surto Heroico",
+          "aumenta": false,
+          "custo": "-2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/creatures/mammals/dog-husky-white-blue.webp",
+      "_id": "3D1QeFzv5BzCE3mP",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!YU3ov8c9vwA6xqPf.3D1QeFzv5BzCE3mP"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

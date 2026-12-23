@@ -12,7 +12,7 @@
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "GemeoTrovao"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -20,7 +20,7 @@
     "ativacao": {
       "custo": 1,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "move",
       "qtd": "",
       "special": ""
     },
@@ -33,20 +33,183 @@
       "units": "",
       "value": 0
     },
-    "alcance": "none",
+    "alcance": "short",
     "area": "",
     "efeito": "",
     "resistencia": {
-      "txt": "",
+      "txt": "Reflexos reduz o dano à metade e impede o empurrão",
       "pericia": "",
-      "atributo": "",
+      "atributo": "con",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Força para mover objetos",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "@con + @GemeoTrovao",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Teste de manobra",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.luta.value + @con",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Onda eletromagnética (por carga)",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "eletricidade",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Gêmeo do Trovão"
+    "subtipo": "Gêmeo do Trovão",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Onda: +1d6 por carga adicional",
+      "origin": "Item.vSVETMkaMgdFokgr",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
+      "_id": "adlYTTe3Uj6EAN1O",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "1d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vSVETMkaMgdFokgr.adlYTTe3Uj6EAN1O"
+    },
+    {
+      "name": "Atração e Repulsão: afeta criaturas com ferro no sangue",
+      "origin": "Item.vSVETMkaMgdFokgr",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
+      "_id": "aRW7gQBRQYGMFtiO",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vSVETMkaMgdFokgr.aRW7gQBRQYGMFtiO"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

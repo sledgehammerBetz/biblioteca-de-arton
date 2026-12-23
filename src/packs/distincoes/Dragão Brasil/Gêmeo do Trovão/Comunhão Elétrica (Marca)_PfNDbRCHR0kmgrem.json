@@ -11,9 +11,7 @@
     "source": "Dragão Brasil #233 (pág. 35)",
     "origin": "",
     "tags": [],
-    "rolltags": [
-      "Dragao"
-    ],
+    "rolltags": [],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
@@ -44,11 +42,24 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Gêmeo do Trovão"
+    "subtipo": "Gêmeo do Trovão",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Comunhão Elétrica: redução 10 (+5 por poder da distinção)",
+      "name": "Comunhão Elétrica: redução de eletricidade e vulnerabilidade a ácido",
       "origin": "Item.PfNDbRCHR0kmgrem",
       "tint": "#ffffff",
       "flags": {
@@ -58,41 +69,47 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "fxkiDO3zlJnOqnWo",
+      "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
+      "_id": "skTjqW5AsO6Gtewn",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.tracos.resistencias.eletricidade.bonus",
           "mode": 2,
-          "value": "10",
+          "value": "10 + 5 * @GemeoTrovao",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.resistencias.acido.vulnerabilidade",
+          "mode": 5,
+          "value": "true",
           "priority": null
         }
       ],
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!PfNDbRCHR0kmgrem.fxkiDO3zlJnOqnWo"
+      "_key": "!items.effects!PfNDbRCHR0kmgrem.skTjqW5AsO6Gtewn"
     }
   ],
   "sort": 0,

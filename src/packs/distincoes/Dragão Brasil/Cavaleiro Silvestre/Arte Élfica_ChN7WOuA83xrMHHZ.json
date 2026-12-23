@@ -13,7 +13,7 @@
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "CavaleiroSilvestre"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -21,7 +21,7 @@
     "ativacao": {
       "custo": 1,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "free",
       "qtd": "",
       "special": ""
     },
@@ -45,9 +45,128 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Cavaleiro Silvestre"
+    "subtipo": "Cavaleiro Silvestre",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Arte Élfica: +2 em testes de perícia",
+      "origin": "Item.ChN7WOuA83xrMHHZ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/nature/leaf-armor-scale-green.webp",
+      "_id": "xVyipsflCSxvS3VE",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.geral",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ChN7WOuA83xrMHHZ.xVyipsflCSxvS3VE"
+    },
+    {
+      "name": "Arte Élfica: +2 no bônus (limite: um a cada dois outros poderes)",
+      "origin": "Item.ChN7WOuA83xrMHHZ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/nature/leaf-armor-scale-green.webp",
+      "_id": "YLxCu7Kjx8ObfdaG",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.geral",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ChN7WOuA83xrMHHZ.YLxCu7Kjx8ObfdaG"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

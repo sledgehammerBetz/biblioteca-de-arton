@@ -13,7 +13,7 @@
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "CavaleiroSilvestre"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -45,9 +45,123 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Cavaleiro Silvestre"
+    "subtipo": "Cavaleiro Silvestre",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Defesa Ágil: proficiência com armaduras pesadas",
+      "origin": "Item.g1aTZQ1JOGyDrYrQ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/nature/leaf-armor-scale-green.webp",
+      "_id": "nKMZV7Lnb4SZZTuR",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.profArmaduras.value",
+          "mode": 2,
+          "value": "pes",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!g1aTZQ1JOGyDrYrQ.nKMZV7Lnb4SZZTuR"
+    },
+    {
+      "name": "Defesa Ágil: com armadura pesada (Destreza na Defesa, penalidade menor)",
+      "origin": "Item.g1aTZQ1JOGyDrYrQ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/nature/leaf-armor-scale-green.webp",
+      "_id": "g9VmrqZ3HCg4TwQ6",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "min(@des, 1 + @CavaleiroSilvestre2)",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.pda",
+          "mode": 2,
+          "value": "1 + @CavaleiroSilvestre2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!g1aTZQ1JOGyDrYrQ.g9VmrqZ3HCg4TwQ6"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

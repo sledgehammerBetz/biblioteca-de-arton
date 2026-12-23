@@ -12,7 +12,7 @@
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "SenhorChamas"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -37,16 +37,160 @@
     "area": "",
     "efeito": "",
     "resistencia": {
-      "txt": "",
+      "txt": "Reflexos evita o dano e a condição",
       "pericia": "",
-      "atributo": "",
+      "atributo": "con",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Labareda",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "fogo",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Labareda (dois outros poderes)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d8",
+            "fogo",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Labareda (quatro outros poderes)",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "1d10",
+            "fogo",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Senhor das Chamas"
+    "subtipo": "Senhor das Chamas",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Em Chamas: voo igual ao deslocamento",
+      "origin": "Item.PiId3PMq8ClmwtTg",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+      "_id": "MmZaYeKPsVtoCTPP",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.fly.bonus",
+          "mode": 2,
+          "value": "(@attributes.movement.walk.base)",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!PiId3PMq8ClmwtTg.MmZaYeKPsVtoCTPP"
+    },
+    {
+      "name": "Em Chamas",
+      "origin": "Item.PiId3PMq8ClmwtTg",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/em-chamas.svg",
+      "_id": "jPzT00ePXjRjwMVq",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "emchamas"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!PiId3PMq8ClmwtTg.jPzT00ePXjRjwMVq"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

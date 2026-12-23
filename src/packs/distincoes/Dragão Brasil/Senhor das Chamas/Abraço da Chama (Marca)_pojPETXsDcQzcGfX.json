@@ -11,9 +11,7 @@
     "source": "Dragão Brasil #233 (pág. 41)",
     "origin": "",
     "tags": [],
-    "rolltags": [
-      "Dragao"
-    ],
+    "rolltags": [],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
@@ -44,11 +42,24 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Senhor das Chamas"
+    "subtipo": "Senhor das Chamas",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Abraço da Chama: redução 10 (+5 por poder da distinção)",
+      "name": "Abraço da Chama: redução de fogo e vulnerabilidade a frio",
       "origin": "Item.pojPETXsDcQzcGfX",
       "tint": "#ffffff",
       "flags": {
@@ -58,41 +69,47 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "B0yzMYsDwiFABMig",
+      "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+      "_id": "rnTH0LAKKVpHqdJf",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.tracos.resistencias.fogo.bonus",
           "mode": 2,
-          "value": "10",
+          "value": "10 + 5 * @SenhorChamas",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.resistencias.frio.vulnerabilidade",
+          "mode": 5,
+          "value": "true",
           "priority": null
         }
       ],
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!pojPETXsDcQzcGfX.B0yzMYsDwiFABMig"
+      "_key": "!items.effects!pojPETXsDcQzcGfX.rnTH0LAKKVpHqdJf"
     }
   ],
   "sort": 0,

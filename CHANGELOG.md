@@ -4,6 +4,14 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Dragão Brasil: distinções e defeitos conhecidos (23/12)**:
+  - As 14 distinções da revista (pasta Dragão Brasil do pack `distincoes`) foram conferidas poder por poder e automatizadas: opções na janela de ataque, magia ou perícia, rolagens, botões no chat e custo em PM.
+  - Defeitos: Fúria Fria (Mestre da Fúria Fria) e Arsenal de Coral (Presa de Coral) diminuíam a margem de ameaça em vez de aumentar.
+  - Cada distinção conta só os próprios poderes. Antes 16 distinções usavam a mesma etiqueta (`Dragao`), e ter poderes de duas delas somava errado. Vale também para Cavaleiro Cerúleo; a Marca não conta mais.
+  - Acrobacia Aérea (Cavaleiro Cerúleo): o bônus na Defesa segue o número de poderes da distinção.
+  - Deslocamentos que não apareciam na ficha: Carta Clow: Alada, Andar pelas Paredes (Dobrador), Escavadeira, Andar no Ar, Empuxo e Urodelo.
+  - Bori Enredado: o +1 na CD virou opção ao lançar a magia. Afinidade Elemental (Místico): redução de 5 por círculo. Soro Supremo (Ameaças de Arton): os atributos passam a somar como bônus.
+
 - **Fim dos Tempos (Arcos 1 e 2), todas as categorias (23/12)**: revisão das 150 fichas da pasta `Fim dos Tempos` (pack `jornadas-heroicas`), dos 8 poderes do Cavaleiro da Redenção (pack `distincoes`) e 57 itens novos.
   - Atividades em Valkaria: 56 das 66 agora aplicam sozinhas os bônus em perícias, atributos, deslocamento e CD, com rolagem dos PV e PM temporários. O efeito vale enquanto a atividade estiver na ficha; apague-a no fim da aventura. As outras 10 dão magias, poderes ou imunidades e ficam só no texto. Página da Corrida corrigida (76).
   - Atividades em Vectora: rolagem de atributo (Cirurgia e Turismo Planar), recuperação da estadia luxuosa e opção do Passeio de Balão.
@@ -22,7 +30,7 @@ Da versão mais nova para a mais antiga.
 - **Guerra Artoniana, todas as categorias (23/12)**: revisão das 44 fichas da pasta `Guerra Artoniana` (pack `jornadas-heroicas`) e 17 itens novos.
   - Armas (Artefato de Cross, Carthalkan, Zakharin, Doutrinadora, Lâmina de Sangue, Violência, Ódio, Arco Élfico): bônus que valiam para todas as armas do personagem agora são da própria arma. Dano, margem e multiplicador já contam adamante, mitral e maciça; encantos com custo estão nas opções ao usar. O bônus de Carthalkan contra a margem estava invertido e a Zakharin causava +2d8 em vez de +4d8 contra finntroll.
   - Muralha com Defesa +11, penalidade –4, RD 5 e +1 em resistência. Armadura do Cavaleiro Morto era um "tesouro" e virou armadura de verdade (Defesa +13, penalidade –6).
-  - Braço Metálico: o +2 no ataque usava uma chave que o sistema não lê. Braço das Uivantes: o dano extra agora é de frio.
+  - Braço Metálico: o +2 no ataque foi refeito (sem mudança de valor). Braço das Uivantes: o dano extra agora é de frio.
   - Consumíveis com rolagens, condições e testes: Frango Assado Mágico, Rubromel, Essência de Mana Especial e Lágrimas do Carrasco.
   - Montarias (Grifo, Gárgula, Serpe) com um efeito completo por nível; ligue só um.
   - Parceiros: Alyssa piorava a margem de ameaça em vez de melhorar; o ataque de Ayleth não funcionava; Lothar, Nargom e Ayleth ganharam os níveis que alcançam mais tarde na campanha; Shivara com os dois dados, o ataque de 3 PM e o botão de início de combate.
@@ -122,7 +130,7 @@ Da versão mais nova para a mais antiga.
   - Todas ganharam a linha **Itens** do livro (só Desertor da Supremacia tinha), com link para os itens do sistema e da Biblioteca, e a página certa (470 a 479; antes quase todas diziam 472).
   - Barão Arruinado é de Trebuck (estava Khalifor). Querido Filho: faltava o verbo "recebe" no benefício.
   - Perícias que faltavam: Ofício (armeiro) em Anão de Armas, Armeiro Armado e Nobre Zakharoviano; Ofício (alquimista) em Aprendiz de Drogadora; Ofício (artesão) em Lenhador de Tollon. Proficiência com escudos em Andarilho Ubaneri, Desertor da Supremacia e Legionário, e com armas de fogo em Procurado.
-  - Desertor da Supremacia: o +2 no ataque usava uma chave que o sistema não lê; virou opção na janela de ataque. Nobre Zakharoviano dava sempre +2 PM; agora são +2 por patamar.
+  - Desertor da Supremacia: o +2 no ataque virou opção na janela de ataque. Nobre Zakharoviano dava sempre +2 PM; agora são +2 por patamar.
   - Troca de atributo da perícia (efeito desligado, para ligar se compensar): Duyshidakk Infiltrado, Emissário Ubaneri, Liricista de Lenórienn, Tradicionalista Svalano, Trapaceiro Ahleniense e Um com os Kami.
   - Automação nova: Aspirante a herói (um efeito por atributo), Aristocrata Dai’zenshi (PM temporários), Catador da Cidade Velha (botões de natação), Filhote da Revoada (dois dados por 1 PM), Barão Arruinado, Assistente Forense, Duplo Feérico, Estandarte Vivo, Membro do Principado, Nitamuraniano, Plebeu Arcano e Rebelde Agitador.
   - Alikunhá (Parceiro): texto repetido removido; cada elemento tem link para os tipos de parceiro.
