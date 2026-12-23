@@ -54,13 +54,13 @@
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Poder da Amizade: se estiver em alcance médio dele e vocês puderem, pelo menos, trocar olhares, você recebe +2 em todos os testes de perícia",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.66mD56QoSyx6vH76",
+      "name": "Poder da Amizade: +2 perto do amigo de fé (perícia)",
+      "origin": "Item.66mD56QoSyx6vH76",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -80,15 +80,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/classes/combatentes/codigo-heroi.webp",
+      "_id": "ER0kl7Vv6BCGmBTG",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "roll",
@@ -97,9 +101,6 @@
           "priority": null
         }
       ],
-      "_id": "R9T0St6vmqUxGicI",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -108,19 +109,74 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759354110951,
-        "modifiedTime": 1759354133355,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!66mD56QoSyx6vH76.R9T0St6vmqUxGicI"
+      "_key": "!items.effects!66mD56QoSyx6vH76.ER0kl7Vv6BCGmBTG"
     },
     {
-      "name": "Poder da Amizade: o custo de suas habilidades que tenham ele como alvo diminui em –1 PM",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.66mD56QoSyx6vH76",
+      "name": "Poder da Amizade: +2 perto do amigo de fé (ataque)",
+      "origin": "Item.66mD56QoSyx6vH76",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/classes/combatentes/codigo-heroi.webp",
+      "_id": "uRKqGDOp0jHU9Y6M",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!66mD56QoSyx6vH76.uRKqGDOp0jHU9Y6M"
+    },
+    {
+      "name": "Poder da Amizade: –1 PM, o alvo é o amigo de fé (poder)",
+      "origin": "Item.66mD56QoSyx6vH76",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -140,19 +196,20 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
-      "_id": "oZLvNRgoNdw3QojN",
+      "img": "systems/tormenta20/icons/poderes/classes/combatentes/codigo-heroi.webp",
+      "_id": "LR8lPjd7ElYmU0tm",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -161,14 +218,110 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759354154925,
-        "modifiedTime": 1759354163733,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!66mD56QoSyx6vH76.oZLvNRgoNdw3QojN"
+      "_key": "!items.effects!66mD56QoSyx6vH76.LR8lPjd7ElYmU0tm"
+    },
+    {
+      "name": "Poder da Amizade: –1 PM, o alvo é o amigo de fé (magia)",
+      "origin": "Item.66mD56QoSyx6vH76",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/classes/combatentes/codigo-heroi.webp",
+      "_id": "kur0QKy5AUu99rYk",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!66mD56QoSyx6vH76.kur0QKy5AUu99rYk"
+    },
+    {
+      "name": "Poder da Amizade: o amigo de fé morreu, –1 PM por nível (até o fim da aventura)",
+      "origin": "Item.66mD56QoSyx6vH76",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/classes/combatentes/codigo-heroi.webp",
+      "_id": "xb6pGsdsBXhRtXWB",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pm.bonus.total",
+          "mode": 2,
+          "value": "@nivel * -1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!66mD56QoSyx6vH76.xb6pGsdsBXhRtXWB"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

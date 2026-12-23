@@ -5,7 +5,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Você se torna imune a medo (se já for imune, em vez disso recebe +2 em Vontade). Além disso, uma vez por cena envolvendo um perigo, você pode substituir um teste de perícia por um teste de Vontade.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 51)",
     "ativacao": {
@@ -28,7 +29,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Vontade no lugar da perícia",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.vont.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "concedido",
     "subtipo": "Zakharov, o Deus da Bravura",
     "origin": "",
@@ -36,42 +51,96 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
   "effects": [
     {
-      "name": "Irmão da Coragem - Se Imune a Medo",
-      "img": "icons/skills/melee/unarmed-punch-fist-yellow-red.webp",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.coIIPoIbe2EaGnUA",
+      "name": "Irmão da Coragem: imunidade a medo",
+      "origin": "Item.coIIPoIbe2EaGnUA",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "JAZaoYVA6vUggX5r",
+      "img": "icons/skills/melee/unarmed-punch-fist-yellow-red.webp",
+      "_id": "i86sk92SVNHOcrY4",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.ic.value",
+          "mode": 2,
+          "value": "medo",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!coIIPoIbe2EaGnUA.i86sk92SVNHOcrY4"
+    },
+    {
+      "name": "Irmão da Coragem: já era imune a medo, +2 em Vontade",
+      "origin": "Item.coIIPoIbe2EaGnUA",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/melee/unarmed-punch-fist-yellow-red.webp",
+      "_id": "OQF0JnExkslA0MIP",
       "type": "base",
       "system": {},
       "changes": [
@@ -90,14 +159,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
         "systemVersion": "1.5.002",
-        "createdTime": 1749567513206,
-        "modifiedTime": 1749567558202,
-        "lastModifiedBy": "m4L6HpvCyTrpt8Q3"
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!coIIPoIbe2EaGnUA.JAZaoYVA6vUggX5r"
+      "_key": "!items.effects!coIIPoIbe2EaGnUA.OQF0JnExkslA0MIP"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

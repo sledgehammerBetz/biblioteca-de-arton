@@ -5,7 +5,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Você pode gastar 2 PM para que uma parte de seu corpo assuma uma forma animalesca até você ficar inconsciente ou escolher encerrá-la (uma ação livre). Quando faz isso, você recebe dois benefícios a sua escolha entre os seguintes: uma arma natural à sua escolha (dano 1d6, crítico x2, a sua escolha entre corte, impacto ou perfuração); +1 passo de dano em uma de suas armas naturais; +2 na Defesa; +6m de deslocamento; deslocamento de natação 9m; faro; ou +5 em Atletismo e Fortitude.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 51)",
     "ativacao": {
@@ -28,7 +29,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Arma natural (crítico x2)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6 + @for",
+            "corte",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "concedido",
     "subtipo": "Zadbblein, a Dragoa-Rainha das Florestas",
     "origin": "",
@@ -36,9 +51,385 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Natureza Gloriosa: +2 na Defesa",
+      "origin": "Item.8YAkSXbaV3Fg2x4U",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/commodities/materials/plant-branch-brown-green.webp",
+      "_id": "Cdt2EGxRalh385aU",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!8YAkSXbaV3Fg2x4U.Cdt2EGxRalh385aU"
+    },
+    {
+      "name": "Natureza Gloriosa: +6m de deslocamento",
+      "origin": "Item.8YAkSXbaV3Fg2x4U",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/commodities/materials/plant-branch-brown-green.webp",
+      "_id": "Hd22EfBmF0M8Rb6e",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk.bonus",
+          "mode": 2,
+          "value": "6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!8YAkSXbaV3Fg2x4U.Hd22EfBmF0M8Rb6e"
+    },
+    {
+      "name": "Natureza Gloriosa: natação 9m",
+      "origin": "Item.8YAkSXbaV3Fg2x4U",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/commodities/materials/plant-branch-brown-green.webp",
+      "_id": "FyIzbLVY8I4aC0nG",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.swim.base",
+          "mode": 4,
+          "value": "9",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!8YAkSXbaV3Fg2x4U.FyIzbLVY8I4aC0nG"
+    },
+    {
+      "name": "Natureza Gloriosa: faro",
+      "origin": "Item.8YAkSXbaV3Fg2x4U",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/commodities/materials/plant-branch-brown-green.webp",
+      "_id": "2V2ycN5rSMd3hWUX",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.sentidos.value",
+          "mode": 2,
+          "value": "faro",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!8YAkSXbaV3Fg2x4U.2V2ycN5rSMd3hWUX"
+    },
+    {
+      "name": "Natureza Gloriosa: +5 em Atletismo e Fortitude",
+      "origin": "Item.8YAkSXbaV3Fg2x4U",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/commodities/materials/plant-branch-brown-green.webp",
+      "_id": "3fFHPOot5LobH6y8",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.atle.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.fort.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!8YAkSXbaV3Fg2x4U.3fFHPOot5LobH6y8"
+    },
+    {
+      "name": "Arma natural: dano de impacto",
+      "origin": "Item.8YAkSXbaV3Fg2x4U",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/materials/plant-branch-brown-green.webp",
+      "_id": "DO4g3TY5nSKeorab",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "impacto",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!8YAkSXbaV3Fg2x4U.DO4g3TY5nSKeorab"
+    },
+    {
+      "name": "Arma natural: dano de perfuração",
+      "origin": "Item.8YAkSXbaV3Fg2x4U",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/materials/plant-branch-brown-green.webp",
+      "_id": "fMoPuKwAhyuqhay0",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "perfuracao",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!8YAkSXbaV3Fg2x4U.fMoPuKwAhyuqhay0"
+    }
+  ],
   "folder": "tIYrkOjA47ak410s",
   "flags": {},
   "_stats": {

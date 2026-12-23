@@ -5,7 +5,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Você pode gastar uma ação de movimento e 1 PM para forçar uma criatura em alcance curto a fazer um teste de Fortitude (CD Car). Se falhar, a criatura fica atordoada por 1 rodada (apenas uma vez por cena). Se você já tiver esta habilidade, em vez disso ela passa a afetar criaturas a sua escolha em alcance curto e a CD para resistir a ela aumenta em +2.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 19)",
     "ativacao": {
@@ -21,12 +22,12 @@
       "special": ""
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "resistencia": {
       "pericia": "",
-      "atributo": "",
+      "atributo": "car",
       "bonus": 0,
-      "txt": ""
+      "txt": "Fortitude evita"
     },
     "rolls": [],
     "tipo": "concedido",
@@ -36,13 +37,30 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
   "effects": [
     {
       "name": "Atordoado",
-      "img": "systems/tormenta20/icons/conditions/atordoado.svg",
-      "origin": null,
+      "origin": "Item.26mqgcptz6gDRESE",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -52,26 +70,94 @@
         }
       },
       "duration": {
-        "rounds": null,
+        "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "P81QuOaJxyp0FjUz",
+      "img": "systems/tormenta20/icons/conditions/atordoado.svg",
+      "_id": "AHyG7VP4jmBhjZKk",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "atordoado"
       ],
       "sort": 0,
-      "_key": "!items.effects!26mqgcptz6gDRESE.P81QuOaJxyp0FjUz"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!26mqgcptz6gDRESE.AHyG7VP4jmBhjZKk"
+    },
+    {
+      "name": "Já tinha esta habilidade: +2 na CD, criaturas à escolha",
+      "origin": "Item.26mqgcptz6gDRESE",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/control/hypnosis-mesmerism-eye.webp",
+      "_id": "8v68j8ZfXg7595JX",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!26mqgcptz6gDRESE.8v68j8ZfXg7595JX"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

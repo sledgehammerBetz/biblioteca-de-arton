@@ -5,7 +5,8 @@
   "system": {
     "description": {
       "value": "<p>Você recebe proficiência em tridente e recebe +1 em testes de ataque e na margem de ameaça com essa arma. Se já for proficiente em tridente, seu dano aumenta em um passo.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 46)",
     "ativacao": {
@@ -36,13 +37,30 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
   "effects": [
     {
-      "name": "Arsenal do Oceano",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.oxBbtdPIxqQ0ZSxm",
+      "name": "Arsenal do Oceano: +1 no ataque e na margem de ameaça",
+      "origin": "Item.oxBbtdPIxqQ0ZSxm",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -56,34 +74,93 @@
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Tridente",
           "aumenta": false,
           "custo": ""
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "_id": "eaoMDqLkynanzAo3",
+      "disabled": true,
+      "img": "icons/weapons/polearms/trident-ice-blue.webp",
+      "_id": "MLSd1P8KKdZDbXNB",
       "type": "base",
       "system": {},
       "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
         {
           "key": "criticoM",
           "mode": 2,
           "value": "-1",
           "priority": null
-        },
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!oxBbtdPIxqQ0ZSxm.MLSd1P8KKdZDbXNB"
+    },
+    {
+      "name": "Arsenal do Oceano: já era proficiente, +1 passo de dano",
+      "origin": "Item.oxBbtdPIxqQ0ZSxm",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Tridente",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/polearms/trident-ice-blue.webp",
+      "_id": "MbluJy6uj0CrLZhm",
+      "type": "base",
+      "system": {},
+      "changes": [
         {
-          "key": "ataque",
-          "mode": 2,
+          "key": "passos",
+          "mode": 0,
           "value": "1",
           "priority": null
         }
@@ -96,14 +173,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
         "systemVersion": "1.5.002",
-        "createdTime": 1749566533263,
-        "modifiedTime": 1749566640596,
-        "lastModifiedBy": "m4L6HpvCyTrpt8Q3"
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!oxBbtdPIxqQ0ZSxm.eaoMDqLkynanzAo3"
+      "_key": "!items.effects!oxBbtdPIxqQ0ZSxm.MbluJy6uj0CrLZhm"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

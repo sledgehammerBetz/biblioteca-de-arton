@@ -5,11 +5,12 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Você pode gastar 2 PM para escolher um oponente em alcance curto e receber +2 em testes de ataque e rolagens de dano contra ele até o fim da cena. Se atacar outro oponente, o bônus termina. Se tiver a habilidade Duelo, em vez disso seu custo diminui em –1 PM.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 17)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 2,
       "qtd": "",
       "condicao": "",
@@ -21,7 +22,7 @@
       "special": ""
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "resistencia": {
       "pericia": "",
       "atributo": "",
@@ -36,71 +37,35 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
   "effects": [
     {
-      "name": "Marcar Inimigo",
-      "img": "icons/skills/melee/swords-parry-block-blue.webp",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.3RMGA6wHETw3kln9",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "_id": "rH27CiYniKcRVcWl",
-      "type": "base",
-      "system": {},
-      "changes": [],
-      "description": "",
-      "transfer": false,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.344",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
-        "createdTime": 1749063687992,
-        "modifiedTime": 1749063724256,
-        "lastModifiedBy": "m4L6HpvCyTrpt8Q3"
-      },
-      "_key": "!items.effects!3RMGA6wHETw3kln9.rH27CiYniKcRVcWl"
-    },
-    {
-      "name": "Um Contra Um: +2 em testes de ataque e rolagens de dano contra ele até o fim da cena.",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.3RMGA6wHETw3kln9",
+      "name": "Um Contra Um: +2 no ataque e no dano contra o oponente escolhido",
+      "origin": "Item.3RMGA6wHETw3kln9",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
-          "durationScene": false,
+          "durationScene": true,
           "self": false,
           "attack": true,
           "skill": false,
@@ -115,53 +80,51 @@
         }
       },
       "duration": {
+        "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "LTuYri2XwOCD5Uzh",
+      "img": "icons/skills/melee/swords-parry-block-blue.webp",
+      "_id": "IIEXhkWSBQoogQeH",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "dano",
-          "mode": 2,
-          "value": "2",
-          "priority": 0
-        },
-        {
           "key": "ataque",
           "mode": 2,
           "value": "2",
-          "priority": 0
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
         "systemVersion": "1.5.002",
-        "createdTime": 1749063760772,
-        "modifiedTime": 1759355032758,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!3RMGA6wHETw3kln9.LTuYri2XwOCD5Uzh"
+      "_key": "!items.effects!3RMGA6wHETw3kln9.IIEXhkWSBQoogQeH"
     },
     {
-      "name": "Um Contra Um: Se tiver a habilidade Duelo, em vez disso seu custo diminui em –1 PM.",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.3RMGA6wHETw3kln9",
+      "name": "Um Contra Um: já tem Duelo, –1 PM",
+      "origin": "Item.3RMGA6wHETw3kln9",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -175,25 +138,26 @@
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Duelo",
           "aumenta": false,
           "custo": "-1"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
-      "_id": "DPoPaCqIk5jzcZpz",
+      "img": "icons/skills/melee/swords-parry-block-blue.webp",
+      "_id": "85oDsTHtA0j0E8Nu",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -202,14 +166,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759355049032,
-        "modifiedTime": 1759355054073,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!3RMGA6wHETw3kln9.DPoPaCqIk5jzcZpz"
+      "_key": "!items.effects!3RMGA6wHETw3kln9.85oDsTHtA0j0E8Nu"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

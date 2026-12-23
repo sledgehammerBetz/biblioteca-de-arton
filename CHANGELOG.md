@@ -4,6 +4,13 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Guia de Deuses Menores, poderes concedidos (23/12)**: revisados os 60 poderes de `guia-de-deuses-menores`, um para cada deus do livro. Não falta nenhum.
+  - **Estava errado**: Jogada Decisiva (somava +1 por patamar em vez de +2 e cobrava PM em dobro), Investida Tempestade (PM em dobro), Ego e Inspiração Concedida (o bônus não entrava no teste), Selvageria Marcial (chave inexistente), Sono Reparador (opção não aparecia), Irmão da Coragem (+2 em Vontade ligado para todos; faltava a imunidade a medo), Igual ao Lar (+1 em perícias sempre ligado), Chamado da Colmeia (o teste é Reflexos, não Fortitude), Alcançar os Céus (os +3m por PM não somavam).
+  - **Bônus com condição**: Arsenal do Oceano só aparece com tridente; Espadachim Divino, Ginete Altivo e Um Contra Um deixaram de vir marcados em todo ataque.
+  - **Botões novos**: Bolha Hídrica, Casco de Tartaruga, Conjurar Cristal, Manutenção Sagrada, Etiqueta à Toda Hora, Natureza Gloriosa, Revoada de Texugos, Pé na Estrada (com as imunidades) e Bênção do Frio (Enredado).
+  - **Opções novas**: Disparo Sublime (crítico), Medo Verdadeiro, Dom de Armadilheiro e Inimigo dos Deuses (+2 na CD), Salto Anurídeo, Liberdade das Montanhas (dois dados), Poder da Amizade e –1 PM limitado à magia certa nos poderes que ensinam magia.
+  - **Proficiências e perícias**: Alimento da Alma, Armas e Espólios, Pólvora Sagrada, Canção Divina (Sabedoria em Atuação) e Véu de Toris (sem penalidade de armadura).
+
 - **Deuses de Arton, categoria 9, Distinções (23/12)**: revisados os 197 itens de `distincoes` (pasta Deuses de Arton), das 23 distinções do livro.
   - **Item novo**: "Montaria: Birrotor Henshin" (pasta Herói Henshin, p. 101), ligado ao poder Montaria Especial.
   - **CD que não mudava**: Quem Ri Por Último, Êxtase da Dançarina, Traçar Perfil, Autoridade Divina, Evolução Espiritual e Ira Dracônica usavam uma chave sem efeito em personagem; viraram opções ao usar.

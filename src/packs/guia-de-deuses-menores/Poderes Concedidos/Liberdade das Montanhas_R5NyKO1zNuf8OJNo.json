@@ -56,13 +56,71 @@
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Liberdade das Montanhas: se você estiver em terreno elevado, recebe +2 em testes de perícia contra criaturas em terreno inferior.",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.R5NyKO1zNuf8OJNo",
+      "name": "Liberdade das Montanhas: escalar com dois dados, usa o melhor",
+      "origin": "Item.R5NyKO1zNuf8OJNo",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Atletismo",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/classes/combatentes/durao.webp",
+      "_id": "xfyfQIKWfjaS7PUS",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 0,
+          "value": "kh",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!R5NyKO1zNuf8OJNo.xfyfQIKWfjaS7PUS"
+    },
+    {
+      "name": "Liberdade das Montanhas: +2 contra criatura em terreno inferior (perícia)",
+      "origin": "Item.R5NyKO1zNuf8OJNo",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -82,15 +140,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/classes/combatentes/durao.webp",
+      "_id": "kcRjrom9rIfCdqFo",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "roll",
@@ -99,9 +161,6 @@
           "priority": null
         }
       ],
-      "_id": "j40dUiWlfU1rddQ1",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -110,14 +169,70 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759359477375,
-        "modifiedTime": 1759359484359,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!R5NyKO1zNuf8OJNo.j40dUiWlfU1rddQ1"
+      "_key": "!items.effects!R5NyKO1zNuf8OJNo.kcRjrom9rIfCdqFo"
+    },
+    {
+      "name": "Liberdade das Montanhas: +2 contra criatura em terreno inferior (ataque)",
+      "origin": "Item.R5NyKO1zNuf8OJNo",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/classes/combatentes/durao.webp",
+      "_id": "LXCskHWq8HBL55wC",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!R5NyKO1zNuf8OJNo.LXCskHWq8HBL55wC"
     }
   ],
   "sort": 5200000,

@@ -45,7 +45,7 @@
       "pericia": "",
       "atributo": "sab",
       "bonus": 0,
-      "txt": ""
+      "txt": "Fortitude evita imóvel"
     },
     "rolls": [],
     "tipo": "concedido",
@@ -54,12 +54,13 @@
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Bênção do Frio",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.SsosgzmonXoYLXfR",
+      "name": "Bênção do Frio: redução de frio 5",
+      "origin": "Item.SsosgzmonXoYLXfR",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -78,7 +79,7 @@
       },
       "disabled": false,
       "img": "systems/tormenta20/icons/poderes/classes/conjuradores/linhagem-draconica.webp",
-      "_id": "j4ynqaa9M3R1ZNZP",
+      "_id": "19071tmgxs6CvIJC",
       "type": "base",
       "system": {},
       "changes": [
@@ -96,20 +97,17 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1748362295253,
-        "modifiedTime": 1748362533067,
-        "lastModifiedBy": "m4L6HpvCyTrpt8Q3",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!SsosgzmonXoYLXfR.j4ynqaa9M3R1ZNZP"
+      "_key": "!items.effects!SsosgzmonXoYLXfR.19071tmgxs6CvIJC"
     },
     {
-      "name": "Imóvel",
-      "img": "systems/tormenta20/icons/conditions/imovel.svg",
-      "origin": null,
+      "name": "Enredado",
+      "origin": "Item.SsosgzmonXoYLXfR",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -119,26 +117,79 @@
         }
       },
       "duration": {
-        "rounds": null,
+        "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "wpeykSH21RlsTcpJ",
+      "img": "systems/tormenta20/icons/conditions/enredado.svg",
+      "_id": "k1QGAybDsP2n247q",
       "type": "base",
       "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "enredado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!SsosgzmonXoYLXfR.k1QGAybDsP2n247q"
+    },
+    {
+      "name": "Imóvel",
+      "origin": "Item.SsosgzmonXoYLXfR",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/imovel.svg",
+      "_id": "bIrVg5VFrpMLhEtp",
+      "type": "base",
+      "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "imovel"
       ],
       "sort": 0,
-      "_key": "!items.effects!SsosgzmonXoYLXfR.wpeykSH21RlsTcpJ"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!SsosgzmonXoYLXfR.bIrVg5VFrpMLhEtp"
     }
   ],
   "folder": "tIYrkOjA47ak410s",

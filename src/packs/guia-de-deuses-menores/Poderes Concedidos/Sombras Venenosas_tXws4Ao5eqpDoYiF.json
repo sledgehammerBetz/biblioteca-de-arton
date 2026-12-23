@@ -5,7 +5,8 @@
   "system": {
     "description": {
       "value": "<p>Você pode gastar uma ação de movimento e 1 PM para envenenar uma arma que esteja usando. A arma causa perda de 1d12 PV por veneno. O veneno dura até você acertar um ataque ou até o fim da cena (o que acontecer primeiro). Além disso, se estiver em uma área de escuridão, a CD para resistir aos seus venenos aumenta em +2 e a perda de vida deles aumenta em +2 por dado.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Guia de Deuses Menores (pág. 35)",
     "ativacao": {
@@ -36,13 +37,30 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": "",
+    "area": ""
   },
   "effects": [
     {
-      "name": "Sombras Venenosas",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.tXws4Ao5eqpDoYiF",
+      "name": "Sombras Venenosas: veneno, perda de 1d12 PV",
+      "origin": "Item.tXws4Ao5eqpDoYiF",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -62,23 +80,24 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "hsxQWI5nQ8w5vO54",
+      "img": "icons/magic/unholy/hand-weapon-glow-black-green.webp",
+      "_id": "TbnzJDYBwZWUpOry",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "1d12",
+          "value": "1d12[perda]",
           "priority": null
         }
       ],
@@ -90,19 +109,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
         "systemVersion": "1.5.002",
-        "createdTime": 1749562942438,
-        "modifiedTime": 1749563043459,
-        "lastModifiedBy": "m4L6HpvCyTrpt8Q3"
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!tXws4Ao5eqpDoYiF.hsxQWI5nQ8w5vO54"
+      "_key": "!items.effects!tXws4Ao5eqpDoYiF.TbnzJDYBwZWUpOry"
     },
     {
-      "name": "Sombras Venenosas - Na Escuridão",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-deuses-menores.Item.tXws4Ao5eqpDoYiF",
+      "name": "Sombras Venenosas: na escuridão, perda de 1d12+2 PV",
+      "origin": "Item.tXws4Ao5eqpDoYiF",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -122,23 +138,30 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "ZMb9pvf5cNR4gBXy",
+      "img": "icons/magic/unholy/hand-weapon-glow-black-green.webp",
+      "_id": "gFwUNn92we8eoTk9",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "+2",
+          "value": "1d12[perda]",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2[perda]",
           "priority": null
         }
       ],
@@ -150,14 +173,76 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
         "systemVersion": "1.5.002",
-        "createdTime": 1749562971389,
-        "modifiedTime": 1749562997759,
-        "lastModifiedBy": "m4L6HpvCyTrpt8Q3"
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!tXws4Ao5eqpDoYiF.ZMb9pvf5cNR4gBXy"
+      "_key": "!items.effects!tXws4Ao5eqpDoYiF.gFwUNn92we8eoTk9"
+    },
+    {
+      "name": "Sombras Venenosas: veneno na escuridão, +2 na CD e +2 por dado",
+      "origin": "Item.tXws4Ao5eqpDoYiF",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": true,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/unholy/hand-weapon-glow-black-green.webp",
+      "_id": "yBjL80NHX5QKWyIA",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "d*2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!tXws4Ao5eqpDoYiF.yBjL80NHX5QKWyIA"
     }
   ],
   "folder": "tIYrkOjA47ak410s",
