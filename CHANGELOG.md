@@ -4,6 +4,10 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Deuses de Arton, categoria 2, Frade (23/12)**: revisadas a classe, as 5 habilidades e os 26 poderes.
+  - Corrigido: Ampliar Sacrário cobrava 2 PM (o livro não cobra); Versiculário somava 1 PM ao custo da magia em vez de descontar; Sacrário da Erudição estava como ação de movimento (é padrão); Mago Branco já vinha marcado em toda magia.
+  - Automação nova: área, alcance e duração em todos os sacrários; cura, dano e perda de vida nos da Misericórdia, da Verdade e do Ocaso; botões ou opções no das Sombras e no do Compartilhamento, em Bênção Fortalecedora, Canto Monástico, Estudante Diligente, Teologia Aplicada e Solo Santificado.
+
 - **Deuses de Arton, categoria 1, Raças (23/12)**: revisadas as 22 heranças de suraggel e o Chassi Dourado. Os textos estavam certos.
   - Automação nova: Drashantyr (+1 PM e as seis reduções), Al-Gazara (sorteio e atributo), Deathok, Pelágia, Pyra, Skerry e Werra (proficiência); Arbória e Chacina ganharam as formas em botões, com custo e dano.
   - Corrigido: o dano de luz do Chassi Dourado não funcionava; Solaris e Sombria davam o bônus o tempo todo e agora se ligam de dia ou à noite, com a versão de +2; a redução de custo de Arbória e Chacina só aparece em Forma Selvagem.

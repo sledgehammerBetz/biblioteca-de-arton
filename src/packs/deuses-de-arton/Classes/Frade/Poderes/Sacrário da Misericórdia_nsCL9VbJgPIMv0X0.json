@@ -20,7 +20,7 @@
     },
     "duracao": {
       "value": 0,
-      "units": "",
+      "units": "sust",
       "special": ""
     },
     "target": {
@@ -42,21 +42,36 @@
     "efeito": "",
     "alcance": "short",
     "alvo": "",
-    "area": "raio 3m",
+    "area": "esfera de 3m de raio",
     "resistencia": {
       "pericia": "",
       "atributo": "",
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Cura (início dos seus turnos)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "5 + @sab",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Frade",
     "origin": "",
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [],
   "sort": 2200000,

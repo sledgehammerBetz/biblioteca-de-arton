@@ -20,7 +20,7 @@
     },
     "duracao": {
       "value": 0,
-      "units": "",
+      "units": "scene",
       "special": ""
     },
     "target": {
@@ -42,21 +42,36 @@
     "efeito": "",
     "alcance": "short",
     "alvo": "",
-    "area": "raio 3m",
+    "area": "esfera de 3m de raio",
     "resistencia": {
       "pericia": "",
       "atributo": "",
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Dano (2d6 por círculo)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "(2*@circulo)d6",
+            "psiquico",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Frade",
     "origin": "",
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [],
   "sort": 1900000,

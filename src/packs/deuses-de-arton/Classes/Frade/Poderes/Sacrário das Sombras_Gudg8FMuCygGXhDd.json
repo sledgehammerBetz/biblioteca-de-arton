@@ -20,7 +20,7 @@
     },
     "duracao": {
       "value": 0,
-      "units": "",
+      "units": "scene",
       "special": ""
     },
     "target": {
@@ -42,7 +42,7 @@
     "efeito": "",
     "alcance": "short",
     "alvo": "",
-    "area": "raio 3m",
+    "area": "esfera de 3m de raio",
     "resistencia": {
       "pericia": "",
       "atributo": "",
@@ -56,9 +56,64 @@
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Sacrário das Sombras: +2 na Defesa e em perícias (só mortos-vivos)",
+      "origin": "Item.Gudg8FMuCygGXhDd",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+      "_id": "ZN7kqpKkxos9TTfR",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.geral",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Gudg8FMuCygGXhDd.ZN7kqpKkxos9TTfR"
+    }
+  ],
   "sort": 700000,
   "ownership": {
     "default": 0

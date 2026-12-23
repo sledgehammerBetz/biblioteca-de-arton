@@ -20,7 +20,7 @@
     },
     "duracao": {
       "value": 0,
-      "units": "",
+      "units": "scene",
       "special": ""
     },
     "target": {
@@ -42,25 +42,40 @@
     "efeito": "",
     "alcance": "short",
     "alvo": "",
-    "area": "raio 3m",
+    "area": "esfera de 3m de raio",
     "resistencia": {
       "pericia": "",
       "atributo": "",
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Perda de PV (e de pontos de ocaso)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "(@circulo)d10",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Frade",
     "origin": "",
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "+20 Ocaso",
+      "name": "+20 pontos de ocaso",
       "origin": "Item.DADrUKMohWieObq4",
       "tint": "#ffffff",
       "flags": {
@@ -78,23 +93,6 @@
           "items": "",
           "aumenta": true,
           "custo": "1"
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
         }
       },
       "duration": {
@@ -107,8 +105,8 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "5IRbPCKYud4qffqV",
+      "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+      "_id": "RlNnUGuTGo8n7XWe",
       "type": "base",
       "system": {},
       "changes": [],
@@ -119,15 +117,13 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!DADrUKMohWieObq4.5IRbPCKYud4qffqV"
+      "_key": "!items.effects!DADrUKMohWieObq4.RlNnUGuTGo8n7XWe"
     }
   ],
   "sort": 500000,

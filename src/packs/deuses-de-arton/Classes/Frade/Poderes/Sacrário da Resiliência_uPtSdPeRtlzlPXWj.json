@@ -20,7 +20,7 @@
     },
     "duracao": {
       "value": 0,
-      "units": "",
+      "units": "scene",
       "special": ""
     },
     "target": {
@@ -42,7 +42,7 @@
     "efeito": "",
     "alcance": "short",
     "alvo": "",
-    "area": "raio 3m",
+    "area": "esfera de 3m de raio",
     "resistencia": {
       "pericia": "",
       "atributo": "",
@@ -56,7 +56,8 @@
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [
     {
@@ -66,24 +67,7 @@
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "Allies",
-          "nameOverride": "",
-          "radius": "3m",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
+          "durationScene": true
         }
       },
       "duration": {
@@ -97,7 +81,7 @@
       },
       "disabled": false,
       "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
-      "_id": "JnQZHdlhTAkQlSnh",
+      "_id": "MP2jVqkDLW226oBb",
       "type": "base",
       "system": {},
       "changes": [
@@ -121,18 +105,16 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!uPtSdPeRtlzlPXWj.JnQZHdlhTAkQlSnh"
+      "_key": "!items.effects!uPtSdPeRtlzlPXWj.MP2jVqkDLW226oBb"
     },
     {
-      "name": "+1 resistências e Defesa",
+      "name": "+1 em resistência e Defesa (máximo: seu maior círculo)",
       "origin": "Item.uPtSdPeRtlzlPXWj",
       "tint": "#ffffff",
       "flags": {
@@ -150,23 +132,6 @@
           "items": "",
           "aumenta": true,
           "custo": "2"
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
         }
       },
       "duration": {
@@ -179,22 +144,22 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "fnx2dGKANpnad7KK",
+      "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+      "_id": "ui9S1A94dJFIKO89",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "1",
-          "priority": 0
-        },
-        {
           "key": "system.modificadores.pericias.resistencia",
           "mode": 2,
           "value": "1",
-          "priority": 0
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "1",
+          "priority": null
         }
       ],
       "description": "",
@@ -204,15 +169,13 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!uPtSdPeRtlzlPXWj.fnx2dGKANpnad7KK"
+      "_key": "!items.effects!uPtSdPeRtlzlPXWj.ui9S1A94dJFIKO89"
     }
   ],
   "sort": 2400000,
