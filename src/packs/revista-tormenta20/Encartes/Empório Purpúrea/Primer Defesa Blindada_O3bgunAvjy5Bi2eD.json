@@ -4,16 +4,115 @@
   "img": "systems/tormenta20/icons/itens/gerais/veneno.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Este frasco decorado com um escudo contém um preparado que aumenta a dureza da pele. Aplicá-lo é uma ação completa e fornece RD 5 e penalidade de armadura -2 por 1 dia. Entretanto, sempre que você sofrer dano, a RD fornecida pelo preparado diminui em -1.</p><p style=\"text-align:justify\"><em>Preparado alquímico do Empório Purpúrea. Membros da organização compram pela metade do preço.</em></p>",
+      "value": "<p style=\"text-align:justify\">Este frasco decorado com um escudo contém um preparado que aumenta a dureza da pele. Aplicá-lo é uma ação completa e fornece RD 5 e penalidade de armadura –2 por 1 dia. Entretanto, sempre que você sofrer dano, a RD fornecida pelo preparado diminui em –1.</p><p style=\"text-align:justify\"><em>Preparado alquímico do Empório Purpúrea. Membros da organização compram pela metade do preço.</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Encartes (pág. 14)",
     "tipo": "alchemy",
     "preco": 90,
-    "espacos": 0.5
+    "espacos": 0.5,
+    "ativacao": {
+      "execucao": "full",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Primer: RD 5 e penalidade de armadura –2 por 1 dia (a RD cai 1 a cada dano)",
+      "origin": "Item.O3bgunAvjy5Bi2eD",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/veneno.webp",
+      "_id": "E4NmJIoeAkiPj6Md",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.dano.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.pda",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!O3bgunAvjy5Bi2eD.E4NmJIoeAkiPj6Md"
+    }
+  ],
   "folder": "c84t4C448CAXy4jj",
   "sort": 0,
   "flags": {},

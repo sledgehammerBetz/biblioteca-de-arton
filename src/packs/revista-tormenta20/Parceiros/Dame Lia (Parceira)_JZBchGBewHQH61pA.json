@@ -5,14 +5,14 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "system": {
     "description": {
-      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Parceira especial cujo nível depende da ligação com o grupo.</p><p><strong>Veterana</strong>: +2 em testes de ataque corpo a corpo e você pode usar <em>Duelo</em> como um cavaleiro de 2º nível. Se a égua Víbora estiver presente, Lia também conta como montaria Grande: seu deslocamento se torna 12m e você pode gastar 1 PM para transformá-lo em voo por 1 rodada.</p><p><strong>Mestre</strong>: o bônus de ataque sobe para +3, <em>Duelo</em> como cavaleiro de 7º nível e, com Víbora, deslocamento 15m.</p><p>Também aparece na Revista Tormenta20 #05 (pág. 20, veterana) e #07 (pág. 21).</p>",
+      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Parceira especial cujo nível depende da ligação com o grupo.</p><p><strong>Veterana</strong>: +2 em testes de ataque corpo a corpo e você pode usar <em>@UUID[Compendium.tormenta20.poderes.Item.oEVsmhWuBhpcXALl]{Duelo}</em> como um cavaleiro de 2º nível. Se a égua Víbora estiver presente, Lia também conta como montaria Grande: seu deslocamento se torna 12m e você pode gastar 1 PM para transformá-lo em voo por 1 rodada.</p><p><strong>Mestre</strong>: o bônus de ataque sobe para +3, <em>Duelo</em> como cavaleiro de 7º nível e, com Víbora, deslocamento 15m.</p><p>Também aparece na Revista Tormenta20 #05 (pág. 20, veterana) e #07 (pág. 21).</p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #06 (pág. 20)",
     "ativacao": {
-      "execucao": "passive",
-      "custo": 1,
+      "execucao": "free",
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -43,13 +43,25 @@
     "tags": [],
     "chatGif": "",
     "rolltags": [],
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Lia (veterana): +2 ataque corpo a corpo",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Dame Lia Veterana: +2 em ataques corpo a corpo (Luta) (só um nível ligado)",
+      "origin": "Item.JZBchGBewHQH61pA",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -58,21 +70,22 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "_id": "KWYRE4rk9zywC6uu",
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "RqGNcLYUeCEdKytH",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.modificadores.ataque.cac",
+          "key": "system.pericias.luta.bonus",
           "mode": 2,
           "value": "2",
           "priority": null
@@ -86,19 +99,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!JZBchGBewHQH61pA.KWYRE4rk9zywC6uu"
+      "_key": "!items.effects!JZBchGBewHQH61pA.RqGNcLYUeCEdKytH"
     },
     {
-      "name": "Lia (mestre): +3 ataque corpo a corpo",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Dame Lia Mestre: +3 em ataques corpo a corpo (Luta) (só um nível ligado)",
+      "origin": "Item.JZBchGBewHQH61pA",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -107,21 +117,22 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "JDCwINEV8vnXoEB0",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "hXz3hX4Kgtd0f22C",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.modificadores.ataque.cac",
+          "key": "system.pericias.luta.bonus",
           "mode": 2,
           "value": "3",
           "priority": null
@@ -135,19 +146,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!JZBchGBewHQH61pA.JDCwINEV8vnXoEB0"
+      "_key": "!items.effects!JZBchGBewHQH61pA.hXz3hX4Kgtd0f22C"
     },
     {
-      "name": "Lia com Víbora (veterana): 12m",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Lia com Víbora, Veterana: deslocamento 12m",
+      "origin": "Item.JZBchGBewHQH61pA",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -156,16 +164,17 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "3XqdDn1g3XE4AMjB",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "3xKB6njR0aCuomCe",
       "type": "base",
       "system": {},
       "changes": [
@@ -184,19 +193,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!JZBchGBewHQH61pA.3XqdDn1g3XE4AMjB"
+      "_key": "!items.effects!JZBchGBewHQH61pA.3xKB6njR0aCuomCe"
     },
     {
-      "name": "Lia com Víbora (mestre): 15m",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Lia com Víbora, Mestre: deslocamento 15m",
+      "origin": "Item.JZBchGBewHQH61pA",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -205,16 +211,17 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "Evlbcf3LGqVs2qCK",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "IPZWI3PwDfYZLMy3",
       "type": "base",
       "system": {},
       "changes": [
@@ -233,14 +240,63 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!JZBchGBewHQH61pA.Evlbcf3LGqVs2qCK"
+      "_key": "!items.effects!JZBchGBewHQH61pA.IPZWI3PwDfYZLMy3"
+    },
+    {
+      "name": "Lia com Víbora: o deslocamento vira voo por 1 rodada",
+      "origin": "Item.JZBchGBewHQH61pA",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "CvXa34VqqvMQQcAY",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!JZBchGBewHQH61pA.CvXa34VqqvMQQcAY"
     }
   ],
   "folder": "L4AW8Z5Nrc30UZvt",

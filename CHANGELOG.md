@@ -4,6 +4,18 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Revista Tormenta20 (29 revistas), Encartes do Empório Purpúrea e receitas Sal & Tormenta (23/12)**: revisão completa das 54 fichas do pack `revista-tormenta20`, uma categoria por vez, e 23 itens novos.
+  - Encartes e alquímicos: Cosmético Feérico, Desengripante Ósseo, Desescamidificador, Lubrificante de Ouvido, Perfume Purpúrea, Poção da Coragem e Primer Defesa Blindada ganharam botões que aplicam o efeito; as Essências de Mana e a Panaceia rolam os dados pelo cartão; ação de uso preenchida em todos.
+  - Itens mágicos e artefatos: Cetro do Poder Usurpado aumenta o dano do Raio Arcano; Coroa das Serpes treina Adestramento e Cavalgar; Hexalépide e Pentalépide com a resistência a dragões; Lança do Guerreiro Dragão com alcance curto.
+  - Alimentação, armas e materiais: Bolo de Linhaça, Licor de Lágrimas, Treckodimm, Espada Enigma (modos), Katar, Aço Sillariano, Tixonessica, Vidro Selentino, Tesoura e Casaco Braseiro automatizados. Quitina Razza ganhou efeitos e a fonte certa (Revista Tormenta20 #19, pág. 22).
+  - Parceiros e montaria: efeitos completos por nível, custo em PM só na opção que gasta PM, botões de condição. Dame Lia tinha um bônus de ataque que não funcionava no sistema.
+  - Poderes: Enigma da Espada, Alma das Nuvens e Asas Emplumadas automatizados; Enigma da Espada e Método Zaratt sem CD que não existe no texto.
+  - Parceiros novos: Hip Higgarin (#03), Acácia, Alvolis e Capitão Tabalinn (#08), Trina e Zakkrad (#09), Sorriso (#10), Violeta e Íris (#12), Hanalendariana (#18), Flor-Luz Celestial (#24), Cassiella (#27) e Liriavel Cintilara (#29). Montaria nova: Mojo’sarindi (#13).
+  - Outros itens novos: Bênção da Flor-Luz (#24), Corte Limpo (#05), Promessa de Cinzas (#22), Peçonha Flamejante (#14), Couro de Lyuba (#17), Couro de Selako e Dente de Selako (#18), Coração Purpúrea e Ceia do Reencontro (receitas).
+  - Pastas novas no pack: `Bênçãos`, `Itens/Alquímicos` e `Itens/Tesouros de Criaturas`.
+  - Ficaram de fora os NPCs que a revista só chama de "parceiro" de um tipo do livro básico, sem habilidade própria (Buhrik, Fargen, Calêndula, Hortênsia e outros).
+  - `so-aventuras`: removido o Couro de Dragão incluído na revisão anterior, porque o sistema já tem o mesmo item.
+
 - **Só Aventuras, revisão completa (23/12)**: décimo PDF da revisão, com Torre dos Pesadelos, que fica no mesmo pack. Os 14 itens de so-aventuras foram lidos contra os textos:
   - **Armadilhas**: as oito ganharam rolagem de dano, teste de resistência no cartão e botões de condição (Agarrado e Fraco).
   - **Itens**: Bálsamo da Drogadora com rolagem de cura; Fígado de Lagarto-Trovão com o efeito de +1 em Força (vem desligado) e sem ocupar espaço; Vitarium com a opção de +1 PV por dado em magias de cura.

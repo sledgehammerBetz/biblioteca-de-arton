@@ -12,7 +12,7 @@
     "source": "Revista Tormenta20 #14 (pág. 21)",
     "ativacao": {
       "execucao": "reaction",
-      "custo": 1,
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -35,7 +35,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Mestre: Sangue Ardente",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d12",
+            "fogo",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Montaria",
     "chatFlavor": "",
@@ -43,13 +57,25 @@
     "tags": [],
     "chatGif": "",
     "rolltags": [],
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Montaria: Serpe de Fogo Iniciante (12m, voo 12m)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Serpe de Fogo Iniciante: deslocamento e voo 12m (só um nível ligado)",
+      "origin": "Item.wxwaCWstCryW8PZA",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -58,16 +84,17 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "cqax9wFwuFQ5f8W4",
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "8pAupKn4WEYuvNVO",
       "type": "base",
       "system": {},
       "changes": [
@@ -92,19 +119,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!wxwaCWstCryW8PZA.cqax9wFwuFQ5f8W4"
+      "_key": "!items.effects!wxwaCWstCryW8PZA.8pAupKn4WEYuvNVO"
     },
     {
-      "name": "Montaria: Serpe de Fogo Veterano (voo 18m)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Serpe de Fogo Veterano: deslocamento 12m, voo 18m (só um nível ligado)",
+      "origin": "Item.wxwaCWstCryW8PZA",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -113,19 +137,26 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "1A2Vbncb6fY8lAwg",
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "OCBT55J4TEqbcwJu",
       "type": "base",
       "system": {},
       "changes": [
+        {
+          "key": "system.attributes.movement.walk.base",
+          "mode": 5,
+          "value": "12",
+          "priority": null
+        },
         {
           "key": "system.attributes.movement.fly.base",
           "mode": 5,
@@ -141,19 +172,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!wxwaCWstCryW8PZA.1A2Vbncb6fY8lAwg"
+      "_key": "!items.effects!wxwaCWstCryW8PZA.OCBT55J4TEqbcwJu"
     },
     {
-      "name": "Montaria: Serpe de Fogo Mestre (voo 24m)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Serpe de Fogo Mestre: deslocamento 12m, voo 24m (só um nível ligado)",
+      "origin": "Item.wxwaCWstCryW8PZA",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -162,19 +190,26 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "IwAoxl4XwxDlmCFQ",
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "fac5LD8tmQnCWXEO",
       "type": "base",
       "system": {},
       "changes": [
+        {
+          "key": "system.attributes.movement.walk.base",
+          "mode": 5,
+          "value": "12",
+          "priority": null
+        },
         {
           "key": "system.attributes.movement.fly.base",
           "mode": 5,
@@ -190,14 +225,63 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!wxwaCWstCryW8PZA.IwAoxl4XwxDlmCFQ"
+      "_key": "!items.effects!wxwaCWstCryW8PZA.fac5LD8tmQnCWXEO"
+    },
+    {
+      "name": "Mestre: Sangue Ardente (reação)",
+      "origin": "Item.wxwaCWstCryW8PZA",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "ADgRt1kve3c662nl",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!wxwaCWstCryW8PZA.ADgRt1kve3c662nl"
     }
   ],
   "folder": "PjPEYlONyc18TETM",

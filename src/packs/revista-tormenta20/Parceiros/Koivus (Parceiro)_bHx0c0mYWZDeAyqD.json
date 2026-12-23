@@ -5,7 +5,7 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "system": {
     "description": {
-      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Parceiro <strong>mestre</strong>. Você recebe <strong>+4 na Defesa e em Intimidação</strong> e pode lançar <em>Curar Ferimentos</em> e <em>Escudo da Fé</em> (atributo-chave Sabedoria). Se já conhece uma dessas magias, o custo dela diminui em –1 PM.</p>",
+      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Parceiro <strong>mestre</strong>. Você recebe <strong>+4 na Defesa e em Intimidação</strong> e pode lançar <em>@UUID[Compendium.tormenta20.magias.Item.soVAGPRWQmKxOrPm]{Curar Ferimentos}</em> e <em>@UUID[Compendium.tormenta20.magias.Item.XJoWTcH8zVtHc2xa]{Escudo da Fé}</em> (atributo-chave Sabedoria). Se já conhece uma dessas magias, o custo dela diminui em –1 PM.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -43,13 +43,25 @@
     "tags": [],
     "chatGif": "",
     "rolltags": [],
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Koivus (mestre): +4 Defesa e Intimidação",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Koivus: +4 na Defesa e em Intimidação",
+      "origin": "Item.bHx0c0mYWZDeAyqD",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -58,16 +70,17 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "_id": "oX9FV6OAfRViPLCl",
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "T2nFra2vsgCZ38GI",
       "type": "base",
       "system": {},
       "changes": [
@@ -92,19 +105,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!bHx0c0mYWZDeAyqD.oX9FV6OAfRViPLCl"
+      "_key": "!items.effects!bHx0c0mYWZDeAyqD.T2nFra2vsgCZ38GI"
     },
     {
-      "name": "Koivus: Curar Ferimentos / Escudo da Fé –1 PM",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Koivus: já conhece a magia, –1 PM",
+      "origin": "Item.bHx0c0mYWZDeAyqD",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -118,22 +128,23 @@
           "equipment": false,
           "spell": true,
           "consumable": false,
-          "items": "",
+          "items": "Curar Ferimentos;Escudo da Fé",
           "aumenta": false,
           "custo": "-1"
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "Auq51lr6rCbYSfFb",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "ONrczlJMsB4BGoqu",
       "type": "base",
       "system": {},
       "changes": [],
@@ -145,14 +156,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!bHx0c0mYWZDeAyqD.Auq51lr6rCbYSfFb"
+      "_key": "!items.effects!bHx0c0mYWZDeAyqD.ONrczlJMsB4BGoqu"
     }
   ],
   "folder": "L4AW8Z5Nrc30UZvt",

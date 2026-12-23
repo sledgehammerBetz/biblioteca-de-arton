@@ -3,7 +3,66 @@
   "name": "Enigma da Espada",
   "type": "poder",
   "img": "systems/tormenta20/icons/poderes/combate.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "+1d10 PV perdidos para cada +1 PM (até o número de modos usados)",
+      "origin": "Item.xYTW5pqsYtVArSps",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/combate.webp",
+      "_id": "cJwj9xbhJSQwC7Dl",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "1d10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!xYTW5pqsYtVArSps.cJwj9xbhJSQwC7Dl"
+    }
+  ],
   "folder": "jdrWFGn47rymsSb8",
   "sort": 0,
   "flags": {},
@@ -15,8 +74,8 @@
     },
     "source": "Revista Tormenta20 #18 (pág. 8)",
     "ativacao": {
-      "execucao": "passive",
-      "custo": 0,
+      "execucao": "free",
+      "custo": 1,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -48,17 +107,33 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "PV perdidos (1 PM)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d10",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Combate",
     "chatFlavor": "",
     "origin": "",
     "tags": [],
-    "chatGif": ""
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "ownership": {
     "default": 0

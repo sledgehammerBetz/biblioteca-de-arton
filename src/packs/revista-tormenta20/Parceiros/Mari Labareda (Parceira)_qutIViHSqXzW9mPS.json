@@ -5,14 +5,14 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "system": {
     "description": {
-      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Seus ataques são considerados <strong>mágicos</strong> e você tem <strong>redução de fogo 10</strong>. Você pode lançar <em>Primor Atlético</em> e usar uma vez por cena cada:</p><p>• <em>Danificar as Asas</em>: ao atacar, gaste 5 PM; se acertar, o alvo fica fraco e lento até o fim da cena (se errar, fica imune a isso na cena);</p><p>• <em>Destemor Inflamado</em>: depois de passar em um teste de resistência contra medo, recebe +3 em testes de perícia e rolagens de dano por 1 rodada;</p><p>• <em>Entortar Escamas</em>: num acerto crítico, o alvo sofre –3 na Defesa e –10 na redução de dano.</p>",
+      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Seus ataques são considerados <strong>mágicos</strong> e você tem <strong>redução de fogo 10</strong>. Você pode lançar <em>@UUID[Compendium.tormenta20.magias.Item.k8E2gbV1NwkI0ehs]{Primor Atlético}</em> e usar uma vez por cena cada:</p><p>• <em>Danificar as Asas</em>: ao atacar, gaste 5 PM; se acertar, o alvo fica fraco e lento até o fim da cena (se errar, fica imune a isso na cena);</p><p>• <em>Destemor Inflamado</em>: depois de passar em um teste de resistência contra medo, recebe +3 em testes de perícia e rolagens de dano por 1 rodada;</p><p>• <em>Entortar Escamas</em>: num acerto crítico, o alvo sofre –3 na Defesa e –10 na redução de dano.</p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #14 (pág. 20)",
     "ativacao": {
-      "execucao": "passive",
-      "custo": 5,
+      "execucao": "free",
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -43,13 +43,25 @@
     "tags": [],
     "chatGif": "",
     "rolltags": [],
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
       "name": "Mari Labareda: redução de fogo 10",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "origin": "Item.qutIViHSqXzW9mPS",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -58,16 +70,17 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "_id": "cN0XRmHSayzglMWy",
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "UfEUlx1QLEqk6epH",
       "type": "base",
       "system": {},
       "changes": [
@@ -86,19 +99,122 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!qutIViHSqXzW9mPS.cN0XRmHSayzglMWy"
+      "_key": "!items.effects!qutIViHSqXzW9mPS.UfEUlx1QLEqk6epH"
+    },
+    {
+      "name": "Entortar Escamas (acerto crítico): alvo com –3 na Defesa e –10 na RD",
+      "origin": "Item.qutIViHSqXzW9mPS",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "53WrIxh6LRJ7b5w5",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "-3",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.resistencias.dano.bonus",
+          "mode": 2,
+          "value": "-10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!qutIViHSqXzW9mPS.53WrIxh6LRJ7b5w5"
+    },
+    {
+      "name": "Destemor Inflamado: +3 em perícias e dano por 1 rodada",
+      "origin": "Item.qutIViHSqXzW9mPS",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "dAvmph1R9XuED1f6",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.geral",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.dano.geral",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!qutIViHSqXzW9mPS.dAvmph1R9XuED1f6"
     },
     {
       "name": "Fraco",
-      "img": "systems/tormenta20/icons/conditions/fraco.svg",
-      "origin": null,
+      "origin": "Item.qutIViHSqXzW9mPS",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -109,30 +225,39 @@
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "KmmWzIs044Vo8nfI",
+      "img": "systems/tormenta20/icons/conditions/fraco.svg",
+      "_id": "FQsyWtSBqeVJotnE",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "fraco"
       ],
       "sort": 0,
-      "_key": "!items.effects!qutIViHSqXzW9mPS.KmmWzIs044Vo8nfI"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!qutIViHSqXzW9mPS.FQsyWtSBqeVJotnE"
     },
     {
       "name": "Lento",
-      "img": "systems/tormenta20/icons/conditions/lento.svg",
-      "origin": null,
+      "origin": "Item.qutIViHSqXzW9mPS",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -143,25 +268,86 @@
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "u4wGLhzRSiyjndE2",
+      "img": "systems/tormenta20/icons/conditions/lento.svg",
+      "_id": "9oHdEFHndRtZs7lL",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "lento"
       ],
       "sort": 0,
-      "_key": "!items.effects!qutIViHSqXzW9mPS.u4wGLhzRSiyjndE2"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!qutIViHSqXzW9mPS.9oHdEFHndRtZs7lL"
+    },
+    {
+      "name": "Danificar as Asas: ataque (se acertar, use os botões Fraco e Lento)",
+      "origin": "Item.qutIViHSqXzW9mPS",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "5"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "fXSxOHQOLaTzfagS",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!qutIViHSqXzW9mPS.fXSxOHQOLaTzfagS"
     }
   ],
   "folder": "L4AW8Z5Nrc30UZvt",

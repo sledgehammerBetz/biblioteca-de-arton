@@ -5,13 +5,13 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "system": {
     "description": {
-      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Versão mais poderosa de Mari. Seus ataques são considerados <strong>mágicos</strong> e causam <strong>+1d6 de fogo</strong>; você recebe <strong>redução de fogo 20</strong> e <strong>imunidade a medo</strong>. Você pode lançar <em>Primor Atlético</em> e usar uma vez por cena cada:</p><p>• <em>Danificar as Asas</em> (5 PM; alvo fraco e lento até o fim da cena se acertar);</p><p>• <em>Entortar Escamas</em> (no crítico, –3 Defesa e –10 RD no alvo);</p><p>• <em>Esfera de Fogo</em>: um alvo em alcance curto sofre 10d6 de fogo e fica em chamas (Ref CD 35 reduz à metade e evita a condição).</p>",
+      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Versão mais poderosa de Mari. Seus ataques são considerados <strong>mágicos</strong> e causam <strong>+1d6 de fogo</strong>; você recebe <strong>redução de fogo 20</strong> e <strong>imunidade a medo</strong>. Você pode lançar <em>@UUID[Compendium.tormenta20.magias.Item.k8E2gbV1NwkI0ehs]{Primor Atlético}</em> e usar uma vez por cena cada:</p><p>• <em>Danificar as Asas</em> (5 PM; alvo fraco e lento até o fim da cena se acertar);</p><p>• <em>Entortar Escamas</em> (no crítico, –3 Defesa e –10 RD no alvo);</p><p>• <em>Esfera de Fogo</em>: um alvo em alcance curto sofre 10d6 de fogo e fica em chamas (Ref CD 35 reduz à metade e evita a condição).</p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #14 (pág. 21)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -27,15 +27,29 @@
       "units": ""
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "area": "",
     "resistencia": {
       "pericia": "",
       "atributo": "",
       "bonus": 0,
-      "txt": ""
+      "txt": "Esfera de Fogo: Reflexos CD 35 reduz à metade e evita a condição"
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Esfera de Fogo (uma vez por cena)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "10d6",
+            "fogo",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Parceiros",
     "chatFlavor": "",
@@ -43,13 +57,25 @@
     "tags": [],
     "chatGif": "",
     "rolltags": [],
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
       "name": "Mari Lanceira: redução de fogo 20",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "origin": "Item.fATSouJbHmGawH7w",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -58,16 +84,17 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "_id": "zg6pxAlHCBksuuqw",
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "Gvvv2dE8vHFGnvcT",
       "type": "base",
       "system": {},
       "changes": [
@@ -86,19 +113,198 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!fATSouJbHmGawH7w.zg6pxAlHCBksuuqw"
+      "_key": "!items.effects!fATSouJbHmGawH7w.Gvvv2dE8vHFGnvcT"
     },
     {
-      "name": "Mari Lanceira: +1d6 fogo",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Entortar Escamas (acerto crítico): alvo com –3 na Defesa e –10 na RD",
+      "origin": "Item.fATSouJbHmGawH7w",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "VtRrDdJ4zjO7D1lb",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "-3",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.resistencias.dano.bonus",
+          "mode": 2,
+          "value": "-10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!fATSouJbHmGawH7w.VtRrDdJ4zjO7D1lb"
+    },
+    {
+      "name": "Em Chamas",
+      "origin": "Item.fATSouJbHmGawH7w",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/em-chamas.svg",
+      "_id": "YfaZzRt0JmbQdWHd",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "emchamas"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!fATSouJbHmGawH7w.YfaZzRt0JmbQdWHd"
+    },
+    {
+      "name": "Fraco",
+      "origin": "Item.fATSouJbHmGawH7w",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/fraco.svg",
+      "_id": "1PBWl7p3n3cK5De5",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "fraco"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!fATSouJbHmGawH7w.1PBWl7p3n3cK5De5"
+    },
+    {
+      "name": "Lento",
+      "origin": "Item.fATSouJbHmGawH7w",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/lento.svg",
+      "_id": "OIDRvagA5J9ZsbMq",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "lento"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!fATSouJbHmGawH7w.OIDRvagA5J9ZsbMq"
+    },
+    {
+      "name": "Mari Lanceira: +1d6 de fogo",
+      "origin": "Item.fATSouJbHmGawH7w",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -118,23 +324,24 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "zJOsmV1yw6RGsWJx",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "DUaCd2Q3s5hYshDl",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "1d6",
+          "value": "1d6[fogo]",
           "priority": null
         }
       ],
@@ -146,116 +353,63 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!fATSouJbHmGawH7w.zJOsmV1yw6RGsWJx"
+      "_key": "!items.effects!fATSouJbHmGawH7w.DUaCd2Q3s5hYshDl"
     },
     {
-      "name": "Lento",
-      "img": "systems/tormenta20/icons/conditions/lento.svg",
-      "origin": null,
+      "name": "Danificar as Asas: ataque (se acertar, use os botões Fraco e Lento)",
+      "origin": "Item.fATSouJbHmGawH7w",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
-          "condition": true
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "5"
         }
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "changes": [],
-      "_id": "7v2RplNZEIgcEJj8",
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "DWvjNqLKnyCS0GMo",
       "type": "base",
       "system": {},
-      "description": "",
-      "transfer": false,
-      "statuses": [
-        "lento"
-      ],
-      "sort": 0,
-      "_key": "!items.effects!fATSouJbHmGawH7w.7v2RplNZEIgcEJj8"
-    },
-    {
-      "name": "Em Chamas",
-      "img": "systems/tormenta20/icons/conditions/em-chamas.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
       "changes": [],
-      "_id": "CMjuUOWa1iQBwSW4",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": false,
-      "statuses": [
-        "emchamas"
-      ],
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!fATSouJbHmGawH7w.CMjuUOWa1iQBwSW4"
-    },
-    {
-      "name": "Fraco",
-      "img": "systems/tormenta20/icons/conditions/fraco.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [],
-      "_id": "YRdumWAcqHYIhnr3",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": false,
-      "statuses": [
-        "fraco"
-      ],
-      "sort": 0,
-      "_key": "!items.effects!fATSouJbHmGawH7w.YRdumWAcqHYIhnr3"
+      "_key": "!items.effects!fATSouJbHmGawH7w.DWvjNqLKnyCS0GMo"
     }
   ],
   "folder": "L4AW8Z5Nrc30UZvt",
