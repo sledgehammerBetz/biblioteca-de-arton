@@ -4,6 +4,14 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Coração de Rubi, todas as categorias (23/12)**: revisão das 22 fichas da pasta `Coração de Rubi` (pack `jornadas-heroicas`) e 4 itens novos.
+  - Artefatos e itens mágicos: Coração de Rubi, Adaga do Último Suspiro e Espada da Tormenta com encantos, melhorias e material nas opções ao usar (a Espada já traz dano 1d12+2, margem 17); Cálices de Mulk com a perda de PV e o teste; Manopla dos Anões cobrava o PM duas vezes; Manoplas do Mestre Moldador com o aprimoramento de +3 PM.
+  - Alimentação e alquímicos: Sementes Carmesim, Seiva Rubra e Pomada Protetora com rolagens e botões.
+  - Parceiros: Artemis, Galix, Goro e Penellope com os benefícios do tipo e do nível; Masaru tinha bônus de ataque que não funcionavam no sistema; K, Lonien e Reynard ligados ao entrar na ficha.
+  - Novos: Parvathar, o Pulmão da Montanha (artefato, pág. 66); Hariken (katana de Muramune, pág. 92); Stahg (Familiar) (pág. 27); Armas de Rhond (propriedades de classe) (pág. 109).
+  - Pasta nova: `Coração de Rubi/Itens/Materiais Especiais`.
+  - Ficaram de fora Ezequias, Schaven e Muramune, que o livro só chama de "parceiro" de um tipo do livro básico.
+
 - **A Libertação de Valkaria, todas as categorias (23/12)**: revisão das 53 fichas da pasta `A Libertação de Valkaria` (pack `jornadas-heroicas`) e das 12 fichas das distinções do livro (pack `distincoes`), com 32 itens novos.
   - Escolhidos dos Deuses: opções e botões em quase todos (Azgher, Glórienn, Lin-Wu, Marah, Megalokk, Nimb, Tanna-Toh, Tenebra e outros). Escolhido de Arsenal/Keenn tinha um bônus de ataque que não funcionava no sistema; Escolhido de Tauron e Tenebra cobravam o PM duas vezes.
   - Artefatos: O Desbravador com Anticriatura correta (+4d8 por 2 PM, uma vez por rodada) e margem de ameaça do mangual corrigida e as cinco formas trocando dado, tipo de dano e crítico.
