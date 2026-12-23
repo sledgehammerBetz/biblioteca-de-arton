@@ -4,6 +4,13 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Guia de NPCs, revisão completa (23/12)**: os 32 itens do pack `guia-de-npcs` foram conferidos com o livro.
+  - Parceiros: um efeito completo por nível no Brucutu (com os espaços de carga) e no Molosso Deheoni; Rainha Euphana rola a cura; Falcão tem o teste, os botões de +1 a +4 e a cegueira (o bônus de ataque não funcionava); Go Blinn tem o efeito de Meu Cantinho.
+  - Armas: opções próprias no Machado de Lenha, Presuntador (energético), Avir (tumular, cajado arcano), Báculo da Fé (fogo ou frio) e Kum’shrak; antes, alguns desses bônus apareciam em todas as armas do personagem.
+  - Itens mágicos e artefatos: Face Dracônica (+2 na CD), Braceletes das Escamas, Gemas Eternas (+2 na CD), Carthalkan (herdeiro da família Sharpblade) e Artefato de Cross (+1d12 a cada 2 pontos acima da Defesa); os bônus de atributo das coroas e das Gemas Eternas não mudam mais PV e PM.
+  - Caminho da Mão Vazia: botão que vale até o fim da cena. Serpentes Dracônicas cobrava 1 PM duas vezes.
+  - Item novo: Fragmentos de Runas (Itens › Tesouros de Criaturas).
+
 - **Uma Visita a Vectora, revisão completa (23/12)**: os 55 itens do pack `uma-visita-a-vectora` foram conferidos com o livro.
   - Parceiros: um efeito por nível no Glop de Guarda e no Mecanosservo Guardião, opções no teste para a Coruja Conselheira e o Mecanosservo Ajudante.
   - Alquímicos e catalisadores: CD, ação, alcance e rolagens; Pó de Estrela Cadente e Mapa Planar agora aumentam +1 por dado de verdade; Cabelo de Fada e Fragmento de Mana Condensada reduzem os PM da magia.

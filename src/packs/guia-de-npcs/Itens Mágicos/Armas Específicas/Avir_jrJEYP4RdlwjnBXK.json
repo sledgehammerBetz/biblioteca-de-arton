@@ -4,15 +4,68 @@
   "img": "icons/weapons/swords/greatsword-crossguard-blue.webp",
   "effects": [
     {
-      "name": "Avir - Tumular",
-      "origin": "Compendium.world.guia-de-npcs.Item.jrJEYP4RdlwjnBXK",
+      "name": "Macabro: +2 em Intimidação e –2 em Diplomacia",
+      "origin": "Item.jrJEYP4RdlwjnBXK",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/swords/greatsword-crossguard-blue.webp",
+      "_id": "i0FvfKZXfQbHWi1p",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.inti.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.dipl.bonus",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jrJEYP4RdlwjnBXK.i0FvfKZXfQbHWi1p"
+    },
+    {
+      "name": "Tumular: mais 1d8 de trevas, mas você perde 1d8 PV (uma vez por rodada)",
+      "origin": "Item.jrJEYP4RdlwjnBXK",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -35,15 +88,73 @@
       },
       "disabled": true,
       "img": "icons/weapons/swords/greatsword-crossguard-blue.webp",
-      "_id": "M9Q7zsUbm7Yko8Kr",
+      "_id": "qIwPPHn371g2wWaJ",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "1d8",
-          "priority": 0
+          "value": "1d8[trevas]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jrJEYP4RdlwjnBXK.qIwPPHn371g2wWaJ"
+    },
+    {
+      "name": "Avir: magia de trevas, +1 por dado",
+      "origin": "Item.jrJEYP4RdlwjnBXK",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/swords/greatsword-crossguard-blue.webp",
+      "_id": "0enVxHH13bSr9HH8",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "d*1",
+          "priority": null
         }
       ],
       "description": "",
@@ -54,12 +165,70 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!jrJEYP4RdlwjnBXK.M9Q7zsUbm7Yko8Kr"
+      "_key": "!items.effects!jrJEYP4RdlwjnBXK.0enVxHH13bSr9HH8"
+    },
+    {
+      "name": "Avir (como cajado arcano): +1 na CD e no limite de PM da magia arcana",
+      "origin": "Item.jrJEYP4RdlwjnBXK",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/swords/greatsword-crossguard-blue.webp",
+      "_id": "ENSKoIyNSR9Dqajq",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jrJEYP4RdlwjnBXK.ENSKoIyNSR9Dqajq"
     }
   ],
   "folder": "YL2BaaPtSMYFsyWL",

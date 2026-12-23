@@ -511,11 +511,12 @@ Só o que o sistema Tormenta20 1.5 não tem.
 
 - Poderes Concedidos (60)
 
-## Guia de NPCs (`guia-de-npcs`, 32 itens)
+## Guia de NPCs (`guia-de-npcs`, 33 itens)
 
 - Artefatos (7)
-- Itens (4)
+- Itens (5)
   - Armas (4)
+  - Tesouros de Criaturas (1)
 - Itens Mágicos (11)
   - Acessórios Específicos (2)
   - Armaduras & Escudos Específicos (2)
