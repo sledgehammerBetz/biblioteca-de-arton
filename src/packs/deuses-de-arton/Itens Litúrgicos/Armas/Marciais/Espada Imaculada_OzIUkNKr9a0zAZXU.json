@@ -1,5 +1,5 @@
 {
-  "folder": "VRl7xJLMvMRf7kiX",
+  "folder": "J93JiofoNH7o3P7Y",
   "name": "Espada Imaculada",
   "type": "arma",
   "_id": "OzIUkNKr9a0zAZXU",
@@ -29,7 +29,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -41,7 +41,7 @@
     },
     "alcance": "",
     "upgrades": {
-      "melhoria1": "",
+      "melhoria1": "precise",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
@@ -68,7 +68,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -103,10 +103,10 @@
       "type": "hand"
     },
     "tipoUso": "sim",
-    "proficiencia": "simples",
+    "proficiencia": "marcial",
     "proposito": "corpo-a-corpo",
-    "empunhadura": "leve",
-    "criticoM": 20,
+    "empunhadura": "uma",
+    "criticoM": 19,
     "criticoX": 2,
     "propriedades": {
       "ada": false,
@@ -115,11 +115,67 @@
       "des": false,
       "dup": false,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Precisa",
+      "description": "Cuidado especial foi tomado ao temperar o aço desta arma, para que seu fio se mantenha sempre como uma navalha. A margem de ameaça aumenta em 1 ponto. Uma arma não pode ser precisa e maciça.",
+      "tint": "#808080",
+      "changes": [
+        {
+          "key": "criticoM",
+          "value": "-1",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "precise",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Item.OzIUkNKr9a0zAZXU",
+      "img": "icons/svg/sword.svg",
+      "_id": "XcXfKLJDfp3vIF6f",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!OzIUkNKr9a0zAZXU.XcXfKLJDfp3vIF6f"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

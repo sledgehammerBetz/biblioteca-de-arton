@@ -6,7 +6,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Esta grande panela de ferro é abençoada com o poder de Lena, e permite preparar refeições únicas. Para isso, você precisa gastar 1 hora, T$ 5 e fazer um teste de Ofício (cozinheiro) contra CD 15. Se você passar, faz comida suficiente para até 5 criaturas Médias ou Pequenas (uma criatura Minúscula come o equivalente à metade de uma criatura Média, uma criatura Grande ou Enorme come o dobro e uma criatura Colossal come o quádruplo). Todos que se alimentarem dela recebem +2 nos testes de resistência por um dia e, se forem devotos de Lena, recebem também 10 PV temporários.</p><p style=\"text-align:justify\">Também é possível preparar um prato especial no caldeirão. Nesse caso, faça um único teste de Ofício (cozinheiro) com a CD do prato especial +5 e some o custo da comida do caldeirão ao do prato especial. Se você passar, os benefícios do prato se acumulam com os da comida do caldeirão.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 57)",
     "origin": "",
@@ -57,10 +58,127 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
-    "container": false
+    "rolls": [
+      {
+        "name": "Ofício (cozinheiro), CD 15 (prato especial: CD do prato +5)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.cozi.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "container": false,
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "tipo": "ability",
+    "subtipo": "Doença"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Comida do Caldeirão: +2 em testes de resistência (1 dia)",
+      "origin": "Item.XeNlJQc9O4wRZJv8",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": 86400,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/containers/kitchenware/vase-clay-brown.webp",
+      "_id": "tdyYiidbGIvhgws9",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.resistencia",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!XeNlJQc9O4wRZJv8.tdyYiidbGIvhgws9"
+    },
+    {
+      "name": "Comida do Caldeirão: 10 PV temporários (devotos de Lena)",
+      "origin": "Item.XeNlJQc9O4wRZJv8",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/containers/kitchenware/vase-clay-brown.webp",
+      "_id": "MDpLfDA8eTWQtfEo",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pv.temp",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!XeNlJQc9O4wRZJv8.MDpLfDA8eTWQtfEo"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

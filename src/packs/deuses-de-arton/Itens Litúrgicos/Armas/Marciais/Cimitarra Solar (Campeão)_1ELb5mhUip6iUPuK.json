@@ -28,7 +28,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -40,13 +40,13 @@
     },
     "alcance": "",
     "upgrades": {
-      "melhoria1": "pungent",
+      "melhoria1": "precise",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
       "material": "",
-      "encanto1": "magnificent",
-      "encanto2": "flaming",
+      "encanto1": "flaming",
+      "encanto2": "magnificent",
       "encanto3": ""
     },
     "enableAutoUpgrades": true,
@@ -67,7 +67,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -82,17 +82,12 @@
         "parts": [
           [
             "1d6",
-            "dano",
+            "corte",
             ""
           ],
           [
             "padrao",
             "",
-            ""
-          ],
-          [
-            "1d6",
-            "fogo",
             ""
           ]
         ],
@@ -109,7 +104,7 @@
     "tipoUso": "sim",
     "proficiencia": "marcial",
     "proposito": "corpo-a-corpo",
-    "empunhadura": "leve",
+    "empunhadura": "uma",
     "criticoM": 18,
     "criticoX": 2,
     "propriedades": {
@@ -119,19 +114,29 @@
       "des": false,
       "dup": false,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "adaptavel": false,
+      "agil": true,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
   "effects": [
     {
-      "name": "Pungente",
-      "description": "Temperada diversas vezes para adquirir o fio ou o equilíbrio perfeito, a arma fornece +2 nos testes de ataque. Pré-requisito: Certeira.",
-      "tint": "#ffffff",
+      "name": "Precisa",
+      "description": "Cuidado especial foi tomado ao temperar o aço desta arma, para que seu fio se mantenha sempre como uma navalha. A margem de ameaça aumenta em 1 ponto. Uma arma não pode ser precisa e maciça.",
+      "tint": "#808080",
       "changes": [
         {
-          "key": "ataque",
-          "value": "2",
+          "key": "criticoM",
+          "value": "-1",
           "mode": 2,
           "priority": 0
         }
@@ -140,16 +145,16 @@
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "upgrade": "pungent",
+          "upgrade": "precise",
           "self": true,
           "items": ""
         }
       },
       "disabled": false,
       "transfer": false,
-      "origin": "Compendium.world.itens-magicos.Item.TlQgDIPF49qkyKBV",
+      "origin": "Item.1ELb5mhUip6iUPuK",
       "img": "icons/svg/sword.svg",
-      "_id": "WvDEn4t30DnJKHPQ",
+      "_id": "1E8XQn3tfLjMwDIm",
       "type": "base",
       "system": {},
       "duration": {
@@ -167,12 +172,11 @@
         "systemVersion": "1.5.012",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!1ELb5mhUip6iUPuK.WvDEn4t30DnJKHPQ"
+      "_key": "!items.effects!1ELb5mhUip6iUPuK.1E8XQn3tfLjMwDIm"
     },
     {
-      "name": "Magnífica",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.itens-magicos.Item.TlQgDIPF49qkyKBV",
+      "name": "Magnífica: +4 no ataque e no dano",
+      "origin": "Item.1ELb5mhUip6iUPuK",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -192,46 +196,233 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/weapons/swords/scimitar-guard-red.webp",
+      "_id": "gx3STla3SHtdEbjI",
+      "type": "base",
+      "system": {},
       "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "4",
-          "priority": null
-        },
         {
           "key": "ataque",
           "mode": 2,
           "value": "4",
           "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "4",
+          "priority": null
         }
       ],
-      "_id": "R3KXoTZjd6l0NaGA",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!1ELb5mhUip6iUPuK.R3KXoTZjd6l0NaGA"
+      "_key": "!items.effects!1ELb5mhUip6iUPuK.gx3STla3SHtdEbjI"
+    },
+    {
+      "name": "Flamejante: +1d6 de dano de fogo",
+      "origin": "Item.1ELb5mhUip6iUPuK",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/swords/scimitar-guard-red.webp",
+      "_id": "g3le1eFUqLk1FO4X",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d6[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1ELb5mhUip6iUPuK.g3le1eFUqLk1FO4X"
+    },
+    {
+      "name": "Bola de fogo no lugar do ataque: 6d6 em alcance médio (Reflexos CD For ou Des reduz à metade) (desmarque os outros bônus)",
+      "origin": "Item.1ELb5mhUip6iUPuK",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/swords/scimitar-guard-red.webp",
+      "_id": "uJUluVTPYXNLCvQ6",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "-",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "6d6[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1ELb5mhUip6iUPuK.uJUluVTPYXNLCvQ6"
+    },
+    {
+      "name": "Bola de fogo sob a luz do sol: 12d6 em alcance médio (Reflexos CD For ou Des reduz à metade) (desmarque os outros bônus)",
+      "origin": "Item.1ELb5mhUip6iUPuK",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/swords/scimitar-guard-red.webp",
+      "_id": "F6VGZ731EdQSFed6",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "-",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "12d6[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1ELb5mhUip6iUPuK.F6VGZ731EdQSFed6"
     }
   ],
   "flags": {},

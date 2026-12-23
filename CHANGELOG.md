@@ -4,6 +4,12 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Deuses de Arton, categoria 7, Itens litúrgicos (23/12)**: revisados os 61 itens das p. 55 a 59 e os itens dos Avatares.
+  - Armas refeitas pela tabela do livro básico: dano, crítico, empunhadura, tipo de dano, propriedades e melhorias (ex.: Alfange Dourado 18, Cimitarra Solar uma mão, Machado Lamnoriano 1d12 x3 em duas mãos, Machado da Bravura 1d8, Maça Monstruosa 1d8, 1d12 e 4d6). Quatro delas foram da pasta Simples para Marciais.
+  - Corrigido: Dente do Leviatã e Raio de Sol somavam um valor negativo no ataque; Tridente Aquoso e Espada Imaculada cobravam 2 PM em todo ataque; Machado da Bravura dava PM por nível; Cajado das Matas (Campeão) +2 em vez de +4; Armadura do Julgamento com Defesa 11, 13 e 15 e penalidade –6; Vestido Noturno somava em todas as perícias; Véu do Desejo não mudava a CD; Labareda com ameaça 14 (cimitarra ameaçadora e precisa).
+  - Automação nova: bolas de fogo, veneno, plasma, PM temporários, comida do Caldeirão, dano do Cubo Armadilha e outras opções e botões.
+  - Espada-Calibre (categoria 6): o disparo só aparece no ataque da própria arma.
+
 - **Deuses de Arton, categoria 6, Equipamentos e alquímicos (23/12)**: revisados os 75 itens das p. 48 a 54.
   - Itens novos: Casamento, Cerimônia Religiosa e Sacramento (nova pasta Itens › Serviços, pág. 54).
   - Corrigido: preço de Bolinho de Jade (T$ 4), Frasco Purificador (T$ 100) e Trombeta do Cruzado (T$ 100, 1 espaço); Ouro de Dragão dava dano em vez de ataque; Sandálias dava +2 em vez de –2; Canônico não mudava a CD; os catalisadores e pratos com opção não a mostravam a quem usa; texto do Emblema Religioso.

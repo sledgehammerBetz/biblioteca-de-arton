@@ -4,7 +4,7 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/Cfo4eyz.png",
   "system": {
     "description": {
-      "value": "<p>A arma preferida de Hyninn, Falso Amigo é uma <em>adaga formidável assassina de arremesso</em>. Você recebe a habilidade Assassinar, do ladino, mas só pode usá-la com esta arma. Se já a possui, em vez disso o custo para usá-la com esta arma diminui em –1 PM. Além disso, enquanto estiver empunhando esta arma, você pode fazer um ataque furtivo adicional por rodada. <em><strong>Artefato</strong></em></p>",
+      "value": "<p>A arma preferida de Hyninn, Falso Amigo é uma <em>adaga formidável assassina de arremesso</em>. Você recebe a habilidade @UUID[Compendium.tormenta20.poderes.Item.lLl9k9aibbKKzgf5]{Assassinar}, do ladino, mas só pode usá-la com esta arma. Se já a possui, em vez disso o custo para usá-la com esta arma diminui em –1 PM. Além disso, enquanto estiver empunhando esta arma, você pode fazer um ataque furtivo adicional por rodada. <em><strong>Artefato</strong></em></p>",
       "unidentified": ""
     },
     "source": "T20 - Deuses de Arton (pág. 167)",
@@ -15,7 +15,7 @@
     "chatFlavor": "",
     "chatGif": "",
     "carregado": true,
-    "espacos": 0,
+    "espacos": 1,
     "peso": 0,
     "qtd": 1,
     "preco": 0,
@@ -27,7 +27,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -37,16 +37,16 @@
       "target": "",
       "type": ""
     },
-    "alcance": "",
+    "alcance": "short",
     "upgrades": {
       "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
       "material": "",
-      "encanto1": "",
-      "encanto2": "",
-      "encanto3": ""
+      "encanto1": "formidable",
+      "encanto2": "assassin",
+      "encanto3": "throwable"
     },
     "enableAutoUpgrades": true,
     "rolls": [
@@ -57,13 +57,16 @@
         "parts": [
           [
             "1d20",
+            "",
             ""
           ],
           [
             "luta",
+            "",
             ""
           ],
           [
+            "0",
             "",
             ""
           ]
@@ -77,11 +80,13 @@
         "type": "dano",
         "parts": [
           [
-            "1d6",
-            "dano"
+            "1d4",
+            "perfuracao",
+            ""
           ],
           [
             "padrao",
+            "",
             ""
           ]
         ],
@@ -99,7 +104,7 @@
     "proficiencia": "simples",
     "proposito": "corpo-a-corpo",
     "empunhadura": "leve",
-    "criticoM": 20,
+    "criticoM": 19,
     "criticoX": 2,
     "propriedades": {
       "ada": false,
@@ -108,66 +113,27 @@
       "des": false,
       "dup": false,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "arr": true,
+      "dst": false,
+      "mun": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": true,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": true,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
   "effects": [
     {
-      "name": "Falso Amigo",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.mILAOwrtLiCCEQtm",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Assassinar",
-          "aumenta": false,
-          "custo": "-1"
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [],
-      "_id": "TGgtshmNmWQiE5wK",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.348",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!I2a5uQ9G5iSUlOk8.TGgtshmNmWQiE5wK"
-    },
-    {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.mILAOwrtLiCCEQtm",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.I2a5uQ9G5iSUlOk8",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -187,15 +153,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/Cfo4eyz.png",
+      "_id": "btdG2sJ1mkTpXZCk",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -210,9 +180,57 @@
           "priority": null
         }
       ],
-      "_id": "2W5PkY75IU0Xlt97",
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!I2a5uQ9G5iSUlOk8.btdG2sJ1mkTpXZCk"
+    },
+    {
+      "name": "Falso Amigo: –1 PM em Assassinar, se já tem a habilidade",
+      "origin": "Item.I2a5uQ9G5iSUlOk8",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Assassinar",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/Cfo4eyz.png",
+      "_id": "UDpPOBbd8ULzUhN9",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -221,12 +239,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!I2a5uQ9G5iSUlOk8.2W5PkY75IU0Xlt97"
+      "_key": "!items.effects!I2a5uQ9G5iSUlOk8.UDpPOBbd8ULzUhN9"
     }
   ],
   "folder": "nnTApGTs2VP0WO4r",

@@ -28,7 +28,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -67,7 +67,7 @@
             ""
           ],
           [
-            "2",
+            "0",
             "",
             ""
           ]
@@ -81,8 +81,8 @@
         "type": "dano",
         "parts": [
           [
-            "1d6+2",
-            "dano",
+            "1d8",
+            "corte",
             ""
           ],
           [
@@ -114,7 +114,17 @@
       "des": false,
       "dup": false,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
@@ -142,9 +152,9 @@
       },
       "disabled": false,
       "transfer": false,
-      "origin": "Compendium.world.itens-magicos.Item.MAONZn3AmuCfUahS",
+      "origin": "Item.hxjz8ELf6uaovKjY",
       "img": "icons/svg/sword.svg",
-      "_id": "T05nbI9Vs6QVZzYp",
+      "_id": "30qk8IsGUYgOO945",
       "type": "base",
       "system": {},
       "duration": {
@@ -162,7 +172,7 @@
         "systemVersion": "1.5.012",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!hxjz8ELf6uaovKjY.T05nbI9Vs6QVZzYp"
+      "_key": "!items.effects!hxjz8ELf6uaovKjY.30qk8IsGUYgOO945"
     },
     {
       "name": "Cruel",
@@ -187,9 +197,9 @@
       },
       "disabled": false,
       "transfer": false,
-      "origin": "Compendium.world.itens-magicos.Item.MAONZn3AmuCfUahS",
+      "origin": "Item.hxjz8ELf6uaovKjY",
       "img": "icons/svg/sword.svg",
-      "_id": "caqFGklocQN7vqgG",
+      "_id": "cp0J8sBoyUR03TJA",
       "type": "base",
       "system": {},
       "duration": {
@@ -207,23 +217,22 @@
         "systemVersion": "1.5.012",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!hxjz8ELf6uaovKjY.caqFGklocQN7vqgG"
+      "_key": "!items.effects!hxjz8ELf6uaovKjY.cp0J8sBoyUR03TJA"
     },
     {
-      "name": "PM extra",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.itens-magicos.Item.MAONZn3AmuCfUahS",
+      "name": "Formidável (devoto de Arsenal): +2 no ataque e no dano",
+      "origin": "Item.hxjz8ELf6uaovKjY",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
+          "self": true,
           "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
-          "equipment": true,
+          "equipment": false,
           "spell": false,
           "consumable": false,
           "items": "",
@@ -232,40 +241,94 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
+      "disabled": false,
+      "img": "icons/weapons/axes/axe-battle-heavy-jagged.webp",
+      "_id": "x1HukEUoeRcIeRcf",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "system.attributes.pm.bonus.nivel",
+          "key": "ataque",
           "mode": 2,
-          "value": "1",
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
           "priority": null
         }
       ],
-      "_id": "CQZO3PDuS2QM9pRE",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!hxjz8ELf6uaovKjY.CQZO3PDuS2QM9pRE"
+      "_key": "!items.effects!hxjz8ELf6uaovKjY.x1HukEUoeRcIeRcf"
+    },
+    {
+      "name": "Investida: 1 PM temporário (máximo por dia igual à Sabedoria)",
+      "origin": "Item.hxjz8ELf6uaovKjY",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/axes/axe-battle-heavy-jagged.webp",
+      "_id": "IytOLBnZ9se0mlwJ",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pm.temp",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!hxjz8ELf6uaovKjY.IytOLBnZ9se0mlwJ"
     }
   ],
   "flags": {},

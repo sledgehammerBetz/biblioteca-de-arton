@@ -28,7 +28,7 @@
     "ativacao": {
       "custo": 5,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "action",
       "qtd": "",
       "special": ""
     },
@@ -58,60 +58,43 @@
   },
   "effects": [
     {
-      "name": "Vestido Noturno",
-      "img": "icons/equipment/chest/breastplate-purple.webp",
-      "origin": "Compendium.world.itens-liturgicos.Item.8uguNf4Ew1CHswL8",
+      "name": "Vestido Noturno: +2 em Enganação e Reflexos",
+      "origin": "Item.qi9LpCoIeeIVgxFd",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/equipment/chest/breastplate-purple.webp",
+      "_id": "AnckTCKxx2VFII0g",
+      "type": "base",
+      "system": {},
       "changes": [
-        {
-          "key": "system.pericias.refl.bonus",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.pericias.geral",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        },
         {
           "key": "system.pericias.enga.bonus",
           "mode": 2,
           "value": "2",
           "priority": null
+        },
+        {
+          "key": "system.pericias.refl.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
         }
       ],
-      "_id": "NXJrXHORBbKvfBUn",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -120,46 +103,102 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!qi9LpCoIeeIVgxFd.NXJrXHORBbKvfBUn"
+      "_key": "!items.effects!qi9LpCoIeeIVgxFd.AnckTCKxx2VFII0g"
     },
     {
-      "name": "Invisível",
-      "img": "icons/svg/invisible.svg",
-      "origin": null,
+      "name": "Vestido Noturno: +10 em Furtividade contra ouvir (invisível, 1 cena)",
+      "origin": "Item.qi9LpCoIeeIVgxFd",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "condition": true
+          "durationScene": true
         }
       },
       "duration": {
-        "rounds": null,
+        "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "9OqwFPiycmwDN0oE",
+      "img": "icons/equipment/chest/breastplate-purple.webp",
+      "_id": "CraRTNSohkY73NmV",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.furt.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!qi9LpCoIeeIVgxFd.CraRTNSohkY73NmV"
+    },
+    {
+      "name": "Invisível",
+      "origin": "Item.qi9LpCoIeeIVgxFd",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/invisivel.svg",
+      "_id": "DP7bY1zTAOk1IlTR",
+      "type": "base",
+      "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "invisivel"
       ],
       "sort": 0,
-      "_key": "!items.effects!qi9LpCoIeeIVgxFd.9OqwFPiycmwDN0oE"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!qi9LpCoIeeIVgxFd.DP7bY1zTAOk1IlTR"
     }
   ],
   "flags": {},

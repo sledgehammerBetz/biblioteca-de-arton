@@ -28,7 +28,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -67,7 +67,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -82,17 +82,12 @@
         "parts": [
           [
             "1d6",
-            "dano",
+            "perfuracao",
             ""
           ],
           [
             "padrao",
             "",
-            ""
-          ],
-          [
-            "1d10",
-            "acido",
             ""
           ]
         ],
@@ -119,7 +114,17 @@
       "des": false,
       "dup": false,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": true,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
@@ -147,9 +152,9 @@
       },
       "disabled": false,
       "transfer": false,
-      "origin": "Compendium.world.itens-magicos.Item.9qQguqSWTEe10GXD",
-      "img": "icons/svg/sword.svg",
-      "_id": "IE0J3l6lRcsjsSiq",
+      "origin": "Item.EIEfnGUGRfaD126F",
+      "img": "icons/weapons/staves/staff-ornate-red.webp",
+      "_id": "vFP7gtZnD8btMWCr",
       "type": "base",
       "system": {},
       "duration": {
@@ -167,12 +172,75 @@
         "systemVersion": "1.5.012",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!EIEfnGUGRfaD126F.IE0J3l6lRcsjsSiq"
+      "_key": "!items.effects!EIEfnGUGRfaD126F.vFP7gtZnD8btMWCr"
     },
     {
-      "name": "Lança da Dominação",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.itens-magicos.Item.9qQguqSWTEe10GXD",
+      "name": "Lança da Dominação: +1 no ataque e no dano (clique 1 vez para cada nível subido com ela, máximo 6)",
+      "origin": "Item.EIEfnGUGRfaD126F",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/polearms/spear-ice-crystal-blue.webp",
+      "_id": "OhcmWAqwW3rakaZS",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!EIEfnGUGRfaD126F.OhcmWAqwW3rakaZS"
+    },
+    {
+      "name": "Energia do golpe: +1d10 de ácido",
+      "origin": "Item.EIEfnGUGRfaD126F",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -192,46 +260,215 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/weapons/polearms/spear-ice-crystal-blue.webp",
+      "_id": "zW0rBmdBU4JPVnh5",
+      "type": "base",
+      "system": {},
       "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        },
         {
           "key": "dano",
           "mode": 2,
-          "value": "1",
+          "value": "1d10[acido]",
           "priority": null
         }
       ],
-      "_id": "RwD1NLT57BfA95M9",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!EIEfnGUGRfaD126F.RwD1NLT57BfA95M9"
+      "_key": "!items.effects!EIEfnGUGRfaD126F.zW0rBmdBU4JPVnh5"
+    },
+    {
+      "name": "Energia do golpe: +1d10 de eletricidade",
+      "origin": "Item.EIEfnGUGRfaD126F",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/polearms/spear-ice-crystal-blue.webp",
+      "_id": "jk3as55kGOowJhJP",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d10[eletricidade]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!EIEfnGUGRfaD126F.jk3as55kGOowJhJP"
+    },
+    {
+      "name": "Energia do golpe: +1d10 de fogo",
+      "origin": "Item.EIEfnGUGRfaD126F",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/polearms/spear-ice-crystal-blue.webp",
+      "_id": "oXpYIqhUYr3rLKqS",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d10[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!EIEfnGUGRfaD126F.oXpYIqhUYr3rLKqS"
+    },
+    {
+      "name": "Energia do golpe: +1d10 de frio",
+      "origin": "Item.EIEfnGUGRfaD126F",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/polearms/spear-ice-crystal-blue.webp",
+      "_id": "EYftdGQ3NREKvO0h",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d10[frio]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!EIEfnGUGRfaD126F.EYftdGQ3NREKvO0h"
     }
   ],
   "flags": {},

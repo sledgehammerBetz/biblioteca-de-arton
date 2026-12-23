@@ -6,7 +6,7 @@
   "img": "icons/weapons/daggers/dagger-straight-green.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Esta adaga cruel é feita da presa de uma serpente gigantesca. Possui um compartimento oco no cabocom veneno (peçonha concentrada) que é magicamente reposto a cada golpe. Se você for um devoto de Sszzaas, ela se torna uma adaga cruel formidável que ignora qualquer resistência ou imunidade a veneno de uma criatura atingida. Se você for de patamar campeão ou superior, o veneno vira peçonha potente.</p>",
+      "value": "<p style=\"text-align:justify\">Esta adaga cruel é feita da presa de uma serpente gigantesca. Possui um compartimento oco no cabo com veneno (peçonha concentrada) que é magicamente reposto a cada golpe. Se você for um devoto de Sszzaas, ela se torna uma adaga cruel formidável que ignora qualquer resistência ou imunidade a veneno de uma criatura atingida. Se você for de patamar campeão ou superior, o veneno vira peçonha potente.</p>",
       "unidentified": ""
     },
     "source": "T20 - Deuses de Arton (pág. 58)",
@@ -29,7 +29,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -39,9 +39,9 @@
       "target": "",
       "type": ""
     },
-    "alcance": "",
+    "alcance": "short",
     "upgrades": {
-      "melhoria1": "",
+      "melhoria1": "cruel",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
@@ -68,7 +68,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -106,7 +106,7 @@
     "proficiencia": "simples",
     "proposito": "corpo-a-corpo",
     "empunhadura": "leve",
-    "criticoM": 20,
+    "criticoM": 19,
     "criticoX": 2,
     "propriedades": {
       "ada": false,
@@ -115,11 +115,134 @@
       "des": false,
       "dup": false,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "arr": true,
+      "dst": false,
+      "mun": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": true,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": true,
+      "municao": false,
+      "versatil": false
     },
     "size": "normal"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Cruel",
+      "description": "Rebarbas, espinhos e até mesmo lâminas adicionais compõem uma arma cruel. Ela fornece +1 nas rolagens de dano.",
+      "tint": "#ff0000",
+      "changes": [
+        {
+          "key": "dano",
+          "value": "1",
+          "mode": 2,
+          "priority": 0
+        }
+      ],
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "upgrade": "cruel",
+          "self": true,
+          "items": ""
+        }
+      },
+      "disabled": false,
+      "transfer": false,
+      "origin": "Item.Cg6ncVbdIutCKzeO",
+      "img": "icons/svg/sword.svg",
+      "_id": "qbM8aRj1wtTTljcC",
+      "type": "base",
+      "system": {},
+      "duration": {
+        "startTime": null,
+        "combat": null
+      },
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Cg6ncVbdIutCKzeO.qbM8aRj1wtTTljcC"
+    },
+    {
+      "name": "Peçonha concentrada no acerto: perde 1d12 PV por rodada, 3 rodadas (Fort reduz a uma vez)",
+      "origin": "Item.Cg6ncVbdIutCKzeO",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/daggers/dagger-straight-green.webp",
+      "_id": "2Ox4oCiJkI3mEpRT",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d12[perda]",
+          "priority": null
+        },
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "envenenado",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Cg6ncVbdIutCKzeO.2Ox4oCiJkI3mEpRT"
+    }
+  ],
   "sort": 2300000,
   "ownership": {
     "default": 0
