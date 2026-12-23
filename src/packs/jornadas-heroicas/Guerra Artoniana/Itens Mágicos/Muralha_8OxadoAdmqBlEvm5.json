@@ -4,7 +4,7 @@
   "img": "icons/equipment/chest/breastplate-collared-steel-grey.webp",
   "system": {
     "description": {
-      "value": "<p>Armadura completa reforçada selada sob medida assustadora fortificada invulnerável, que cobre todo o corpo de Rark, deixando ver apenas seus olhos brilhando vermelhos dentro do elmo.</p><p><em>O sistema Tormenta20 1.5 não tem o encanto fortificada na lista de encantos: ele fica só neste texto.</em></p><p>Rark, clérigo de Megalokk, é famoso por vestir e empunhar poderosos itens mágicos. Uns dizem que foram um presente de Megalokk; outros, que Rark os imbuiu com o ódio em seu coração; e há quem acredite que foram feitos por Rhond, o Deus Menor das Armas, talvez para uma das vítimas de Rark.</p>",
+      "value": "<p>Armadura completa reforçada selada sob medida assustadora fortificada invulnerável, que cobre todo o corpo de Rark, deixando ver apenas seus olhos brilhando vermelhos dentro do elmo.</p><p><em>A Defesa (+11) e a penalidade (–4) já incluem reforçada e sob medida. Fortificada: 50% de chance de ignorar o dano extra de acertos críticos e ataques furtivos.</em></p><p>Rark, clérigo de Megalokk, é famoso por vestir e empunhar poderosos itens mágicos. Uns dizem que foram um presente de Megalokk; outros, que Rark os imbuiu com o ódio em seu coração; e há quem acredite que foram feitos por Rhond, o Deus Menor das Armas, talvez para uma das vítimas de Rark.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -17,8 +17,8 @@
     },
     "espacos": 5,
     "armadura": {
-      "value": 10,
-      "penalidade": -5,
+      "value": 11,
+      "penalidade": -4,
       "maxAtr": 0
     },
     "upgrades": {
@@ -29,11 +29,168 @@
       "material": "",
       "encanto1": "frightful",
       "encanto2": "invulnerable",
-      "encanto3": ""
+      "encanto3": "ortification"
     },
-    "enableAutoUpgrades": true
+    "enableAutoUpgrades": true,
+    "ativacao": {
+      "custo": 0
+    },
+    "resistencia": {
+      "txt": "Vontade evita (assustadora, 2 PM)",
+      "atributo": "car",
+      "pericia": "",
+      "bonus": 0
+    }
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Selada (+1 em resistência) e invulnerável (RD 5)",
+      "origin": "Item.8OxadoAdmqBlEvm5",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/equipment/chest/breastplate-collared-steel-grey.webp",
+      "_id": "x4KuHrOzuTXs5FXB",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.resistencia",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.resistencias.dano.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!8OxadoAdmqBlEvm5.x4KuHrOzuTXs5FXB"
+    },
+    {
+      "name": "Abalado",
+      "origin": "Item.8OxadoAdmqBlEvm5",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/abalado.svg",
+      "_id": "6x8qKhkEhGmdCvbi",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "abalado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!8OxadoAdmqBlEvm5.6x8qKhkEhGmdCvbi"
+    },
+    {
+      "name": "Assustadora: onda de medo em alcance curto (ação de movimento)",
+      "origin": "Item.8OxadoAdmqBlEvm5",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/chest/breastplate-collared-steel-grey.webp",
+      "_id": "sFKUwiRXYap3SpIm",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!8OxadoAdmqBlEvm5.sFKUwiRXYap3SpIm"
+    }
+  ],
   "folder": "C3amYY0pidPSBoyD",
   "sort": 0,
   "flags": {},

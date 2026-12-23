@@ -5,7 +5,7 @@
   "img": "icons/weapons/axes/axe-double-engraved.webp",
   "system": {
     "description": {
-      "value": "<p>Relíquia anã que dá nome a Zakharov. É um <strong>machado anão pungente maciço de adamante lancinante anticriatura (finntroll)</strong>.</p><p>Se for empunhado em defesa do povo anão (por exemplo, contra puristas), seus <strong>dados de dano são dobrados</strong>.</p><p><em>Artefato.</em></p>",
+      "value": "<p>Relíquia anã que dá nome a Zakharov. É um <strong>machado anão pungente maciço de adamante lancinante anticriatura (finntroll)</strong>.</p><p>Se for empunhado em defesa do povo anão (por exemplo, contra puristas), seus <strong>dados de dano são dobrados</strong>.</p><p><em>Artefato.</em></p><p style=\"text-align:justify\"><em>O dano já inclui o adamante (um passo maior) e o crítico já inclui a melhoria maciça.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -57,7 +57,7 @@
         "type": "dano",
         "parts": [
           [
-            "1d10",
+            "1d12",
             "corte",
             ""
           ],
@@ -132,9 +132,8 @@
   },
   "effects": [
     {
-      "name": "Pungente",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Pungente: +2 no ataque",
+      "origin": "Item.PAE7QnhOOYa6UZrE",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -154,16 +153,17 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "kFw7yCHG2WRKJ96y",
+      "img": "icons/weapons/axes/axe-double-engraved.webp",
+      "_id": "mA5oXteHSxAS55hO",
       "type": "base",
       "system": {},
       "changes": [
@@ -175,33 +175,88 @@
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!PAE7QnhOOYa6UZrE.kFw7yCHG2WRKJ96y"
+      "_key": "!items.effects!PAE7QnhOOYa6UZrE.mA5oXteHSxAS55hO"
     },
     {
-      "name": "Anticriatura (finntroll): +2d8",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Anticriatura: +4d8 contra finntroll (uma vez por rodada)",
+      "origin": "Item.PAE7QnhOOYa6UZrE",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/axes/axe-double-engraved.webp",
+      "_id": "JYjeLEhxkaMsJrzy",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "4d8",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!PAE7QnhOOYa6UZrE.JYjeLEhxkaMsJrzy"
+    },
+    {
+      "name": "Em defesa do povo anão: dobra os dados de dano da arma",
+      "origin": "Item.PAE7QnhOOYa6UZrE",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -214,54 +269,52 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "Hz6uShCUG041OD89",
+      "img": "icons/weapons/axes/axe-double-engraved.webp",
+      "_id": "AucdlJsPSq5AczSP",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "2d8",
+          "value": "1d12",
           "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!PAE7QnhOOYa6UZrE.Hz6uShCUG041OD89"
+      "_key": "!items.effects!PAE7QnhOOYa6UZrE.AucdlJsPSq5AczSP"
     },
     {
-      "name": "Em defesa do povo anão: dados de dano dobrados (+1d10)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Lancinante: +10 no dano em vez de multiplicar os bônus (só em crítico)",
+      "origin": "Item.PAE7QnhOOYa6UZrE",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -274,42 +327,41 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "UsMknrbSBW9pJs8z",
+      "img": "icons/weapons/axes/axe-double-engraved.webp",
+      "_id": "bd1hXKltpa8L79jG",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "1d10",
+          "value": "10",
           "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!PAE7QnhOOYa6UZrE.UsMknrbSBW9pJs8z"
+      "_key": "!items.effects!PAE7QnhOOYa6UZrE.bd1hXKltpa8L79jG"
     }
   ],
   "folder": "CHHAWzdInNwg11US",

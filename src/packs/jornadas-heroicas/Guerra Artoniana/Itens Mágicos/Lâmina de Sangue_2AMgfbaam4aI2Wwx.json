@@ -4,7 +4,7 @@
   "img": "icons/weapons/swords/sword-guard-red.webp",
   "system": {
     "description": {
-      "value": "<p>Espada bastarda pungente maciça de mitral, drenante, sanguinária e tumular, empunhada por Shivara no Reino Sombrio.</p>",
+      "value": "<p>Espada bastarda pungente maciça de mitral, drenante, sanguinária e tumular, empunhada por Shivara no Reino Sombrio.</p><p style=\"text-align:justify\"><em>A margem de ameaça já inclui o mitral e o crítico já inclui a melhoria maciça. O alvo só fica fraco em acertos críticos.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -34,7 +34,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -47,7 +47,7 @@
         "type": "dano",
         "parts": [
           [
-            "1d12",
+            "1d10",
             "corte",
             ""
           ],
@@ -57,13 +57,26 @@
             ""
           ]
         ],
+        "versatil": "1d12"
+      },
+      {
+        "name": "Drenante: PV temporários (só em crítico)",
+        "key": "formula2",
+        "type": "formula",
+        "parts": [
+          [
+            "2d10",
+            "",
+            ""
+          ]
+        ],
         "versatil": ""
       }
     ],
-    "criticoM": 19,
-    "criticoX": 2,
+    "criticoM": 18,
+    "criticoX": 3,
     "proficiencia": "exotica",
-    "proposito": "corpo",
+    "proposito": "corpo-a-corpo",
     "empunhadura": "uma",
     "upgrades": {
       "melhoria1": "pungent",
@@ -75,9 +88,321 @@
       "encanto2": "bloodthirsty",
       "encanto3": "sepulchral"
     },
-    "enableAutoUpgrades": true
+    "enableAutoUpgrades": true,
+    "propriedades": {
+      "ada": true,
+      "agi": false,
+      "alo": false,
+      "dup": false,
+      "ver": false,
+      "adaptavel": true,
+      "agil": false,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": false,
+      "des": false,
+      "hib": false
+    },
+    "ativacao": {
+      "execucao": "",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "encantos": {},
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "size": "normal",
+    "tipoUso": "sim",
+    "alcance": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Pungente: +2 no ataque",
+      "origin": "Item.2AMgfbaam4aI2Wwx",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/swords/sword-guard-red.webp",
+      "_id": "ZKyzBkHfEuGiajDL",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2AMgfbaam4aI2Wwx.ZKyzBkHfEuGiajDL"
+    },
+    {
+      "name": "Sanguinária: alvo vivo fica sangrando (cumulativo)",
+      "origin": "Item.2AMgfbaam4aI2Wwx",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/swords/sword-guard-red.webp",
+      "_id": "duPjchwLBgtxDRlb",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "sangrando",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2AMgfbaam4aI2Wwx.duPjchwLBgtxDRlb"
+    },
+    {
+      "name": "Tumular: +1d8 de trevas",
+      "origin": "Item.2AMgfbaam4aI2Wwx",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/swords/sword-guard-red.webp",
+      "_id": "q0hh6aFI9OHgknsq",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d8[trevas]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2AMgfbaam4aI2Wwx.q0hh6aFI9OHgknsq"
+    },
+    {
+      "name": "Tumular: mais 1d8 de trevas (total 2d8, você perde 1d8 PV)",
+      "origin": "Item.2AMgfbaam4aI2Wwx",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/swords/sword-guard-red.webp",
+      "_id": "Egkl7e8OTUL6iBGK",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d8[trevas]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2AMgfbaam4aI2Wwx.Egkl7e8OTUL6iBGK"
+    },
+    {
+      "name": "Fraco",
+      "origin": "Item.2AMgfbaam4aI2Wwx",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/fraco.svg",
+      "_id": "JK6AXf9joJKxF54W",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "fraco"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2AMgfbaam4aI2Wwx.JK6AXf9joJKxF54W"
+    }
+  ],
   "folder": "C3amYY0pidPSBoyD",
   "sort": 0,
   "flags": {},

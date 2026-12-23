@@ -14,28 +14,62 @@
     "equipado2": {
       "slot": 0,
       "type": "body"
-    }
+    },
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Braço Metálico: RD 5, +2 ataque e dano corpo a corpo",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.KF3mF8lNak4BExQX",
+      "name": "Braço Metálico: RD 5, +2 no ataque e no dano corpo a corpo",
+      "origin": "Item.KF3mF8lNak4BExQX",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
@@ -48,8 +82,8 @@
         "startTurn": null
       },
       "disabled": false,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "HOhA3XHpt5jyv8mB",
+      "img": "icons/equipment/hand/gauntlet-armored-steel-grey.webp",
+      "_id": "KZ2TPxu0zUnKhohO",
       "type": "base",
       "system": {},
       "changes": [
@@ -60,7 +94,7 @@
           "priority": null
         },
         {
-          "key": "system.modificadores.ataque.cac",
+          "key": "system.pericias.luta.bonus",
           "mode": 2,
           "value": "2",
           "priority": null
@@ -76,11 +110,20 @@
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!KF3mF8lNak4BExQX.HOhA3XHpt5jyv8mB"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!KF3mF8lNak4BExQX.KZ2TPxu0zUnKhohO"
     },
     {
-      "name": "Braço Metálico: dano desarmado +1 passo",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.KF3mF8lNak4BExQX",
+      "name": "Braço Metálico: dano desarmado, um passo maior",
+      "origin": "Item.KF3mF8lNak4BExQX",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -94,7 +137,7 @@
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Ataque Desarmado",
           "aumenta": false,
           "custo": ""
         }
@@ -109,8 +152,8 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "q86N973VancQWLnp",
+      "img": "icons/equipment/hand/gauntlet-armored-steel-grey.webp",
+      "_id": "cjWWel3NAN2rtGWE",
       "type": "base",
       "system": {},
       "changes": [
@@ -125,11 +168,20 @@
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!KF3mF8lNak4BExQX.q86N973VancQWLnp"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!KF3mF8lNak4BExQX.cjWWel3NAN2rtGWE"
     },
     {
-      "name": "Sinergia Braçal: dano desarmado +2 passos",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.KF3mF8lNak4BExQX",
+      "name": "Sinergia Braçal: dano desarmado, dois passos maior (no lugar de um)",
+      "origin": "Item.KF3mF8lNak4BExQX",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -143,7 +195,7 @@
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Ataque Desarmado",
           "aumenta": false,
           "custo": ""
         }
@@ -158,8 +210,8 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "zq3Yefuz8t6kFDFi",
+      "img": "icons/equipment/hand/gauntlet-armored-steel-grey.webp",
+      "_id": "JyDjddINaDMc3H4B",
       "type": "base",
       "system": {},
       "changes": [
@@ -174,7 +226,16 @@
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!KF3mF8lNak4BExQX.zq3Yefuz8t6kFDFi"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!KF3mF8lNak4BExQX.JyDjddINaDMc3H4B"
     }
   ],
   "folder": "C3amYY0pidPSBoyD",

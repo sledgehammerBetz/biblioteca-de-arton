@@ -1,0 +1,299 @@
+{
+  "name": "Tatuagem do Ritual de Iskandor",
+  "type": "poder",
+  "img": "icons/magic/symbols/runes-carved-stone-purple.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Tatuagem mágica recebida em Bent Hakk por quem passa pela iniciação do fogo e da água. O poder depende de quantos potes de tinta você apanhou no teste do fogo.</p><p style=\"text-align:justify\"><strong>Simples (nenhum pote).</strong> +2 PV, +1 em um teste de resistência e +2 em uma perícia.</p><p style=\"text-align:justify\"><strong>Média (um pote).</strong> +1 em testes de ataque, +1 na Defesa e resistência 10 a uma energia.</p><p style=\"text-align:justify\"><strong>Complexa (dois potes).</strong> +4 em testes de resistência contra magias, +2 em um atributo e RD 2.</p><p style=\"text-align:justify\"><em>Ligue só o efeito da sua tatuagem. O livro usa aqui termos de outra edição (“CA”, “habilidade”); o texto acima os adapta. Nos efeitos, a resistência, a perícia, a energia e o atributo vêm como Fortitude, Atletismo, fogo e Força: troque pelos seus.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Guerra Artoniana (pág. 134)",
+    "tipo": "geral",
+    "subtipo": "Bênção",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "effects": [
+    {
+      "name": "Tatuagem simples: +2 PV, +1 em Fortitude, +2 em Atletismo",
+      "origin": "Item.gaTatuagemIsk000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/symbols/runes-carved-stone-purple.webp",
+      "_id": "o çtçl aeaaale a",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pv.bonus.total",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.fort.bonus",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.atle.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gaTatuagemIsk000.o çtçl aeaaale a"
+    },
+    {
+      "name": "Tatuagem média: +1 em ataque e Defesa, redução de fogo 10",
+      "origin": "Item.gaTatuagemIsk000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/symbols/runes-carved-stone-purple.webp",
+      "_id": "al elet çrtoolãl",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.ataque",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.resistencias.fogo.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gaTatuagemIsk000.al elet çrtoolãl"
+    },
+    {
+      "name": "Tatuagem complexa: +2 em Força e RD 2",
+      "origin": "Item.gaTatuagemIsk000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/symbols/runes-carved-stone-purple.webp",
+      "_id": "oeroeãlooraetlal",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.atributos.for.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.resistencias.dano.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gaTatuagemIsk000.oeroeãlooraetlal"
+    },
+    {
+      "name": "Tatuagem complexa: +4 em resistência contra magias",
+      "origin": "Item.gaTatuagemIsk000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Fortitude;Reflexos;Vontade",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/symbols/runes-carved-stone-purple.webp",
+      "_id": "ã  açtçãã l Aa e",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gaTatuagemIsk000.ã  açtçãã l Aa e"
+    }
+  ],
+  "folder": "gaPastaBencaosx0",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "gaTatuagemIsk000",
+  "_key": "!items!gaTatuagemIsk000"
+}

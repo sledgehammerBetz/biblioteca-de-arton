@@ -13,29 +13,59 @@
     "subtipo": "Montaria",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Grifo (iniciante e veterano): Defesa +1",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.1YItdgG615HFitaT",
+      "name": "Grifo (iniciante): Defesa +1 (só um nível ligado)",
+      "origin": "Item.1YItdgG615HFitaT",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
@@ -47,9 +77,9 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "cfdLvlwAqRiv7yUc",
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "S26rOx5jsrsWBZAy",
       "type": "base",
       "system": {},
       "changes": [
@@ -64,11 +94,126 @@
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!1YItdgG615HFitaT.cfdLvlwAqRiv7yUc"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1YItdgG615HFitaT.S26rOx5jsrsWBZAy"
     },
     {
-      "name": "Grifo (iniciante e veterano): +1d6 de dano corpo a corpo",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.1YItdgG615HFitaT",
+      "name": "Grifo (veterano): Defesa +1, voo 18m (só um nível ligado)",
+      "origin": "Item.1YItdgG615HFitaT",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "jyV6tmKtiI2TpXtb",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.fly.base",
+          "mode": 5,
+          "value": "18",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1YItdgG615HFitaT.jyV6tmKtiI2TpXtb"
+    },
+    {
+      "name": "Grifo (mestre): Defesa +2, voo 18m (só um nível ligado)",
+      "origin": "Item.1YItdgG615HFitaT",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "Gz5vnPnkSdJypoDQ",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.fly.base",
+          "mode": 5,
+          "value": "18",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1YItdgG615HFitaT.Gz5vnPnkSdJypoDQ"
+    },
+    {
+      "name": "Grifo (iniciante e veterano): +1d6, corpo a corpo (uma vez por rodada)",
+      "origin": "Item.1YItdgG615HFitaT",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -97,8 +242,8 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "nzpIk6FUVzvRiri0",
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "BhptxvFJgJxrxkam",
       "type": "base",
       "system": {},
       "changes": [
@@ -113,109 +258,20 @@
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!1YItdgG615HFitaT.nzpIk6FUVzvRiri0"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1YItdgG615HFitaT.BhptxvFJgJxrxkam"
     },
     {
-      "name": "Montaria: Grifo dos Montes Nublados (veterano): voo 18m",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.1YItdgG615HFitaT",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "hD3gtFg8RrqKnUd8",
-      "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.movement.fly.base",
-          "mode": 5,
-          "value": "18",
-          "priority": null
-        }
-      ],
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_key": "!items.effects!1YItdgG615HFitaT.hD3gtFg8RrqKnUd8"
-    },
-    {
-      "name": "Grifo (mestre): Defesa +2",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.1YItdgG615HFitaT",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "UPYiAtbQamsStraB",
-      "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        }
-      ],
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_key": "!items.effects!1YItdgG615HFitaT.UPYiAtbQamsStraB"
-    },
-    {
-      "name": "Grifo (mestre): +1d8 de dano corpo a corpo",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.1YItdgG615HFitaT",
+      "name": "Grifo (mestre): +1d8, corpo a corpo (uma vez por rodada)",
+      "origin": "Item.1YItdgG615HFitaT",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -244,8 +300,8 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "scjPRyWFLfmfxS0N",
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "Urlnne8aMU7n8t7O",
       "type": "base",
       "system": {},
       "changes": [
@@ -260,7 +316,16 @@
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!1YItdgG615HFitaT.scjPRyWFLfmfxS0N"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1YItdgG615HFitaT.Urlnne8aMU7n8t7O"
     }
   ],
   "folder": "QvKfvenalbP3t1Jp",

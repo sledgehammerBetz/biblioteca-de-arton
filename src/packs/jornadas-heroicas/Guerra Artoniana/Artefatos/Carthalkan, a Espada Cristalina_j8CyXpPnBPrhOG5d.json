@@ -34,7 +34,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -57,13 +57,13 @@
             ""
           ]
         ],
-        "versatil": ""
+        "versatil": "1d10"
       }
     ],
     "criticoM": 19,
     "criticoX": 2,
     "proficiencia": "marcial",
-    "proposito": "corpo",
+    "proposito": "corpo-a-corpo",
     "empunhadura": "uma",
     "upgrades": {
       "melhoria1": "atrocious",
@@ -75,19 +75,171 @@
       "encanto2": "",
       "encanto3": ""
     },
-    "enableAutoUpgrades": true
+    "enableAutoUpgrades": true,
+    "propriedades": {
+      "ada": false,
+      "agi": false,
+      "alo": false,
+      "dup": false,
+      "ver": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": false,
+      "des": false,
+      "hib": false
+    },
+    "ativacao": {
+      "execucao": "",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "encantos": {},
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "size": "normal",
+    "tipoUso": "sim",
+    "alcance": ""
   },
   "effects": [
     {
-      "name": "Herdeiro de Shivara: ameaçadora magnífica, dano 4d8",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.j8CyXpPnBPrhOG5d",
+      "name": "Atroz: +2 no dano",
+      "origin": "Item.j8CyXpPnBPrhOG5d",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/swords/sword-guard-green.webp",
+      "_id": "xKlEbK5NwwNiLLNE",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!j8CyXpPnBPrhOG5d.xKlEbK5NwwNiLLNE"
+    },
+    {
+      "name": "Pungente: +2 no ataque",
+      "origin": "Item.j8CyXpPnBPrhOG5d",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/swords/sword-guard-green.webp",
+      "_id": "uUn5D8QsdHtnv5T7",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!j8CyXpPnBPrhOG5d.uUn5D8QsdHtnv5T7"
+    },
+    {
+      "name": "Herdeiro de Shivara: ameaçadora (margem 17), magnífica (+4) e dano 4d8",
+      "origin": "Item.j8CyXpPnBPrhOG5d",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -109,15 +261,15 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "iwwVGOmHxHZ99ZrO",
+      "img": "icons/weapons/swords/sword-guard-green.webp",
+      "_id": "iT4YJyD5efG1GoGm",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "criticoM",
           "mode": 2,
-          "value": "1",
+          "value": "-2",
           "priority": null
         },
         {
@@ -128,16 +280,31 @@
         },
         {
           "key": "dano",
+          "mode": 5,
+          "value": "4d8",
+          "priority": null
+        },
+        {
+          "key": "dano",
           "mode": 2,
-          "value": "3d8+4",
+          "value": "4",
           "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!j8CyXpPnBPrhOG5d.iwwVGOmHxHZ99ZrO"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!j8CyXpPnBPrhOG5d.iT4YJyD5efG1GoGm"
     }
   ],
   "folder": "CHHAWzdInNwg11US",

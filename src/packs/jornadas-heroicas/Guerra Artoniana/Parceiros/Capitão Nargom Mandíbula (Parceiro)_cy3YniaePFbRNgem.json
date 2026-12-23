@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "system": {
     "description": {
-      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Nargom é um parceiro veterano que fornece +2 em Enganação, Pilotagem e testes de resistência (por seu famoso instinto de preservação).</p><p>Mas, sempre que os personagens entram em combate, há 50% de chance dele sumir misteriosamente. Se isso acontecer, ele volta depois, dando alguma desculpa.</p>",
+      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Nargom é um parceiro veterano que fornece +2 em Enganação, Pilotagem e testes de resistência (por seu famoso instinto de preservação).</p><p>Mas, sempre que os personagens entram em combate, há 50% de chance dele sumir misteriosamente. Se isso acontecer, ele volta depois, dando alguma desculpa.</p><p style=\"text-align:justify\"><strong>Mestre (pág. 234).</strong> Se os personagens liquidarem o Capitão Espinha, Nargom passa a participar de verdade dos combates: torna-se um parceiro combatente mestre (+4 em testes de ataque e, uma vez por rodada, 5 PM para um ataque extra) e fornece +4 em Acrobacia, Enganação e Pilotagem.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -12,12 +12,15 @@
     "tipo": "geral",
     "subtipo": "Parceiros",
     "ativacao": {
-      "execucao": "passive",
-      "custo": 0
+      "execucao": "free",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
     },
     "rolls": [
       {
-        "name": "Nargom some? (1–50: some)",
+        "name": "Início do combate (50 ou menos: Nargom some)",
         "key": "formula0",
         "type": "formula",
         "parts": [
@@ -29,28 +32,54 @@
         ],
         "versatil": ""
       }
-    ]
+    ],
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Nargom: +2 Enganação, Pilotagem e resistência",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.cy3YniaePFbRNgem",
+      "name": "Nargom (veterano): +2 em Enganação, Pilotagem e resistência (só um nível ligado)",
+      "origin": "Item.cy3YniaePFbRNgem",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
@@ -62,9 +91,9 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "F3m13odo6Rs2AM5p",
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "oztM0w1ED03a9Q8q",
       "type": "base",
       "system": {},
       "changes": [
@@ -91,7 +120,132 @@
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!cy3YniaePFbRNgem.F3m13odo6Rs2AM5p"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!cy3YniaePFbRNgem.oztM0w1ED03a9Q8q"
+    },
+    {
+      "name": "Nargom (mestre): +4 em ataque, Acrobacia, Enganação e Pilotagem (só um nível ligado)",
+      "origin": "Item.cy3YniaePFbRNgem",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "hYcpDiaoZz5BKpdu",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.ataque",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.acro.bonus",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.enga.bonus",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.pilo.bonus",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!cy3YniaePFbRNgem.hYcpDiaoZz5BKpdu"
+    },
+    {
+      "name": "Nargom (mestre): ataque adicional (uma vez por rodada)",
+      "origin": "Item.cy3YniaePFbRNgem",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "5"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "8PobKlqft0raYb0Q",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!cy3YniaePFbRNgem.8PobKlqft0raYb0Q"
     }
   ],
   "folder": "eOpv0mcWAasAzs3Q",

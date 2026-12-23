@@ -4,6 +4,20 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Guerra Artoniana, todas as categorias (23/12)**: revisão das 44 fichas da pasta `Guerra Artoniana` (pack `jornadas-heroicas`) e 17 itens novos.
+  - Armas (Artefato de Cross, Carthalkan, Zakharin, Doutrinadora, Lâmina de Sangue, Violência, Ódio, Arco Élfico): bônus que valiam para todas as armas do personagem agora são da própria arma. Dano, margem e multiplicador já contam adamante, mitral e maciça; encantos com custo estão nas opções ao usar. O bônus de Carthalkan contra a margem estava invertido e a Zakharin causava +2d8 em vez de +4d8 contra finntroll.
+  - Muralha com Defesa +11, penalidade –4, RD 5 e +1 em resistência. Armadura do Cavaleiro Morto era um "tesouro" e virou armadura de verdade (Defesa +13, penalidade –6).
+  - Braço Metálico: o +2 no ataque usava uma chave que o sistema não lê. Braço das Uivantes: o dano extra agora é de frio.
+  - Consumíveis com rolagens, condições e testes: Frango Assado Mágico, Rubromel, Essência de Mana Especial e Lágrimas do Carrasco.
+  - Montarias (Grifo, Gárgula, Serpe) com um efeito completo por nível; ligue só um.
+  - Parceiros: Alyssa piorava a margem de ameaça em vez de melhorar; o ataque de Ayleth não funcionava; Lothar, Nargom e Ayleth ganharam os níveis que alcançam mais tarde na campanha; Shivara com os dois dados, o ataque de 3 PM e o botão de início de combate.
+  - Bênção de Megalokk com um efeito por alteração; Caminho da Mão Vazia com botão no chat.
+  - Pastas: O Tibar de Prata foi para `Artefatos`, Vassoura do Contra e Armadura do Cavaleiro Morto para `Itens Mágicos`; a pasta `Tesouros` ficou vazia e saiu. Pastas novas: `Itens/Armaduras` e `Bênçãos`.
+  - Novos, itens: O Chapéu de Palha, Matriz Energética de Amrynn, Escafandro Kliren, Respirador Purista, Vinho Élfico de Lenórienn.
+  - Novos, parceiros: Loras, Aeripharian, Amrynn, Drannor, Qinalla, Tropas de Svalas.
+  - Novos, bênçãos: Essez, Barão Abelard, Baia de Hippion, Causo na Fogueira, Treinamento Miyashi-Do (saiu de dentro do Caminho da Mão Vazia), Tatuagem do Ritual de Iskandor.
+  - Ficaram de fora os NPCs que o livro só chama de "parceiro" de um tipo do livro básico (Klunc, Almuth, Isilgro, Phryxos, Lasus, Syphus, Iskandor, Taulin, Ellete, Espinha, Exotropa) e o que já está em outros packs (Pistola-Tambor, Cavalo de Namalkah, Hippion, Dai-kabuto, Cocatriz, Glong, Ginete Altivo).
+
 - **Coração de Rubi, todas as categorias (23/12)**: revisão das 22 fichas da pasta `Coração de Rubi` (pack `jornadas-heroicas`) e 4 itens novos.
   - Artefatos e itens mágicos: Coração de Rubi, Adaga do Último Suspiro e Espada da Tormenta com encantos, melhorias e material nas opções ao usar (a Espada já traz dano 1d12+2, margem 17); Cálices de Mulk com a perda de PV e o teste; Manopla dos Anões cobrava o PM duas vezes; Manoplas do Mestre Moldador com o aprimoramento de +3 PM.
   - Alimentação e alquímicos: Sementes Carmesim, Seiva Rubra e Pomada Protetora com rolagens e botões.

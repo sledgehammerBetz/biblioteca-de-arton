@@ -1,0 +1,279 @@
+{
+  "name": "Bênção do Causo na Fogueira",
+  "type": "poder",
+  "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Antes da batalha em Namalkah, quem conta uma história na fogueira e passa em um teste de Atuação (CD 25) concede uma bênção ao grupo, que dura até o fim da batalha. O benefício depende do tipo de narrativa.</p><p style=\"text-align:justify\"><strong>Causo engraçado.</strong> Cada personagem pode usar o poder @UUID[Compendium.tormenta20.poderes.Item.kHd2xZgJlv2f0UMD]{Finta Aprimorada}. Se já o possuir, recebe +2 em Enganação.</p><p style=\"text-align:justify\"><strong>Conto de terror.</strong> Cada personagem se torna imune a medo.</p><p style=\"text-align:justify\"><strong>História de amor.</strong> Cada personagem recebe os benefícios do poder @UUID[Compendium.tormenta20.poderes.Item.JqIyfIszukoGImxz]{Vontade de Ferro}, cumulativos com o próprio poder.</p><p style=\"text-align:justify\"><strong>Relato de uma grande proeza.</strong> Cada personagem pode usar o poder @UUID[Compendium.tormenta20.poderes.Item.pGwlyl63wgYeqwrQ]{Surto Heroico}. Se já o possuir, seu custo diminui em –1 PM.</p><p style=\"text-align:justify\"><strong>Algo bastante inventivo.</strong> Cada personagem recebe o poder Foco em Perícia para uma perícia à sua escolha.</p><p style=\"text-align:justify\"><strong>Festim.</strong> Participar do festim concede 10 PV temporários e 2 PM temporários pelo mesmo período.</p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Guerra Artoniana (pág. 269)",
+    "tipo": "geral",
+    "subtipo": "Bênção",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "effects": [
+    {
+      "name": "Causo engraçado: +2 em Enganação (já tem Finta Aprimorada)",
+      "origin": "Item.gaBenCausoFogue0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+      "_id": "ãeAarãAaçlArããro",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.enga.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gaBenCausoFogue0.ãeAarãAaçlArããro"
+    },
+    {
+      "name": "História de amor: +2 em Vontade e +1 PM a cada dois níveis",
+      "origin": "Item.gaBenCausoFogue0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+      "_id": "r AAA rçãAçaçAet",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.vont.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.pm.bonus.total",
+          "mode": 2,
+          "value": "floor(@nivel/2)",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gaBenCausoFogue0.r AAA rçãAçaçAet"
+    },
+    {
+      "name": "Grande proeza: já tem Surto Heroico, –1 PM",
+      "origin": "Item.gaBenCausoFogue0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Surto Heroico",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+      "_id": " aeçllAçoreoleã ",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gaBenCausoFogue0. aeçllAçoreoleã "
+    },
+    {
+      "name": "Inventivo: Foco em Perícia, dois dados, usa o melhor",
+      "origin": "Item.gaBenCausoFogue0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+      "_id": "toAlã raãA ççtl ",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 0,
+          "value": "kh",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gaBenCausoFogue0.toAlã raãA ççtl "
+    }
+  ],
+  "folder": "gaPastaBencaosx0",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "gaBenCausoFogue0",
+  "_key": "!items!gaBenCausoFogue0"
+}

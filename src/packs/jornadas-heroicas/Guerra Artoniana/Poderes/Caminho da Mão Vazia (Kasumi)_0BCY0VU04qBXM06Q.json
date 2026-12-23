@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/poderes/combate.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Você pode gastar uma ação de movimento e 2 PM para fazer uma coreografia que parece uma dança, mas esconde técnicas que o preparam para a luta. Até o fim da cena, sempre que faz um teste de ataque desarmado, você rola dois dados e usa o melhor resultado. Pré-requisitos: habilidade Briga ou Estilo Desarmado, Sab 1, ser treinado por Kasumi.</p><p style=\"text-align:justify\"><em>Treinamento Miyashi-Do (recompensa da aventura): depois de receber o treinamento de Kasumi, os personagens aprendem alguns movimentos novos e técnicas de proteção! Cada personagem recebe +2 em Acrobacia, Iniciativa ou Reflexos, ou +2 na Defesa (mas apenas quando está sem armadura), à sua escolha. Esta é a versão da Guerra Artoniana do poder; o Guia de NPCs tem outra versão (1 PM, sem o requisito de treino).</em></p>",
+      "value": "<p style=\"text-align:justify\">Você pode gastar uma ação de movimento e 2 PM para fazer uma coreografia que parece uma dança, mas esconde técnicas que o preparam para a luta. Até o fim da cena, sempre que faz um teste de ataque desarmado, você rola dois dados e usa o melhor resultado. Pré-requisitos: habilidade Briga ou Estilo Desarmado, Sab 1, ser treinado por Kasumi.</p><p style=\"text-align:justify\"><em>O treinamento que vem junto está no item Treinamento Miyashi-Do. Esta é a versão da Guerra Artoniana do poder; o Guia de NPCs tem outra versão (1 PM, sem o requisito de treino).</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -12,11 +12,111 @@
     "tipo": "geral",
     "subtipo": "Combate",
     "ativacao": {
-      "execucao": "passive",
-      "custo": 0
-    }
+      "execucao": "move",
+      "custo": 2,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Mão Vazia: dois dados no ataque desarmado, usa o melhor",
+      "origin": "Item.0BCY0VU04qBXM06Q",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": true,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Ataque Desarmado",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/poderes/combate.webp",
+      "_id": "Alt aalAãeçãAçta",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 0,
+          "value": "kh",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!0BCY0VU04qBXM06Q.Alt aalAãeçãAçta"
+    }
+  ],
   "folder": "lzGkKBQeMGo31mAs",
   "sort": 0,
   "flags": {},
