@@ -13,8 +13,94 @@
     "subtipo": "Perigo",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "refl",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Reflexos CD 35 reduz à metade"
+    },
+    "rolls": [
+      {
+        "name": "Duração em rodadas",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "É atingido? (1 sim, 2 não)",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d2",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Dano (metade fogo, metade trevas)",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "5d6",
+            "fogo",
+            ""
+          ],
+          [
+            "5d6",
+            "trevas",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "effects": [],
   "folder": "Ec9KtFBwERMwUSwo",

@@ -4,6 +4,12 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Ameaças de Arton, categoria 8, Perigos, perigos complexos e fenômenos rubros (23/12)**: revisados os 7 perigos, os 11 perigos complexos e os fenômenos rubros de Armadilhas e Perigos (págs. 358 a 367). Nenhum tinha automação.
+  - Todos com teste ganharam a resistência com a CD no cartão, as rolagens de dano, duração e sorteio, e botões com as condições.
+  - Dano metade de um tipo e metade de outro (Labaredas Infernais, Temperaturas Implacáveis, Tempestade Elétrica) sai numa rolagem só, com os dois tipos.
+  - Área Desencantada: botão que aumenta em 1 PM o custo das habilidades.
+  - Grama Carnívora: o texto dizia "ND 3. a 11"; agora "ND 3 a 11.".
+
 - **Ameaças de Arton, categoria 7, Armadilhas (23/12)**: revisadas as 19 armadilhas de Armadilhas e Perigos › Armadilhas (págs. 178, 179, 358 e 359). Os textos estavam certos; faltava a automação, agora igual à das armadilhas do livro básico: resistência com a CD no cartão, rolagem de dano com o tipo certo e botões com as condições. Runa de Aceleração e Runa de Desintegração trazem o dano de quem falha e o de quem passa; Besunte Galinificador tem o bônus dos kobolds em botão.
 
 - **Ameaças de Arton, categoria 6, Doenças e maldições (23/12)**: revisadas as 12 doenças (págs. 359 e 360) e as 5 maldições (págs. 361 e 362). Os textos estavam certos; faltava toda a automação.
