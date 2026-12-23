@@ -4,7 +4,7 @@
   "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\"><em>Versão alternativa do poder Autoridade Eclesiástica, com o benefício específico de Arsenal.</em></p><p style=\"text-align:justify\">Você possui uma posição formal e reconhecida em uma igreja. Você recebe +5 em testes de Diplomacia e Intimidação ao lidar com devotos de sua divindade, além do benefício específico de sua divindade, apresentado a seguir. Pré-requisitos: 5º nível de clérigo ou frade, devoto de um deus maior.</p><p style=\"text-align:justify\"><strong>Arsenal.</strong> Quando visita um templo do Deus da Guerra, você pode orar para que ele abençoe seu… arsenal. Escolha uma arma, armadura ou escudo; o item recebe uma melhoria a sua escolha (exceto material especial) cujos pré-requisitos ele cumpra. Essa melhoria não conta no limite de melhorias do item. Se tiver o poder Conjurar Arma, você pode aplicar esse benefício às armas ou munições conjuradas com ele. Esses efeitos duram até o fim da aventura ou até você orar por outra melhoria.</p>",
+      "value": "<p style=\"text-align:justify\"><em>Versão alternativa do poder Autoridade Eclesiástica, com o benefício específico de Arsenal.</em></p><p style=\"text-align:justify\">Você possui uma posição formal e reconhecida em uma igreja. Você recebe +5 em testes de Diplomacia e Intimidação ao lidar com devotos de sua divindade, além do benefício específico de sua divindade, apresentado a seguir. Pré-requisitos: 5º nível de clérigo ou frade, devoto de um deus maior.</p><p style=\"text-align:justify\"><strong>Arsenal.</strong> Quando visita um templo do Deus da Guerra, você pode orar para que ele abençoe seu… arsenal. Escolha uma arma, armadura ou escudo; o item recebe uma melhoria a sua escolha (exceto material especial) cujos pré-requisitos ele cumpra. Essa melhoria não conta no limite de melhorias do item. Se tiver o poder @UUID[Compendium.tormenta20.poderes.Item.Dwbr8XnZGv9XlIYX]{Conjurar Arma}, você pode aplicar esse benefício às armas ou munições conjuradas com ele. Esses efeitos duram até o fim da aventura ou até você orar por outra melhoria.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -13,10 +13,110 @@
     "subtipo": "Clérigo/Frade",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "fort",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Fortitude CD 20 evita a contaminação"
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Autoridade (Arsenal): +5 em Diplomacia ou Intimidação com devotos da sua divindade",
+      "origin": "Item.WU5wJCfWuYGBte5z",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Diplomacia;Intimidação",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+      "_id": "iQ2JKUwk2y6odbkx",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!WU5wJCfWuYGBte5z.iQ2JKUwk2y6odbkx"
+    }
+  ],
   "folder": "thN0xcT9CjHYKs0i",
   "sort": 0,
   "flags": {},

@@ -149,7 +149,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Salamandra (5)
     - Vampiro (16)
 
-## Deuses de Arton (`deuses-de-arton`, 389 itens)
+## Deuses de Arton (`deuses-de-arton`, 390 itens)
 
 - Classes (32)
   - Frade (32)
@@ -157,7 +157,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
 - Deuses Menores (19)
   - Dádivas (16)
   - Poderes Concedidos (3)
-- Itens (74)
+- Itens (75)
   - Alimentação (20)
   - Alquímicos (13)
     - Catalisadores (9)
@@ -165,7 +165,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
   - Armas (2)
     - Exóticas (2)
   - Equipamento de Aventura (13)
-  - Esotéricos (9)
+  - Esotéricos (10)
   - Ferramentas (1)
   - Melhorias (5)
   - Vestuário (11)

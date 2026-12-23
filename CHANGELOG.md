@@ -4,6 +4,11 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Deuses de Arton, categoria 3, Opções de classe (23/12)**: revisadas as 20 Autoridades Eclesiásticas, os 36 fundamentalistas, a Linhagem Abençoada e a Mensagem de Paz.
+  - Automação nova: as Autoridades não tinham nenhum efeito e ganharam bônus, opções, rolagens e botões conforme o deus; Mensagem de Paz ganhou o teste, as penalidades e os gastos de PM.
+  - Item novo: Ícone da Fênix (Itens, Esotéricos), entregue pela Autoridade de Thyatis, pág. 23.
+  - Os textos dos fundamentalistas estavam certos; só mudaram travessões em alguns.
+
 - **Deuses de Arton, categoria 2, Frade (23/12)**: revisadas a classe, as 5 habilidades e os 26 poderes.
   - Corrigido: Ampliar Sacrário cobrava 2 PM (o livro não cobra); Versiculário somava 1 PM ao custo da magia em vez de descontar; Sacrário da Erudição estava como ação de movimento (é padrão); Mago Branco já vinha marcado em toda magia.
   - Automação nova: área, alcance e duração em todos os sacrários; cura, dano e perda de vida nos da Misericórdia, da Verdade e do Ocaso; botões ou opções no das Sombras e no do Compartilhamento, em Bênção Fortalecedora, Canto Monástico, Estudante Diligente, Teologia Aplicada e Solo Santificado.
