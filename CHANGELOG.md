@@ -4,6 +4,8 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Ameaças de Arton, categoria 7, Armadilhas (23/12)**: revisadas as 19 armadilhas de Armadilhas e Perigos › Armadilhas (págs. 178, 179, 358 e 359). Os textos estavam certos; faltava a automação, agora igual à das armadilhas do livro básico: resistência com a CD no cartão, rolagem de dano com o tipo certo e botões com as condições. Runa de Aceleração e Runa de Desintegração trazem o dano de quem falha e o de quem passa; Besunte Galinificador tem o bônus dos kobolds em botão.
+
 - **Ameaças de Arton, categoria 6, Doenças e maldições (23/12)**: revisadas as 12 doenças (págs. 359 e 360) e as 5 maldições (págs. 361 e 362). Os textos estavam certos; faltava toda a automação.
   - **Doenças** (ameacas-de-arton › Doenças): resistência com a CD, botões com as condições de cada passo (como nas doenças do livro básico), botão de perda de atributo e rolagens de PV e PM perdidos. Alergia Elemental tem um botão de vulnerabilidade para cada tipo de dano.
   - **Maldições** (Armadilhas e Perigos › Maldições): botões para as penalidades de Fúria de Allihanna, Maldição do Bardo, Mortuária e Toque de Tibar; Conhecimento Proibido sorteia o atributo perdido no dia.
