@@ -72,7 +72,25 @@
           "key": "dano",
           "mode": 5,
           "value": "1d8+3",
-          "priority": 0
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d8[perda]",
+          "priority": null
+        },
+        {
+          "key": "resistencia",
+          "mode": 5,
+          "value": "Fortitude evita a condição",
+          "priority": null
+        },
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "paralisado",
+          "priority": null
         }
       ],
       "disabled": true,
@@ -132,7 +150,13 @@
           "key": "dano",
           "mode": 5,
           "value": "2d10",
-          "priority": 0
+          "priority": null
+        },
+        {
+          "key": "resistencia",
+          "mode": 5,
+          "value": "Fortitude evita a perda de 1d4 PM",
+          "priority": null
         }
       ],
       "disabled": true,
@@ -169,14 +193,14 @@
       "_key": "!items.effects!Ls2KULLhbbM9lZDx.4O6MhQ318Rz4ggO0"
     },
     {
-      "name": "(Apenas Arcanos): em vez de esqueletos, conjura soterrados. Requer 3° círculo.",
+      "name": "(Apenas Arcanos): em vez de esqueletos, conjura soterrados. Requer 3º círculo.",
       "origin": "Item.Ls2KULLhbbM9lZDx",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
+          "self": true,
           "attack": false,
           "skill": false,
           "ability": false,
@@ -200,7 +224,26 @@
       },
       "disabled": true,
       "_id": "guJtrSyGwNmgXqmN",
-      "changes": [],
+      "changes": [
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "frio",
+          "priority": null
+        },
+        {
+          "key": "resistencia",
+          "mode": 5,
+          "value": "Fortitude evita a condição",
+          "priority": null
+        },
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "enredado",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": false,
       "statuses": [],
@@ -229,7 +272,7 @@
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
+          "self": true,
           "attack": false,
           "skill": false,
           "ability": false,
@@ -253,7 +296,38 @@
       },
       "disabled": true,
       "_id": "Gcj2dNrI67pIArFP",
-      "changes": [],
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "1d6",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d6[fogo]",
+          "priority": null
+        },
+        {
+          "key": "resistencia",
+          "mode": 5,
+          "value": "Fortitude evita chamas",
+          "priority": null
+        },
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "desprevenido",
+          "priority": null
+        },
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "emchamas",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": false,
       "statuses": [],
@@ -282,7 +356,7 @@
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
+          "self": true,
           "attack": false,
           "skill": false,
           "ability": false,
@@ -306,7 +380,20 @@
       },
       "disabled": true,
       "_id": "eYekFwLdFAWNC2X9",
-      "changes": [],
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "3d6",
+          "priority": null
+        },
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "impacto",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": false,
       "statuses": [],
@@ -335,7 +422,7 @@
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
+          "self": true,
           "attack": false,
           "skill": false,
           "ability": false,
@@ -359,7 +446,38 @@
       },
       "disabled": true,
       "_id": "d1BoN9h4QhY3pOPU",
-      "changes": [],
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "1d8+1",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2d6[perda]",
+          "priority": null
+        },
+        {
+          "key": "resistencia",
+          "mode": 5,
+          "value": "Fortitude parcial",
+          "priority": null
+        },
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "atordoado",
+          "priority": null
+        },
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "fraco",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": false,
       "statuses": [],
@@ -379,176 +497,6 @@
       "system": {},
       "sort": 0,
       "_key": "!items.effects!Ls2KULLhbbM9lZDx.d1BoN9h4QhY3pOPU"
-    },
-    {
-      "name": "Paralisado",
-      "img": "systems/tormenta20/icons/conditions/paralisado.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [],
-      "_id": "V4pMMt2Tx2b804vp",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": false,
-      "statuses": [
-        "paralisado"
-      ],
-      "sort": 0,
-      "_key": "!items.effects!Ls2KULLhbbM9lZDx.V4pMMt2Tx2b804vp"
-    },
-    {
-      "name": "Enredado",
-      "img": "systems/tormenta20/icons/conditions/enredado.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [],
-      "_id": "qDqCQshFxEkj6Orj",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": false,
-      "statuses": [
-        "enredado"
-      ],
-      "sort": 0,
-      "_key": "!items.effects!Ls2KULLhbbM9lZDx.qDqCQshFxEkj6Orj"
-    },
-    {
-      "name": "Desprevenido",
-      "img": "systems/tormenta20/icons/conditions/desprevenido.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [],
-      "_id": "e7IS5zWmO8BqeaKx",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": false,
-      "statuses": [
-        "desprevenido"
-      ],
-      "sort": 0,
-      "_key": "!items.effects!Ls2KULLhbbM9lZDx.e7IS5zWmO8BqeaKx"
-    },
-    {
-      "name": "Em Chamas",
-      "img": "systems/tormenta20/icons/conditions/em-chamas.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [],
-      "_id": "p0Nq3UrrHSdxBV20",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": false,
-      "statuses": [
-        "emchamas"
-      ],
-      "sort": 0,
-      "_key": "!items.effects!Ls2KULLhbbM9lZDx.p0Nq3UrrHSdxBV20"
-    },
-    {
-      "name": "Atordoado",
-      "img": "systems/tormenta20/icons/conditions/atordoado.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [],
-      "_id": "UWRCPjXLQEIKfR9H",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": false,
-      "statuses": [
-        "atordoado"
-      ],
-      "sort": 0,
-      "_key": "!items.effects!Ls2KULLhbbM9lZDx.UWRCPjXLQEIKfR9H"
     }
   ],
   "folder": "5GpSUoNI6qs2VnJC",
@@ -557,11 +505,11 @@
   },
   "system": {
     "description": {
-      "value": "<p class=\"MsoNormal\" style=\"text-align: justify\">Você conjura seis esqueletos capangas de tamanho Médio feitos de energia negativa em espaços desocupados dentro do alcance. Você pode gastar uma ação de movimento para fazer os mortos-vivos andarem (eles têm deslocamento 9m) ou uma ação padrão para fazê-los causar dano a criaturas adjacentes (1d6+2 pontos de dano de trevas cada). Os esqueletos têm For 2, Des 2, Defesa 18 e todos os outros atributos nulos; eles têm 1 PV e falham automaticamente em qualquer teste de resistência ou oposto, mas são imunes a atordoamento, dano não letal, doença, encantamento, fadiga, frio, ilusão, paralisia, sono e veneno. Eles desaparecem quando são reduzidos a 0 PV ou no fim da cena. Os mortos- -vivos não agem sem receber uma ordem. Usos criativos para capangas fora de combate ficam a critério do mestre.</p><p class=\"MsoNormal\" style=\"text-align: justify\"><em>Carniçal:</em> como esqueletos, mas têm For 3, Des 3, Defesa 27 e causam 1d8+3 pontos de dano de trevas mais perda de 1d8 PV por veneno. Além disso, criaturas atingidas por um carniçal devem passar num teste de Fortitude ou ficam Paralisado por 1 rodada. Uma criatura que passe no teste de resistência fica imune à paralisia dos carniçais por um dia.</p><p style=\"text-align: justify\"><span style=\"font-family: var(--font-primary)\"><em>Sombra:</em> </span>como esqueletos, mas têm Des 4, Defesa 35, a habilidade incorpóreo e causam 2d10 pontos de dano de trevas. Além disso, criaturas vivas atingidas por uma sombra devem passar num teste de Fortitude ou perdem 1d4 PM. Sombras perdem a habilidade incorpóreo quando expostas à luz do sol.</p><p><em>Soterrado (Apenas Arcanos):</em> como esqueletos, mas causam dano de frio. Além disso, criaturas atingidas por um soterrado devem passar num teste de Fortitude ou ficam enredadas por 1 rodada.</p><p style=\"text-align: justify;\"><em>Fúrias de Tauron:</em> como esqueletos, mas têm tamanho Pequeno, deslocamento de voo 12m, a habilidade incorpóreo, Des 5, Defesa 18 e causam 1d6 pontos de dano de trevas mais 1d6 pontos de dano de fogo. Além disso, criaturas vivas atingidas ficam desprevenidas por 1 rodada e em chamas (Fort CD igual à da magia evita).</p><p style=\"text-align: justify;\"><em>Guerreiro Perpétuo (Apenas Devotos de Arsenal):</em> como esqueletos, mas têm For 5, Des 4, Defesa 33, a habilidade incorpóreo e causam 3d6 pontos de dano de impacto duas vezes por ação.</p><p style=\"text-align: justify;\"><em>Zumbi Peçonha (Apenas Devotos de Sszzaas):</em> como esqueletos, mas têm For 3, Des 1, Defesa 25 e causam 1d8+1 pontos de dano de trevas mais perda de 2d6 PV por veneno. Além disso, criaturas atingidas por um zumbi peçonha ficam atordoadas por 1 rodada (apenas uma vez por cena) e depois fracas (Fort reduz para fracas por 1 rodada).</p><p style=\"text-align: justify;\"></p>",
+      "value": "<p class=\"MsoNormal\" style=\"text-align: justify\">Você conjura seis esqueletos capangas de tamanho Médio feitos de energia negativa em espaços desocupados dentro do alcance. Você pode gastar uma ação de movimento para fazer os mortos-vivos andarem (eles têm deslocamento 9m) ou uma ação padrão para fazê-los causar dano a criaturas adjacentes (1d6+2 pontos de dano de trevas cada). Os esqueletos têm For 2, Des 2, Defesa 18 e todos os outros atributos nulos; eles têm 1 PV e falham automaticamente em qualquer teste de resistência ou oposto, mas são imunes a atordoamento, dano não letal, doença, encantamento, fadiga, frio, ilusão, paralisia, sono e veneno. Eles desaparecem quando são reduzidos a 0 PV ou no fim da cena. Os mortos-vivos não agem sem receber uma ordem. Usos criativos para capangas fora de combate ficam a critério do mestre.</p><p class=\"MsoNormal\" style=\"text-align: justify\"><em>Carniçal:</em> como esqueletos, mas têm For 3, Des 3, Defesa 27 e causam 1d8+3 pontos de dano de trevas mais perda de 1d8 PV por veneno. Além disso, criaturas atingidas por um carniçal devem passar num teste de Fortitude ou ficam Paralisado por 1 rodada. Uma criatura que passe no teste de resistência fica imune à paralisia dos carniçais por um dia.</p><p style=\"text-align: justify\"><span style=\"font-family: var(--font-primary)\"><em>Sombra:</em> </span>como esqueletos, mas têm Des 4, Defesa 35, a habilidade incorpóreo e causam 2d10 pontos de dano de trevas. Além disso, criaturas vivas atingidas por uma sombra devem passar num teste de Fortitude ou perdem 1d4 PM. Sombras perdem a habilidade incorpóreo quando expostas à luz do sol.</p><p><em>Soterrado (Apenas Arcanos):</em> como esqueletos, mas causam dano de frio. Além disso, criaturas atingidas por um soterrado devem passar num teste de Fortitude ou ficam enredadas por 1 rodada.</p><p style=\"text-align: justify;\"><em>Fúrias de Tauron:</em> como esqueletos, mas têm tamanho Pequeno, deslocamento de voo 12m, a habilidade incorpóreo, Des 5, Defesa 18 e causam 1d6 pontos de dano de trevas mais 1d6 pontos de dano de fogo. Além disso, criaturas vivas atingidas ficam desprevenidas por 1 rodada e em chamas (Fort CD igual à da magia evita).</p><p style=\"text-align: justify;\"><em>Guerreiro Perpétuo (Apenas Devotos de Arsenal):</em> como esqueletos, mas têm For 5, Des 4, Defesa 33, a habilidade incorpóreo e causam 3d6 pontos de dano de impacto duas vezes por ação.</p><p style=\"text-align: justify;\"><em>Zumbi Peçonha (Apenas Devotos de Sszzaas):</em> como esqueletos, mas têm For 3, Des 1, Defesa 25 e causam 1d8+1 pontos de dano de trevas mais perda de 2d6 PV por veneno. Além disso, criaturas atingidas por um zumbi peçonha ficam atordoadas por 1 rodada (apenas uma vez por cena) e depois fracas (Fort reduz para fracas por 1 rodada).</p><p style=\"text-align: justify;\"></p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Ameaças de Arton (pág. 404)",
+    "source": "T20 - Ameaças de Arton (pág. 405)",
     "ativacao": {
       "execucao": "full",
       "custo": 3,
@@ -596,7 +544,7 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },

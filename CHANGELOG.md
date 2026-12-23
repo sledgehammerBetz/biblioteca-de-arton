@@ -4,6 +4,10 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Ameaças de Arton, categoria 2, Magias (23/12)**: revisadas as 8 magias do livro (págs. 404 e 405), em ameacas-de-arton › Magias.
+  - **Erros corrigidos:** em Transformação em Dragão, os aprimoramentos de Defesa e de asas trocavam o dano por 4d6 e 6d6, agora dão +1 na Defesa e voo 18m; dois aprimoramentos dela e quatro de Conjurar Mortos-Vivos apareciam fora da magia; o aprimoramento de dano de Momento de Tormenta não tinha efeito e o de alquebrar trocava o dano; os aprimoramentos de Dardo Gélido agora podem ser usados mais de uma vez; resistência de Açoite Flamejante e alcance de Momento de Tormenta; páginas.
+  - **Automação:** Transformação em Dragão rola o sopro e tem opção de elemento (muda o dano e dá redução 30); Momento de Tormenta rola os quatro fenômenos; em Conjurar Mortos-Vivos, cada tipo de morto-vivo traz o próprio dano, resistência e condição; Katana Celestial tem opção contra mortos-vivos (d12); Jato Corrosivo, contra construtos e a condição vulnerável; Invocar Fagulha Elemental, a redução 10 por elemento.
+
 - **Ameaças de Arton, categoria 1, Raças e habilidades de raça (23/12)**: revisadas as 42 raças e suas habilidades no livro (págs. 31 a 354).
   - **Erros corrigidos:** Feroz (Orc) e Táticas de Matilha (Moreau lobo) somavam no ataque, agora somam no dano; Espreitador (Moreau coruja) dava +2 em Sobrevivência, agora em Vontade; Garras do Voracis somava os atributos da raça outra vez; Reservatório Alquímico tinha o efeito de Auxílio de Mira; Atributos do Kaijin tinha Carisma –1 (é –2); Sopro de Dragão aumentava 1d6 (é 1d12); Regeneração Vegetal curava PV temporários; Cria das Águas dava os bônus de dentro d'água o tempo todo.
   - **Raças:** Gnoll agora traz Faro e o Trog Anão, Mordida; Moreau da Raposa ganhou Inteligência +1; Mashin virou o que o livro diz, um chassi de golem (Força +1, Carisma –1, Chassi, Criatura Artificial e Propósito de Criação); Golem, Mashin, Kallyanach e Kobolds listam com link os chassis, fontes de energia, tamanhos, maravilhas, bênçãos e talentos para arrastar.

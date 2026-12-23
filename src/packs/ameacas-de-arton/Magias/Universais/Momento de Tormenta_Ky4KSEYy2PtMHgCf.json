@@ -35,7 +35,14 @@
       },
       "disabled": true,
       "_id": "RUBeWc83P6w0cRcr",
-      "changes": [],
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "1d4",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": false,
       "statuses": [],
@@ -90,10 +97,10 @@
       "_id": "6BRWLPOVveO5kpLC",
       "changes": [
         {
-          "key": "dano",
-          "mode": 5,
-          "value": "4d6",
-          "priority": 0
+          "key": "condicao",
+          "mode": 0,
+          "value": "alquebrado",
+          "priority": null
         }
       ],
       "description": "",
@@ -152,8 +159,8 @@
         {
           "key": "area",
           "mode": 5,
-          "value": "circulo 1000m",
-          "priority": 0
+          "value": "círculo de 1km de raio",
+          "priority": null
         }
       ],
       "description": "",
@@ -217,7 +224,7 @@
       "mpMultiplier": false
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "self",
     "alvo": "",
     "area": "cubo 30m",
     "resistencia": {
@@ -226,7 +233,73 @@
       "bonus": null,
       "txt": "veja texto"
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Chuva ácida",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "6d4",
+            "acido",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Neblina venenosa (Fortitude evita)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "2d12",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Raios escarlates (Reflexos reduz à metade)",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "6d8",
+            "eletricidade",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Pesadelos reais (Vontade parcial)",
+        "key": "dano3",
+        "type": "dano",
+        "parts": [
+          [
+            "4d6",
+            "psiquico",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Pesadelos reais: perda de PM",
+        "key": "formula4",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "uni",
     "circulo": "2",
     "preparada": false,
