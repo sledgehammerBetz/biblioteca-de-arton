@@ -4,6 +4,12 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Heróis de Arton, categoria Bases e domínios (23/12)**: décima segunda e última categoria da revisão PDF por PDF deste livro. Os 153 itens de herois-de-arton › Bases e › Domínios foram lidos contra as págs. 244 a 251 e 314 a 322:
+  - **Cômodos (41) e mobílias (25)** eram do tipo “tesouro”, que a ficha de Base do sistema não aceita. Agora são dos tipos “cômodo” e “mobília” e podem ser arrastados para ela. Os cômodos perderam o “(cômodo)” do nome, porque o T20 Toolkit os reconhece pelo nome do livro.
+  - **Bônus**: 30 cômodos, 16 mobílias e 5 tipos de base ganharam os efeitos do livro. Sem o T20 Toolkit, o botão “Adicionar Efeitos aos Residentes” da ficha de Base passa os bônus aos personagens. Com o Toolkit, não use esse botão, porque ele já soma os mesmos bônus.
+  - **Construções (80)**: o texto agora traz o custo em LO e a perícia do teste; 33 ganharam os bônus do regente. Arena Arcana estava com o texto cortado, e Ordem de Cavalaria e Posto de Pedágio tinham sobras da página.
+  - **Saiu**: “Raio Arcano (construção)”, que não existe no livro (era o pedaço que faltava em Arena Arcana).
+
 - **Heróis de Arton, categoria Parceiros e montarias (23/12)**: décima primeira categoria da revisão PDF por PDF. Os 23 itens de herois-de-arton › Parceiros e › Montarias foram lidos contra as págs. 89, 238, 240 e 241 do livro:
   - **Mercenários** (16): o texto agora diz o preço por cena e o benefício do parceiro, em vez de só o tipo e o nível. Bônus em perícia, dano e custo de magia viraram opções na janela de rolagem; Alquimista de Batalha e Herbalista rolam pelo cartão; Batedor e Guarda-Costas têm botão com o bônus até o fim da cena; os três que são capangas rolam o dano de cada um.
   - **Capangas** (6): rolagem do dano de cada capanga no cartão, com opção para o dano do nível mestre.
