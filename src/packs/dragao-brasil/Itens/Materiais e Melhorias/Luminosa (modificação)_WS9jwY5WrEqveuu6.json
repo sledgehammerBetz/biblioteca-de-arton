@@ -4,7 +4,7 @@
   "img": "icons/commodities/metal/ingot-hammered-silver.webp",
   "system": {
     "description": {
-      "value": "<p><em>Cansados de depender das tochas para explorar masmorras, ruínas e cavernas, uma pequena mas bem-sucedida guilda de aventureiros embarcou na busca por uma solução, que foi encontrada quase por acaso enquanto explorava um conjunto de cavernas nas Uivantes. O grupo foi atraído por uma espécie de gêiser gasoso que emitia uma luz forte, e passou dias estudando suas propriedades para conseguir compreender seu funcionamento e coletar amostras.</em></p><p style=\"text-align:justify\">Uma arma com esta modificação possui uma reserva de neon que pode ser ativada para gerar uma luz forte e intensa. Você pode gastar 1 PM para fazer a arma emitir luz azulada como uma tocha até o fim da cena. Se fizer isso em combate, criaturas adjacentes quando você ativa o neon ficam ofuscadas por uma rodada.</p>",
+      "value": "<p><em>Cansados de depender das tochas para explorar masmorras, ruínas e cavernas, uma pequena mas bem-sucedida guilda de aventureiros embarcou na busca por uma solução, que foi encontrada quase por acaso enquanto explorava um conjunto de cavernas nas Uivantes. O grupo foi atraído por uma espécie de gêiser gasoso que emitia uma luz forte, e passou dias estudando suas propriedades para conseguir compreender seu funcionamento e coletar amostras.</em></p><p style=\"text-align:justify\">Uma arma com esta modificação possui uma reserva de neon que pode ser ativada para gerar uma luz forte e intensa. Você pode gastar 1 PM para fazer a arma emitir luz azulada como uma tocha até o fim da cena. Se fizer isso em combate, criaturas adjacentes quando você ativa o neon ficam ofuscadas por uma rodada.</p><p style=\"text-align:justify\"><em>A quantidade 100 serve só para o botão de usar não acabar.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -17,7 +17,7 @@
     "carregado": true,
     "peso": 0,
     "espacos": 1,
-    "qtd": 1,
+    "qtd": 100,
     "preco": 0,
     "pv": {
       "value": 0,
@@ -26,8 +26,8 @@
     },
     "rd": 0,
     "ativacao": {
-      "execucao": "",
-      "custo": 0,
+      "execucao": "free",
+      "custo": 1,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -86,7 +86,51 @@
     "melhorias": {},
     "encantos": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Ofuscado",
+      "origin": "Item.WS9jwY5WrEqveuu6",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/ofuscado.svg",
+      "_id": "NMkbuXA4yXUC7wsq",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "ofuscado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!WS9jwY5WrEqveuu6.NMkbuXA4yXUC7wsq"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

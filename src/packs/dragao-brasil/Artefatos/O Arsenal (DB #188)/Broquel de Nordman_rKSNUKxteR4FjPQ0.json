@@ -4,24 +4,13 @@
   "img": "icons/equipment/shield/buckler-wooden-boss.webp",
   "effects": [
     {
-      "name": "Broquel de Nordman: reforçado (+1 Defesa)",
-      "origin": "Compendium.biblioteca-de-arton.dragao-brasil.Item.rKSNUKxteR4FjPQ0",
+      "name": "Broquel de Nordman: reforçado e guardião (+5 na Defesa), protetor (+2 em resistência), acrobático (+5 em Acrobacia), imune a fadiga",
+      "origin": "Item.rKSNUKxteR4FjPQ0",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
@@ -34,15 +23,45 @@
         "startTurn": null
       },
       "disabled": false,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "BKrworNN2CMSXJ8v",
+      "img": "icons/equipment/shield/buckler-wooden-boss.webp",
+      "_id": "LGs4gUpwGMgVL7KU",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "system.attributes.defesa.bonus",
           "mode": 2,
-          "value": "1",
+          "value": "5",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.resistencia",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.acro.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.acro.pda",
+          "mode": 5,
+          "value": "false",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.ic.value",
+          "mode": 2,
+          "value": "fatigado",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.ic.value",
+          "mode": 2,
+          "value": "exausto",
           "priority": null
         }
       ],
@@ -54,14 +73,59 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!rKSNUKxteR4FjPQ0.BKrworNN2CMSXJ8v"
+      "_key": "!items.effects!rKSNUKxteR4FjPQ0.LGs4gUpwGMgVL7KU"
+    },
+    {
+      "name": "Broquel de Nordman: polido, +5 na Defesa (primeira rodada, com luz)",
+      "origin": "Item.rKSNUKxteR4FjPQ0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/shield/buckler-wooden-boss.webp",
+      "_id": "YmRE4Z2mAS6lN6oU",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!rKSNUKxteR4FjPQ0.YmRE4Z2mAS6lN6oU"
     }
   ],
   "system": {

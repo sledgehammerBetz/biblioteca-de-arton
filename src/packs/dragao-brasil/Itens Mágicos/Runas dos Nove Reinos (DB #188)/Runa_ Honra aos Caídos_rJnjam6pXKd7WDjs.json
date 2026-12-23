@@ -4,9 +4,124 @@
   "img": "icons/magic/control/debuff-chains-ropes-net-purple-blue.webp",
   "effects": [
     {
+      "name": "Honra aos Caídos: investida, +2 no ataque",
+      "origin": "Item.rJnjam6pXKd7WDjs",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/control/debuff-chains-ropes-net-purple-blue.webp",
+      "_id": "rCJcblTn1LLXXwCb",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!rJnjam6pXKd7WDjs.rCJcblTn1LLXXwCb"
+    },
+    {
+      "name": "+2d6 (uma vez por runa adicional)",
+      "origin": "Item.rJnjam6pXKd7WDjs",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/control/debuff-chains-ropes-net-purple-blue.webp",
+      "_id": "fLFakaIfUW9retmf",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "2d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!rJnjam6pXKd7WDjs.fLFakaIfUW9retmf"
+    },
+    {
       "name": "Vulnerável",
-      "img": "systems/tormenta20/icons/conditions/vulneravel.svg",
-      "origin": null,
+      "origin": "Item.rJnjam6pXKd7WDjs",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -16,31 +131,41 @@
         }
       },
       "duration": {
-        "rounds": null,
+        "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "HtTg7hNjlrUCKDYY",
+      "img": "systems/tormenta20/icons/conditions/vulneravel.svg",
+      "_id": "yHjzeGdCQeRDXZHb",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "vulneravel"
       ],
       "sort": 0,
-      "_key": "!items.effects!rJnjam6pXKd7WDjs.HtTg7hNjlrUCKDYY"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!rJnjam6pXKd7WDjs.yHjzeGdCQeRDXZHb"
     }
   ],
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\"><strong>Runa de Ar.</strong> Ação completa e 2 PM: salta e pousa num espaço desocupado em alcance médio, atacando uma criatura no alcance (com os efeitos de uma investida). Se acertar, uma onda de choque atinge todas as outras criaturas em alcance curto do alvo: 4d6 de eletricidade e vulneráveis por uma rodada (Fortitude reduz à metade e evita vulnerável). Cada runa adicional permite gastar +1 PM para +2d6.</p><p style=\"text-align:justify\"><em>Runa: conta como encanto e ocupa o mesmo espaço (até 3 encantos e/ou runas por arma). Infundir não exige habilidade nem PM: basta uma ação completa com a runa e a arma em mãos. Remover exige treino em Ofício (armeiro) ou Religião, um dia e T$ 1.000. A CD dos efeitos usa o atributo de ataque da arma. Não pode ser fabricada; equivale a um item mágico menor no tesouro.</em></p>",
+      "value": "<p style=\"text-align:justify\"><strong>Runa de Ar.</strong> Ação completa e 2 PM: salta e pousa num espaço desocupado em alcance médio, atacando uma criatura no alcance (com os efeitos de uma investida). Se acertar, uma onda de choque atinge todas as outras criaturas em alcance curto do alvo: 4d6 de eletricidade e vulneráveis por uma rodada (Fortitude reduz à metade e evita vulnerável). Cada runa adicional permite gastar +1 PM para +2d6.</p><p style=\"text-align:justify\"><em>Runa: conta como encanto e ocupa o mesmo espaço (até 3 encantos e/ou runas por arma). Infundir não exige habilidade nem PM: basta uma ação completa com a runa e a arma em mãos. Remover exige treino em Ofício (armeiro) ou Religião, um dia e T$ 1.000. A CD dos efeitos usa o atributo de ataque da arma. Não pode ser fabricada; equivale a um item mágico menor no tesouro.</em></p><p style=\"text-align:justify\"><em>A quantidade 100 serve só para o botão de usar não acabar.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -53,7 +178,7 @@
     "carregado": true,
     "peso": 0,
     "espacos": 0.5,
-    "qtd": 1,
+    "qtd": 100,
     "preco": 0,
     "pv": {
       "value": 0,
@@ -63,7 +188,7 @@
     "rd": 0,
     "ativacao": {
       "execucao": "full",
-      "custo": 0,
+      "custo": 2,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -90,16 +215,30 @@
       "mpMultiplier": false
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "medium",
     "alvo": "",
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "",
+      "atributo": "for",
       "bonus": 0,
-      "txt": ""
+      "txt": "Fortitude reduz à metade e evita vulnerável"
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Onda de choque (alcance curto)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "4d6",
+            "eletricidade",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "material",
     "uses": {
       "autoDestroy": true

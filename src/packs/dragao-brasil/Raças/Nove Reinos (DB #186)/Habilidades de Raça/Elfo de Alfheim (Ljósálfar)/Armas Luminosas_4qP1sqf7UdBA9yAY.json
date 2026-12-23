@@ -2,7 +2,66 @@
   "name": "Armas Luminosas",
   "type": "poder",
   "img": "systems/tormenta20/icons/racas/elfo.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Arma luminosa: +1 no ataque",
+      "origin": "Item.4qP1sqf7UdBA9yAY",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/racas/elfo.webp",
+      "_id": "ggZUzEtRIBGUg3Mc",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4qP1sqf7UdBA9yAY.ggZUzEtRIBGUg3Mc"
+    }
+  ],
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Você pode gastar uma ação de movimento e 1 PM para criar uma arma que saiba usar, feita de luz sólida. Ela dura até o fim da cena ou até você soltá-la, é considerada mágica e fornece +1 em testes de ataque.</p>",
@@ -11,8 +70,8 @@
     },
     "source": "Dragão Brasil #186 (pág. 31)",
     "ativacao": {
-      "execucao": "passive",
-      "custo": 0,
+      "execucao": "move",
+      "custo": 1,
       "qtd": "",
       "condicao": "",
       "special": ""
