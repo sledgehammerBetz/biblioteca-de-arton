@@ -1,0 +1,181 @@
+{
+  "name": "Afinidade: Lyssara",
+  "type": "poder",
+  "img": "icons/skills/social/diplomacy-handshake.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Morador de Candeh’ssa: mercado.</p><p style=\"text-align:justify\"><strong>Cordial (1 a 3 PA).</strong> Você recebe +2 em Ofício (alquimista) e Sobrevivência.</p><p style=\"text-align:justify\"><strong>Leal (4 a 6 PA).</strong> Você soma seu atributo principal nos pontos de vida que recupera usando habilidades.</p><p style=\"text-align:justify\"><strong>Íntimo (7 PA).</strong> Quando usa um preparado alquímico, seu efeito aumenta em um dado do mesmo tipo (só afeta preparados com efeito expresso em dados).</p><p style=\"text-align:justify\"><em>Você recebe os benefícios de afinidade de um NPC de Candeh’ssa por vez e pode trocar de NPC a cada retorno à cidade. Cada ação interagir concede 1 PA (2 PA se envolver os gostos do NPC). O benefício de 7 PA exige cumprir a Última Demanda. Ligue só os efeitos dos níveis já alcançados.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria (pág. 40)",
+    "tipo": "geral",
+    "subtipo": "Afinidade",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "effects": [
+    {
+      "name": "Cordial: +2 em Ofício (alquimista) e Sobrevivência",
+      "origin": "Item.jhAfinLyssara000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/skills/social/diplomacy-handshake.webp",
+      "_id": "VIwIA5EO4wBbm8xq",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.alqu.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.sobr.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jhAfinLyssara000.VIwIA5EO4wBbm8xq"
+    },
+    {
+      "name": "Íntimo: preparado alquímico, um dado extra do mesmo tipo",
+      "origin": "Item.jhAfinLyssara000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": true,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/social/diplomacy-handshake.webp",
+      "_id": "WMQyUY2hj4xpzLNs",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jhAfinLyssara000.WMQyUY2hj4xpzLNs"
+    }
+  ],
+  "folder": "jhPastaAfinidade",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "jhAfinLyssara000",
+  "_key": "!items!jhAfinLyssara000"
+}

@@ -1,0 +1,142 @@
+{
+  "name": "Afinidade: Nima",
+  "type": "poder",
+  "img": "icons/skills/social/diplomacy-handshake.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Morador de Candeh’ssa: taverna.</p><p style=\"text-align:justify\"><strong>Cordial (1 a 3 PA).</strong> Quando você consome um prato especial, seu bônus de alimentação dura dois dias (bônus que “gastam”, como pontos temporários, são renovados no início do segundo dia).</p><p style=\"text-align:justify\"><strong>Leal (4 a 6 PA).</strong> Você pode acumular dois bônus de alimentação por vez.</p><p style=\"text-align:justify\"><strong>Íntimo (7 PA).</strong> Uma vez por visita a Candeh’ssa, você pode realizar uma comemoração para toda a cidade, pagando uma quantia igual à metade do dinheiro inicial do nível da próxima masmorra. Se fizer isso, você recebe resistência a magia +5 e 10 PV temporários por patamar, até o final da próxima masmorra.</p><p style=\"text-align:justify\"><em>Você recebe os benefícios de afinidade de um NPC de Candeh’ssa por vez e pode trocar de NPC a cada retorno à cidade. Cada ação interagir concede 1 PA (2 PA se envolver os gostos do NPC). O benefício de 7 PA exige cumprir a Última Demanda. Ligue só os efeitos dos níveis já alcançados.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria (pág. 42)",
+    "tipo": "geral",
+    "subtipo": "Afinidade",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [
+      {
+        "name": "Íntimo: PV temporários",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "10 * @patamar",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "effects": [
+    {
+      "name": "Íntimo: comemoração, resistência a magia +5",
+      "origin": "Item.jhAfinNima000000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Fortitude;Reflexos;Vontade",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/social/diplomacy-handshake.webp",
+      "_id": "YV6VuUdQjQki6HGK",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jhAfinNima000000.YV6VuUdQjQki6HGK"
+    }
+  ],
+  "folder": "jhPastaAfinidade",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "jhAfinNima000000",
+  "_key": "!items!jhAfinNima000000"
+}

@@ -1,0 +1,222 @@
+{
+  "name": "Afinidade: Tharuk",
+  "type": "poder",
+  "img": "icons/skills/social/diplomacy-handshake.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Morador de Candeh’ssa: mercado.</p><p style=\"text-align:justify\"><strong>Cordial (1 a 3 PA).</strong> A cada retorno a Candeh’ssa, você ganha um item à sua escolha de até T$ 100.</p><p style=\"text-align:justify\"><strong>Leal (4 a 6 PA).</strong> O valor do item que você ganha aumenta para T$ 200.</p><p style=\"text-align:justify\"><strong>Íntimo (7 PA).</strong> Tharuk se torna um parceiro veterano combatente, fortão ou guardião (Tormenta20, cap. 6).</p><p style=\"text-align:justify\"><em>Você recebe os benefícios de afinidade de um NPC de Candeh’ssa por vez e pode trocar de NPC a cada retorno à cidade. Cada ação interagir concede 1 PA (2 PA se envolver os gostos do NPC). O benefício de 7 PA exige cumprir a Última Demanda. Ligue só os efeitos dos níveis já alcançados.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria (pág. 45)",
+    "tipo": "geral",
+    "subtipo": "Afinidade",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "effects": [
+    {
+      "name": "Íntimo: combatente veterano, +3 em testes de ataque (escolha um tipo)",
+      "origin": "Item.jhAfinTharuk0000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/social/diplomacy-handshake.webp",
+      "_id": "hfyJ4utwPA3jGzWT",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.ataque",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jhAfinTharuk0000.hfyJ4utwPA3jGzWT"
+    },
+    {
+      "name": "Íntimo: guardião veterano, +3 na Defesa",
+      "origin": "Item.jhAfinTharuk0000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/social/diplomacy-handshake.webp",
+      "_id": "JeaFmKvw8l2Z5NDL",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jhAfinTharuk0000.JeaFmKvw8l2Z5NDL"
+    },
+    {
+      "name": "Íntimo: fortão veterano, +1d12 no dano corpo a corpo (uma vez por rodada)",
+      "origin": "Item.jhAfinTharuk0000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/social/diplomacy-handshake.webp",
+      "_id": "gtgiJ3NOCzq8yuUa",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d12",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jhAfinTharuk0000.gtgiJ3NOCzq8yuUa"
+    }
+  ],
+  "folder": "jhPastaAfinidade",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "jhAfinTharuk0000",
+  "_key": "!items!jhAfinTharuk0000"
+}

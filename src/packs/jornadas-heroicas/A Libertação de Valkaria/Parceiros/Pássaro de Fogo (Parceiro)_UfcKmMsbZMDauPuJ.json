@@ -4,19 +4,159 @@
   "img": "icons/magic/fire/flame-burning-campfire-red.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Você recebe redução de dano 5/trevas e pode usar o poder Sortudo. Se já possui este poder, em vez disso seu custo é reduzido em -1 PM.</p><p style=\"text-align:justify\"><em>Parceiro especial nascido do ovo de fênix do Desafio de Thyatis.</em></p>",
+      "value": "<p style=\"text-align:justify\">Você recebe redução de dano 5/trevas e pode usar o poder @UUID[Compendium.tormenta20.poderes.Item.9ufcM7yTLDVvJVP2]{Sortudo}. Se já possui este poder, em vez disso seu custo é reduzido em –1 PM.</p><p style=\"text-align:justify\"><em>Parceiro especial nascido do ovo de fênix do Desafio de Thyatis.</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "A Libertação de Valkaria (pág. 139)",
     "tipo": "geral",
-    "subtipo": "",
+    "subtipo": "Parceiros",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Pássaro de Fogo: redução de trevas 5",
+      "origin": "Item.UfcKmMsbZMDauPuJ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+      "_id": "y12sbMIOTl64yNlk",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.trevas.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!UfcKmMsbZMDauPuJ.y12sbMIOTl64yNlk"
+    },
+    {
+      "name": "Pássaro de Fogo: já tem Sortudo, –1 PM",
+      "origin": "Item.UfcKmMsbZMDauPuJ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Sortudo",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/fire/flame-burning-campfire-red.webp",
+      "_id": "DjYrOWw4PvJnkRAI",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!UfcKmMsbZMDauPuJ.DjYrOWw4PvJnkRAI"
+    }
+  ],
   "folder": "eN0ckWhxiNf6Uq9p",
   "sort": 0,
   "flags": {},

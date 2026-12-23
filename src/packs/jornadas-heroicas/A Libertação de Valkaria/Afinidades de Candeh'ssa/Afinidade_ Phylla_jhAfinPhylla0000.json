@@ -1,0 +1,232 @@
+{
+  "name": "Afinidade: Phylla",
+  "type": "poder",
+  "img": "icons/skills/social/diplomacy-handshake.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Morador de Candeh’ssa: oficina.</p><p style=\"text-align:justify\"><strong>Cordial (1 a 3 PA).</strong> Você recebe +2 em testes de Investigação e Percepção.</p><p style=\"text-align:justify\"><strong>Leal (4 a 6 PA).</strong> Uma vez por masmorra, você pode “achar” uma ferramenta de Phylla em seus bolsos. Você pode escolher uma ferramenta com uma melhoria, mas precisa dar uma boa explicação sobre como ela foi parar ali!</p><p style=\"text-align:justify\"><strong>Íntimo (7 PA).</strong> Você pode gastar 1 PM para encontrar uma fraqueza em um inimigo (como se tivesse passado em um teste para identificar criatura). Se ele usa armadura ou é um construto, você também recebe +5 em rolagens de dano contra ele.</p><p style=\"text-align:justify\"><em>Você recebe os benefícios de afinidade de um NPC de Candeh’ssa por vez e pode trocar de NPC a cada retorno à cidade. Cada ação interagir concede 1 PA (2 PA se envolver os gostos do NPC). O benefício de 7 PA exige cumprir a Última Demanda. Ligue só os efeitos dos níveis já alcançados.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria (pág. 43)",
+    "tipo": "geral",
+    "subtipo": "Afinidade",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "effects": [
+    {
+      "name": "Cordial: +2 em Investigação e Percepção",
+      "origin": "Item.jhAfinPhylla0000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/skills/social/diplomacy-handshake.webp",
+      "_id": "rc3nGOj6s7NPGrcY",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.inve.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.perc.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jhAfinPhylla0000.rc3nGOj6s7NPGrcY"
+    },
+    {
+      "name": "Íntimo: fraqueza em inimigo de armadura ou construto, +5 no dano",
+      "origin": "Item.jhAfinPhylla0000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/social/diplomacy-handshake.webp",
+      "_id": "0JVtDLwdT3xmLECz",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jhAfinPhylla0000.0JVtDLwdT3xmLECz"
+    },
+    {
+      "name": "Íntimo: encontrar uma fraqueza",
+      "origin": "Item.jhAfinPhylla0000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/social/diplomacy-handshake.webp",
+      "_id": "G40bHGM9mGHg6ESy",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jhAfinPhylla0000.G40bHGM9mGHg6ESy"
+    }
+  ],
+  "folder": "jhPastaAfinidade",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "jhAfinPhylla0000",
+  "_key": "!items!jhAfinPhylla0000"
+}

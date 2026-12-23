@@ -4,6 +4,16 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **A Libertação de Valkaria, todas as categorias (23/12)**: revisão das 53 fichas da pasta `A Libertação de Valkaria` (pack `jornadas-heroicas`) e das 12 fichas das distinções do livro (pack `distincoes`), com 32 itens novos.
+  - Escolhidos dos Deuses: opções e botões em quase todos (Azgher, Glórienn, Lin-Wu, Marah, Megalokk, Nimb, Tanna-Toh, Tenebra e outros). Escolhido de Arsenal/Keenn tinha um bônus de ataque que não funcionava no sistema; Escolhido de Tauron e Tenebra cobravam o PM duas vezes.
+  - Artefatos: O Desbravador com Anticriatura correta (+4d8 por 2 PM, uma vez por rodada) e margem de ameaça do mangual corrigida e as cinco formas trocando dado, tipo de dano e crítico.
+  - Honrarias de Candeh'ssa: Biblioteca, Churrascaria, Laboratório, Pesqueiro e Taverna automatizadas; Casa de Banho e Estalagem com os serviços de PV do livro.
+  - Alimentação: os cinco acompanhamentos do misturadinho com botões ou rolagens e o preço da porção.
+  - Poderes de Glórienn, Pássaro de Fogo e distinções Andarilho do Horizonte e Cavaleiro Libertador automatizados (Domínio de Terreno com um efeito para cada terreno; Inspirar Bravura cobrava o PM duas vezes).
+  - Novos, pasta `Afinidades de Candeh'ssa`: 31 itens "Afinidade: NPC", com os três níveis de benefício de cada morador (pág. 22, 35 a 45 e 126).
+  - Novo, pasta `Pontos Divinos`: Pontos Divinos (pág. 52).
+  - Ficaram de fora os NPCs que o livro só chama de "parceiro" de um tipo do livro básico, sem habilidade própria (Hillard, Hironobu Kentaro, Drinna, mobília de Ranad).
+
 - **Revista Tormenta20 (29 revistas), Encartes do Empório Purpúrea e receitas Sal & Tormenta (23/12)**: revisão completa das 54 fichas do pack `revista-tormenta20`, uma categoria por vez, e 23 itens novos.
   - Encartes e alquímicos: Cosmético Feérico, Desengripante Ósseo, Desescamidificador, Lubrificante de Ouvido, Perfume Purpúrea, Poção da Coragem e Primer Defesa Blindada ganharam botões que aplicam o efeito; as Essências de Mana e a Panaceia rolam os dados pelo cartão; ação de uso preenchida em todos.
   - Itens mágicos e artefatos: Cetro do Poder Usurpado aumenta o dano do Raio Arcano; Coroa das Serpes treina Adestramento e Cavalgar; Hexalépide e Pentalépide com a resistência a dragões; Lança do Guerreiro Dragão com alcance curto.

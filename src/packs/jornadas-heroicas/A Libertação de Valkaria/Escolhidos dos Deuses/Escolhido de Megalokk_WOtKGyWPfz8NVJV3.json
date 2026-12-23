@@ -48,17 +48,59 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Ataque com a arma natural",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.luta.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Chifres ou mordida",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6 + @for",
+            "perfuracao",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Cauda",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6 + @for",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Destino",
     "chatFlavor": "",
     "origin": "",
     "tags": [],
-    "chatGif": ""
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "ownership": {
     "default": 0

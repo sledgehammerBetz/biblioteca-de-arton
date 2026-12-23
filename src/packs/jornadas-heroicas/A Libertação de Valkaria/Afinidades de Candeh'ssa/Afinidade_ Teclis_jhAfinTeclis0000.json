@@ -1,0 +1,96 @@
+{
+  "name": "Afinidade: Teclis",
+  "type": "poder",
+  "img": "icons/skills/social/diplomacy-handshake.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Morador de Candeh’ssa: biblioteca.</p><p style=\"text-align:justify\"><strong>Cordial (1 a 3 PA).</strong> Ao procurar um pergaminho específico na biblioteca, você pode rolar dois dados e usar o melhor resultado.</p><p style=\"text-align:justify\"><strong>Leal (4 a 6 PA).</strong> Quando lança uma magia de um pergaminho, você tem 25% de chance de que esse pergaminho não seja consumido.</p><p style=\"text-align:justify\"><strong>Íntimo (7 PA).</strong> Escolha um pergaminho contendo uma magia de até 3º círculo que você não conhece. Durante a próxima masmorra, essa magia faz parte de suas magias conhecidas.</p><p style=\"text-align:justify\"><em>Você recebe os benefícios de afinidade de um NPC de Candeh’ssa por vez e pode trocar de NPC a cada retorno à cidade. Cada ação interagir concede 1 PA (2 PA se envolver os gostos do NPC). O benefício de 7 PA exige cumprir a Última Demanda. Ligue só os efeitos dos níveis já alcançados.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria (pág. 44)",
+    "tipo": "geral",
+    "subtipo": "Afinidade",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [
+      {
+        "name": "Cordial: pergaminho disponível se for maior que o círculo",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "2d6kh1",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Leal: 25 ou menos: o pergaminho não é consumido",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d100",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "effects": [],
+  "folder": "jhPastaAfinidade",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "jhAfinTeclis0000",
+  "_key": "!items!jhAfinTeclis0000"
+}

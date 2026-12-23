@@ -5,17 +5,17 @@
   "img": "systems/tormenta20/icons/poderes/destino.webp",
   "effects": [
     {
-      "name": "Escolhido de Tauron: +4 no teste de Força",
+      "name": "Escolhido de Tauron: +4 em teste de Força ou de perícia baseada em Força",
       "origin": "Item.pEapt6xCvr0aTSTn",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": true,
-          "attack": false,
+          "self": false,
+          "attack": true,
           "skill": true,
-          "ability": false,
+          "ability": true,
           "power": false,
           "equipment": false,
           "spell": false,
@@ -26,41 +26,98 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "jkAivXYU754oINEl",
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "_id": "fLCgJRh2gyT2pGpk",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "system.modificadores.pericias.geral",
+          "key": "roll",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        },
+        {
+          "key": "ataque",
           "mode": 2,
           "value": "4",
           "priority": null
         }
       ],
       "description": "",
-      "transfer": false,
+      "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
+      "_key": "!items.effects!pEapt6xCvr0aTSTn.fLCgJRh2gyT2pGpk"
+    },
+    {
+      "name": "Escolhido de Tauron: aliado indefeso adjacente, –1 PM (marque junto)",
+      "origin": "Item.pEapt6xCvr0aTSTn",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": true,
+          "ability": true,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "_id": "7BdHnHeJvF0P85AK",
       "type": "base",
       "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!pEapt6xCvr0aTSTn.jkAivXYU754oINEl"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!pEapt6xCvr0aTSTn.7BdHnHeJvF0P85AK"
     }
   ],
   "folder": "0IsLch9VQeQ2wZLi",
@@ -74,8 +131,8 @@
     },
     "source": "A Libertação de Valkaria (pág. 191)",
     "ativacao": {
-      "execucao": "free",
-      "custo": 2,
+      "execucao": "passive",
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": "+4 no teste"
@@ -107,7 +164,7 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
@@ -117,7 +174,9 @@
     "chatFlavor": "",
     "origin": "",
     "tags": [],
-    "chatGif": ""
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "ownership": {
     "default": 0

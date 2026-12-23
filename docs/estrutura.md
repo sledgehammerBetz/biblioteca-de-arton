@@ -413,9 +413,10 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Complicações de Idade (19)
     - Faixas Etárias (9)
 
-## Jornadas Heroicas (`jornadas-heroicas`, 262 itens)
+## Jornadas Heroicas (`jornadas-heroicas`, 294 itens)
 
-- A Libertação de Valkaria (51)
+- A Libertação de Valkaria (83)
+  - Afinidades de Candeh'ssa (31)
   - Artefatos (2)
   - Escolhidos dos Deuses (24)
   - Honrarias de Candeh'ssa (14)
@@ -424,6 +425,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
   - Origens (1)
   - Parceiros (1)
   - Poderes Concedidos (4)
+  - Pontos Divinos (1)
 - Coração de Rubi (22)
   - Artefatos (1)
   - Itens (7)

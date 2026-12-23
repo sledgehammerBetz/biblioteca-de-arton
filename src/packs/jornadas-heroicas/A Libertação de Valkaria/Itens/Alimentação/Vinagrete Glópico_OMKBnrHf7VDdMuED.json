@@ -4,16 +4,109 @@
   "img": "icons/consumables/grains/bread-loaf-boule-tan.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Salada cortada em cubos com uma pitada de tempero cítrico, deliciosa, leve e sempre presente em toda mesa de churrasco. Aumenta o deslocamento em +1,5m.</p><p style=\"text-align:justify\"><em>Acompanhamento do misturadinho dos deuses (churrascaria de Candeh'ssa): cada porção pode ter até três acompanhamentos, cada um exige um ingrediente ou mantimento; os efeitos se acumulam e contam como um único bônus de alimentação.</em></p>",
+      "value": "<p style=\"text-align:justify\">Salada cortada em cubos com uma pitada de tempero cítrico, deliciosa, leve e sempre presente em toda mesa de churrasco. Aumenta o deslocamento em +1,5m.</p><p style=\"text-align:justify\"><em>Acompanhamento do misturadinho dos deuses (churrascaria de Candeh'ssa): cada porção pode ter até três acompanhamentos, cada um exige um ingrediente ou mantimento; os efeitos se acumulam e contam como um único bônus de alimentação.</em></p><p style=\"text-align:justify\"><em>Uma porção de misturadinho, com quaisquer acompanhamentos, custa T$ 50.</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "A Libertação de Valkaria (pág. 30)",
     "tipo": "food",
     "preco": 0,
-    "espacos": 0.5
+    "espacos": 0.5,
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Vinagrete Glópico: deslocamento +1,5m",
+      "origin": "Item.OMKBnrHf7VDdMuED",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/grains/bread-loaf-boule-tan.webp",
+      "_id": "daANXivtSEXFTk5n",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk.bonus",
+          "mode": 2,
+          "value": "1.5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!OMKBnrHf7VDdMuED.daANXivtSEXFTk5n"
+    }
+  ],
   "folder": "6pzpAgSDMWVB2e1Q",
   "sort": 0,
   "flags": {},
