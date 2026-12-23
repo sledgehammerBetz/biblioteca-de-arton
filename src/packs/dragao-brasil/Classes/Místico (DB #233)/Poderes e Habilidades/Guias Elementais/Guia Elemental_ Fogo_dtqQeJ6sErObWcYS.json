@@ -10,7 +10,7 @@
     },
     "source": "Dragão Brasil #233 (pág. 31)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "move",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -26,15 +26,42 @@
       "units": ""
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "",
+      "atributo": "sab",
       "bonus": 0,
-      "txt": ""
+      "txt": "Reflexos reduz à metade (Chicote)"
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Aura de Calor",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "2d6 + 2",
+            "fogo",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Chicote de Chamas (2 PM)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "4d6",
+            "fogo",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Místico",
     "origin": "",
@@ -44,7 +71,106 @@
     "chatGif": "",
     "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Chicote de Chamas",
+      "origin": "Item.dtqQeJ6sErObWcYS",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "_id": "gWK2CoZjPTnKVPS3",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!dtqQeJ6sErObWcYS.gWK2CoZjPTnKVPS3"
+    },
+    {
+      "name": "Labareda Propulsora: +10 em Atletismo para correr e saltar",
+      "origin": "Item.dtqQeJ6sErObWcYS",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "_id": "qkbGCKRuFHAGnPT3",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.atle.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!dtqQeJ6sErObWcYS.qkbGCKRuFHAGnPT3"
+    }
+  ],
   "flags": {
     "core": {}
   },

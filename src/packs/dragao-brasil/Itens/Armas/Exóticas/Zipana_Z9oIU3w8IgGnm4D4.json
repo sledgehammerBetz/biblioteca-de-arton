@@ -79,7 +79,8 @@
       "des": false,
       "dup": false,
       "ver": false,
-      "hib": false
+      "hib": false,
+      "leve": true
     },
     "origin": "",
     "tags": [],
@@ -112,22 +113,406 @@
     "ataques": 0,
     "proficiencia": "marcial",
     "proposito": "corpo-a-corpo",
-    "empunhadura": "uma",
+    "empunhadura": "leve",
     "size": "normal",
     "enableAutoUpgrades": false,
     "automationtags": []
   },
   "effects": [
     {
-      "name": "Zipana borida: 1d8 do elemento da sua redução (troque o tipo na rolagem)",
+      "name": "Zipana borida: 1d8 de ácido (até o fim da cena)",
       "origin": "Item.Z9oIU3w8IgGnm4D4",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/daggers/dagger-straight-green.webp",
+      "_id": "V2lo1O1RT4MRNUJa",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "1d8",
+          "priority": null
+        },
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "acido",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Z9oIU3w8IgGnm4D4.V2lo1O1RT4MRNUJa"
+    },
+    {
+      "name": "Zipana borida: 1d8 de eletricidade (até o fim da cena)",
+      "origin": "Item.Z9oIU3w8IgGnm4D4",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/daggers/dagger-straight-green.webp",
+      "_id": "iAFcFDvHxHDnZeAK",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "1d8",
+          "priority": null
+        },
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "eletricidade",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Z9oIU3w8IgGnm4D4.iAFcFDvHxHDnZeAK"
+    },
+    {
+      "name": "Zipana borida: 1d8 de fogo (até o fim da cena)",
+      "origin": "Item.Z9oIU3w8IgGnm4D4",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/daggers/dagger-straight-green.webp",
+      "_id": "FOzBXiUWxlpSsiWy",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "1d8",
+          "priority": null
+        },
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "fogo",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Z9oIU3w8IgGnm4D4.FOzBXiUWxlpSsiWy"
+    },
+    {
+      "name": "Zipana borida: 1d8 de frio (até o fim da cena)",
+      "origin": "Item.Z9oIU3w8IgGnm4D4",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/daggers/dagger-straight-green.webp",
+      "_id": "6mD2AB6E6TnjM1SV",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "1d8",
+          "priority": null
+        },
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "frio",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Z9oIU3w8IgGnm4D4.6mD2AB6E6TnjM1SV"
+    },
+    {
+      "name": "Zipana borida: 1d8 de luz (até o fim da cena)",
+      "origin": "Item.Z9oIU3w8IgGnm4D4",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/daggers/dagger-straight-green.webp",
+      "_id": "2fyU6W829RJOfpt4",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "1d8",
+          "priority": null
+        },
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "luz",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Z9oIU3w8IgGnm4D4.2fyU6W829RJOfpt4"
+    },
+    {
+      "name": "Zipana borida: 1d8 de trevas (até o fim da cena)",
+      "origin": "Item.Z9oIU3w8IgGnm4D4",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/daggers/dagger-straight-green.webp",
+      "_id": "tnZl9WKq2XUgcbke",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "1d8",
+          "priority": null
+        },
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "trevas",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Z9oIU3w8IgGnm4D4.tnZl9WKq2XUgcbke"
+    },
+    {
+      "name": "Borir a zipana (marque uma vez por cena)",
+      "origin": "Item.Z9oIU3w8IgGnm4D4",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -140,34 +525,34 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "6KnCbgPyGQBVMqAs",
+      "img": "icons/weapons/daggers/dagger-straight-green.webp",
+      "_id": "CNIcZj34gKUGtsFd",
+      "type": "base",
+      "system": {},
       "changes": [],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!Z9oIU3w8IgGnm4D4.6KnCbgPyGQBVMqAs"
+      "_key": "!items.effects!Z9oIU3w8IgGnm4D4.CNIcZj34gKUGtsFd"
     }
   ],
   "flags": {},

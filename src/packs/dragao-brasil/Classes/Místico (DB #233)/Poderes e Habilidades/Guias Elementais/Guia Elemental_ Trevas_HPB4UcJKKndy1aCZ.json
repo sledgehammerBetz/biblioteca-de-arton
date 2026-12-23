@@ -10,7 +10,7 @@
     },
     "source": "Dragão Brasil #233 (pág. 32)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "move",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -26,15 +26,29 @@
       "units": ""
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "",
+      "atributo": "sab",
       "bonus": 0,
-      "txt": ""
+      "txt": "Vontade evita (Apavorar)"
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Tentáculo Obscuro: agarrar (+2 por patamar do guia)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @sab + @circulo",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Místico",
     "origin": "",
@@ -46,9 +60,106 @@
   },
   "effects": [
     {
+      "name": "Tentáculo Obscuro",
+      "origin": "Item.HPB4UcJKKndy1aCZ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "_id": "4o6nCH8U9HhMIWAD",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!HPB4UcJKKndy1aCZ.4o6nCH8U9HhMIWAD"
+    },
+    {
+      "name": "Manto Sombrio: +10 em Furtividade",
+      "origin": "Item.HPB4UcJKKndy1aCZ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "_id": "izTbXLXcSu2ancFx",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.furt.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!HPB4UcJKKndy1aCZ.izTbXLXcSu2ancFx"
+    },
+    {
       "name": "Abalado",
-      "img": "systems/tormenta20/icons/conditions/abalado.svg",
-      "origin": null,
+      "origin": "Item.HPB4UcJKKndy1aCZ",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -59,25 +170,78 @@
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "cKCnOCfXMzFS3LaJ",
+      "img": "systems/tormenta20/icons/conditions/abalado.svg",
+      "_id": "ZerBhTOgwNedToL9",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "abalado"
       ],
       "sort": 0,
-      "_key": "!items.effects!HPB4UcJKKndy1aCZ.cKCnOCfXMzFS3LaJ"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!HPB4UcJKKndy1aCZ.ZerBhTOgwNedToL9"
+    },
+    {
+      "name": "Agarrado",
+      "origin": "Item.HPB4UcJKKndy1aCZ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/agarrado.svg",
+      "_id": "IPSDzAmCKYxqvF5R",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "agarrado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!HPB4UcJKKndy1aCZ.IPSDzAmCKYxqvF5R"
     }
   ],
   "flags": {

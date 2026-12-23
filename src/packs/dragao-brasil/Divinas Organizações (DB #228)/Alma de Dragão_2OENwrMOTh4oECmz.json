@@ -28,7 +28,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "reaction",
       "qtd": "",
       "special": ""
     },
@@ -43,21 +43,7 @@
       "encanto3": ""
     },
     "enableAutoUpgrades": true,
-    "rolls": [
-      {
-        "name": "PM Temporário",
-        "key": "dano0",
-        "type": "dano",
-        "parts": [
-          [
-            "1",
-            "curatpm"
-          ]
-        ],
-        "adaptavel": "",
-        "versatil": ""
-      }
-    ],
+    "rolls": [],
     "equipado": false,
     "equipado2": {
       "slot": 0,
@@ -70,7 +56,66 @@
     },
     "tipo": "esoterico"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Alma de Dragão: +1 dado de dano (pedra com energia de luz, ácido, trevas, fogo, frio ou eletricidade)",
+      "origin": "Item.2OENwrMOTh4oECmz",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/gems/gem-faceted-cushion-teal-black.webp",
+      "_id": "qWetzpBCK68HNCO0",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2OENwrMOTh4oECmz.qWetzpBCK68HNCO0"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

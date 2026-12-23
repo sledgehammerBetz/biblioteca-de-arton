@@ -4,24 +4,14 @@
   "img": "systems/tormenta20/icons/racas/elfo.webp",
   "effects": [
     {
-      "name": "Sensibilidade ao Sol: ofuscado (–2 ataque e Percepção)",
-      "origin": "Compendium.biblioteca-de-arton.dragao-brasil.Item.t7ZQUWv2QTFz2ElS",
+      "name": "Ofuscado",
+      "origin": "Item.t7ZQUWv2QTFz2ElS",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
           "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "condition": true
         }
       },
       "duration": {
@@ -33,41 +23,28 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "bPglnSAIitjOzVBE",
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/ofuscado.svg",
+      "_id": "Em2Te7wtTIVo33Rq",
       "type": "base",
       "system": {},
-      "changes": [
-        {
-          "key": "system.modificadores.ataque.geral",
-          "mode": 2,
-          "value": "-2",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.perc.bonus",
-          "mode": 2,
-          "value": "-2",
-          "priority": null
-        }
-      ],
+      "changes": [],
       "description": "",
-      "transfer": true,
-      "statuses": [],
+      "transfer": false,
+      "statuses": [
+        "ofuscado"
+      ],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!t7ZQUWv2QTFz2ElS.bPglnSAIitjOzVBE"
+      "_key": "!items.effects!t7ZQUWv2QTFz2ElS.Em2Te7wtTIVo33Rq"
     }
   ],
   "system": {
@@ -115,7 +92,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "PV perdidos por rodada",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "(2*@patamar)d6",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "racial",
     "subtipo": "Elfo-sombrio",
     "origin": "",

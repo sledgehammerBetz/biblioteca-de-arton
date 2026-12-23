@@ -11,7 +11,7 @@
     "source": "Dragão Brasil #233 (pág. 28)",
     "ativacao": {
       "execucao": "passive",
-      "custo": 1,
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -46,9 +46,8 @@
   },
   "effects": [
     {
-      "name": "Resistência Tenebrosa: Quando faz um teste de resistência, você pode gastar 1 PM para receber um bônus igual ao círculo máximo de magia que pode lançar.",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-npcs-and-dbs.Item.UqYL4ldtLOnliEVD",
+      "name": "Resistência Tenebrosa: + círculo máximo",
+      "origin": "Item.UqYL4ldtLOnliEVD",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -62,26 +61,33 @@
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
-          "aumenta": true,
+          "items": "Fortitude;Reflexos;Vontade",
+          "aumenta": false,
           "custo": "1"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "system.modificadores.pericias.resistencia",
-          "mode": 2,
-          "value": "1"
-        }
-      ],
-      "_id": "RUNxJ6cL1epV0zyn",
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "_id": "yHjzeGdCQeRDXZHb",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "@circulo",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -90,14 +96,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759113247470,
-        "modifiedTime": 1759113247470,
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!UqYL4ldtLOnliEVD.RUNxJ6cL1epV0zyn"
+      "_key": "!items.effects!UqYL4ldtLOnliEVD.yHjzeGdCQeRDXZHb"
     }
   ],
   "flags": {},

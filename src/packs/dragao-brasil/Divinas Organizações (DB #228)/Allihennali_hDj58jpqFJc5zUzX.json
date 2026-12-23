@@ -2,7 +2,110 @@
   "name": "Allihennali",
   "type": "poder",
   "img": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Mestre: cura 6d6 PV",
+      "origin": "Item.hDj58jpqFJc5zUzX",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
+      "_id": "lwsJzeehp2MZWYb5",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!hDj58jpqFJc5zUzX.lwsJzeehp2MZWYb5"
+    },
+    {
+      "name": "Allihennali: magia de cura, –2 PM (veterano)",
+      "origin": "Item.hDj58jpqFJc5zUzX",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "-2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
+      "_id": "bvzoUltLfxzAO0bG",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!hDj58jpqFJc5zUzX.bvzoUltLfxzAO0bG"
+    }
+  ],
   "flags": {},
   "system": {
     "description": {
@@ -38,7 +141,7 @@
       "mpMultiplier": false
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "alvo": "",
     "area": "",
     "resistencia": {
@@ -47,7 +150,34 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Cura (1 PM)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "2d6",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Cura, mestre (3 PM)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "6d6",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Parceiros",
     "chatFlavor": "",

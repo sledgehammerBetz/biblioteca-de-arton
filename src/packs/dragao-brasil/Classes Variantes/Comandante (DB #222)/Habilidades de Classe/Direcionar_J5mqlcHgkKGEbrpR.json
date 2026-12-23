@@ -10,7 +10,7 @@
     },
     "source": "Dragão Brasil #222 (pág. 58)",
     "ativacao": {
-      "execucao": "special",
+      "execucao": "action",
       "custo": 1,
       "qtd": "",
       "condicao": "",
@@ -26,7 +26,7 @@
       "units": ""
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "area": "",
     "resistencia": {
       "pericia": "",
@@ -34,7 +34,34 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Guerra (CD 15, +1 alvo a cada 10 pontos acima)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.guer.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Aguenta Firme! (PV temporários)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "@nivel + @car",
+            "curatpv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "ability",
     "subtipo": "Comandante",
     "origin": "",
@@ -44,7 +71,202 @@
     "chatGif": "",
     "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Encontrem Eles!: +2 em Percepção e Intuição",
+      "origin": "Item.J5mqlcHgkKGEbrpR",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 2,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/skills/social/intimidation-impressing.webp",
+      "_id": "A0AOoGERux79uP3l",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.perc.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.intu.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!J5mqlcHgkKGEbrpR.A0AOoGERux79uP3l"
+    },
+    {
+      "name": "Parede de Escudos!: +2 na Defesa (1 alvo)",
+      "origin": "Item.J5mqlcHgkKGEbrpR",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/skills/social/intimidation-impressing.webp",
+      "_id": "y2OsFkvZmG1uJkYw",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!J5mqlcHgkKGEbrpR.y2OsFkvZmG1uJkYw"
+    },
+    {
+      "name": "Parede de Escudos!: +3 na Defesa (2 alvos)",
+      "origin": "Item.J5mqlcHgkKGEbrpR",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/skills/social/intimidation-impressing.webp",
+      "_id": "AwQs4jxf20X77r3q",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!J5mqlcHgkKGEbrpR.AwQs4jxf20X77r3q"
+    },
+    {
+      "name": "Parede de Escudos!: +4 na Defesa (3 alvos)",
+      "origin": "Item.J5mqlcHgkKGEbrpR",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/skills/social/intimidation-impressing.webp",
+      "_id": "O7Z9huM4ImiwFZGj",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!J5mqlcHgkKGEbrpR.O7Z9huM4ImiwFZGj"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

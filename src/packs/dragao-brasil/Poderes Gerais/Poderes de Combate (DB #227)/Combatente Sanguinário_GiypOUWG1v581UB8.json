@@ -3,7 +3,51 @@
   "name": "Combatente Sanguinário",
   "type": "poder",
   "img": "systems/tormenta20/icons/poderes/combate.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Sangrando",
+      "origin": "Item.GiypOUWG1v581UB8",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/sangrando.svg",
+      "_id": "h9ozI9OQTtDR7vd0",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "sangrando"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GiypOUWG1v581UB8.h9ozI9OQTtDR7vd0"
+    }
+  ],
   "folder": "tZ4Ixg0AHZihuFMK",
   "sort": 0,
   "flags": {},
@@ -52,7 +96,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Perda de vida por sangramento",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d8",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Combate",
     "chatFlavor": "",

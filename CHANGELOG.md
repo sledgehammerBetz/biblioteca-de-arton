@@ -4,6 +4,15 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Dragão Brasil #222 a #233: correção, automação e itens que faltavam (23/12)**: pack `dragao-brasil`, sem mudar nome nem pasta dos itens que já existiam.
+  - **Cartas Clow, segunda parte (#216, pág. 33–52)**: 31 cartas novas, de Flor a Voz, em Artefatos › Cartas Clow (DB #215). A coleção fica com 52 cartas.
+  - **Parceiros novos**: Nahobino, Aogami, Leanan Sidhe, Lilith e Ishtar (#205, pasta nova Parceiros › Shin Megami Tensei (DB #205)); Trilobita e Nautilon (#193) e Jagualle (#206), em Parceiros › Avulsos.
+  - **Outros itens novos**: Fusão Demoníaca (#205, Poderes Gerais › Shin Megami Tensei (DB #205)), Lâmina de Essência (#205, Itens › Armas › Exóticas) e O Dado (#206, Artefatos).
+  - **Correções**: Flechada Precisa Distante I, II e III diminuíam a margem de ameaça em vez de aumentar. Os parceiros dos Cães das Colinas (#229) tinham efeitos que não faziam nada; agora há um efeito por nível, para ligar só um. Escudo Elemental, Resistência Tenebrosa e Proteção da Terra também tinham opções sem efeito. Armadura Rochosa e Alma de Dragão perderam rolagens que não eram delas. A zipana passou a ser arma leve, como diz o texto.
+  - **Lâminas de Sir Duncan**: melhorias e encantos de cada arma, formas alternativas, rolagens e custos.
+  - **Classes**: Comandante, Sentinela, Capanga, Cruzado, Miragem e Místico com opções por elemento, botões, rolagens e custos; Guias Elementais com as ordens de cada guia.
+  - **Poderes de combate (#227), Divinas Organizações (#228), Halak-Tûr (#231), Ubani (#233) e raças da #224**: opções ao usar, testes de resistência e rolagens.
+
 - **Dragão Brasil #201 a #221 e Dobrador do Almanaque (23/12)**: 3 itens novos, 114 corrigidos ou automatizados.
   - Novos: Romper Fluxo de Mana e Inimigo Meu (distincoes › Heróis de Arton › Caçador de Dragões), que só existem na DB #201, e a arma mágica Agulha (Hornet), da DB #219.
   - Condições da DB #219: vulnerabilidades, imunidades e efeitos que faltavam em Abençoado, Arrefecido, Congelado, Eletrizado, Molhado, Intrépido, Leve, Veloz e Relaxado. Poderoso não reduzia o custo em PM.
