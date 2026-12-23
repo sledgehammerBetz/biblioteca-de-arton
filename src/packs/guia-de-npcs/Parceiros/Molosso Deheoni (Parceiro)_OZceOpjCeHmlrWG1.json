@@ -4,37 +4,29 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "effects": [
     {
-      "name": "Molosso Iniciante: +1 Defesa, +2 Intuição e Percepção",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Molosso Iniciante ou Veterano: +1 na Defesa, +2 em Intuição e Percepção (só um nível ligado)",
       "origin": "Item.OZceOpjCeHmlrWG1",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "AqZjklJv8bf80qSN",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.attributes.defesa.bonus",
@@ -55,18 +47,140 @@
           "priority": null
         }
       ],
-      "_id": "ICyVRp3yYAnvjhUl",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!OZceOpjCeHmlrWG1.ICyVRp3yYAnvjhUl"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!OZceOpjCeHmlrWG1.AqZjklJv8bf80qSN"
     },
     {
-      "name": "Molosso Veterano: +2d6 dano corpo a corpo",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Molosso Mestre: +2 na Defesa, +2 em Intuição e Percepção (só um nível ligado)",
+      "origin": "Item.OZceOpjCeHmlrWG1",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "dYwhnjxX96I8Rs00",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.intu.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.perc.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!OZceOpjCeHmlrWG1.dYwhnjxX96I8Rs00"
+    },
+    {
+      "name": "Molosso: contra ofídicos e sszzaazitas, +5 no total",
+      "origin": "Item.OZceOpjCeHmlrWG1",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Intuição;Percepção",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "8YAGg1Yw766yt4iY",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!OZceOpjCeHmlrWG1.8YAGg1Yw766yt4iY"
+    },
+    {
+      "name": "Molosso Veterano ou Mestre: +2d6 no dano corpo a corpo (uma vez por rodada)",
       "origin": "Item.OZceOpjCeHmlrWG1",
       "tint": "#ffffff",
       "flags": {
@@ -87,15 +201,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "7vnfaqF1TDll2do0",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
@@ -104,63 +222,20 @@
           "priority": null
         }
       ],
-      "_id": "7iipFrPE9ar8q8zn",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!OZceOpjCeHmlrWG1.7iipFrPE9ar8q8zn"
-    },
-    {
-      "name": "Molosso Mestre: Defesa +2 (em vez de +1)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.OZceOpjCeHmlrWG1",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        }
-      ],
-      "_id": "7480iSC83T5le4Jz",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_key": "!items.effects!OZceOpjCeHmlrWG1.7480iSC83T5le4Jz"
+      "_key": "!items.effects!OZceOpjCeHmlrWG1.7vnfaqF1TDll2do0"
     }
   ],
   "flags": {},
@@ -203,7 +278,20 @@
     "tags": [],
     "chatGif": "",
     "rolltags": [],
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "_stats": {
     "compendiumSource": null,
