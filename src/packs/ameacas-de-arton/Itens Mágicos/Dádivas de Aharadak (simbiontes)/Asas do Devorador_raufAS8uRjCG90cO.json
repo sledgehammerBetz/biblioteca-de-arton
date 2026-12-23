@@ -5,7 +5,7 @@
   "img": "systems/tormenta20/icons/itens/itens-magicos/anel.webp",
   "effects": [
     {
-      "name": "Asas do Devorador: –1 Carisma (simbionte)",
+      "name": "Asas do Devorador: –1 em Carisma (ligue se falhou no teste do implante; os outros benefícios deixam de valer)",
       "origin": "Item.raufAS8uRjCG90cO",
       "tint": "#ffffff",
       "flags": {
@@ -23,7 +23,7 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
+      "disabled": true,
       "_id": "AaDQ3wFpAIUYNAI7",
       "changes": [
         {
@@ -52,7 +52,7 @@
       "_key": "!items.effects!raufAS8uRjCG90cO.AaDQ3wFpAIUYNAI7"
     },
     {
-      "name": "Asas do Devorador: voo (ajuste para o seu deslocamento em terra)",
+      "name": "Asas do Devorador: voo igual ao deslocamento em terra (sustentada)",
       "origin": "Item.raufAS8uRjCG90cO",
       "tint": "#ffffff",
       "flags": {
@@ -62,41 +62,47 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "_id": "gf2Sx5lSjPjLKNvF",
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/itens-magicos/anel.webp",
+      "_id": "QtzUW7NOK2C3KrB3",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.attributes.movement.fly.base",
           "mode": 4,
-          "value": "9",
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.fly.bonus",
+          "mode": 2,
+          "value": "@attributes.movement.walk.base - 1",
           "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!raufAS8uRjCG90cO.gf2Sx5lSjPjLKNvF"
+      "_key": "!items.effects!raufAS8uRjCG90cO.QtzUW7NOK2C3KrB3"
     }
   ],
   "folder": "f5AD63XztvbHgAg8",
@@ -131,7 +137,21 @@
       "penalidade": 0,
       "maxAtr": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Constituição ao implantar (CD 10, +1 por outro poder da Tormenta)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @con",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "melhorias": {
       "enhanced": null,
       "golden": null,
@@ -144,9 +164,9 @@
     "chatFlavor": "",
     "chatGif": "",
     "ativacao": {
-      "custo": 0,
+      "custo": 2,
       "condicao": "",
-      "execucao": "",
+      "execucao": "free",
       "qtd": "",
       "special": ""
     },

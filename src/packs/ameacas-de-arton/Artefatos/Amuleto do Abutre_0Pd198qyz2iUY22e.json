@@ -58,12 +58,73 @@
     "melhorias": {},
     "encantos": {},
     "enableAutoUpgrades": false,
-    "rolls": []
+    "rolls": [
+      {
+        "name": "Vontade (CD 20 + 1 por dia adicional, no início do dia)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.vont.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ]
   },
   "effects": [
     {
-      "name": "Amuleto do Abutre: +5 na CD para resistir a suas magias\narcanas.",
-      "origin": "Compendium.world.ameacas-de-arton.Item.0Pd198qyz2iUY22e",
+      "name": "Amuleto do Abutre: +50 PM (desligue até completar um dia de uso)",
+      "origin": "Item.0Pd198qyz2iUY22e",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/equipment/neck/amulet-carved-stone-purple.webp",
+      "_id": "OUgTZJHlEDzTtSPB",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pm.bonus.total",
+          "mode": 2,
+          "value": "50",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!0Pd198qyz2iUY22e.OUgTZJHlEDzTtSPB"
+    },
+    {
+      "name": "Amuleto do Abutre: +5 na CD de magia arcana",
+      "origin": "Item.0Pd198qyz2iUY22e",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -92,8 +153,8 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "b9qELrIDlEzm0Tyt",
+      "img": "icons/equipment/neck/amulet-carved-stone-purple.webp",
+      "_id": "IoQ9149V3qxAQdro",
       "type": "base",
       "system": {},
       "changes": [
@@ -101,7 +162,7 @@
           "key": "cd",
           "mode": 2,
           "value": "5",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
@@ -111,15 +172,13 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1747875301498,
-        "modifiedTime": 1747875357749,
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!0Pd198qyz2iUY22e.b9qELrIDlEzm0Tyt"
+      "_key": "!items.effects!0Pd198qyz2iUY22e.IoQ9149V3qxAQdro"
     }
   ],
   "sort": 0,

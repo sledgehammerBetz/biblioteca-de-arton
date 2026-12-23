@@ -4,6 +4,11 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Ameaças de Arton, categoria 5, Itens mágicos, simbiontes e artefatos (23/12)**: revisados os 13 itens de ameacas-de-arton › Itens Mágicos e Artefatos (págs. 61, 402 e 403).
+  - **Item novo:** Espada de Coral (pág. 400), em Itens › Armas › Marciais: cimitarra de lanajuste que deixa a vítima sangrando em um crítico, T$ 1.815.
+  - **Erros corrigidos:** os 5 simbiontes tiravam 1 de Carisma sempre, mas só tira quem falha no teste do implante (agora vem desligado); Uyzrrak Da’ukthra não tinha o +2d8 contra não duyshidakk e seus encantos por elemento estavam sem efeito ou com valor errado; os bônus das três armas mágicas valiam para qualquer outra arma da ficha; o Amuleto do Abutre não dava os +50 PM; a penalidade da Armadura do Devorador é –3 (sob medida).
+  - **Automação:** benefícios de costela de lich no Fragmento de Filactério e no Pilão Conspurcado; ataque de espada curta do Chifre de Unicórnio; matéria vermelha e selada na Armadura do Devorador; o Flagelo conta como escudo leve e lança Jato Corrosivo com ação de movimento; voo das Asas em botão; Rompedor da Realidade ignora RD e tem o anticriatura.
+
 - **Ameaças de Arton, categoria 4, Alquímicos (23/12)**: revisados os 18 itens de ameacas-de-arton › Itens › Alquímicos (págs. 282, 396 e 397).
   - **Erros corrigidos:** preço do Veneno Batráquio (T$ 30) e da Isca Putrefata (T$ 60); Gelo Extremo e Raio Cristalizado não tinham efeito; o Elixir Quimérico cobrava 1 PM para beber; as perdas de PV dos venenos eram opções que nunca apareciam, agora são rolagens; "Bomba de Fumaça" com maiúscula.
   - **Automação:** ação, alcance, área, resistência e CD dos preparados arremessados; Éter Elemental com um tipo de dano por elemento; perda de PV dos venenos para quem falha e para quem passa; Soro Supremo com botões para Força, Destreza ou Constituição e o teste de Ofício; venenos com Tipo e Efeito separados, como no sistema.

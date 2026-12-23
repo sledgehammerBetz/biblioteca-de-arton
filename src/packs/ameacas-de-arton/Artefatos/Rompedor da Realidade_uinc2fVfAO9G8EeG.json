@@ -216,15 +216,15 @@
       "_key": "!items.effects!uinc2fVfAO9G8EeG.xkAo5hBcLNDosHCT"
     },
     {
-      "name": "Matéria Vermelha",
+      "name": "Matéria Vermelha: +1d6 (você perde 1 PV ao acertar; não vale contra lefou e lefeu)",
       "origin": "Compendium.world.ameacas-de-arton.Item.uinc2fVfAO9G8EeG",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -259,7 +259,7 @@
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
@@ -283,8 +283,8 @@
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -325,7 +325,7 @@
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
@@ -374,6 +374,175 @@
       ],
       "sort": 0,
       "_key": "!items.effects!uinc2fVfAO9G8EeG.hnk6wUPDQr942l0q"
+    },
+    {
+      "name": "Rompedor da Realidade: ignora redução de dano, fortificação e imunidade a críticos",
+      "origin": "Item.uinc2fVfAO9G8EeG",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/axes/axe-battle-eyes-red.webp",
+      "_id": "444JWR6TV7UmsW0R",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ignoraRD",
+          "mode": 2,
+          "value": "1000",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!uinc2fVfAO9G8EeG.444JWR6TV7UmsW0R"
+    },
+    {
+      "name": "Anticriatura (não lefeu): se acertar, +4d8 de dano (1 vez por rodada)",
+      "origin": "Item.uinc2fVfAO9G8EeG",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/axes/axe-battle-eyes-red.webp",
+      "_id": "d7EO7DWypoUrmgtR",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "4d8",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!uinc2fVfAO9G8EeG.d7EO7DWypoUrmgtR"
+    },
+    {
+      "name": "Matéria Vermelha: –2 em perícias de Carisma (exceto Intimidação)",
+      "origin": "Item.uinc2fVfAO9G8EeG",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/axes/axe-battle-eyes-red.webp",
+      "_id": "xZhUa5qQp16hi8Ry",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.inti.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!uinc2fVfAO9G8EeG.xZhUa5qQp16hi8Ry"
     }
   ],
   "folder": "TbjZ2HR8kLjADhJ5",
@@ -439,6 +608,19 @@
           ],
           [
             "@for",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Atributo que perde 1 ponto (1 For, 2 Des, 3 Con, 4 Int, 5 Sab, 6 Car); Fortitude CD For evita",
+        "key": "formula2",
+        "type": "formula",
+        "parts": [
+          [
+            "1d6",
             "",
             ""
           ]

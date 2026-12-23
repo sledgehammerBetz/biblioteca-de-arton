@@ -5,7 +5,7 @@
   "img": "systems/tormenta20/icons/itens/itens-magicos/anel.webp",
   "effects": [
     {
-      "name": "Flagelo do Devorador: –1 Carisma (simbionte)",
+      "name": "Flagelo do Devorador: –1 em Carisma (ligue se falhou no teste do implante; os outros benefícios deixam de valer)",
       "origin": "Item.pGX0GHWzdo2lsCY7",
       "tint": "#ffffff",
       "flags": {
@@ -23,7 +23,7 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
+      "disabled": true,
       "_id": "jp4X9ffEeCl7NCq6",
       "changes": [
         {
@@ -50,6 +50,221 @@
       "system": {},
       "sort": 0,
       "_key": "!items.effects!pGX0GHWzdo2lsCY7.jp4X9ffEeCl7NCq6"
+    },
+    {
+      "name": "Flagelo do Devorador: +1 na Defesa e –1 de penalidade de armadura (como escudo leve)",
+      "origin": "Item.pGX0GHWzdo2lsCY7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/itens-magicos/anel.webp",
+      "_id": "HGgH3iH8KCBSmdRT",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.pda",
+          "mode": 2,
+          "value": "-1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!pGX0GHWzdo2lsCY7.HGgH3iH8KCBSmdRT"
+    },
+    {
+      "name": "Matéria Vermelha: –2 em perícias de Carisma (exceto Intimidação)",
+      "origin": "Item.pGX0GHWzdo2lsCY7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/itens-magicos/anel.webp",
+      "_id": "JXqvuB6PRXPHtf58",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.inti.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!pGX0GHWzdo2lsCY7.JXqvuB6PRXPHtf58"
+    },
+    {
+      "name": "Flagelo do Devorador: Jato Corrosivo com ação de movimento",
+      "origin": "Item.pGX0GHWzdo2lsCY7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Jato Corrosivo",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/itens-magicos/anel.webp",
+      "_id": "wfYMaZUAYz0wMDA1",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "execucao",
+          "mode": 5,
+          "value": "movimento",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!pGX0GHWzdo2lsCY7.wfYMaZUAYz0wMDA1"
+    },
+    {
+      "name": "Flagelo do Devorador: já conhece Jato Corrosivo (–1 PM)",
+      "origin": "Item.pGX0GHWzdo2lsCY7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Jato Corrosivo",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/itens-magicos/anel.webp",
+      "_id": "oUreuOb8tk8oIYSn",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!pGX0GHWzdo2lsCY7.oUreuOb8tk8oIYSn"
     }
   ],
   "folder": "f5AD63XztvbHgAg8",
@@ -57,7 +272,7 @@
   "flags": {},
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Este simbionte lembra um grande escorpião com a aparência agressiva e alienígena dos lefeu — sendo por isso também conhecido como “escorpião da tempestade”. Prende-se ao antebraço do hospedeiro, cravando garras quase até os ossos e espalhando raízes sinistras pelo corpo todo, salientes sob a pele. O Flagelo do Devorador conta como um escudo leve de matéria vermelha. Além disso, o hospedeiro pode lançar Jato Corrosivo com tempo de conjuração de ação de movimento. Se aprender essa magia, seu custo é reduzido em –1 PM.</p><p style=\"text-align:justify\"><em>Dádivas de Aharadak: Os devotos favoritos do Devorador são muitas vezes recompensados com simbiontes — um tipo especial de criatura lefeu. São pequenos, na forma de ovos, casulos, larvas ou vermes. Quando encontram um hospedeiro (voluntário, indefeso ou inconsciente), lançam raízes em sua carne e penetram a ponto de tornar impossível a remoção. A partir de então causam mudanças extremas em sua anatomia, permitindo ao portador manifestar variados poderes aberrantes. Cada simbionte ocupa o espaço de um item vestido e conta como dois poderes da Tormenta. Sempre que um simbionte é implantado, o hospedeiro faz um teste de Constituição (CD 10, +1 para cada outro poder da Tormenta que possuir). Se passar, o simbionte funciona normalmente. Se falhar, entretanto, a ligação não surte os efeitos desejados; o simbionte ocupa o espaço de um item vestido e causa a perda de 1 ponto de Carisma. Não existem meios conhecidos de remover um simbionte. Apesar de sua origem sinistra, existe mercado para simbiontes em suas formas larvais, ainda não unidos a hospedeiros. São considerados itens valiosos, que não podem ser roubados (nem removidos). Aventureiros realizam expedições em busca de ninhos onde costumam ser encontrados. Mas é sempre raro achá-los à venda, mesmo em lugares como Vectora.</em></p><p style=\"text-align:justify\"><em>Simbionte. T$ 33.000. Ocupa o espaço de um item vestido e conta como dois poderes da Tormenta; cada simbionte implantado causa a perda de 1 ponto de Carisma.</em></p><p style=\"text-align:justify\"><em>Use um escudo leve de matéria vermelha junto com este item para a Defesa.</em></p>",
+      "value": "<p style=\"text-align:justify\">Este simbionte lembra um grande escorpião com a aparência agressiva e alienígena dos lefeu — sendo por isso também conhecido como “escorpião da tempestade”. Prende-se ao antebraço do hospedeiro, cravando garras quase até os ossos e espalhando raízes sinistras pelo corpo todo, salientes sob a pele. O Flagelo do Devorador conta como um escudo leve de matéria vermelha. Além disso, o hospedeiro pode lançar @UUID[Compendium.biblioteca-de-arton.ameacas-de-arton.Item.0uh4iAnf3WswDSS6]{Jato Corrosivo} com tempo de conjuração de ação de movimento. Se aprender essa magia, seu custo é reduzido em –1 PM.</p><p style=\"text-align:justify\"><em>Dádivas de Aharadak: Os devotos favoritos do Devorador são muitas vezes recompensados com simbiontes — um tipo especial de criatura lefeu. São pequenos, na forma de ovos, casulos, larvas ou vermes. Quando encontram um hospedeiro (voluntário, indefeso ou inconsciente), lançam raízes em sua carne e penetram a ponto de tornar impossível a remoção. A partir de então causam mudanças extremas em sua anatomia, permitindo ao portador manifestar variados poderes aberrantes. Cada simbionte ocupa o espaço de um item vestido e conta como dois poderes da Tormenta. Sempre que um simbionte é implantado, o hospedeiro faz um teste de Constituição (CD 10, +1 para cada outro poder da Tormenta que possuir). Se passar, o simbionte funciona normalmente. Se falhar, entretanto, a ligação não surte os efeitos desejados; o simbionte ocupa o espaço de um item vestido e causa a perda de 1 ponto de Carisma. Não existem meios conhecidos de remover um simbionte. Apesar de sua origem sinistra, existe mercado para simbiontes em suas formas larvais, ainda não unidos a hospedeiros. São considerados itens valiosos, que não podem ser roubados (nem removidos). Aventureiros realizam expedições em busca de ninhos onde costumam ser encontrados. Mas é sempre raro achá-los à venda, mesmo em lugares como Vectora.</em></p><p style=\"text-align:justify\"><em>Simbionte. T$ 33.000. Ocupa o espaço de um item vestido e conta como dois poderes da Tormenta; cada simbionte implantado causa a perda de 1 ponto de Carisma.</em></p><p style=\"text-align:justify\"><em>Use um escudo leve de matéria vermelha junto com este item para a Defesa.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -84,7 +299,34 @@
       "penalidade": 0,
       "maxAtr": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Constituição ao implantar (CD 10, +1 por outro poder da Tormenta)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @con",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Matéria vermelha (10 ou menos, o ataque falha)",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d100",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "melhorias": {
       "enhanced": null,
       "golden": null,

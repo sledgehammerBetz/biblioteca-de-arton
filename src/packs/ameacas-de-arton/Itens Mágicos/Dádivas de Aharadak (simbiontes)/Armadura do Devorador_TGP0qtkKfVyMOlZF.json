@@ -5,7 +5,7 @@
   "img": "systems/tormenta20/icons/itens/equipamentos/armadura-completa.webp",
   "effects": [
     {
-      "name": "Armadura do Devorador: –1 Carisma (simbionte)",
+      "name": "Armadura do Devorador: –1 em Carisma (ligue se falhou no teste do implante; os outros benefícios deixam de valer)",
       "origin": "Item.TGP0qtkKfVyMOlZF",
       "tint": "#ffffff",
       "flags": {
@@ -23,7 +23,7 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
+      "disabled": true,
       "_id": "tLsQE1TV8jfQA5FP",
       "changes": [
         {
@@ -50,6 +50,106 @@
       "system": {},
       "sort": 0,
       "_key": "!items.effects!TGP0qtkKfVyMOlZF.tLsQE1TV8jfQA5FP"
+    },
+    {
+      "name": "Selada: +1 em testes de resistência",
+      "origin": "Item.TGP0qtkKfVyMOlZF",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/equipamentos/armadura-completa.webp",
+      "_id": "wenmvdzpld9s4C2u",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.resistencia",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!TGP0qtkKfVyMOlZF.wenmvdzpld9s4C2u"
+    },
+    {
+      "name": "Matéria Vermelha: –2 em perícias de Carisma (exceto Intimidação)",
+      "origin": "Item.TGP0qtkKfVyMOlZF",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/equipamentos/armadura-completa.webp",
+      "_id": "Zz9PViHYmMluXgbk",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.inti.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!TGP0qtkKfVyMOlZF.Zz9PViHYmMluXgbk"
     }
   ],
   "folder": "f5AD63XztvbHgAg8",
@@ -81,10 +181,76 @@
     "tipo": "pesada",
     "armadura": {
       "value": 10,
-      "penalidade": -5,
+      "penalidade": -3,
       "maxAtr": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Constituição ao implantar (CD 10, +1 por outro poder da Tormenta)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @con",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "PV perdidos ao ativar",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Vontade (CD 10 + dano sofrido, evita a ativação)",
+        "key": "formula2",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.vont.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Matéria vermelha (25 ou menos, o ataque falha)",
+        "key": "formula3",
+        "type": "formula",
+        "parts": [
+          [
+            "1d100",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Espinhosa: dano ao agarrar ou ser agarrado",
+        "key": "formula4",
+        "type": "formula",
+        "parts": [
+          [
+            "@for",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "origin": "",
     "tags": [],
     "chatFlavor": "",
@@ -92,7 +258,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "",
+      "execucao": "free",
       "qtd": "",
       "special": ""
     },
