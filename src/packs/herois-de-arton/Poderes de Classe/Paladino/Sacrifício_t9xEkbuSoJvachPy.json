@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/classes/paladino.webp",
   "effects": [
     {
-      "name": "Sacrifício: Uma vez por rodada, sacrifica 5 PV (limitado pelo seu patamar) para causar +1d10 de dano num ataque corpo a corpo por 5 PV gastos.",
+      "name": "Sacrifício: perde 5 PV por patamar e causa +1d10 de dano por patamar (uma vez por rodada)",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.herois-de-arton.Item.t9xEkbuSoJvachPy",
       "tint": "#ffffff",
@@ -21,7 +21,7 @@
           "spell": false,
           "consumable": false,
           "items": "",
-          "aumenta": true,
+          "aumenta": false,
           "custo": ""
         }
       },
@@ -39,7 +39,7 @@
         {
           "key": "dano",
           "mode": 2,
-          "value": "1d10",
+          "value": "(@patamar)d10",
           "priority": null
         }
       ],
@@ -104,7 +104,7 @@
         "type": "dano",
         "parts": [
           [
-            "10",
+            "@patamar * 5",
             "perda"
           ]
         ],
@@ -117,7 +117,7 @@
         "type": "dano",
         "parts": [
           [
-            "1d10",
+            "(@patamar)d10",
             "dano"
           ]
         ],

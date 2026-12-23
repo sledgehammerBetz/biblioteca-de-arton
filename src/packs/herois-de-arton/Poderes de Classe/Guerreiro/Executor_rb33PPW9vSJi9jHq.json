@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/classes/guerreiro.webp",
   "effects": [
     {
-      "name": "Executor: causa dano adicional contra criaturas com metade ou menos de seus PV máximos..",
+      "name": "Executor: dano extra contra criaturas com menos da metade dos PV (sobe de passo com o nível; no 17º, troque por 3d6)",
       "origin": "Item.rb33PPW9vSJi9jHq",
       "tint": "#ffffff",
       "flags": {
@@ -39,7 +39,7 @@
         {
           "key": "dano",
           "mode": 2,
-          "value": "1d6",
+          "value": "1d(min(12, 2 * ceil(max(@nvl.guerreiro, @nvl.inovador) / 4) - (0 - 4)))",
           "priority": 0
         }
       ],
@@ -67,7 +67,7 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Você recebe +1d6 nas rolagens de dano contra criaturas que estejam com menos da metade dos pontos de vida. A cada quatro níveis além do 1º, esse dano extra aumenta em um passo.</p><p></p><p><em>O dano do efeito de uso deve ser alterado manualmente.</em></p>",
+      "value": "<p style=\"text-align:justify\">Você recebe +1d6 nas rolagens de dano contra criaturas que estejam com menos da metade dos pontos de vida. A cada quatro níveis além do 1º, esse dano extra aumenta em um passo.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 68)",
@@ -91,31 +91,7 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [
-      {
-        "name": "Teste de Guerra",
-        "key": "ataque0",
-        "type": "ataque",
-        "parts": [
-          [
-            "1d20",
-            "",
-            ""
-          ],
-          [
-            "guer",
-            "",
-            ""
-          ],
-          [
-            "",
-            "",
-            ""
-          ]
-        ],
-        "versatil": ""
-      }
-    ],
+    "rolls": [],
     "tipo": "classe",
     "subtipo": "Guerreiro",
     "origin": "",

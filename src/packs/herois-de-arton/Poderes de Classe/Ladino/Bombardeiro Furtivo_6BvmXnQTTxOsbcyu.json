@@ -2,7 +2,66 @@
   "name": "Bombardeiro Furtivo",
   "type": "poder",
   "img": "systems/tormenta20/icons/classes/ladino.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Bombardeiro Furtivo: Ataque Furtivo com preparado alquímico",
+      "origin": "Item.6BvmXnQTTxOsbcyu",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": true,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/classes/ladino.webp",
+      "_id": "kvOf1SLzra5lfjGw",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "(ceil(max(@nvl.ladino, @nvl.ventanista) / 2))d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!6BvmXnQTTxOsbcyu.kvOf1SLzra5lfjGw"
+    }
+  ],
   "folder": "pOCWpD1ccgd8ekqc",
   "flags": {
     "core": {},
@@ -10,7 +69,7 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Você pode usar Ataque Furtivo ao utilizar preparados alquímicos de dano. <em>Pré-requisito: treinado em Ofício (alquimista).</em></p><p></p><p><em>Para fazer esse poder funcionar, edite o efeito de uso do ataque furtivo na aba de efeitos na ficha do personagem, para que ele afete consumíveis também.</em></p>",
+      "value": "<p style=\"text-align:justify\">Você pode usar Ataque Furtivo ao utilizar preparados alquímicos de dano. <em>Pré-requisito: treinado em Ofício (alquimista).</em></p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 71)",

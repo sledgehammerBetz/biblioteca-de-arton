@@ -86,7 +86,7 @@
       "special": ""
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "resistencia": {
       "pericia": "",
       "atributo": "car",
@@ -95,16 +95,42 @@
     },
     "rolls": [
       {
-        "name": "PM Temporários",
-        "key": "dano0",
+        "name": "Diplomacia",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.dipl.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Intimidação",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.inti.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "PM temporários",
+        "key": "dano2",
         "type": "dano",
         "parts": [
           [
             "0",
-            "curatpv"
+            "curatpm",
+            ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],

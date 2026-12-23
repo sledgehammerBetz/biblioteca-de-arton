@@ -57,7 +57,7 @@
       "_key": "!items.effects!Tv8bcglRnlJ69Stv.fuQkqNGXkVoGh7FW"
     },
     {
-      "name": "Aumenta a perda de pv em +1d8.",
+      "name": "+1d8 de perda de vida (uma vez a cada quatro níveis acima do 1º)",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.herois-de-arton.Item.Tv8bcglRnlJ69Stv",
       "tint": "#ffffff",
@@ -88,7 +88,14 @@
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "1d8",
+          "priority": null
+        }
+      ],
       "_id": "SdOEFGQI60Z7wG7R",
       "type": "base",
       "system": {},
@@ -122,7 +129,7 @@
     },
     "source": "T20 - Heróis de Arton (pág. 66)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 1,
       "qtd": "",
       "condicao": "",
@@ -141,7 +148,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Perda de vida",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d8",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Druida",
     "chatFlavor": "",

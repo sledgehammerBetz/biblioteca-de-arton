@@ -4,64 +4,6 @@
   "img": "systems/tormenta20/icons/classes/bardo.webp",
   "effects": [
     {
-      "name": "Causa 1d6 de dano por círculo de magia que puder lançar.",
-      "origin": "Item.4N4sRigceZVIAHRx",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "mlUGBZqj24dUvlmZ",
-      "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 0,
-          "value": "1d6",
-          "priority": 0
-        }
-      ],
-      "description": "",
-      "transfer": false,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.345",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!4N4sRigceZVIAHRx.mlUGBZqj24dUvlmZ"
-    },
-    {
       "name": "Vulnerável",
       "origin": "Item.4N4sRigceZVIAHRx",
       "tint": "#ffffff",
@@ -179,7 +121,7 @@
     },
     "source": "T20 - Heróis de Arton (pág. 57)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "action",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -191,25 +133,38 @@
       "special": ""
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "resistencia": {
       "pericia": "",
       "atributo": "sab",
       "bonus": 0,
-      "txt": "Vontade"
+      "txt": ""
     },
     "rolls": [
       {
+        "name": "Atuação",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.atua.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
         "name": "Dano",
-        "key": "dano0",
+        "key": "dano1",
         "type": "dano",
         "parts": [
           [
-            "0d6",
-            "essencia"
+            "(@circulo)d6",
+            "essencia",
+            ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
