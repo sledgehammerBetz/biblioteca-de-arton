@@ -4,6 +4,15 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Atlas de Arton, categoria 1, Origens regionais (23/12)**: as 66 origens e o parceiro Alikunhá revisados com o texto do livro.
+  - Todas ganharam a linha **Itens** do livro (só Desertor da Supremacia tinha), com link para os itens do sistema e da Biblioteca, e a página certa (470 a 479; antes quase todas diziam 472).
+  - Barão Arruinado é de Trebuck (estava Khalifor). Querido Filho: faltava o verbo "recebe" no benefício.
+  - Perícias que faltavam: Ofício (armeiro) em Anão de Armas, Armeiro Armado e Nobre Zakharoviano; Ofício (alquimista) em Aprendiz de Drogadora; Ofício (artesão) em Lenhador de Tollon. Proficiência com escudos em Andarilho Ubaneri, Desertor da Supremacia e Legionário, e com armas de fogo em Procurado.
+  - Desertor da Supremacia: o +2 no ataque usava uma chave que o sistema não lê; virou opção na janela de ataque. Nobre Zakharoviano dava sempre +2 PM; agora são +2 por patamar.
+  - Troca de atributo da perícia (efeito desligado, para ligar se compensar): Duyshidakk Infiltrado, Emissário Ubaneri, Liricista de Lenórienn, Tradicionalista Svalano, Trapaceiro Ahleniense e Um com os Kami.
+  - Automação nova: Aspirante a herói (um efeito por atributo), Aristocrata Dai’zenshi (PM temporários), Catador da Cidade Velha (botões de natação), Filhote da Revoada (dois dados por 1 PM), Barão Arruinado, Assistente Forense, Duplo Feérico, Estandarte Vivo, Membro do Principado, Nitamuraniano, Plebeu Arcano e Rebelde Agitador.
+  - Alikunhá (Parceiro): texto repetido removido; cada elemento tem link para os tipos de parceiro.
+
 - **Livro Básico, categoria 3, Artefatos, itens e serviços (23/12)**: revisados os 5 artefatos, a Adaga da Tormenta e os 3 animais de `livro-basico`, e criados 12 serviços.
   - **A Espada-Deus e Adaga da Tormenta**: os encantos valiam para todas as armas do personagem; agora são opções da própria arma. A espada ignora redução de dano e a adaga ganhou o +5 contra desarmar.
   - **O Baralho do Caos**: o +10 em Jogatina não entrava no teste. Corrigido, com a opção de –10, a rolagem de 1d100 e as cartas permanentes (Anel, Árvore, Noite, Trono) como efeitos desligados.

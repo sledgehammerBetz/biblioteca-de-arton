@@ -2,19 +2,67 @@
   "name": "Duplo Feérico",
   "type": "poder",
   "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Duplo Feérico: +1 PM (ligue se escolheu a habilidade Magias)",
+      "origin": "Item.OQdST4YLqJyyGqzC",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
+      "_id": "DtJvv5hasYYElYwp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pm.bonus.total",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!OQdST4YLqJyyGqzC.DtJvv5hasYYElYwp"
+    }
+  ],
   "flags": {
     "core": {}
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify\">Em algum lugar de Arton, há alguém igual a você. Com a mesma aparência, as mesmas capacidades, os mesmos ideais. Talvez isso rendesse uma boa amizade, mas esse alguém veio primeiro. Você é apenas a cópia feita por uma fada.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Escolha uma habilidade de classe de 1º nível de uma classe que não seja a sua. Você recebe essa habilidade e pode usá-la como se tivesse 1 nível naquela classe (se escolher a habilidade Magias, você aprende uma única magia e recebe +1 ponto de mana, mas não soma o atributo-chave da habilidade em seu total de PM).</p>",
+      "value": "<p style=\"text-align: justify\">Em algum lugar de Arton, há alguém igual a você. Com a mesma aparência, as mesmas capacidades, os mesmos ideais. Talvez isso rendesse uma boa amizade, mas esse alguém veio primeiro. Você é apenas a cópia feita por uma fada.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Escolha uma habilidade de classe de 1º nível de uma classe que não seja a sua. Você recebe essa habilidade e pode usá-la como se tivesse 1 nível naquela classe (se escolher a habilidade Magias, você aprende uma única magia e recebe +1 ponto de mana, mas não soma o atributo-chave da habilidade em seu total de PM).</p><p style=\"text-align:justify\"><strong>Itens.</strong> @UUID[Compendium.tormenta20.equipamentos.Item.JC6bm2uh4g7oaGge]{Essência de mana}, marca no corpo ou característica física não possuída pela sua versão original.</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Atlas de Arton (pág. 472)",
+    "source": "T20 - Atlas de Arton (pág. 474)",
     "ativacao": {
-      "execucao": "",
+      "execucao": "passive",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -47,7 +95,7 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
@@ -58,7 +106,8 @@
     "origin": "",
     "tags": [],
     "chatGif": "",
-    "rolltags": []
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.poderes.Item.RXMivc0GvxCfnItR",

@@ -5,44 +5,33 @@
   "effects": [
     {
       "name": "Nobre Zakharoviano",
-      "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
-      "origin": "Compendium.world.atlas-de-arton.Item.Sdf0bjsRzmZWOIXG",
+      "origin": "Item.Sdf0bjsRzmZWOIXG",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "h31DOilEc6lPptw2",
+      "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
+      "_id": "NriPQU80mURHCJPV",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.attributes.pm.bonus.total",
-          "mode": 2,
-          "value": "2",
+          "key": "system.pericias.arme.treinado",
+          "mode": 5,
+          "value": "true",
           "priority": null
         }
       ],
@@ -57,11 +46,56 @@
         "coreVersion": "13.345",
         "systemId": "tormenta20",
         "systemVersion": "1.5.002",
-        "createdTime": 1750681534475,
-        "modifiedTime": 1750681689651,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!Sdf0bjsRzmZWOIXG.h31DOilEc6lPptw2"
+      "_key": "!items.effects!Sdf0bjsRzmZWOIXG.NriPQU80mURHCJPV"
+    },
+    {
+      "name": "Nobre Zakharoviano: +2 PM por patamar (desligue sem a arma)",
+      "origin": "Item.Sdf0bjsRzmZWOIXG",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
+      "_id": "rDjlrJ1bFh7SvyKW",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pm.bonus.total",
+          "mode": 2,
+          "value": "2 * @patamar",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Sdf0bjsRzmZWOIXG.rDjlrJ1bFh7SvyKW"
     }
   ],
   "flags": {
@@ -69,11 +103,11 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify\">Você descende de uma das tradicionais famílias de nobres armeiros zakharovianos. Além do sobrenome, ostenta com orgulho uma de suas obras-primas.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você é treinado em Ofício (armeiro) e recebe uma arma superior com uma melhoria (exceto material especial). Se estiver de posse dessa arma, recebe +2 PM por patamar (apenas após um dia).</p>",
+      "value": "<p style=\"text-align: justify\">Você descende de uma das tradicionais famílias de nobres armeiros zakharovianos. Além do sobrenome, ostenta com orgulho uma de suas obras-primas.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você é treinado em Ofício (armeiro) e recebe uma arma superior com uma melhoria (exceto material especial). Se estiver de posse dessa arma, recebe +2 PM por patamar (apenas após um dia).</p><p style=\"text-align:justify\"><strong>Itens.</strong> @UUID[Compendium.tormenta20.equipamentos.Item.JwWMw9SpTVXSVIBp]{Traje da corte}.</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Atlas de Arton (pág. 472)",
+    "source": "T20 - Atlas de Arton (pág. 476)",
     "ativacao": {
       "execucao": "passive",
       "custo": 0,
@@ -108,7 +142,7 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
@@ -119,7 +153,8 @@
     "origin": "",
     "tags": [],
     "chatGif": "",
-    "rolltags": []
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.poderes.Item.RXMivc0GvxCfnItR",

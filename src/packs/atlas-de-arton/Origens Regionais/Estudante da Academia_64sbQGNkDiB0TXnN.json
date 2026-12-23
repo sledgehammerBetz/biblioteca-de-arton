@@ -4,8 +4,55 @@
   "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
   "effects": [
     {
-      "name": "Estudante da Academia (+2 em Misticismo, se for treinado)",
-      "origin": "Compendium.world.atlas-de-arton.Item.64sbQGNkDiB0TXnN",
+      "name": "Estudante da Academia: Misticismo sem treinamento",
+      "origin": "Item.64sbQGNkDiB0TXnN",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
+      "_id": "dg8eidGZY2Pc8mTt",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.mist.st",
+          "mode": 5,
+          "value": "false",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!64sbQGNkDiB0TXnN.dg8eidGZY2Pc8mTt"
+    },
+    {
+      "name": "Estudante da Academia: +2 em Misticismo (ligue se for treinado)",
+      "origin": "Item.64sbQGNkDiB0TXnN",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -24,7 +71,7 @@
       },
       "disabled": true,
       "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
-      "_id": "DsI1mbEwxKnYJHpM",
+      "_id": "q97vsZwf0L8geAm9",
       "type": "base",
       "system": {},
       "changes": [
@@ -42,15 +89,13 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1747667968494,
-        "modifiedTime": 1747668000595,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!64sbQGNkDiB0TXnN.DsI1mbEwxKnYJHpM"
+      "_key": "!items.effects!64sbQGNkDiB0TXnN.q97vsZwf0L8geAm9"
     }
   ],
   "flags": {
@@ -58,13 +103,13 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify\">Você frequentou a Academia Arcana. Pode ou não ter se tornado um arcanista, mas com certeza aprendeu algo sobre lançar magias.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você aprende e pode lançar uma magia arcana de 1º círculo a sua escolha (atributo-chave Inteligência). Além disso, pode fazer testes de Misticismo mesmo sem ser treinado nessa perícia. Se for treinado, recebe +2 em testes dela.</p>",
+      "value": "<p style=\"text-align: justify\">Você frequentou a Academia Arcana. Pode ou não ter se tornado um arcanista, mas com certeza aprendeu algo sobre lançar magias.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você aprende e pode lançar uma magia arcana de 1º círculo a sua escolha (atributo-chave Inteligência). Além disso, pode fazer testes de Misticismo mesmo sem ser treinado nessa perícia. Se for treinado, recebe +2 em testes dela.</p><p style=\"text-align:justify\"><strong>Itens.</strong> @UUID[Compendium.tormenta20.equipamentos.Item.jhJviQkVaDYk28yY]{Coleção de livros} (uma qualquer), @UUID[Compendium.tormenta20.equipamentos.Item.JC6bm2uh4g7oaGge]{essência de mana} x2.</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Atlas de Arton (pág. 472)",
+    "source": "T20 - Atlas de Arton (pág. 474)",
     "ativacao": {
-      "execucao": "",
+      "execucao": "passive",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -97,7 +142,7 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
@@ -108,7 +153,8 @@
     "origin": "",
     "tags": [],
     "chatGif": "",
-    "rolltags": []
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.poderes.Item.RXMivc0GvxCfnItR",
