@@ -6,7 +6,7 @@
   "img": "icons/commodities/bones/horn-engraved-vines-grey.webp",
   "system": {
     "description": {
-      "value": "<p>Um <em>chifre de unicórnio</em> é um poderoso item mágico de cura. Se estiver empunhando o chifre, você pode lançar <em>Curar Ferimentos</em> e <em>Purificaçã</em>o; caso já conheça essas magias, seu custo diminui em –1 PM, cumulativo com outras reduções. Ele também pode ser usado para lançar a magia Segunda Chance, mas perde todos os poderes após isso. Por fim, ele pode ser empunhado como uma <em>espada curta formidável.</em> </p><p>Mesmo sem seus poderes, o chifre pode ser transformado em 12 doses de pó de chifre, um poderoso ingrediente para preparados e poções. Misturar uma dose desse pó aos ingredientes de um preparado ou poção aumenta cada dado de cura do efeito do item em dois passos (até um máximo de d12).</p><p>Ainda que o simples ato de portar um chifre de unicórnio não seja necessariamente maligno, muitos devotos, sobretudo de Allihanna e Marah, poderão questionar a origem do chifre. Chifres de unicórnio não podem ser fabricados, e são obtidos apenas de um unicórnio morto. Acessório maior, preço T$ 120.000.</p>",
+      "value": "<p>Um <em>chifre de unicórnio</em> é um poderoso item mágico de cura. Se estiver empunhando o chifre, você pode lançar <em>@UUID[Compendium.tormenta20.magias.Item.soVAGPRWQmKxOrPm]{Curar Ferimentos}</em> e <em>@UUID[Compendium.tormenta20.magias.Item.m9jubp5PK3j2nCFC]{Purificação}</em>; caso já conheça essas magias, seu custo diminui em –1 PM, cumulativo com outras reduções. Ele também pode ser usado para lançar a magia @UUID[Compendium.tormenta20.magias.Item.lGxJ1sVeGzOrEBjP]{Segunda Chance}, mas perde todos os poderes após isso. Por fim, ele pode ser empunhado como uma <em>espada curta formidável.</em> </p><p>Mesmo sem seus poderes, o chifre pode ser transformado em 12 doses de pó de chifre, um poderoso ingrediente para preparados e poções. Misturar uma dose desse pó aos ingredientes de um preparado ou poção aumenta cada dado de cura do efeito do item em dois passos (até um máximo de d12).</p><p>Ainda que o simples ato de portar um chifre de unicórnio não seja necessariamente maligno, muitos devotos, sobretudo de Allihanna e Marah, poderão questionar a origem do chifre. Chifres de unicórnio não podem ser fabricados, e são obtidos apenas de um unicórnio morto. Acessório maior, preço T$ 120.000.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -58,12 +58,59 @@
     "melhorias": {},
     "encantos": {},
     "enableAutoUpgrades": false,
-    "rolls": []
+    "rolls": [
+      {
+        "name": "Ataque (espada curta formidável)",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+          [
+            "1d20",
+            "",
+            ""
+          ],
+          [
+            "luta",
+            "",
+            ""
+          ],
+          [
+            "2",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Dano (crítico 19)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "perfuracao",
+            ""
+          ],
+          [
+            "@for",
+            "",
+            ""
+          ],
+          [
+            "2",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ]
   },
   "effects": [
     {
-      "name": "Chifre de Unicórnio",
-      "origin": "Compendium.world.ameacas-de-arton.Item.GGnnBBFHi3f9bfgP",
+      "name": "Chifre de Unicórnio: já conhece Curar Ferimentos ou Purificação (–1 PM)",
+      "origin": "Item.GGnnBBFHi3f9bfgP",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -77,7 +124,7 @@
           "equipment": false,
           "spell": true,
           "consumable": false,
-          "items": "Curar Ferimentos; Purificação",
+          "items": "Curar Ferimentos;Purificação",
           "aumenta": false,
           "custo": "-1"
         }
@@ -92,8 +139,8 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "6YJli4Jl9TOh8nrg",
+      "img": "icons/commodities/bones/horn-engraved-vines-grey.webp",
+      "_id": "L8omJZwTNTER7Tni",
       "type": "base",
       "system": {},
       "changes": [],
@@ -104,15 +151,13 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1747843246070,
-        "modifiedTime": 1747843294334,
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!GGnnBBFHi3f9bfgP.6YJli4Jl9TOh8nrg"
+      "_key": "!items.effects!GGnnBBFHi3f9bfgP.L8omJZwTNTER7Tni"
     }
   ],
   "sort": 0,
