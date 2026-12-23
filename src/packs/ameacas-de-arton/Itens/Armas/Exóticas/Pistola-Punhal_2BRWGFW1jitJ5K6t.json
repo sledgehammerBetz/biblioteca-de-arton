@@ -76,7 +76,7 @@
     "tipoUso": "sim",
     "propriedades": {
       "ada": false,
-      "agi": false,
+      "agi": true,
       "alo": false,
       "des": false,
       "dup": false,
@@ -96,10 +96,10 @@
       "special": ""
     },
     "consume": {
-      "amount": 1,
+      "amount": 0,
       "mpMultiplier": false,
       "target": "",
-      "type": "ammo"
+      "type": ""
     },
     "upgrades": {
       "melhoria1": "",
@@ -122,15 +122,15 @@
   },
   "effects": [
     {
-      "name": "Dano extra corpo a corpo",
+      "name": "Modo arma de fogo: dano 2d6, crítico 19/x3, alcance curto",
       "origin": "Item.2BRWGFW1jitJ5K6t",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -140,23 +140,6 @@
           "items": "",
           "aumenta": false,
           "custo": ""
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
         }
       },
       "duration": {
@@ -169,85 +152,8 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "6XxVILJ5jKLz5Kr4",
-      "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2d6",
-          "priority": 0
-        }
-      ],
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "coreVersion": "13.344",
-        "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
-      },
-      "_key": "!items.effects!2BRWGFW1jitJ5K6t.6XxVILJ5jKLz5Kr4"
-    },
-    {
-      "name": "Ataque a distancia",
-      "origin": "Item.2BRWGFW1jitJ5K6t",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "FPixg7yFKQtdgvDT",
+      "img": "icons/weapons/guns/rifle-brown.webp",
+      "_id": "gBbe1ublVBH0AfRF",
       "type": "base",
       "system": {},
       "changes": [
@@ -255,43 +161,169 @@
           "key": "pericia",
           "mode": 5,
           "value": "pont",
-          "priority": 0
+          "priority": null
         },
         {
           "key": "dano",
           "mode": 5,
           "value": "2d6",
-          "priority": 0
+          "priority": null
+        },
+        {
+          "key": "atributoDano",
+          "mode": 5,
+          "value": "zero",
+          "priority": null
         },
         {
           "key": "criticoM",
           "mode": 5,
           "value": "19",
-          "priority": 0
+          "priority": null
         },
         {
           "key": "criticoX",
           "mode": 5,
           "value": "3",
-          "priority": 0
+          "priority": null
+        },
+        {
+          "key": "alcance",
+          "mode": 5,
+          "value": "curto",
+          "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!2BRWGFW1jitJ5K6t.FPixg7yFKQtdgvDT"
+      "_key": "!items.effects!2BRWGFW1jitJ5K6t.gBbe1ublVBH0AfRF"
+    },
+    {
+      "name": "Modo corpo a corpo: dispara a bala, +2d6 no dano",
+      "origin": "Item.2BRWGFW1jitJ5K6t",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/guns/rifle-brown.webp",
+      "_id": "qnalyaTHIAHCJLXy",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2BRWGFW1jitJ5K6t.qnalyaTHIAHCJLXy"
+    },
+    {
+      "name": "Modo arma de fogo sem proficiência em armas de fogo: –5 no ataque",
+      "origin": "Item.2BRWGFW1jitJ5K6t",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/guns/rifle-brown.webp",
+      "_id": "ufstRMeBMlNECSsh",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2BRWGFW1jitJ5K6t.ufstRMeBMlNECSsh"
     }
   ],
   "sort": 0,

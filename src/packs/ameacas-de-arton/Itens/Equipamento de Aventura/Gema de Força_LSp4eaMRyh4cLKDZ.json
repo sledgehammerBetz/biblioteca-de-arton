@@ -5,7 +5,7 @@
   "img": "icons/commodities/gems/gem-rough-cushion-orange-red.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify;\">Parte de certos engenhos da Supremacia, esta gema tem 1d4 cargas. Empunhando a gema, você pode gastar uma ação padrão e uma carga para produzir um domo semelhante ao efeito básico da magia Campo de Força. Alternativamente, quando lança essa magia, você pode empulhá-lo e usar uma carga para reduzir seu custo em –2 PM. Encontrada nos destroços de corcéis e carruagens de comando, esta gema não pode ser fabricada.</p>",
+      "value": "<p style=\"text-align: justify;\">Parte de certos engenhos da Supremacia, esta gema tem 1d4 cargas. Empunhando a gema, você pode gastar uma ação padrão e uma carga para produzir um domo semelhante ao efeito básico da magia @UUID[Compendium.tormenta20.magias.Item.BmiLj15LQW7f76j8]{Campo de Força}. Alternativamente, quando lança essa magia, você pode empunhá-la e usar uma carga para reduzir seu custo em –2 PM. Encontrada nos destroços de corcéis e carruagens de comando, esta gema não pode ser fabricada.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -37,11 +37,25 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Cargas (ao encontrar o item)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "",
+      "execucao": "action",
       "qtd": "",
       "special": ""
     },
@@ -61,7 +75,7 @@
   },
   "effects": [
     {
-      "name": "Gema de Força: -2 em Campo de Força",
+      "name": "Gema de Força: –2 PM em Campo de Força (gasta 1 carga)",
       "origin": "Item.LSp4eaMRyh4cLKDZ",
       "tint": "#ffffff",
       "flags": {

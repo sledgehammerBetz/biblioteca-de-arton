@@ -62,7 +62,54 @@
   },
   "effects": [
     {
-      "name": "Armadura de Ossos (+1 intimidação)",
+      "name": "Armadura de Ossos: +1 em Intimidação",
+      "origin": "Item.1tU34NVLFx2h3qFD",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/commodities/bones/bones-rib-tan.webp",
+      "_id": "4Ef7nqMEXZxnKKy1",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.inti.bonus",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1tU34NVLFx2h3qFD.4Ef7nqMEXZxnKKy1"
+    },
+    {
+      "name": "Armadura de Ossos: +1 na CD de efeito de medo (poder)",
       "origin": "Item.1tU34NVLFx2h3qFD",
       "tint": "#ffffff",
       "flags": {
@@ -71,32 +118,15 @@
           "durationScene": false,
           "self": false,
           "attack": false,
-          "skill": true,
+          "skill": false,
           "ability": false,
-          "power": false,
+          "power": true,
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "Intimidação",
+          "items": "",
           "aumenta": false,
           "custo": ""
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
         }
       },
       "duration": {
@@ -109,16 +139,16 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "dUoj6LUoSrxZJjDI",
+      "img": "icons/commodities/bones/bones-rib-tan.webp",
+      "_id": "NvqOsUC8NJQwW1Xj",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "roll",
+          "key": "cd",
           "mode": 2,
           "value": "1",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
@@ -128,15 +158,71 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!1tU34NVLFx2h3qFD.dUoj6LUoSrxZJjDI"
+      "_key": "!items.effects!1tU34NVLFx2h3qFD.NvqOsUC8NJQwW1Xj"
+    },
+    {
+      "name": "Armadura de Ossos: +1 na CD de efeito de medo (magia)",
+      "origin": "Item.1tU34NVLFx2h3qFD",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/bones/bones-rib-tan.webp",
+      "_id": "qaUDSjQ9PNnh6THI",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1tU34NVLFx2h3qFD.qaUDSjQ9PNnh6THI"
     }
   ],
   "sort": 100000,
