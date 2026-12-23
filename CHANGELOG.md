@@ -6,7 +6,7 @@ Da versão mais nova para a mais antiga.
 
 - **Atlas de Arton, categoria 2, Itens regionais e alimentação (23/12)**: 11 itens revisados.
   - Assado Deheoni, Buquê de Thantalla e Macarrão de Caravana ganharam botão no chat: quem come recebe a opção do prato na janela de uso. O +2 do Macarrão não entrava no teste.
-  - Ferramenta agrícola custava T$ 100 (esse valor é o dinheiro que a origem dá); agora T$ 2, como a lança, com texto próprio.
+  - Ferramenta agrícola custava T$ 100 (esse valor é o dinheiro que a origem dá); agora T$ 2, como a lança, com texto próprio. Treckod ocupava 10 espaços; agora ocupa ½, como as outras refeições.
   - Tatuagem Mística: o +1 na Defesa não funcionava; agora é um efeito para ligar. Lupa e Títulos de terras: textos e opções acertados. Todos os itens dizem de qual origem vêm.
 - **Atlas de Arton, categoria 3, o que faltava (23/12)**: 11 itens novos.
   - Poder geral **Presente de Wynlla** (magia, p. 111) na pasta nova Poderes Gerais, com o desconto nos aprimoramentos.
