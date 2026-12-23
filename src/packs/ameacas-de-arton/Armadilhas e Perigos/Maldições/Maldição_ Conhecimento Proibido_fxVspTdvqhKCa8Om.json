@@ -4,7 +4,7 @@
   "img": "icons/magic/unholy/hand-claw-fire-blue.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Criada especialmente para corromper aqueles que se apropriam de conhecimentos profanos, esta maldição é encontrada protegendo livros e tratados acadêmicos, mas também pode ser proferida por alguém empenhado em resguardar uma fonte de informações ou conhecimentos perigosos. Uma criatura amaldiçoada fica confusa até o fim da cena em que sofreu a maldição e perde 1 ponto permanente de Sabedoria ou Carisma por dia (determinados aleatoriamente a cada dia). Caso algum desses atributos seja reduzido a -5, a vítima se transforma em um monstro à escolha do mestre. Remover a maldição requer um ritual especial, celebrado por um clérigo de Tannah-Toh, que deverá lançar Dispersar as Trevas sobre a criatura amaldiçoada. Esse ritual exige o gasto de T$ 1.000 em incensos e outros ingredientes sagrados.</p><p style=\"text-align:justify\"><em>Maldição: é ativada pelo que ela protege ou pune (o mestre define). Investigação ou Misticismo (CD da maldição) percebe uma maldição prestes a ativar. Cada vítima faz Vontade para evitar (CD das habilidades da criatura, ou conforme o encontro). Além da remoção própria, Desejo e Intervenção Divina (com sacrifício de 2 PM) costumam removê-la.</em></p>",
+      "value": "<p style=\"text-align:justify\">Criada especialmente para corromper aqueles que se apropriam de conhecimentos profanos, esta maldição é encontrada protegendo livros e tratados acadêmicos, mas também pode ser proferida por alguém empenhado em resguardar uma fonte de informações ou conhecimentos perigosos. Uma criatura amaldiçoada fica confusa até o fim da cena em que sofreu a maldição e perde 1 ponto permanente de Sabedoria ou Carisma por dia (determinados aleatoriamente a cada dia). Caso algum desses atributos seja reduzido a –5, a vítima se transforma em um monstro à escolha do mestre. Remover a maldição requer um ritual especial, celebrado por um clérigo de Tannah-Toh, que deverá lançar Dispersar as Trevas sobre a criatura amaldiçoada. Esse ritual exige o gasto de T$ 1.000 em incensos e outros ingredientes sagrados.</p><p style=\"text-align:justify\"><em>Maldição: é ativada pelo que ela protege ou pune (o mestre define). Investigação ou Misticismo (CD da maldição) percebe uma maldição prestes a ativar. Cada vítima faz Vontade para evitar (CD das habilidades da criatura, ou conforme o encontro). Além da remoção própria, Desejo e Intervenção Divina (com sacrifício de 2 PM) costumam removê-la.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -13,10 +13,203 @@
     "subtipo": "Maldição",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "vont",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Vontade (CD da fonte da maldição) evita"
+    },
+    "rolls": [
+      {
+        "name": "Atributo que perde 1 ponto no dia (1 Sabedoria, 2 Carisma)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d2",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Confuso",
+      "origin": "Item.fxVspTdvqhKCa8Om",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/confuso.svg",
+      "_id": "cfGPnB9zsLGWCpFN",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "confuso"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!fxVspTdvqhKCa8Om.cfGPnB9zsLGWCpFN"
+    },
+    {
+      "name": "Perda de Sabedoria (Conhecimento Proibido)",
+      "origin": "Item.fxVspTdvqhKCa8Om",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/svg/blood.svg",
+      "_id": "K1lUHAfVPVf7WV2b",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.atributos.sab.bonus",
+          "mode": 2,
+          "value": "-1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!fxVspTdvqhKCa8Om.K1lUHAfVPVf7WV2b"
+    },
+    {
+      "name": "Perda de Carisma (Conhecimento Proibido)",
+      "origin": "Item.fxVspTdvqhKCa8Om",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/svg/blood.svg",
+      "_id": "0yIfBWTZQbW4VCoL",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.atributos.car.bonus",
+          "mode": 2,
+          "value": "-1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!fxVspTdvqhKCa8Om.0yIfBWTZQbW4VCoL"
+    }
+  ],
   "folder": "OxN8VdFk6mCUAdQ3",
   "sort": 0,
   "flags": {},

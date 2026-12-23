@@ -13,10 +13,129 @@
     "subtipo": "Maldição",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "vont",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Vontade (CD da fonte da maldição) evita"
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Maldição do Bardo: atributos contam como 0 em perícias (e na CD de habilidades)",
+      "origin": "Item.fSdtQB7GtGjSxXKt",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/unholy/hand-claw-fire-blue.webp",
+      "_id": "hK5ROgslUIuP064g",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.atr.for",
+          "mode": 2,
+          "value": "0 - @for",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.des",
+          "mode": 2,
+          "value": "0 - @des",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.con",
+          "mode": 2,
+          "value": "0 - @con",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.int",
+          "mode": 2,
+          "value": "0 - @int",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.sab",
+          "mode": 2,
+          "value": "0 - @sab",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "0 - @car",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!fSdtQB7GtGjSxXKt.hK5ROgslUIuP064g"
+    }
+  ],
   "folder": "OxN8VdFk6mCUAdQ3",
   "sort": 0,
   "flags": {},

@@ -4,7 +4,7 @@
   "img": "icons/commodities/biological/pustules-brown.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Doença terrivelmente contagiosa criada como arma mágica contra orcs, a Praga Coral sofreu uma mutação e passou a afetar também outros humanoides e animais. Após a incubação, manchas vermelhas aparecem no corpo da vítima, ela é afetada por febre e dores. Por fim, é tomada pelas placas afiadas como coral que emprestam nome à doença, com o tempo transformando-se em um monstro. Até hoje nenhuma cura é conhecida; passar no teste de Fortitude, bem como efeitos que curam doenças, apenas impedem a progressão da Praga naquele dia.</p><p style=\"text-align:justify\"><strong>Contato e Inalação, CD 35.</strong> A vítima fica fraca/debilitada/debilitada e perde 1 de Força, Constituição e Carisma (essa perda é cumulativa, mas pode ser revertida por Desejo ou Intervenção Divina). Se qualquer atributo da vítima chegar a -5, ela se torna um monstro sob controle do mestre.</p><p style=\"text-align:justify\"><em>Regra das doenças: quem é exposto faz Fortitude (CD da doença); se falhar, é contaminado. No início de cada dia, novo teste: falhou, sofre o efeito do dia; passou, não sofre. Dois sucessos seguidos curam. Efeitos separados por “/” são progressivos: cada falha seguida avança um passo; um sucesso volta um passo naquele dia.</em></p>",
+      "value": "<p style=\"text-align:justify\">Doença terrivelmente contagiosa criada como arma mágica contra orcs, a Praga Coral sofreu uma mutação e passou a afetar também outros humanoides e animais. Após a incubação, manchas vermelhas aparecem no corpo da vítima, ela é afetada por febre e dores. Por fim, é tomada pelas placas afiadas como coral que emprestam nome à doença, com o tempo transformando-se em um monstro. Até hoje nenhuma cura é conhecida; passar no teste de Fortitude, bem como efeitos que curam doenças, apenas impedem a progressão da Praga naquele dia.</p><p style=\"text-align:justify\"><strong>Contato e Inalação, CD 35.</strong> A vítima fica fraca/debilitada/debilitada e perde 1 de Força, Constituição e Carisma (essa perda é cumulativa, mas pode ser revertida por Desejo ou Intervenção Divina). Se qualquer atributo da vítima chegar a –5, ela se torna um monstro sob controle do mestre.</p><p style=\"text-align:justify\"><em>Regra das doenças: quem é exposto faz Fortitude (CD da doença); se falhar, é contaminado. No início de cada dia, novo teste: falhou, sofre o efeito do dia; passou, não sofre. Dois sucessos seguidos curam. Efeitos separados por “/” são progressivos: cada falha seguida avança um passo; um sucesso volta um passo naquele dia.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -13,10 +13,322 @@
     "subtipo": "Doença",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "fort",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Fortitude CD 35 evita a contaminação"
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Doente",
+      "origin": "Item.kyrLZwKbThzLmr1L",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/doente.svg",
+      "_id": "2U7BU0CB0M1LRU5n",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "doente"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!kyrLZwKbThzLmr1L.2U7BU0CB0M1LRU5n"
+    },
+    {
+      "name": "Fraco",
+      "origin": "Item.kyrLZwKbThzLmr1L",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/fraco.svg",
+      "_id": "h2f6Wbs2EqZxcK6T",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "fraco"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!kyrLZwKbThzLmr1L.h2f6Wbs2EqZxcK6T"
+    },
+    {
+      "name": "Debilitado",
+      "origin": "Item.kyrLZwKbThzLmr1L",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/debilitado.svg",
+      "_id": "DsLd93vBQAyzPS1i",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "debilitado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!kyrLZwKbThzLmr1L.DsLd93vBQAyzPS1i"
+    },
+    {
+      "name": "Perda de Força (Praga Coral)",
+      "origin": "Item.kyrLZwKbThzLmr1L",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/svg/blood.svg",
+      "_id": "vlm8xsGj69nIL8Xv",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.atributos.for.bonus",
+          "mode": 2,
+          "value": "-1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!kyrLZwKbThzLmr1L.vlm8xsGj69nIL8Xv"
+    },
+    {
+      "name": "Perda de Constituição (Praga Coral)",
+      "origin": "Item.kyrLZwKbThzLmr1L",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/svg/blood.svg",
+      "_id": "e5PpjqbCF8iqQ8Rd",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.atributos.con.bonus",
+          "mode": 2,
+          "value": "-1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!kyrLZwKbThzLmr1L.e5PpjqbCF8iqQ8Rd"
+    },
+    {
+      "name": "Perda de Carisma (Praga Coral)",
+      "origin": "Item.kyrLZwKbThzLmr1L",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/svg/blood.svg",
+      "_id": "j29wTcAaZ8b2DyXd",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.atributos.car.bonus",
+          "mode": 2,
+          "value": "-1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!kyrLZwKbThzLmr1L.j29wTcAaZ8b2DyXd"
+    }
+  ],
   "folder": "4KyZgopqEo110FVZ",
   "sort": 0,
   "flags": {},
