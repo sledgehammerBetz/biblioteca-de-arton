@@ -5,8 +5,7 @@
   "effects": [
     {
       "name": "Esmorecido",
-      "img": "systems/tormenta20/icons/conditions/esmorecido.svg",
-      "origin": null,
+      "origin": "Item.qvwUhRvVCh74TfP9",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -17,30 +16,39 @@
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "vUkhew99jSJfTs9h",
+      "img": "systems/tormenta20/icons/conditions/esmorecido.svg",
+      "_id": "nHQ1DWw2EG4TL8j9",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "esmorecido"
       ],
       "sort": 0,
-      "_key": "!items.effects!qvwUhRvVCh74TfP9.vUkhew99jSJfTs9h"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!qvwUhRvVCh74TfP9.nHQ1DWw2EG4TL8j9"
     },
     {
       "name": "Frustrado",
-      "img": "systems/tormenta20/icons/conditions/frustrado.svg",
-      "origin": null,
+      "origin": "Item.qvwUhRvVCh74TfP9",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -51,25 +59,35 @@
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "2gZ5OpOypCFZu5iM",
+      "img": "systems/tormenta20/icons/conditions/frustrado.svg",
+      "_id": "rhlP9FlIRnEik7Ud",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "frustrado"
       ],
       "sort": 0,
-      "_key": "!items.effects!qvwUhRvVCh74TfP9.2gZ5OpOypCFZu5iM"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!qvwUhRvVCh74TfP9.rhlP9FlIRnEik7Ud"
     }
   ],
   "flags": {},
@@ -125,16 +143,30 @@
       "mpMultiplier": false
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "alvo": "",
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "",
+      "atributo": "car",
       "bonus": 0,
-      "txt": ""
+      "txt": "Fortitude (reduz para frustrada por 1d4 rodadas)"
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Rodadas frustrado (se passar no teste)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "alchemy",
     "uses": {
       "autoDestroy": false
@@ -155,7 +187,9 @@
       "encanto3": ""
     },
     "melhorias": {},
-    "encantos": {}
+    "encantos": {},
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": null,

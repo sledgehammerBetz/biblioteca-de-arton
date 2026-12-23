@@ -8,7 +8,7 @@
       "chat": "",
       "unidentified": ""
     },
-    "source": "Uma Visita a Vectora (pág. 21)",
+    "source": "Uma Visita a Vectora (pág. 20)",
     "equipado": false,
     "equipado2": {
       "slot": 0,
@@ -16,7 +16,7 @@
     },
     "carregado": true,
     "peso": 0,
-    "espacos": 1,
+    "espacos": 0,
     "qtd": 1,
     "preco": 0,
     "pv": {
@@ -84,11 +84,13 @@
       "encanto3": ""
     },
     "melhorias": {},
-    "encantos": {}
+    "encantos": {},
+    "rolltags": [],
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Bênção da Guerra: –2 em Vontade (o +2 em ataque e dano vai na arma)",
+      "name": "Bênção da Guerra: –2 em Vontade (com a arma empunhada)",
       "origin": "Item.D2F467Ru5zhWfner",
       "tint": "#ffffff",
       "flags": {
@@ -98,16 +100,19 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "OS0HTIB4qlA5sWyZ",
+      "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
+      "_id": "4gP5j9xxPLRJ2Xmc",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.pericias.vont.bonus",
@@ -119,20 +124,81 @@
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
+      "_key": "!items.effects!D2F467Ru5zhWfner.4gP5j9xxPLRJ2Xmc"
+    },
+    {
+      "name": "Bênção da Guerra: +2 no ataque e no dano (só com esta arma)",
+      "origin": "Item.D2F467Ru5zhWfner",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
+      "_id": "9GfRFesEIDg2zVti",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!D2F467Ru5zhWfner.OS0HTIB4qlA5sWyZ"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!D2F467Ru5zhWfner.9GfRFesEIDg2zVti"
     }
   ],
   "flags": {},

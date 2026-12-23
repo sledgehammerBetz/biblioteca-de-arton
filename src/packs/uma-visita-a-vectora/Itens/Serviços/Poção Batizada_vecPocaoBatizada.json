@@ -1,0 +1,258 @@
+{
+  "name": "Poção Batizada",
+  "type": "tesouro",
+  "img": "systems/tormenta20/icons/itens/gerais/veleiro.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Uma poção de até 3º círculo misturada com uma dose de bebida alcoólica. Ao beber, você recebe PM para gastar em aprimoramentos da magia gerada pela poção, mas deve fazer um teste de Fortitude. Dose pequena: 1d4+1 PM, CD 25. Dose grande: 2d4+2 PM, CD 35.</p><p style=\"text-align:justify\">Se falhar, você fica embriagado (–2 em testes baseados em Destreza e Carisma). Se já estava embriagado, fica bebum (desprevenido, –5 em testes baseados em Destreza e Carisma). Se já estava bebum, fica inconsciente. As condições duram até o fim do dia.</p><p style=\"text-align:justify\">Preço normal da poção.</p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Uma Visita a Vectora (pág. 12)",
+    "preco": null,
+    "espacos": 0,
+    "rolls": [
+      {
+        "name": "PM: dose pequena (CD 25)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4 + 1",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "PM: dose grande (CD 35)",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "2d4 + 2",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Fortitude",
+        "key": "formula2",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.fort.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ]
+  },
+  "effects": [
+    {
+      "name": "Embriagado: –2 em testes de Destreza e Carisma (até o fim do dia)",
+      "origin": "Item.vecPocaoBatizada",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/veleiro.webp",
+      "_id": "gY8Qlu2xcVhaviHs",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.atr.des",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vecPocaoBatizada.gY8Qlu2xcVhaviHs"
+    },
+    {
+      "name": "Bebum: –5 em testes de Destreza e Carisma (até o fim do dia; também desprevenido)",
+      "origin": "Item.vecPocaoBatizada",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/veleiro.webp",
+      "_id": "mzqNSoMmXbavI652",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.atr.des",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vecPocaoBatizada.mzqNSoMmXbavI652"
+    },
+    {
+      "name": "Desprevenido",
+      "origin": "Item.vecPocaoBatizada",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/desprevenido.svg",
+      "_id": "lyXYJnYfPGOIvOnT",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "desprevenido"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vecPocaoBatizada.lyXYJnYfPGOIvOnT"
+    },
+    {
+      "name": "Inconsciente",
+      "origin": "Item.vecPocaoBatizada",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/inconsciente.svg",
+      "_id": "TOBtEQON1JwoQsKQ",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "inconsciente"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vecPocaoBatizada.TOBtEQON1JwoQsKQ"
+    }
+  ],
+  "folder": "bWnYek6bA2ZT0Cva",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "vecPocaoBatizada",
+  "_key": "!items!vecPocaoBatizada"
+}

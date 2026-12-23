@@ -459,14 +459,14 @@ Só o que o sistema Tormenta20 1.5 não tem.
   - Poderes (1)
   - Serviços (1)
 
-## Uma Visita a Vectora (`uma-visita-a-vectora`, 55 itens)
+## Uma Visita a Vectora (`uma-visita-a-vectora`, 60 itens)
 
-- Itens (50)
+- Itens (55)
   - Alquímicos (14)
     - Catalisadores (6)
   - Equipamento de Aventura (9)
   - Melhorias (5)
-  - Serviços (21)
+  - Serviços (26)
   - Vestuário (1)
 - Itens Mágicos (1)
   - Acessórios Específicos (1)

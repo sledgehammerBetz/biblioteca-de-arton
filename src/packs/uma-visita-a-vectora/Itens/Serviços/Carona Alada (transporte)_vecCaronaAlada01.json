@@ -1,0 +1,83 @@
+{
+  "name": "Carona Alada (transporte)",
+  "type": "tesouro",
+  "img": "systems/tormenta20/icons/itens/gerais/veleiro.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Ginetes de grifos, magos com tapetes voadores e outros levam você até Vectora. Faça um teste de Vontade (CD 25). Se falhar, você fica abalado por um dia.</p><p style=\"text-align:justify\">Serviço, T$ 100 por pessoa.</p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Uma Visita a Vectora (pág. 7)",
+    "preco": 100,
+    "espacos": 0,
+    "rolls": [
+      {
+        "name": "Vontade (CD 25)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.vont.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ]
+  },
+  "effects": [
+    {
+      "name": "Abalado",
+      "origin": "Item.vecCaronaAlada01",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/abalado.svg",
+      "_id": "EtMcZivsObLp673k",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "abalado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vecCaronaAlada01.EtMcZivsObLp673k"
+    }
+  ],
+  "folder": "bWnYek6bA2ZT0Cva",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "vecCaronaAlada01",
+  "_key": "!items!vecCaronaAlada01"
+}

@@ -4,15 +4,346 @@
   "img": "icons/commodities/currency/coins-plain-stack-gold-yellow.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Este jogo de azar usa cartas e dados, dependendo assim de estratégia e sorte. No Reinado, é proibido para não nobres. Na Véu Escarlate, não é proibido para ninguém. Para jogar, você deve pagar o valor da aposta. Então, deve fazer um teste de Jogatina. Para mesas no salão comunal, o valor da aposta é 3d6 x T$ 10 e a CD do teste de Jogatina é 1d10+20. Para mesas na área privativa, o valor da aposta é 3d6 x TO 10 e a CD do teste de Jogatina é 2d10+20. Se passar no teste, você ganha o dobro do que apostou (lucra o valor da aposta). Se passar por 10 ou mais, você ganha o quíntuplo do que apostou (lucra quatro vezes o valor da aposta). Antes do teste, você pode blefar ou trapacear para aumentar suas chances.</p><p style=\"text-align:justify\">• Blefar. Faça um teste de Enganação (CD 20). Se passar, você recebe +2 no teste de Jogatina, +1 para cada 5 pontos pelos quais o resultado do seu teste exceder a CD. Se falhar, você revela parte da sua estratégia e sofre -5 no teste de Jogatina.</p><p style=\"text-align:justify\">• Trapacear. Faça um teste de Ladinagem (CD 25). Se passar, recebe +10 no teste de Jogatina. Os outros jogadores podem fazer testes de Percepção opostos ao seu teste de Ladinagem. Se um deles passar, nota a trapaça - o que normalmente faz com que o jogo termine e uma briga comece. Noite de Prazeres. Na Véu Escarlate, o \"amor\" está à venda. Algumas horas de carícias lascivas fornecem 2d6 PM temporários. Serviço, T$ 150. Gaiola de Ouro Um dos mais infames estabelecimentos em Vectora é especializado em escravidão de luxo. Seu proprietário, o minotauro Tavikus, trabalha apenas com escravos especiais, seja por terem habilidades notáveis, como grande beleza, talentos artísticos ou conhecimento de magia, seja por pertencerem a raças exóticas, como fadas, gênios e celestiais. No entanto, as fêmeas mais belas de cada raça ele prefere manter em seu próprio harém particular. Resgatar escravos capturados - ou mesmo destruir toda a operação de Tavikus - é uma possível missão para aventureiros no Mercado das Profundezas. 34</p><p style=\"text-align:justify\"><em>Mesa de jogo da Véu Escarlate.</em></p>",
+      "value": "<p style=\"text-align:justify\">Este jogo de azar usa cartas e dados, dependendo assim de estratégia e sorte. No Reinado, é proibido para não nobres. Na Véu Escarlate, não é proibido para ninguém. Para jogar, você deve pagar o valor da aposta. Então, deve fazer um teste de Jogatina. Para mesas no salão comunal, o valor da aposta é 3d6 x T$ 10 e a CD do teste de Jogatina é 1d10+20. Para mesas na área privativa, o valor da aposta é 3d6 x TO 10 e a CD do teste de Jogatina é 2d10+20. Se passar no teste, você ganha o dobro do que apostou (lucra o valor da aposta). Se passar por 10 ou mais, você ganha o quíntuplo do que apostou (lucra quatro vezes o valor da aposta). Antes do teste, você pode blefar ou trapacear para aumentar suas chances.</p><p style=\"text-align:justify\">• Blefar. Faça um teste de Enganação (CD 20). Se passar, você recebe +2 no teste de Jogatina, +1 para cada 5 pontos pelos quais o resultado do seu teste exceder a CD. Se falhar, você revela parte da sua estratégia e sofre –5 no teste de Jogatina.</p><p style=\"text-align:justify\">• Trapacear. Faça um teste de Ladinagem (CD 25). Se passar, recebe +10 no teste de Jogatina. Os outros jogadores podem fazer testes de Percepção opostos ao seu teste de Ladinagem. Se um deles passar, nota a trapaça — o que normalmente faz com que o jogo termine e uma briga comece.</p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Uma Visita a Vectora (pág. 34)",
     "preco": 0,
-    "espacos": 0
+    "espacos": 0,
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [
+      {
+        "name": "Aposta (T$ no salão comunal; TO na área privativa)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "3d6 * 10",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "CD no salão comunal",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d10 + 20",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "CD na área privativa",
+        "key": "formula2",
+        "type": "formula",
+        "parts": [
+          [
+            "2d10 + 20",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Jogatina",
+        "key": "formula3",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.joga.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Noite de Wyrt: blefe com sucesso, +2",
+      "origin": "Item.1j2WNVeW6pK8C5G1",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Jogatina",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/currency/coins-plain-stack-gold-yellow.webp",
+      "_id": "zFuA9nsqpZeA0ZhN",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1j2WNVeW6pK8C5G1.zFuA9nsqpZeA0ZhN"
+    },
+    {
+      "name": "Noite de Wyrt: blefe, +1 a cada 5 pontos acima da CD",
+      "origin": "Item.1j2WNVeW6pK8C5G1",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Jogatina",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/currency/coins-plain-stack-gold-yellow.webp",
+      "_id": "8t62PycU5b26hMRN",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1j2WNVeW6pK8C5G1.8t62PycU5b26hMRN"
+    },
+    {
+      "name": "Noite de Wyrt: blefe com falha, –5",
+      "origin": "Item.1j2WNVeW6pK8C5G1",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Jogatina",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/currency/coins-plain-stack-gold-yellow.webp",
+      "_id": "jTvVY35Jyr3LKkj3",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1j2WNVeW6pK8C5G1.jTvVY35Jyr3LKkj3"
+    },
+    {
+      "name": "Noite de Wyrt: trapaça com sucesso, +10",
+      "origin": "Item.1j2WNVeW6pK8C5G1",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Jogatina",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/currency/coins-plain-stack-gold-yellow.webp",
+      "_id": "PdGHTM1nZzITzeva",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1j2WNVeW6pK8C5G1.PdGHTM1nZzITzeva"
+    }
+  ],
   "folder": "bWnYek6bA2ZT0Cva",
   "sort": 0,
   "flags": {},

@@ -5,8 +5,7 @@
   "effects": [
     {
       "name": "Debilitado",
-      "img": "systems/tormenta20/icons/conditions/debilitado.svg",
-      "origin": null,
+      "origin": "Item.FTuccA89sCicpmBs",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -17,30 +16,39 @@
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "rd86OHJymfNQrwob",
+      "img": "systems/tormenta20/icons/conditions/debilitado.svg",
+      "_id": "TCOmk5HXHGZHBFqg",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "debilitado"
       ],
       "sort": 0,
-      "_key": "!items.effects!FTuccA89sCicpmBs.rd86OHJymfNQrwob"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!FTuccA89sCicpmBs.TCOmk5HXHGZHBFqg"
     },
     {
       "name": "Fraco",
-      "img": "systems/tormenta20/icons/conditions/fraco.svg",
-      "origin": null,
+      "origin": "Item.FTuccA89sCicpmBs",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -51,25 +59,35 @@
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "mc4Q8f1HeRIH16RV",
+      "img": "systems/tormenta20/icons/conditions/fraco.svg",
+      "_id": "jrBXhdgQ6FIkuMes",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "fraco"
       ],
       "sort": 0,
-      "_key": "!items.effects!FTuccA89sCicpmBs.mc4Q8f1HeRIH16RV"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!FTuccA89sCicpmBs.jrBXhdgQ6FIkuMes"
     }
   ],
   "flags": {},
@@ -125,16 +143,30 @@
       "mpMultiplier": false
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "alvo": "",
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "",
+      "atributo": "car",
       "bonus": 0,
-      "txt": ""
+      "txt": "Vontade (reduz para fraca por 1d4 rodadas)"
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Rodadas fraco (se passar no teste)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "alchemy",
     "uses": {
       "autoDestroy": false
@@ -155,7 +187,9 @@
       "encanto3": ""
     },
     "melhorias": {},
-    "encantos": {}
+    "encantos": {},
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": null,

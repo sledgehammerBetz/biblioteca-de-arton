@@ -4,14 +4,191 @@
   "img": "systems/tormenta20/icons/itens/gerais/veleiro.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Por alguns tibares, Vessara pode ver seu futuro. Role 1d10-3. Se o resultado for positivo, seu futuro é otimista. Escolha uma cena até o fim da aventura (ou do mês). Nessa cena, você recebe o número rolado em d6 de auxílio e, sempre que fizer um teste de perícia, pode gastar até 2d6 desses dados e adicionar o resultado deles como bônus no teste. Quando definir a cena, você deve descrever a previsão que Vessara fez e usar os dados de auxílio para tentar torná-la realidade. Se o resultado for negativo, seu futuro é pessimista; o mestre define qual cena será e poderá usar os dados como penalidade em seus testes. Por fim, se o resultado for 0, Vessara não conseguiu ver seu futuro - a adivinhação é uma arte misteriosa, que nem sempre funciona. Serviço, T$ 150.</p>",
+      "value": "<p style=\"text-align:justify\">Por alguns tibares, Vessara pode ver seu futuro. Role 1d10-3. Se o resultado for positivo, seu futuro é otimista. Escolha uma cena até o fim da aventura (ou do mês). Nessa cena, você recebe o número rolado em d6 de auxílio e, sempre que fizer um teste de perícia, pode gastar até 2d6 desses dados e adicionar o resultado deles como bônus no teste. Quando definir a cena, você deve descrever a previsão que Vessara fez e usar os dados de auxílio para tentar torná-la realidade. Se o resultado for negativo, seu futuro é pessimista; o mestre define qual cena será e poderá usar os dados como penalidade em seus testes. Por fim, se o resultado for 0, Vessara não conseguiu ver seu futuro — a adivinhação é uma arte misteriosa, que nem sempre funciona. Serviço, T$ 150.</p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Uma Visita a Vectora (pág. 26)",
-    "preco": 150
+    "preco": 150,
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [
+      {
+        "name": "Resultado da visão",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d10 - 3",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": [],
+    "espacos": 0
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Clarividência: +1d6 no teste (aumente uma vez para 2d6)",
+      "origin": "Item.J9Z87grcn7KTgUQL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/veleiro.webp",
+      "_id": "0e9eQfOjObmDkbLr",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "1d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!J9Z87grcn7KTgUQL.0e9eQfOjObmDkbLr"
+    },
+    {
+      "name": "Clarividência pessimista: –1d6 no teste (o mestre decide)",
+      "origin": "Item.J9Z87grcn7KTgUQL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/veleiro.webp",
+      "_id": "lT0v2u1GGxjWeVe5",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "-1d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!J9Z87grcn7KTgUQL.lT0v2u1GGxjWeVe5"
+    }
+  ],
   "folder": "bWnYek6bA2ZT0Cva",
   "sort": 0,
   "flags": {},
