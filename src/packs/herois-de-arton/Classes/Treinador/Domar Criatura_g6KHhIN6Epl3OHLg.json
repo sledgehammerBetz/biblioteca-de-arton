@@ -22,7 +22,7 @@
       "special": ""
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "resistencia": {
       "pericia": "",
       "atributo": "",
@@ -30,6 +30,19 @@
       "txt": ""
     },
     "rolls": [
+      {
+        "name": "Adestramento",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.ades.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
       {
         "name": "Dano",
         "key": "dano0",
@@ -55,7 +68,7 @@
   },
   "effects": [
     {
-      "name": "Causa 2d8 de dano por PM gasto.",
+      "name": "+2d8 de dano por +1 PM (até 1 vez no 6º nível, 2 no 10º, 3 no 14º, 4 no 18º)",
       "origin": "Item.Vw9uTZRDaQNUJTEo",
       "tint": "#ffffff",
       "flags": {

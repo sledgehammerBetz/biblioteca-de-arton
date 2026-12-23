@@ -53,13 +53,13 @@
         {
           "key": "system.atributos.car.racial",
           "mode": 2,
-          "value": "2",
+          "value": "1",
           "priority": null
         },
         {
           "key": "system.attributes.defesa.bonus",
           "mode": 2,
-          "value": "@nvl.melhor-amigo/2",
+          "value": "floor(@nvl.melhor-amigo / 2)",
           "priority": null
         },
         {
@@ -109,40 +109,13 @@
       "_key": "!items.effects!oC06zMFqAewzRLj9.iKVoiHZ9Ac9eVVs8"
     },
     {
-      "name": "Forma de energia positiva: +2 em perícias baseadas em Sabedoria",
-      "origin": "Item.7Kkqb98SJqoMhWlw",
+      "name": "Energia positiva: +2 em perícias de Sabedoria (no treinador)",
+      "origin": "Item.oC06zMFqAewzRLj9",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system"
+          "onuse": false,
+          "durationScene": false
         }
       },
       "duration": {
@@ -154,21 +127,21 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "nJ3PdSjA75SWDDiv",
+      "disabled": false,
+      "img": "icons/creatures/magical/spirit-mischief-fire-ice-blue.webp",
+      "_id": "lW6goezRW8uanQOJ",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "roll",
+          "key": "system.modificadores.pericias.atr.sab",
           "mode": 2,
           "value": "2",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
@@ -180,43 +153,16 @@
         "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!oC06zMFqAewzRLj9.nJ3PdSjA75SWDDiv"
+      "_key": "!items.effects!oC06zMFqAewzRLj9.lW6goezRW8uanQOJ"
     },
     {
-      "name": "Forma de energia negativa: +2 em perícias baseadas em Carisma",
-      "origin": "Item.7Kkqb98SJqoMhWlw",
+      "name": "Energia negativa: +2 em perícias de Carisma (no treinador)",
+      "origin": "Item.oC06zMFqAewzRLj9",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system"
+          "onuse": false,
+          "durationScene": false
         }
       },
       "duration": {
@@ -228,21 +174,21 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "UEt4LXgWP0E8IJTc",
+      "disabled": false,
+      "img": "icons/creatures/magical/spirit-mischief-fire-ice-blue.webp",
+      "_id": "XKcnY6cdVWLd3NAu",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "roll",
+          "key": "system.modificadores.pericias.atr.car",
           "mode": 2,
           "value": "2",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
@@ -254,7 +200,60 @@
         "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!oC06zMFqAewzRLj9.UEt4LXgWP0E8IJTc"
+      "_key": "!items.effects!oC06zMFqAewzRLj9.XKcnY6cdVWLd3NAu"
+    },
+    {
+      "name": "Forma incorpórea: Minúsculo, voo 9m (no melhor amigo)",
+      "origin": "Item.oC06zMFqAewzRLj9",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/creatures/magical/spirit-mischief-fire-ice-blue.webp",
+      "_id": "TupCEN1C1nyrjc9r",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.tamanho",
+          "mode": 5,
+          "value": "min",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.fly.base",
+          "mode": 5,
+          "value": "9",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!oC06zMFqAewzRLj9.TupCEN1C1nyrjc9r"
     }
   ],
   "folder": "lvbLW01kOQrvmTHy",

@@ -6,7 +6,7 @@
   "img": "icons/creatures/abilities/paw-print-orange.webp",
   "system": {
     "description": {
-      "value": "<p>Você recebe um melhor amigo, um parceiro especial que o acompanha em suas aventuras. Veja a página 20 para as regras do melhor amigo. Ele começa com dois truques a sua escolha e recebe um novo truque a cada três níveis seguintes. Caso seu melhor amigo morra, você fica atordoado por 1d4 rodadas. Você pode treinar um novo melhor amigo com um mês de trabalho.</p>",
+      "value": "<p>Você recebe um melhor amigo, um parceiro especial que o acompanha em suas aventuras. Veja a página 20 para as regras do melhor amigo. Ele começa com dois truques a sua escolha e recebe um novo truque a cada três níveis seguintes. Caso seu melhor amigo morra, você fica atordoado por 1d4 rodadas. Você pode treinar um novo melhor amigo com um mês de trabalho.</p><p style=\"text-align:justify\">Ficha do melhor amigo: @UUID[Compendium.biblioteca-de-arton.herois-de-arton.Item.KakJdIEaLVDK8cci]{Melhor Amigo}. Tipo: @UUID[Compendium.biblioteca-de-arton.herois-de-arton.Item.XkldgGq0BBXziobr]{Animal} · @UUID[Compendium.biblioteca-de-arton.herois-de-arton.Item.ej8EjdEvTBSbVdAJ]{Construto} · @UUID[Compendium.biblioteca-de-arton.herois-de-arton.Item.oC06zMFqAewzRLj9]{Espírito} · @UUID[Compendium.biblioteca-de-arton.herois-de-arton.Item.R4AgIOYM4v9w4abS]{Monstro} · @UUID[Compendium.biblioteca-de-arton.herois-de-arton.Item.TgnP9tUsVFA4sc73]{Morto-Vivo}.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 17)",
@@ -36,11 +36,73 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Rodadas atordoado (o amigo morreu)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "ability",
     "subtipo": "Treinador"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Defesa do melhor amigo: + Carisma do treinador",
+      "origin": "Item.47XU6ZVqYfigWtzW",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/creatures/abilities/paw-print-orange.webp",
+      "_id": "yYFtkPu6l1zeRl9K",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "@car",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!47XU6ZVqYfigWtzW.yYFtkPu6l1zeRl9K"
+    }
+  ],
   "sort": 100000,
   "ownership": {
     "default": 0
