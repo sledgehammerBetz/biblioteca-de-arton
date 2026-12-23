@@ -4,6 +4,15 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Dragão Brasil #191 a #200 (23/12)**: 200 itens conferidos com as revistas, 104 corrigidos ou automatizados.
+  - Cristais de Invocação (14, DB #192): dano e cura de cada nível, custo em PM das conjurações, voo, natação, deslocamento, redução de dano e bônus prontos.
+  - Samurai: Espírito Incisivo aumentava a margem de ameaça em vez do multiplicador de crítico. Ataque Disciplinado e Avalanche das Três Mãos usavam um bônus que não entrava no ataque. Shogun, Kyudo, Ira Gentil, Honra dos Ancestrais e os Kiai ganharam opções prontas.
+  - Miragem: Esquiva Instintiva e Espiral Ampla ficavam sempre ligadas, mas só valem durante a Dança da Areia. Demônio de Areia: Escorpião não causava a perda de PV; Urubu não somava Sabedoria nos PV; Coração de Trovão não dava a imunidade a medo.
+  - Instinto Dracônico e Postura de Combate: Dragão Incansável diminuíam a margem de ameaça em vez de aumentar.
+  - Refeições e Vitória Líquida valiam só por estar na mochila; agora o bônus sai por botão no chat.
+  - Defesa Hostil: limite pelo nível de caçador. Tiro em Linha: o custo é 1 PM (a revista diz "1 PE").
+  - Poderes dracônicos: asas, percepção às cegas e a penalidade de –1 contra habilidades de dragões.
+
 - **Dragão Brasil #183 a #190 (23/12)**: 180 itens conferidos com as revistas, 140 corrigidos ou automatizados.
   - O Arsenal (DB #188): os encantos ameaçadora, energia oposta e ignorar redução de dano valiam para todas as armas do personagem; agora só para a própria. Entraram os encantos que faltavam (anticriatura, sanguinária, veloz, energética, tumular, drenante, trovejante), o tipo do dano elemental e os três escudos completos. Picareta de Marmaduk: ameaçadora dá +1 na margem, não +2 (a margem 20 duplica para 19).
   - Raças: Goron tinha Destreza –1 na ficha, mas não no texto. Jotunn (os três) agora são Grandes e têm o espaço extra e a redução do seu elemento. Imunidade a fogo, vulnerabilidade, visões e voo de Goron, Korok e Rito agora entram na ficha.

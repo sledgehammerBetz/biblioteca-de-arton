@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/classes/nobre.webp",
   "effects": [
     {
-      "name": "Encorajar Bravura: +5 PV temporários aos aliados por PM",
+      "name": "Encorajar Bravura: +5 PV temporários aos aliados (limite: Carisma)",
       "origin": "Item.nXa0Lyi3UTGU1kka",
       "tint": "#ffffff",
       "flags": {
@@ -25,34 +25,92 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "kcC1sOlyZC66ovFM",
+      "img": "systems/tormenta20/icons/classes/nobre.webp",
+      "_id": "PZyq2E2pNOeDCpCZ",
+      "type": "base",
+      "system": {},
       "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
+      "_key": "!items.effects!nXa0Lyi3UTGU1kka.PZyq2E2pNOeDCpCZ"
+    },
+    {
+      "name": "+5 PV temporários por PM a mais",
+      "origin": "Item.nXa0Lyi3UTGU1kka",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/classes/nobre.webp",
+      "_id": "ot000oDfYoYhpkCv",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!nXa0Lyi3UTGU1kka.kcC1sOlyZC66ovFM"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!nXa0Lyi3UTGU1kka.ot000oDfYoYhpkCv"
     }
   ],
   "folder": "bmq4UMZEeUByThRI",
@@ -83,7 +141,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "PV temporários (por PM)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "5",
+            "curatpv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Nobre",
     "chatFlavor": "",
