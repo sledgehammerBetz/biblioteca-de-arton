@@ -6,10 +6,10 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/8b4NNUp.png",
   "system": {
     "description": {
-      "value": "<p>Uma vez por rodada, você pode gastar 2 PM para realizar uma ação de movimento adicional em seu turno. Se tiver o poder Velocidade Ladina, em vez disso o custo para usá-lo diminui em –1 PM. Em ambos os casos, o custo diminui em –1 PM (cumulativo com este poder) se você estiver a bordo de um veículo aquático. Por fim, se você usar Audácia em testes de Acrobacia, Atletismo ou Pilotagem, seu custo diminui em –1 PM. <em>Pré-requisitos:</em> treinado em Pilotagem, Içar a Bandeira Preta, Pernas do Mar.</p>",
+      "value": "<p>Uma vez por rodada, você pode gastar 2 PM para realizar uma ação de movimento adicional em seu turno. Se tiver o poder @UUID[Compendium.tormenta20.poderes.Item.2mSk8f6h3s8ufvM9]{Velocidade Ladina}, em vez disso o custo para usá-lo diminui em –1 PM. Em ambos os casos, o custo diminui em –1 PM (cumulativo com este poder) se você estiver a bordo de um veículo aquático. Por fim, se você usar Audácia em testes de Acrobacia, Atletismo ou Pilotagem, seu custo diminui em –1 PM. <em>Pré-requisitos:</em> treinado em Pilotagem, Içar a Bandeira Preta, Pernas do Mar.</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 132)",
+    "source": "T20 - Heróis de Arton (pág. 135)",
     "origin": "",
     "tags": [],
     "rolltags": [
@@ -21,7 +21,7 @@
     "ativacao": {
       "custo": 2,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "free",
       "qtd": "",
       "special": ""
     },
@@ -49,7 +49,7 @@
   },
   "effects": [
     {
-      "name": "Audácia",
+      "name": "Vento em Popa: Audácia custa –1 PM",
       "img": "icons/svg/upgrade.svg",
       "origin": "Item.tNtCAElFixtFIqj3",
       "tint": "#ffffff",
@@ -61,11 +61,11 @@
           "attack": false,
           "skill": true,
           "ability": false,
-          "power": true,
+          "power": false,
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "Audácia",
+          "items": "Acrobacia;Atletismo;Pilotagem",
           "aumenta": false,
           "custo": "-1"
         }
@@ -98,6 +98,108 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!tNtCAElFixtFIqj3.unDDYcVUxxqzt05e"
+    },
+    {
+      "name": "A bordo de um veículo aquático: –1 PM",
+      "origin": "Item.tNtCAElFixtFIqj3",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/8b4NNUp.png",
+      "_id": "1QehnSvdvWKCfVdd",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!tNtCAElFixtFIqj3.1QehnSvdvWKCfVdd"
+    },
+    {
+      "name": "Vento em Popa: Velocidade Ladina custa –1 PM (–2 em veículo aquático)",
+      "origin": "Item.tNtCAElFixtFIqj3",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Velocidade Ladina",
+          "aumenta": true,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/8b4NNUp.png",
+      "_id": "hQH5DZL1IY1CGmPd",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!tNtCAElFixtFIqj3.hQH5DZL1IY1CGmPd"
     }
   ],
   "sort": 0,

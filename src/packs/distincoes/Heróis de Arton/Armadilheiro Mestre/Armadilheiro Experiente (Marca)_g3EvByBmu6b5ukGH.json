@@ -47,7 +47,7 @@
   },
   "effects": [
     {
-      "name": "Armadilheiro Mestre: +2 em testes relacionados a armadilhas",
+      "name": "Armadilheiro Experiente: +2 em testes relacionados a armadilhas",
       "img": "icons/svg/upgrade.svg",
       "origin": "Item.g3EvByBmu6b5ukGH",
       "tint": "#ffffff",
@@ -56,7 +56,7 @@
           "onuse": true,
           "durationScene": false,
           "self": false,
-          "attack": false,
+          "attack": true,
           "skill": true,
           "ability": false,
           "power": false,
@@ -80,7 +80,13 @@
       "disabled": true,
       "changes": [
         {
-          "key": "system.modificadores.pericias.geral",
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "roll",
           "mode": 2,
           "value": "2",
           "priority": null

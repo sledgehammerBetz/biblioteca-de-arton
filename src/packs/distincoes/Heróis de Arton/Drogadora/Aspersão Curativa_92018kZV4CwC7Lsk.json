@@ -45,7 +45,7 @@
     },
     "rolls": [
       {
-        "name": "Sacrifício",
+        "name": "Sacrifício: perda de PV",
         "key": "dano0",
         "type": "dano",
         "parts": [
@@ -55,14 +55,97 @@
             ""
           ]
         ],
-        "adaptavel": "",
+        "versatil": ""
+      },
+      {
+        "name": "Cura",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "3d6+3",
+            "curapv",
+            ""
+          ]
+        ],
         "versatil": ""
       }
     ],
     "tipo": "distincao",
     "subtipo": "Drogadora"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Aspersão Curativa: +3 PV de sacrifício e +3d6+3 de cura (até 1 para cada dois outros poderes da distinção)",
+      "origin": "Item.92018kZV4CwC7Lsk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/mXN3D0F.png",
+      "_id": "MKHDVcXH1MzzU1wI",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano0",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        },
+        {
+          "key": "dano1",
+          "mode": 2,
+          "value": "3d6",
+          "priority": null
+        },
+        {
+          "key": "dano1",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!92018kZV4CwC7Lsk.MKHDVcXH1MzzU1wI"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

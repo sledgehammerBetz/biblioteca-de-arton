@@ -5,7 +5,7 @@
   "img": "icons/equipment/head/hat-belted-grey.webp",
   "system": {
     "description": {
-      "value": "<blockquote><p>Olhos de Chumbo Quando um chapéu-preto chega à cidade, é melhor fugir. E quando ele olha em seus olhos, você logo precisa de uma calça limpa.</p></blockquote><p>Você projeta uma aura de medo com 9m de raio. Todas as criaturas a sua escolha nessa aura sofrem –2 em rolagens de dano e na Defesa. Essa penalidade aumenta em –1 para cada dois outros poderes da distinção que você possuir. Medo. Pré-requisitos: Coração Duro, ser procurado pelas autoridades por um crime.</p>",
+      "value": "<blockquote><p>Quando um chapéu-preto chega à cidade, é melhor fugir. E quando ele olha em seus olhos, você logo precisa de uma calça limpa.</p></blockquote><p>Você projeta uma aura de medo com 9m de raio. Todas as criaturas a sua escolha nessa aura sofrem –2 em rolagens de dano e na Defesa. Essa penalidade aumenta em –1 para cada dois outros poderes da distinção que você possuir. Medo. Pré-requisitos: Coração Duro, ser procurado pelas autoridades por um crime.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 147)",
@@ -48,7 +48,7 @@
   },
   "effects": [
     {
-      "name": "Olhos de Chumbo",
+      "name": "Olhos de Chumbo: –2 no dano e na Defesa, –1 para cada dois outros poderes da distinção",
       "img": "icons/equipment/head/hat-belted-grey.webp",
       "origin": "Item.0E96w8tLopgRPIsk",
       "tint": "#ffffff",
@@ -83,13 +83,13 @@
         {
           "key": "system.attributes.defesa.bonus",
           "mode": 2,
-          "value": "-2+(@Chpreto2)",
+          "value": "@Chpreto2 * -1 - 2",
           "priority": null
         },
         {
           "key": "system.modificadores.dano.geral",
           "mode": 2,
-          "value": "-2+(@Chpreto2)",
+          "value": "@Chpreto2 * -1 - 2",
           "priority": null
         }
       ],

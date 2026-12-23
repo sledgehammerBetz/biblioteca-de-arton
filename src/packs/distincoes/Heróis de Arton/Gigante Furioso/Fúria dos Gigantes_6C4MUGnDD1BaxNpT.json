@@ -10,8 +10,8 @@
     },
     "source": "T20 - Heróis de Arton (pág. 165)",
     "ativacao": {
-      "execucao": "passive",
-      "custo": null,
+      "execucao": "free",
+      "custo": 2,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -39,15 +39,64 @@
     "subtipo": "Gigante Furioso",
     "origin": "",
     "tags": [],
-    "rolltags": [],
+    "rolltags": [
+      "Gigfurioso"
+    ],
     "chatFlavor": "",
     "chatGif": "",
     "automationtags": []
   },
   "effects": [
     {
-      "name": "Aumenta tamanho em 1 passo e força em +2",
-      "origin": "Item.BWW7CjJq9WK3Ivyz",
+      "name": "Fúria dos Gigantes: Força +2 por categoria",
+      "origin": "Item.6C4MUGnDD1BaxNpT",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PnDl6L6.png",
+      "_id": "5B4FOXnLyetg6Hvm",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.atributos.for.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!6C4MUGnDD1BaxNpT.5B4FOXnLyetg6Hvm"
+    },
+    {
+      "name": "Fúria dos Gigantes: +1 categoria e Força +2 (1 para cada dois outros poderes da distinção)",
+      "origin": "Item.6C4MUGnDD1BaxNpT",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -75,17 +124,17 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "JD26ag0xPD3PFBSH",
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PnDl6L6.png",
+      "_id": "y3fZivG2C72ec90w",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.atributos.for.value",
+          "key": "system.atributos.for.bonus",
           "mode": 2,
           "value": "2",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
@@ -96,36 +145,25 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!6C4MUGnDD1BaxNpT.JD26ag0xPD3PFBSH"
+      "_key": "!items.effects!6C4MUGnDD1BaxNpT.y3fZivG2C72ec90w"
     },
     {
-      "name": "Fúria dos Gigantes",
-      "origin": "Actor.GtTA9ET6IBvuRv01.Item.bSxcuBszd4YmQFHp",
+      "name": "Tamanho Grande",
+      "origin": "Item.6C4MUGnDD1BaxNpT",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": true
         }
       },
       "duration": {
-        "rounds": null,
+        "rounds": 1,
         "seconds": null,
         "startTime": null,
         "combat": null,
@@ -134,32 +172,126 @@
         "startTurn": null
       },
       "disabled": false,
-      "img": "systems/tormenta20/icons/svg/skills.svg",
-      "_id": "xCBpuuYcm5Ig1PSF",
+      "img": "modules/biblioteca-de-arton/assets/imgur/PnDl6L6.png",
+      "_id": "HL52ffkbvQDantUk",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.atributos.for.value",
-          "mode": 2,
-          "value": "0",
+          "key": "system.tracos.tamanho",
+          "mode": 5,
+          "value": "gra",
           "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!6C4MUGnDD1BaxNpT.xCBpuuYcm5Ig1PSF"
+      "_key": "!items.effects!6C4MUGnDD1BaxNpT.HL52ffkbvQDantUk"
+    },
+    {
+      "name": "Tamanho Enorme",
+      "origin": "Item.6C4MUGnDD1BaxNpT",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PnDl6L6.png",
+      "_id": "csxuGquOJO3qnXUO",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.tamanho",
+          "mode": 5,
+          "value": "eno",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!6C4MUGnDD1BaxNpT.csxuGquOJO3qnXUO"
+    },
+    {
+      "name": "Tamanho Colossal",
+      "origin": "Item.6C4MUGnDD1BaxNpT",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PnDl6L6.png",
+      "_id": "VDWFW7tIYVHIW9YL",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.tamanho",
+          "mode": 5,
+          "value": "col",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!6C4MUGnDD1BaxNpT.VDWFW7tIYVHIW9YL"
     }
   ],
   "flags": {},

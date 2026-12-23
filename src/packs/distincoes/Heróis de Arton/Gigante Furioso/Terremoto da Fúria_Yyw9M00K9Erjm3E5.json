@@ -5,7 +5,7 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/PnDl6L6.png",
   "system": {
     "description": {
-      "value": "<p>Quando está em fúria, você pode gastar uma ação de movimento e 3 PM para pisotear o chão, gerando uma onda de choque em um raio de 9m ao seu redor. Criaturas na área sofrem dano de impacto igual a 1d12 + sua Força e ficam caídas (Fort CD For reduz à metade e evita a condição). Para cada categoria de tamanho acima de Médio que você tiver, o dano aumenta em +1d12. Pré-requisito: Fúria dos Gigantes</p>",
+      "value": "<p>Quando está em fúria, você pode gastar uma ação de movimento e 3 PM para pisotear o chão, gerando uma onda de choque em um raio de 9m ao seu redor. Criaturas na área sofrem dano de impacto igual a 1d12 + sua Força e ficam caídas (Fortitude CD For reduz à metade e evita a condição). Para cada categoria de tamanho acima de Médio que você tiver, o dano aumenta em +1d12. Pré-requisito: Fúria dos Gigantes</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 165)",
@@ -41,11 +41,11 @@
         "type": "dano",
         "parts": [
           [
-            "2d12+@for",
-            "dano"
+            "1d12+@for",
+            "impacto",
+            ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
@@ -53,7 +53,9 @@
     "subtipo": "Gigante Furioso",
     "origin": "",
     "tags": [],
-    "rolltags": [],
+    "rolltags": [
+      "Gigfurioso"
+    ],
     "chatFlavor": "",
     "chatGif": "",
     "automationtags": []
@@ -92,6 +94,122 @@
       ],
       "sort": 0,
       "_key": "!items.effects!Yyw9M00K9Erjm3E5.rIsPP3VzaNJ7AuKW"
+    },
+    {
+      "name": "Terremoto da Fúria: +1d12 por categoria de tamanho acima de Médio",
+      "origin": "Item.Yyw9M00K9Erjm3E5",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PnDl6L6.png",
+      "_id": "fJMlHhykhvxCrrGP",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d12",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Yyw9M00K9Erjm3E5.fJMlHhykhvxCrrGP"
+    },
+    {
+      "name": "Salto Tectônico (passou em Atletismo): +2d12 de dano e +3m de raio",
+      "origin": "Item.Yyw9M00K9Erjm3E5",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PnDl6L6.png",
+      "_id": "FaYAte1cyowL9rfp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2d12",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Yyw9M00K9Erjm3E5.FaYAte1cyowL9rfp"
     }
   ],
   "flags": {},

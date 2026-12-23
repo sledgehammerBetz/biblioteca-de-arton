@@ -6,7 +6,7 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/IoqcTVp.png",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Um olho amarelo reptiliano, extraído de um basilisco. Você recebe a habilidade Olhar Atordoante (Tormenta20, p. 29). Caso já tenha essa habilidade, a CD para resistir a ela aumenta em +2. </p><p style=\"text-align:justify\"><em>Preço T$ 18.000.</em></p>",
+      "value": "<p style=\"text-align:justify\">Um olho amarelo reptiliano, extraído de um basilisco. Você recebe a habilidade @UUID[Compendium.tormenta20.poderes.Item.gzTi2g0xClcXNUA6]{Olhar Atordoante} (Tormenta20, p. 29). Caso já tenha essa habilidade, a CD para resistir a ela aumenta em +2. </p><p style=\"text-align:justify\"><em>Preço T$ 18.000.</em></p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 150)",
@@ -45,9 +45,68 @@
     },
     "rolls": [],
     "tipo": "geral",
-    "subtipo": ""
+    "subtipo": "Implante"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Olho Petrificante: já tinha Olhar Atordoante, +2 na CD",
+      "origin": "Item.V32wbcIk5RDzVdWv",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Olhar Atordoante",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/IoqcTVp.png",
+      "_id": "7t5JtODWTtbgdjrl",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!V32wbcIk5RDzVdWv.7t5JtODWTtbgdjrl"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

@@ -6,10 +6,10 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/r5k1Otb.png",
   "system": {
     "description": {
-      "value": "<blockquote><p style=\"text-align:justify\">O equipamento de um Mosqueteiro de Rishantor deveria ser um deboche. Mas é ostentado com orgulho.</p></blockquote><p style=\"text-align:justify\">Você recebe um tabardo, um florete ou rapieira e um chapéu emplumado (veja o Capítulo 3). Enquanto você estiver usando esses itens, recebe um bônus de +1 Diplomacia, testes de ataque, rolagens de dano e na Defesa. Você não pode ser devoto de divindades capazes de canalizar energia negativa e deve seguir algum código de conduta (como Código de Honra). Se violá-lo, além das consequências normais, não poderá usar seus poderes de mosqueteiro até recuperar seus PM.</p>",
+      "value": "<blockquote><p style=\"text-align:justify\">O equipamento de um Mosqueteiro de Rishantor deveria ser um deboche. Mas é ostentado com orgulho.</p></blockquote><p style=\"text-align:justify\">Você recebe um @UUID[Compendium.tormenta20.equipamentos.Item.w04ErUI4RPrDP9ax]{tabardo}, um @UUID[Compendium.tormenta20.equipamentos.Item.r3tlhprPUh8qHesx]{florete} ou @UUID[Compendium.biblioteca-de-arton.herois-de-arton.Item.UERsLt58DPj27sng]{rapieira} e um @UUID[Compendium.biblioteca-de-arton.herois-de-arton.Item.SgqgLfoytA6T0smP]{chapéu emplumado} (veja o Capítulo 3). Enquanto você estiver usando esses itens, recebe um bônus de +1 Diplomacia, testes de ataque, rolagens de dano e na Defesa. Você não pode ser devoto de divindades capazes de canalizar energia negativa e deve seguir algum código de conduta (como Código de Honra). Se violá-lo, além das consequências normais, não poderá usar seus poderes de mosqueteiro até recuperar seus PM.</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 192)",
+    "source": "T20 - Heróis de Arton (pág. 198)",
     "origin": "",
     "tags": [],
     "rolltags": [],
@@ -45,7 +45,73 @@
     "tipo": "distincao",
     "subtipo": "Mosqueteiro de Rishantor"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Equipamento Real: +1 em Diplomacia, ataque, dano e Defesa (desligue sem o equipamento)",
+      "origin": "Item.O1fzQfn9MY3pkJSS",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/r5k1Otb.png",
+      "_id": "6dyJVaPwieKw3LFi",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.dipl.bonus",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.ataque.geral",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.dano.geral",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!O1fzQfn9MY3pkJSS.6dyJVaPwieKw3LFi"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

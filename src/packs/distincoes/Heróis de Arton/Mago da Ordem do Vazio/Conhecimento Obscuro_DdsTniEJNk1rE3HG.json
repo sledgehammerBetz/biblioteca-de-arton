@@ -9,10 +9,12 @@
       "value": "<blockquote><p style=\"text-align:justify\">Os magos da Ordem do Vazio estudam tomos ocultos e podem tirar a melhor resposta de onde menos se espera.</p></blockquote><p style=\"text-align:justify\">Quando vai fazer um teste de perícia, você pode gastar 2 PM para substituí-la por Misticismo (isso permite fazer testes de perícias que exijam treinamento mesmo sem ser treinado nelas). A cada vez que usar este poder novamente na mesma cena, você fica fatigado (essa condição é cumulativa e o afeta mesmo que você seja imune a ela). <br /><em>Pré-requisito: Magia Experimental.</em></p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 176)",
+    "source": "T20 - Heróis de Arton (pág. 177)",
     "origin": "",
     "tags": [],
-    "rolltags": [],
+    "rolltags": [
+      "Magovazio"
+    ],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
@@ -41,7 +43,21 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Misticismo (no lugar da outra perícia)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.mist.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
     "subtipo": "Mago da Ordem do Vazio"
   },

@@ -49,13 +49,12 @@
   },
   "effects": [
     {
-      "name": "Punho Arcano (+CD)",
-      "img": "modules/biblioteca-de-arton/assets/imgur/8X98Qq9.png",
-      "origin": "Compendium.distincoes.distincoes.Item.V4d1ZnLeyzRdPxFb",
+      "name": "Punho Arcano: +1 na CD, se acertou o ataque (clique 1 vez, +1 para cada dois outros poderes da distinção)",
+      "origin": "Item.V4d1ZnLeyzRdPxFb",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
           "self": false,
           "attack": false,
@@ -63,29 +62,35 @@
           "ability": false,
           "power": false,
           "equipment": false,
-          "spell": false,
+          "spell": true,
           "consumable": false,
           "items": "",
-          "aumenta": false,
+          "aumenta": true,
           "custo": ""
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "system.attributes.cd",
-          "mode": 2,
-          "value": "1+(@Mahoujutsu2)"
-        }
-      ],
-      "_id": "EUcPmX6wckArad34",
+      "img": "modules/biblioteca-de-arton/assets/imgur/8X98Qq9.png",
+      "_id": "JGP9P77tyfmQK5LP",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -94,14 +99,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762692588421,
-        "modifiedTime": 1762692591482,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!V4d1ZnLeyzRdPxFb.EUcPmX6wckArad34"
+      "_key": "!items.effects!V4d1ZnLeyzRdPxFb.JGP9P77tyfmQK5LP"
     }
   ],
   "sort": 0,

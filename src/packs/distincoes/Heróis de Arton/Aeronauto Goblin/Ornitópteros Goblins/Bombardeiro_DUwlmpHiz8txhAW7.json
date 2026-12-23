@@ -6,7 +6,7 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/uvSIJv9.png",
   "system": {
     "description": {
-      "value": "<p>Compartimento para quatro preparados alquímicos ou poções. Você pode arremessaresses itens a partir do ornitóptero gastando as ações normais; se fizer isso, seu alcance aumenta em uma categoria (de curto para médio e de médio para longo) e você soma +2 na CD para resistir a eles. Recarregar o compartimento exige uma ação completa e os itens com os quais você quiser carregá-lo</p>",
+      "value": "<p>Compartimento para quatro preparados alquímicos ou poções. Você pode arremessar esses itens a partir do ornitóptero gastando as ações normais; se fizer isso, seu alcance aumenta em uma categoria (de curto para médio e de médio para longo) e você soma +2 na CD para resistir a eles. Recarregar o compartimento exige uma ação completa e os itens com os quais você quiser carregá-lo</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 108)",
@@ -47,7 +47,7 @@
   },
   "effects": [
     {
-      "name": "Bombardeiro: +2 na CD",
+      "name": "Bombardeiro: +2 na CD (e alcance uma categoria maior)",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.distincoes.Item.DUwlmpHiz8txhAW7",
       "tint": "#ffffff",
@@ -59,9 +59,9 @@
           "attack": false,
           "skill": false,
           "ability": false,
-          "power": true,
+          "power": false,
           "equipment": true,
-          "spell": true,
+          "spell": false,
           "consumable": true,
           "items": "",
           "aumenta": false,
@@ -75,9 +75,10 @@
       "disabled": true,
       "changes": [
         {
-          "key": "system.attributes.cd",
+          "key": "cd",
           "mode": 2,
-          "value": "2"
+          "value": "2",
+          "priority": null
         }
       ],
       "_id": "OxA40p9HEjjTjX2X",

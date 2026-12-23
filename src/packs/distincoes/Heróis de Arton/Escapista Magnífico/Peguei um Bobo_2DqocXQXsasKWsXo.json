@@ -6,7 +6,7 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/B124AY1.png",
   "system": {
     "description": {
-      "value": "<blockquote><p style=\"text-align:justify\">Os inimigos do escapista ficam tão confusos e enervados que acabam agindo como ele quer.</p></blockquote><p style=\"text-align:justify\">Você pode gastar uma ação padrão e 2 PM para gerar o efeito da magia Comando (CD Car, +1 para cada dois outros poderes da distinção), ignorando a restrição de tipo de criatura. Este não é um efeito de encantamento ou mental, nem uma habilidade mágica, e provém da sua capacidade de enganar outras pessoas (veja “Magias Simuladas”, p. 44). <br /><em>Pré-requisito: Aparência Insignificante.</em></p>",
+      "value": "<blockquote><p style=\"text-align:justify\">Os inimigos do escapista ficam tão confusos e enervados que acabam agindo como ele quer.</p></blockquote><p style=\"text-align:justify\">Você pode gastar uma ação padrão e 2 PM para gerar o efeito da magia @UUID[Compendium.tormenta20.magias.Item.rjB5WyNkH0eInOGW]{Comando} (CD Car, +1 para cada dois outros poderes da distinção), ignorando a restrição de tipo de criatura. Este não é um efeito de encantamento ou mental, nem uma habilidade mágica, e provém da sua capacidade de enganar outras pessoas (veja “Magias Simuladas”, p. 44). <br /><em>Pré-requisito: Aparência Insignificante.</em></p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 162)",
@@ -19,9 +19,9 @@
     "chatFlavor": "",
     "chatGif": "",
     "ativacao": {
-      "custo": 0,
+      "custo": 2,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "action",
       "qtd": "",
       "special": ""
     },
@@ -34,20 +34,79 @@
       "units": "",
       "value": 0
     },
-    "alcance": "none",
+    "alcance": "short",
     "area": "",
     "efeito": "",
     "resistencia": {
-      "txt": "",
+      "txt": "Vontade anula",
       "pericia": "",
-      "atributo": "",
+      "atributo": "car",
       "bonus": 0
     },
     "rolls": [],
     "tipo": "distincao",
     "subtipo": "Escapista Magnífico"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Peguei um Bobo: +1 na CD (clique 1 vez para cada dois outros poderes da distinção)",
+      "origin": "Item.2DqocXQXsasKWsXo",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/B124AY1.png",
+      "_id": "0AdQrNVZ8WkvmpXm",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2DqocXQXsasKWsXo.0AdQrNVZ8WkvmpXm"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

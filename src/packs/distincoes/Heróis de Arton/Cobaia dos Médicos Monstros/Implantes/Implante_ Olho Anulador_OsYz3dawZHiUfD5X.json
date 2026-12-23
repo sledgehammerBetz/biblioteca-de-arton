@@ -6,7 +6,7 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/IoqcTVp.png",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Extraído de tiranos oculares e implantado no peito do paciente, este olho projeta um campo antimagia. Você pode lançar Dissipar Magia, mas apenas em um cone de 9m e usando Vontade no lugar do teste de Misticismo. </p><p style=\"text-align:justify\"><em>Preço T$ 30.000.</em> </p>",
+      "value": "<p style=\"text-align:justify\">Extraído de tiranos oculares e implantado no peito do paciente, este olho projeta um campo antimagia. Você pode lançar @UUID[Compendium.tormenta20.magias.Item.rfTGYwrXLjcIAIP5]{Dissipar Magia}, mas apenas em um cone de 9m e usando Vontade no lugar do teste de Misticismo. </p><p style=\"text-align:justify\"><em>Preço T$ 30.000.</em> </p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 150)",
@@ -43,9 +43,23 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Vontade (no lugar de Misticismo, em Dissipar Magia)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.vont.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
-    "subtipo": ""
+    "subtipo": "Implante"
   },
   "effects": [],
   "sort": 0,

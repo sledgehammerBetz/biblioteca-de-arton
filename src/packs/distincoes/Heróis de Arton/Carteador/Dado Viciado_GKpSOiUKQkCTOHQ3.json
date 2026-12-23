@@ -45,16 +45,16 @@
     },
     "rolls": [
       {
-        "name": "Dado de Auxilio",
-        "key": "dano0",
-        "type": "dano",
+        "name": "Dado de auxílio",
+        "key": "formula0",
+        "type": "formula",
         "parts": [
           [
-            "0d6",
+            "1d6",
+            "",
             ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
@@ -63,48 +63,54 @@
   },
   "effects": [
     {
-      "name": "Dado Viciado: +1d6 de auxílio",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Dado Viciado: gasta 1 dado de auxílio (+1d6 no teste)",
       "origin": "Item.GKpSOiUKQkCTOHQ3",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
+          "self": false,
+          "attack": true,
+          "skill": true,
           "ability": false,
           "power": false,
           "equipment": false,
           "spell": false,
           "consumable": false,
           "items": "",
-          "aumenta": true,
+          "aumenta": false,
           "custo": "1"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/sundries/gaming/playing-cards.webp",
+      "_id": "RvwXM1OkPYUBW5WR",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "dano",
-          "mode": 0,
+          "key": "ataque",
+          "mode": 2,
+          "value": "1d6",
+          "priority": null
+        },
+        {
+          "key": "roll",
+          "mode": 2,
           "value": "1d6",
           "priority": null
         }
       ],
-      "_id": "haHXnCQ0C7KKIWuc",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -113,13 +119,140 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH",
-        "modifiedTime": 1761357706260
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!GKpSOiUKQkCTOHQ3.haHXnCQ0C7KKIWuc"
+      "_key": "!items.effects!GKpSOiUKQkCTOHQ3.RvwXM1OkPYUBW5WR"
+    },
+    {
+      "name": "Dado Viciado: gasta 2 dados de auxílio (+2d6 no teste)",
+      "origin": "Item.GKpSOiUKQkCTOHQ3",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/sundries/gaming/playing-cards.webp",
+      "_id": "DSqASmei5KsP4Uf6",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2d6",
+          "priority": null
+        },
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "2d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GKpSOiUKQkCTOHQ3.DSqASmei5KsP4Uf6"
+    },
+    {
+      "name": "Dado Viciado: gasta 3 dados de auxílio (+3d6 no teste)",
+      "origin": "Item.GKpSOiUKQkCTOHQ3",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "3"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/sundries/gaming/playing-cards.webp",
+      "_id": "Sw8CDG9guMUh4i1u",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "3d6",
+          "priority": null
+        },
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "3d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GKpSOiUKQkCTOHQ3.Sw8CDG9guMUh4i1u"
     }
   ],
   "sort": 0,

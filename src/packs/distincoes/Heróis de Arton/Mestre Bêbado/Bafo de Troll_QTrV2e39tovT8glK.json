@@ -5,7 +5,7 @@
   "img": "icons/consumables/drinks/tea-jug-gourd-brown.webp",
   "system": {
     "description": {
-      "value": "<blockquote><p>O hálito do mestre bêbado é capaz de fazer Megalokk perder o apetite.</p></blockquote><p>Você pode gastar uma ação padrão e tomar um gole do seu recipiente para expelir um hálito horrível contra uma criatura adjacente. O alvo fica enjoado por 1d4+1 rodadas (Fort CD Con + número de poderes da distinção que você possui reduz para 1 rodada). Criaturas com Faro sofrem –5 no teste de Fortitude. Pré-requisito: Lógica Alcoólica.</p>",
+      "value": "<blockquote><p>O hálito do mestre bêbado é capaz de fazer Megalokk perder o apetite.</p></blockquote><p>Você pode gastar uma ação padrão e tomar um gole do seu recipiente para expelir um hálito horrível contra uma criatura adjacente. O alvo fica enjoado por 1d4+1 rodadas (Fortitude CD Con + número de poderes da distinção que você possui reduz para 1 rodada). Criaturas com Faro sofrem –5 no teste de Fortitude. Pré-requisito: Lógica Alcoólica.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 186)",
@@ -37,23 +37,23 @@
     "area": "",
     "efeito": "",
     "resistencia": {
-      "txt": "Fort CD Con + número de poderes da distinção que você possui reduz para 1 rodada",
+      "txt": "Fortitude reduz para 1 rodada",
       "pericia": "",
-      "atributo": "",
+      "atributo": "con",
       "bonus": 0
     },
     "rolls": [
       {
-        "name": "Rodadas de Enjoado",
-        "key": "dano0",
-        "type": "dano",
+        "name": "Rodadas de enjoado",
+        "key": "formula0",
+        "type": "formula",
         "parts": [
           [
-            "1d4+1",
+            "1d4 + 1",
+            "",
             ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
@@ -115,6 +115,64 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!QTrV2e39tovT8glK.qtwEuxz4tgc2oH92"
+    },
+    {
+      "name": "Bafo de Troll: +1 na CD por poder da distinção (clique 1 vez por poder)",
+      "origin": "Item.QTrV2e39tovT8glK",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/consumables/drinks/tea-jug-gourd-brown.webp",
+      "_id": "gNmvOH3kzrF3WyPk",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!QTrV2e39tovT8glK.gNmvOH3kzrF3WyPk"
     }
   ],
   "flags": {},
