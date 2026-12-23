@@ -5,7 +5,7 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "system": {
     "description": {
-      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Tubérculo animado que cuida da estufa. Fornece <strong>+2 em Sobrevivência</strong> e permite lançar <em>Controlar Plantas</em> (CD Sab); se já conhece a magia, o custo dela diminui em –1 PM.</p><p>Não conta no limite de parceiros durante o baile; se ficar com você depois, passa a contar.</p>",
+      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Tubérculo animado que cuida da estufa. Fornece <strong>+2 em Sobrevivência</strong> e permite lançar <em>@UUID[Compendium.tormenta20.magias.Item.sSUOYxFZVrthYvfn]{Controlar Plantas}</em> (CD Sab); se já conhece a magia, o custo dela diminui em –1 PM.</p><p>Não conta no limite de parceiros durante o baile; se ficar com você depois, passa a contar.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -43,13 +43,25 @@
     "tags": [],
     "chatGif": "",
     "rolltags": [],
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Batatino: +2 Sobrevivência",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Batatino: +2 em Sobrevivência",
+      "origin": "Item.4yYWshUOgehDJ9BP",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -58,16 +70,17 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "_id": "TkvxcyKsfQYpxOOU",
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "V9VREdLrTtHKIs7e",
       "type": "base",
       "system": {},
       "changes": [
@@ -86,19 +99,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!4yYWshUOgehDJ9BP.TkvxcyKsfQYpxOOU"
+      "_key": "!items.effects!4yYWshUOgehDJ9BP.V9VREdLrTtHKIs7e"
     },
     {
-      "name": "Batatino: Controlar Plantas –1 PM",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Batatino: já conhece Controlar Plantas, –1 PM",
+      "origin": "Item.4yYWshUOgehDJ9BP",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -112,22 +122,23 @@
           "equipment": false,
           "spell": true,
           "consumable": false,
-          "items": "",
+          "items": "Controlar Plantas",
           "aumenta": false,
           "custo": "-1"
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "EMtV373GLmYoFi45",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "vkFfVYtlRPtMU9sU",
       "type": "base",
       "system": {},
       "changes": [],
@@ -139,14 +150,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!4yYWshUOgehDJ9BP.EMtV373GLmYoFi45"
+      "_key": "!items.effects!4yYWshUOgehDJ9BP.vkFfVYtlRPtMU9sU"
     }
   ],
   "folder": "BBi1Y6OBznsSAhKT",

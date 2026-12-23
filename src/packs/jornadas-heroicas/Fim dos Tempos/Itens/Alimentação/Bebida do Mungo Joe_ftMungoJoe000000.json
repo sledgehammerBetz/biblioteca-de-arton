@@ -1,0 +1,185 @@
+{
+  "name": "Bebida do Mungo Joe",
+  "type": "consumivel",
+  "img": "icons/consumables/drinks/alcohol-jug-spirits-brown.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Bebida fortíssima destilada numa cabana isolada das Colinas Centrais. Cada dose exige um teste de Fortitude (CD 15, +1 para cada dose anterior no mesmo dia).</p><p style=\"text-align:justify\">Se passar, você recebe 1 PM temporário. Se falhar, fica enjoado por uma cena. Com uma segunda falha, fica inconsciente por 1d12 horas.</p><p style=\"text-align:justify\"><em>Preço de uma dose. Mungo Joe oferece a primeira de graça a quem é simpático.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Fim dos Tempos Arco 1 (pág. 36)",
+    "tipo": "food",
+    "espacos": 0.5,
+    "preco": 1,
+    "rolls": [
+      {
+        "name": "PM temporário (se passar)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Horas inconsciente (segunda falha)",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d12",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "ativacao": {
+      "execucao": "action",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "Fortitude CD 15 (+1 por dose anterior no dia)",
+      "pericia": "fort",
+      "atributo": "",
+      "bonus": 0
+    },
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": [],
+    "qtd": 1
+  },
+  "effects": [
+    {
+      "name": "Enjoado",
+      "origin": "Item.ftMungoJoe000000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/enjoado.svg",
+      "_id": "dSMNk59MKMcndh9r",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "enjoado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ftMungoJoe000000.dSMNk59MKMcndh9r"
+    },
+    {
+      "name": "Inconsciente",
+      "origin": "Item.ftMungoJoe000000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/inconsciente.svg",
+      "_id": "8HpPTRI3Tzwt619q",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "inconsciente"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ftMungoJoe000000.8HpPTRI3Tzwt619q"
+    }
+  ],
+  "folder": "jeatn5L7xtQgwq8x",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ftMungoJoe000000",
+  "_key": "!items!ftMungoJoe000000"
+}

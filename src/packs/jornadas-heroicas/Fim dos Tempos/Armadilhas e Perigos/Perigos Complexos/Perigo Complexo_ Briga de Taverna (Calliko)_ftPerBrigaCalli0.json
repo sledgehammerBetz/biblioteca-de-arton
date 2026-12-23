@@ -1,0 +1,109 @@
+{
+  "name": "Perigo Complexo: Briga de Taverna (Calliko)",
+  "type": "poder",
+  "img": "icons/consumables/drinks/alcohol-beer-stein-wooden-metal-brown.webp",
+  "effects": [],
+  "folder": "ftPastaPerigosCo",
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\"><strong>ND 7.</strong> A pancadaria que começa quando a banda toca uma composição de Calliko.</p><p style=\"text-align:justify\"><strong>Objetivo.</strong> Apartar a briga: 15 sucessos em deixa disso ou 10 sucessos em boa ideia. O perigo também acaba se todos os personagens ficarem inconscientes, mortos ou incapazes de resistir.</p><p style=\"text-align:justify\"><strong>Efeito.</strong> No início de cada rodada, todos sofrem 2d6 pontos de dano de impacto não letal; a partir da terceira rodada, 3d6 de impacto letal; a partir da quinta, 5d6 letal de qualquer tipo ao qual o personagem não tenha resistência.</p><p style=\"text-align:justify\">No início de seu turno, cada personagem afetado pela música faz um teste de Vontade (CD 20). Se falhar, só pode atacar fisicamente um alvo aleatório nessa rodada. As falhas se acumulam: 1ª, pode usar ataque desarmado; 2ª, arma improvisada; 3ª, arma normal; 4ª, seu melhor ataque, magia ou efeito de dano; 5ª, não resiste mais até a briga acabar ou desmaiar.</p><ul><li><strong>Deixa Disso</strong> (Diplomacia ou Enganação CD 20): tenta acalmar os brigões.</li><li><strong>Canção de Ninar</strong> (Atuação CD 25): um sucesso dispensa todos do teste de Vontade na rodada seguinte.</li><li><strong>Escolha Alguém do Seu Tamanho</strong> (sem teste): protege um aliado, sofrendo o próprio dano da rodada, o do aliado e um terceiro. O dano se acumula para fins de RD.</li><li><strong>Boa Ideia</strong> (Luta CD 20): bate em alguém. Conta sucessos à parte, mas cada um elimina um sucesso de deixa disso.</li><li><strong>Na Amizade</strong> (Luta, CD variável): dois personagens que escolham esta ação se atacam. Um acerto causa dano normal (pode ser não letal), mas livra o alvo do dano automático da próxima rodada.</li><li><strong>Me Segura!</strong> (Luta CD 20): impede um aliado de atacar; ele não precisa do teste de Vontade na próxima rodada.</li><li><strong>Roda de Bardos Arruaceiros</strong> (Fortitude CD 20): conta como um sucesso em deixa disso ou boa ideia.</li><li><strong>Cidadão de Bem</strong> (sem teste): fica num canto e não sofre o dano automático da próxima rodada, mas ainda faz o teste de Vontade.</li></ul><p style=\"text-align:justify\"><em>Perigos complexos são uma cena por si só: cada personagem escolhe uma ação por rodada e faz o teste indicado, acumulando sucessos até cumprir o objetivo (ou sofrer as consequências).</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Fim dos Tempos Arco 2 (pág. 170)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "vont",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Vontade CD 20 evita atacar"
+    },
+    "rolls": [
+      {
+        "name": "Rodadas 1 e 2 (não letal)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "2d6",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Rodadas 3 e 4",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "3d6",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Rodada 5 em diante",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "5d6",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "ability",
+    "subtipo": "Perigo Complexo",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_id": "ftPerBrigaCalli0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ftPerBrigaCalli0"
+}

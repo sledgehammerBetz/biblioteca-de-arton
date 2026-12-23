@@ -6,14 +6,14 @@
   "img": "icons/magic/fire/flame-burning-hand-white.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\"><em>A ira de Thyatis recai sobre os tolos que ousam ameaçar os aliados do Cavaleiro da Redenção.</em></p><p style=\"text-align:justify\">Quando um inimigo passa no teste de Vontade contra sua Provocação Petulante, você pode gastar 1 PM para causar 2d6 pontos de dano de fogo nele. Para cada outro poder de Cavaleiro da Redenção que possui, você pode gastar +1 PM para aumentar esse dano em +2d6. <br /><em>Pré-requisitos: Escudo Redentor, Provocação Petulante.</em></p><p style=\"text-align:justify\"><em>Versão final da distinção, de Fim dos Tempos Arco 2; substitui a versão de teste da Caverna do Saber (Dragão Brasil #194).</em></p>",
+      "value": "<p style=\"text-align:justify\"><em>A ira de Thyatis recai sobre os tolos que ousam ameaçar os aliados do Cavaleiro da Redenção.</em></p><p style=\"text-align:justify\">Quando um inimigo passa no teste de Vontade contra sua @UUID[Compendium.tormenta20.poderes.Item.fMPpoRJLmsV6ZADR]{Provocação Petulante}, você pode gastar 1 PM para causar 2d6 pontos de dano de fogo nele. Para cada outro poder de Cavaleiro da Redenção que possui, você pode gastar +1 PM para aumentar esse dano em +2d6. <br /><em>Pré-requisitos: Escudo Redentor, Provocação Petulante.</em></p><p style=\"text-align:justify\"><em>Versão final da distinção, de Fim dos Tempos Arco 2; substitui a versão de teste da Caverna do Saber (Dragão Brasil #194).</em></p>",
       "unidentified": ""
     },
     "source": "Fim dos Tempos Arco 2 (pág. 316)",
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "Redencao"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -43,11 +43,97 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Provocação Flamejante",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "2d6",
+            "fogo",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Cavaleiro da Redenção"
+    "subtipo": "Cavaleiro da Redenção",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "+2d6 para cada +1 PM (limite: um por outro poder de Cavaleiro da Redenção)",
+      "origin": "Item.o1a0kFsLh8w4lchI",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/fire/flame-burning-hand-white.webp",
+      "_id": "1es964dgO6ypX7Gt",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "2d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!o1a0kFsLh8w4lchI.1es964dgO6ypX7Gt"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

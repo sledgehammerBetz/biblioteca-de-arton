@@ -1,0 +1,157 @@
+{
+  "name": "Carroça de Lagarto Interno",
+  "type": "tesouro",
+  "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Invenção do goblin Gnuk.</p><p style=\"text-align:justify\"><strong>Veículo Grande</strong>, deslocamento 30, Defesa 12 (+ Des do condutor), 200 PV. Carrega até 2 criaturas Médias ou 40 espaços. Consome 10 cargas de pólvora (como 10 munições de mosquete) e 1 essência de mana por aventura em que seja usada.</p><p style=\"text-align:justify\"><strong>Experimental.</strong> Impõe –5 em testes de Pilotagem. Na primeira rodada de uso, tem 10% de chance de explodir, causando 5d6 pontos de dano de impacto aos pilotos (Reflexos CD 20 reduz à metade). A chance aumenta em 10% por rodada adicional.</p><p style=\"text-align:justify\"><strong>Aperfeiçoamento.</strong> Se não explodir no primeiro teste e Gnuk for encontrado de novo, a chance cai para 5% (+5% por rodada). Depois de um segundo teste sem explosão, a carroça está pronta: não explode e não impõe a penalidade em Pilotagem. Gnuk a dá a quem foi amigável e a testou três vezes.</p><p style=\"text-align:justify\">Em Valkaria, transporta até dois personagens e atravessa um hexágono do mapa em 5 minutos, em vez de meia hora.</p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Fim dos Tempos Arco 2 (pág. 40)",
+    "ativacao": {
+      "execucao": "",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "Reflexos CD 20 reduz à metade",
+      "pericia": "refl",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [
+      {
+        "name": "Explosão",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "5d6",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Chance de explodir (10% na primeira rodada, +10% por rodada)",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d100",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": [],
+    "tipo": null,
+    "qtd": 1,
+    "preco": 0,
+    "espacos": 0
+  },
+  "effects": [
+    {
+      "name": "Veículo experimental: –5 em Pilotagem",
+      "origin": "Item.ftCarrocaLagart0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Pilotagem",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+      "_id": "2JAGnNAFwoz7271e",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ftCarrocaLagart0.2JAGnNAFwoz7271e"
+    }
+  ],
+  "folder": "ftPastaVeiculos0",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ftCarrocaLagart0",
+  "_key": "!items!ftCarrocaLagart0"
+}

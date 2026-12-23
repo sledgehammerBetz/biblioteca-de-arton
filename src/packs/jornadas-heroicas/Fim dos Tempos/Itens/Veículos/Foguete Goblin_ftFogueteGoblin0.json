@@ -1,0 +1,170 @@
+{
+  "name": "Foguete Goblin",
+  "type": "tesouro",
+  "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Veículo altamente experimental da engenhocaria goblin. Transporta uma criatura Média ou menor com deslocamento de voo 24m e impõe –5 em testes de Pilotagem para conduzi-lo.</p><p style=\"text-align:justify\">Se o resultado do d20 no teste de Pilotagem for 3, 2 ou 1, o foguete segue em uma direção aleatória. Com três resultados desses seguidos, para de funcionar e o personagem cai, sofrendo dano de queda conforme a distância (ou 10d6 pontos de dano de impacto). Se o terceiro resultado for um 1 natural, o foguete também explode, causando 6d6 pontos de dano de fogo.</p><p style=\"text-align:justify\"><em>Na aventura, o foguete para de funcionar após a perseguição.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Fim dos Tempos Arco 2 (pág. 133)",
+    "ativacao": {
+      "execucao": "",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [
+      {
+        "name": "Queda",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "10d6",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Explosão",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "6d6",
+            "fogo",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Direção aleatória",
+        "key": "formula2",
+        "type": "formula",
+        "parts": [
+          [
+            "1d8",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": [],
+    "tipo": null,
+    "qtd": 1,
+    "preco": 250,
+    "espacos": 0
+  },
+  "effects": [
+    {
+      "name": "Veículo experimental: –5 em Pilotagem",
+      "origin": "Item.ftFogueteGoblin0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Pilotagem",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/fire/explosion-fireball-large-red-orange.webp",
+      "_id": "U8tG7qFuLUA95fUm",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ftFogueteGoblin0.U8tG7qFuLUA95fUm"
+    }
+  ],
+  "folder": "ftPastaVeiculos0",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ftFogueteGoblin0",
+  "_key": "!items!ftFogueteGoblin0"
+}

@@ -1,0 +1,140 @@
+{
+  "name": "Armadilha: Sala Alagada",
+  "type": "poder",
+  "img": "icons/environment/traps/cage-grey-steel.webp",
+  "effects": [
+    {
+      "name": "Inconsciente",
+      "origin": "Item.ftArmSalaAlagad0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/inconsciente.svg",
+      "_id": "RYsm7G8O2AJVegkw",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "inconsciente"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ftArmSalaAlagad0.RYsm7G8O2AJVegkw"
+    }
+  ],
+  "folder": "ftPastaArmadilha",
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Uma rodada depois que alguém entra, uma porta de ferro (Defesa 8, RD 10, 100 PV, CD 25) se fecha e a sala começa a se encher de água, ficando inundada em 1d4 rodadas.</p><p style=\"text-align:justify\">Um personagem pode prender a respiração por 1 + sua Constituição rodadas. Depois, deve fazer um teste de Fortitude por rodada (CD 15, +1 por teste anterior). Se falhar, cai inconsciente e perde 1d6 PV por rodada até respirar ou morrer.</p><p style=\"text-align:justify\">Lutar submerso impõe –5 na Defesa e em testes baseados em Força, Destreza e Constituição, e conta como condição ruim para lançar magias. O chão alagado é terreno difícil e exige um teste de Acrobacia (CD 10) por movimento.</p><p style=\"text-align:justify\">Após uma hora a porta se abre e a água escoa; 1d4 rodadas depois, a armadilha é rearmada. O mecanismo é mágico e dispara com a passagem pela porta.</p><p style=\"text-align:justify\"><strong>Investigação/Ladinagem CD 25; ND 3.</strong></p><p style=\"text-align:justify\"><em>Normalmente a armadilha afeta só quem a disparou, a menos que diga outra área. Investigação encontra e Ladinagem desarma, nas CDs indicadas. O ND funciona como o de uma criatura.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Fim dos Tempos Arco 1 (pág. 193)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "fort",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Fortitude CD 15 (+1 por teste anterior) para prender a respiração"
+    },
+    "rolls": [
+      {
+        "name": "Rodadas até inundar (ou rearmar)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "PV perdidos por rodada (afogando)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "ability",
+    "subtipo": "Armadilha",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_id": "ftArmSalaAlagad0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ftArmSalaAlagad0"
+}

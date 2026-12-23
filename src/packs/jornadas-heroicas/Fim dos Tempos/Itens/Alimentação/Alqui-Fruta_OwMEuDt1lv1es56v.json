@@ -4,16 +4,156 @@
   "img": "icons/consumables/grains/bread-loaf-boule-tan.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Bebida exclusiva do Castelo do Sabor: um líquido negro e extremamente doce, feito segundo uma receita alquímica secreta. Não se preocupe com os produtos alquímicos, o próprio nome contém a palavra \"fruta\", essa bebida deve ser saudável! A Alqui-Fruta deixa qualquer um agitado, concedendo +3m de deslocamento por um dia.</p><p style=\"text-align:justify\"><em>Prato do Castelo do Sabor. Quem come lá mais de três vezes fica viciado: −2 PM por dia sem comer no Castelo (veja a aventura).</em></p>",
+      "value": "<p style=\"text-align:justify\">Bebida exclusiva do Castelo do Sabor: um líquido negro e extremamente doce, feito segundo uma receita alquímica secreta. Não se preocupe com os produtos alquímicos, o próprio nome contém a palavra \"fruta\", essa bebida deve ser saudável! A Alqui-Fruta deixa qualquer um agitado, concedendo +3m de deslocamento por um dia.</p><p style=\"text-align:justify\"><em>Prato do Castelo do Sabor. Quem come lá mais de três vezes fica viciado: –2 PM por dia sem comer no Castelo (veja a aventura).</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Fim dos Tempos Arco 2 (pág. 43)",
     "tipo": "food",
     "preco": 0,
-    "espacos": 0.5
+    "espacos": 0.5,
+    "ativacao": {
+      "execucao": "action",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Alqui-Fruta: deslocamento +3m (um dia)",
+      "origin": "Item.OwMEuDt1lv1es56v",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/grains/bread-loaf-boule-tan.webp",
+      "_id": "KvTugp0AO2FOdXzv",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk.bonus",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!OwMEuDt1lv1es56v.KvTugp0AO2FOdXzv"
+    },
+    {
+      "name": "Viciado: –2 PM (por dia sem comer no Castelo)",
+      "origin": "Item.OwMEuDt1lv1es56v",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/grains/bread-loaf-boule-tan.webp",
+      "_id": "LaDraVtMoVMNLFkF",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pm.bonus.total",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!OwMEuDt1lv1es56v.LaDraVtMoVMNLFkF"
+    }
+  ],
   "folder": "jeatn5L7xtQgwq8x",
   "sort": 0,
   "flags": {},

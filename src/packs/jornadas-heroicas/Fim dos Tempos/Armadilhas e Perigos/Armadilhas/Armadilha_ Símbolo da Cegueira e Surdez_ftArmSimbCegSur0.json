@@ -1,0 +1,235 @@
+{
+  "name": "Armadilha: Símbolo da Cegueira e Surdez",
+  "type": "poder",
+  "img": "icons/magic/symbols/runes-star-pentagon-orange.webp",
+  "effects": [
+    {
+      "name": "Cego",
+      "origin": "Item.ftArmSimbCegSur0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/cego.svg",
+      "_id": "ogBR2ov8pIe21FX1",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "cego"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ftArmSimbCegSur0.ogBR2ov8pIe21FX1"
+    },
+    {
+      "name": "Surdo",
+      "origin": "Item.ftArmSimbCegSur0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/surdo.svg",
+      "_id": "npJtwys54pmXG2B2",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "surdo"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ftArmSimbCegSur0.npJtwys54pmXG2B2"
+    }
+  ],
+  "folder": "ftPastaArmadilha",
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Criaturas em alcance curto ficam cegas e surdas até que possam descansar por 8 horas. Fortitude CD 30 anula. O efeito afeta até criaturas normalmente imunes e não pode ser dissipado.</p><p style=\"text-align:justify\">Um forte ácido toma a sala toda e causa dano a quem permanecer nela: 1d4 na primeira rodada, 1d6 na segunda, 1d8 na terceira, 1d10 na quarta, 1d12 na quinta, 1d20 na sexta e mais 1d20 por rodada a partir da sétima.</p><p style=\"text-align:justify\"><strong>Investigação/Ladinagem CD 30; ND 8.</strong></p><p style=\"text-align:justify\"><em>Normalmente a armadilha afeta só quem a disparou, a menos que diga outra área. Investigação encontra e Ladinagem desarma, nas CDs indicadas. O ND funciona como o de uma criatura.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Fim dos Tempos Arco 2 (pág. 283)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "fort",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Fortitude CD 30 anula"
+    },
+    "rolls": [
+      {
+        "name": "Ácido, 1ª rodada",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d4",
+            "acido",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Ácido, 2ª rodada",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "acido",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Ácido, 3ª rodada",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "1d8",
+            "acido",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Ácido, 4ª rodada",
+        "key": "dano3",
+        "type": "dano",
+        "parts": [
+          [
+            "1d10",
+            "acido",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Ácido, 5ª rodada",
+        "key": "dano4",
+        "type": "dano",
+        "parts": [
+          [
+            "1d12",
+            "acido",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Ácido, 6ª rodada",
+        "key": "dano5",
+        "type": "dano",
+        "parts": [
+          [
+            "1d20",
+            "acido",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "ability",
+    "subtipo": "Armadilha",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_id": "ftArmSimbCegSur0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ftArmSimbCegSur0"
+}

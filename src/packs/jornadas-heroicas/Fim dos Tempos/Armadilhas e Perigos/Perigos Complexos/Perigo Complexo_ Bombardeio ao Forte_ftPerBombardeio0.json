@@ -1,0 +1,122 @@
+{
+  "name": "Perigo Complexo: Bombardeio ao Forte",
+  "type": "poder",
+  "img": "icons/commodities/tech/smoke-bomb-purple.webp",
+  "effects": [],
+  "folder": "ftPastaPerigosCo",
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\"><strong>O livro não informa o ND.</strong> Vespas lefeu e bandoleiros atacam um forte com bombas, enquanto quatro grandes explosivos são postos ao lado da paliçada.</p><p style=\"text-align:justify\"><strong>Aproximação.</strong> Guerra ou Percepção (CD 20) percebe o ataque com três rodadas de antecedência; uma falha, com duas; uma falha por 10 ou mais, com uma. Nessas rodadas os personagens podem se preparar ou acionar defesas do forte.</p><p style=\"text-align:justify\"><strong>Objetivo.</strong> Desarmar os quatro explosivos em até cinco rodadas. No fim da quinta, cada um que restar destrói 8 quadrados da paliçada e causa 10d6 pontos de dano de impacto nos personagens adjacentes (Reflexos CD 20 reduz à metade).</p><p style=\"text-align:justify\"><strong>Efeito.</strong> No início de seu turno, cada personagem faz um teste de Reflexos (CD 20). Se falhar, sofre 4d6 pontos de dano de impacto ou ácido; se falhar por 10 ou mais, também perde a ação. Perto dos explosivos, o ataque vem de pistolas e mosquetes: CD 25 e dano de perfuração.</p><ul><li><strong>Ajudar</strong> (Ladinagem CD 10): ajuda em um teste de desarmar (um ajudante por personagem).</li><li><strong>Atacar</strong> (Luta CD 20): outro personagem perto de um explosivo não precisa do teste de Reflexos.</li><li><strong>Ativar Defesa</strong> (Guerra ou Ofício [engenhoqueiro] CD 20): em geral, +5 em um teste para quem está próximo, ou permite um teste à distância.</li><li><strong>Carregar</strong> (Força CD 15): leva o explosivo embora, o que conta como desarmar. Falha por 5 ou mais aumenta as CDs daquele explosivo em +2; por 10 ou mais, ele detona.</li><li><strong>Desarmar</strong> (Ladinagem CD 25): três sucessos por explosivo; até dois personagens por explosivo em cada rodada.</li><li><strong>Disparo de Cobertura</strong> (Pontaria CD 10): conta como ajuda nos testes de Reflexos de todos na próxima rodada.</li><li><strong>Esconder-se</strong> (sem teste): +5 no próximo teste de Reflexos contra as bombas.</li><li><strong>Mover-se</strong> (sem teste): alcança um explosivo. Desnecessária para quem percorre uma distância média como ação livre.</li><li><strong>Proteger</strong> (Defesa –10, CD 10): bônus de ajuda nos Reflexos dos protegidos na mesma área. Se um protegido passar, o protetor sofre metade do dano que ele sofreria.</li></ul><p style=\"text-align:justify\"><em>Perigos complexos são uma cena por si só: cada personagem escolhe uma ação por rodada e faz o teste indicado, acumulando sucessos até cumprir o objetivo (ou sofrer as consequências).</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Fim dos Tempos Arco 1 (pág. 160)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "refl",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Reflexos CD 20 (CD 25 perto dos explosivos) evita"
+    },
+    "rolls": [
+      {
+        "name": "Bombas (falhou em Reflexos)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "4d6",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Jatos de ácido (falhou em Reflexos)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "4d6",
+            "acido",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Tiros (perto dos explosivos, CD 25)",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "4d6",
+            "perfuracao",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Explosivo não desarmado",
+        "key": "dano3",
+        "type": "dano",
+        "parts": [
+          [
+            "10d6",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "ability",
+    "subtipo": "Perigo Complexo",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_id": "ftPerBombardeio0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ftPerBombardeio0"
+}

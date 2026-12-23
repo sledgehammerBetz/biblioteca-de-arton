@@ -64,7 +64,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Elemento (1 ácido, 2 eletricidade, 3 fogo, 4 frio, 5 luz, 6 trevas)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d6",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "material",
     "uses": {
       "autoDestroy": false
@@ -85,13 +99,14 @@
       "encanto3": ""
     },
     "melhorias": {},
-    "encantos": {}
+    "encantos": {},
+    "rolltags": [],
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Metal Arco-Íris: +1 dano elemental",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Metal Arco-Íris: +1 de dano do elemento",
+      "origin": "Item.p7CrGa7ZZ1CPexCT",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -111,16 +126,17 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "mu13ieZEEEGnA7b0",
+      "img": "icons/commodities/metal/ingot-stamped-steel.webp",
+      "_id": "J70QONdVEvm7Oizu",
       "type": "base",
       "system": {},
       "changes": [
@@ -139,54 +155,109 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!p7CrGa7ZZ1CPexCT.mu13ieZEEEGnA7b0"
+      "_key": "!items.effects!p7CrGa7ZZ1CPexCT.J70QONdVEvm7Oizu"
     },
     {
-      "name": "Metal Arco-Íris (potencial completo): +5 resistência contra Tormenta",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Metal Arco-Íris: +6 contra corrompidos das Colinas Centrais (no lugar do +1)",
+      "origin": "Item.p7CrGa7ZZ1CPexCT",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
-          "durationScene": false
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "XKxEKngoKiESu48X",
+      "img": "icons/commodities/metal/ingot-stamped-steel.webp",
+      "_id": "zedPSIspqyCeEC2T",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.pericias.fort.bonus",
+          "key": "dano",
           "mode": 2,
-          "value": "5",
+          "value": "6",
           "priority": null
-        },
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!p7CrGa7ZZ1CPexCT.zedPSIspqyCeEC2T"
+    },
+    {
+      "name": "Metal Arco-Íris (potencial completo): +5 em resistência contra a Tormenta",
+      "origin": "Item.p7CrGa7ZZ1CPexCT",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Fortitude;Reflexos;Vontade",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/metal/ingot-stamped-steel.webp",
+      "_id": "vpxk3ynrCvoZuRhe",
+      "type": "base",
+      "system": {},
+      "changes": [
         {
-          "key": "system.pericias.refl.bonus",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.vont.bonus",
+          "key": "roll",
           "mode": 2,
           "value": "5",
           "priority": null
@@ -200,14 +271,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!p7CrGa7ZZ1CPexCT.XKxEKngoKiESu48X"
+      "_key": "!items.effects!p7CrGa7ZZ1CPexCT.vpxk3ynrCvoZuRhe"
     }
   ],
   "folder": "ZPLdpEfzpYIQuvGU",
