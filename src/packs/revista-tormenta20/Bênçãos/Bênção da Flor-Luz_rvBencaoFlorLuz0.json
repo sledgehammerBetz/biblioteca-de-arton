@@ -1,0 +1,363 @@
+{
+  "_id": "rvBencaoFlorLuz0",
+  "name": "Bênção da Flor-Luz",
+  "type": "poder",
+  "img": "icons/magic/life/heart-cross-strong-flame-green.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Quem entrega a flor-luz às clérigas de Lena recebe um benefício entre os seguintes.</p><p style=\"text-align:justify\"><strong>Graça da Flor-Luz.</strong> Se for um ser vivo, uma vez por rodada, você pode gastar 1 PM para recuperar 5 PV.</p><p style=\"text-align:justify\"><strong>Vitalidade da Flor-Luz.</strong> Você recebe +10 PV e +2 em Fortitude.</p><p style=\"text-align:justify\"><strong>Purificação.</strong> Você aprende e pode lançar @UUID[Compendium.tormenta20.magias.Item.m9jubp5PK3j2nCFC]{Purificação}. Caso já conheça essa magia, seu custo diminui em –1 PM.</p><p style=\"text-align:justify\"><strong>Proteção da Flor-Luz.</strong> Se for um osteon, você se torna imune a dano de luz.</p><p style=\"text-align:justify\"><strong>Devotos de Lena</strong> (ou quem passar a seguir suas obrigações e restrições): Graça recupera 10 PV, Vitalidade fornece o dobro dos benefícios e Purificação reduz o custo da magia em –1 PM (cumulativo com outras reduções). Quem não é devoto e descumpre as obrigações e restrições perde o benefício permanentemente.</p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Revista Tormenta20 #24 (pág. 25)",
+    "ativacao": {
+      "execucao": "free",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [
+      {
+        "name": "Graça da Flor-Luz (1 PM)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "5",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Graça da Flor-Luz, devoto de Lena (1 PM)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "10",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "geral",
+    "subtipo": "Bênção",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
+  },
+  "effects": [
+    {
+      "name": "Vitalidade da Flor-Luz: +10 PV e +2 em Fortitude",
+      "origin": "Item.rvBencaoFlorLuz0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/life/heart-cross-strong-flame-green.webp",
+      "_id": "rWL8BtJ1wUeEQxmi",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pv.bonus.total",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.fort.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!rvBencaoFlorLuz0.rWL8BtJ1wUeEQxmi"
+    },
+    {
+      "name": "Vitalidade da Flor-Luz, devoto de Lena: +20 PV e +4 em Fortitude",
+      "origin": "Item.rvBencaoFlorLuz0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/life/heart-cross-strong-flame-green.webp",
+      "_id": "66pH1qLpnT1oR0ic",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pv.bonus.total",
+          "mode": 2,
+          "value": "20",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.fort.bonus",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!rvBencaoFlorLuz0.66pH1qLpnT1oR0ic"
+    },
+    {
+      "name": "Proteção da Flor-Luz (osteon): imunidade a luz",
+      "origin": "Item.rvBencaoFlorLuz0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/life/heart-cross-strong-flame-green.webp",
+      "_id": "Rf5LPUVGDdI4WZtz",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.luz.imunidade",
+          "mode": 5,
+          "value": "true",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!rvBencaoFlorLuz0.Rf5LPUVGDdI4WZtz"
+    },
+    {
+      "name": "Purificação da Flor-Luz: já conhece a magia, –1 PM (aumente se for devoto de Lena)",
+      "origin": "Item.rvBencaoFlorLuz0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Purificação",
+          "aumenta": true,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/life/heart-cross-strong-flame-green.webp",
+      "_id": "vpkc1K4hs4aL5yo8",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!rvBencaoFlorLuz0.vpkc1K4hs4aL5yo8"
+    },
+    {
+      "name": "Graça da Flor-Luz",
+      "origin": "Item.rvBencaoFlorLuz0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/life/heart-cross-strong-flame-green.webp",
+      "_id": "kDU5bKXXrBgsRdCI",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!rvBencaoFlorLuz0.kDU5bKXXrBgsRdCI"
+    }
+  ],
+  "folder": "rvPastaBencaos00",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.015",
+    "createdTime": 1796342400000,
+    "modifiedTime": 1796342400000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!rvBencaoFlorLuz0"
+}

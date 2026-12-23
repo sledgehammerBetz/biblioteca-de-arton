@@ -3,7 +3,113 @@
   "name": "Espada Enigma",
   "type": "arma",
   "img": "icons/weapons/misc/whip-red-yellow.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Modo escudo: +1 na Defesa (desligue por uma rodada se atacar com ela)",
+      "origin": "Item.CRwYmYHIyQoSwW79",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/misc/whip-red-yellow.webp",
+      "_id": "jU1BMn0qqNZwxgji",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!CRwYmYHIyQoSwW79.jU1BMn0qqNZwxgji"
+    },
+    {
+      "name": "Modo lua: arremesso em alcance curto",
+      "origin": "Item.CRwYmYHIyQoSwW79",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/misc/whip-red-yellow.webp",
+      "_id": "WLFE4bQbGyXrHRsp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "alcance",
+          "mode": 5,
+          "value": "curto",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!CRwYmYHIyQoSwW79.WLFE4bQbGyXrHRsp"
+    }
+  ],
   "folder": "axv0yghwlgDVklkk",
   "sort": 0,
   "flags": {},
@@ -70,7 +176,20 @@
             ""
           ]
         ],
-        "versatil": "1d10"
+        "versatil": "1d8"
+      },
+      {
+        "name": "Conhecimento para mudar a forma (CD 20)",
+        "key": "formula2",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.conh.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
       }
     ],
     "criticoM": 19,

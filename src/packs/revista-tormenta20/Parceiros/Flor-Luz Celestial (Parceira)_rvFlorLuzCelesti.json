@@ -1,0 +1,167 @@
+{
+  "_id": "rvFlorLuzCelesti",
+  "name": "Flor-Luz Celestial (Parceira)",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p style=\"text-align:justify\">Parceira ajudante e médica veterana. Contém a essência divina da Emissária de Lena; levita e acompanha o portador, sem precisar ser empunhada nem ocupar espaço de item vestido.</p><p style=\"text-align:justify\">Você e seus aliados em alcance curto recebem +2 em Conhecimento, Cura e Vontade. Uma vez por rodada, você pode gastar 1 PM para curar 1d8+1 PV de uma criatura adjacente, ou também 1 PM (em vez de 3) para curar 3d8+3 PV ou remover uma condição prejudicial.</p><p style=\"text-align:justify\">Antes de se tornar celestial, a flor-luz conta como uma parceira médica iniciante.</p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Revista Tormenta20 #24 (pág. 26)",
+    "ativacao": {
+      "execucao": "free",
+      "custo": 1,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "short",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [
+      {
+        "name": "Cura por 1 PM (criatura adjacente)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d8+1",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Cura maior (ou remove uma condição)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "3d8+3",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
+  },
+  "effects": [
+    {
+      "name": "Flor-Luz Celestial: +2 em Conhecimento, Cura e Vontade",
+      "origin": "Item.rvFlorLuzCelesti",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "6WWJ3EgmZ8zeunzS",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.conh.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.cura.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.vont.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!rvFlorLuzCelesti.6WWJ3EgmZ8zeunzS"
+    }
+  ],
+  "folder": "L4AW8Z5Nrc30UZvt",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.015",
+    "createdTime": 1796342400000,
+    "modifiedTime": 1796342400000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!rvFlorLuzCelesti"
+}

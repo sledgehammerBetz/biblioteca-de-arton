@@ -4,16 +4,152 @@
   "img": "icons/consumables/drinks/wine-amphora-clay-gray.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Essa bebida alcóolica de gosto forte é feita a partir de suco de treckod fermentado. Principalmente em Thenarallan, é vista como uma forma eficiente, mas perigosa, de afogar as lágrimas. Não é raro derramar meio copo no chão durante um enterro, bebendo o resto em homenagem ao falecido. Fornece +5 em Vontade, mas se falhar em algum teste de Vontade pela duração do prato, fica esmorecido até o efeito do prato acabar.</p>",
+      "value": "<p style=\"text-align:justify\">Essa bebida alcoólica de gosto forte é feita a partir de suco de treckod fermentado. Principalmente em Thenarallan, é vista como uma forma eficiente, mas perigosa, de afogar as lágrimas. Não é raro derramar meio copo no chão durante um enterro, bebendo o resto em homenagem ao falecido. Fornece +5 em Vontade, mas se falhar em algum teste de Vontade pela duração do prato, fica esmorecido até o efeito do prato acabar.</p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Revista Tormenta20 #11 (pág. 9)",
     "tipo": "food",
     "preco": 8,
-    "espacos": 0.5
+    "espacos": 0.5,
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Licor de Lágrimas: +5 em Vontade por 1 dia",
+      "origin": "Item.U42YHnQdkuHWndAo",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/wine-amphora-clay-gray.webp",
+      "_id": "YwUFPHUlp9ZTNvvO",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.vont.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!U42YHnQdkuHWndAo.YwUFPHUlp9ZTNvvO"
+    },
+    {
+      "name": "Esmorecido",
+      "origin": "Item.U42YHnQdkuHWndAo",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/esmorecido.svg",
+      "_id": "clRnXuuPUr98vRvk",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "esmorecido"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!U42YHnQdkuHWndAo.clRnXuuPUr98vRvk"
+    }
+  ],
   "folder": "Ik3M1D8vkQOkUIKX",
   "sort": 0,
   "flags": {},

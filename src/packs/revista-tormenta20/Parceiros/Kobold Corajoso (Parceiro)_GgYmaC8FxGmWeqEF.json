@@ -43,13 +43,25 @@
     "tags": [],
     "chatGif": "",
     "rolltags": [],
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Kobold Corajoso: rolar 2d20 no ataque (1 PM)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Kobold Corajoso: dois dados no ataque, usa o melhor (iguais: acerto crítico, multiplicador +1)",
+      "origin": "Item.GgYmaC8FxGmWeqEF",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -69,19 +81,27 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "6wF4xXFWIphNafDr",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "dbf1Y6jyKerzjmYr",
       "type": "base",
       "system": {},
-      "changes": [],
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 0,
+          "value": "kh",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -90,14 +110,70 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!GgYmaC8FxGmWeqEF.6wF4xXFWIphNafDr"
+      "_key": "!items.effects!GgYmaC8FxGmWeqEF.dbf1Y6jyKerzjmYr"
+    },
+    {
+      "name": "Kobold Corajoso: resistência a medo +2",
+      "origin": "Item.GgYmaC8FxGmWeqEF",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Fortitude;Reflexos;Vontade",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "aQcAwbYzr7Uhdg3A",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GgYmaC8FxGmWeqEF.aQcAwbYzr7Uhdg3A"
     }
   ],
   "folder": "L4AW8Z5Nrc30UZvt",

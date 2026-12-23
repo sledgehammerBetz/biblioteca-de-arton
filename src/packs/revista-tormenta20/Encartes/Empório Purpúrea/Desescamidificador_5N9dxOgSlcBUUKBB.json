@@ -4,16 +4,173 @@
   "img": "systems/tormenta20/icons/itens/gerais/veneno.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Um creme para medusas, trogs, kallyanach e outros seres escamosos (a critério do mestre). Fornece +2 em Diplomacia, +5 em Enganação para se disfarçar de outra raça e -2 em Defesa. Usar o desescamidificador é uma ação completa e seus efeitos duram 1 dia.</p><p style=\"text-align:justify\"><em>Preparado alquímico do Empório Purpúrea. Membros da organização compram pela metade do preço.</em></p>",
+      "value": "<p style=\"text-align:justify\">Um creme para medusas, trogs, kallyanach e outros seres escamosos (a critério do mestre). Fornece +2 em Diplomacia, +5 em Enganação para se disfarçar de outra raça e –2 em Defesa. Usar o desescamidificador é uma ação completa e seus efeitos duram 1 dia.</p><p style=\"text-align:justify\"><em>Preparado alquímico do Empório Purpúrea. Membros da organização compram pela metade do preço.</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Encartes (pág. 14)",
     "tipo": "alchemy",
     "preco": 30,
-    "espacos": 0.5
+    "espacos": 0.5,
+    "ativacao": {
+      "execucao": "full",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Desescamidificador: +2 em Diplomacia e –2 na Defesa por 1 dia",
+      "origin": "Item.5N9dxOgSlcBUUKBB",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/veneno.webp",
+      "_id": "oFx26Gsd6gthadih",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.dipl.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!5N9dxOgSlcBUUKBB.oFx26Gsd6gthadih"
+    },
+    {
+      "name": "Desescamidificador: +5 para se disfarçar de outra raça",
+      "origin": "Item.5N9dxOgSlcBUUKBB",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Enganação",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/veneno.webp",
+      "_id": "wpmVAoVJSkmWIP9v",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!5N9dxOgSlcBUUKBB.wpmVAoVJSkmWIP9v"
+    }
+  ],
   "folder": "c84t4C448CAXy4jj",
   "sort": 0,
   "flags": {},

@@ -4,16 +4,194 @@
   "img": "systems/tormenta20/icons/itens/gerais/veneno.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">O rótulo diz: \"Esta poderosa poção deve ser ingerida após se ouvir um discurso encorajador\". Se você beber a poção até uma rodada após outra pessoa ter feito um discurso (ação completa e teste de Atuação ou Diplomacia, CD 20), o efeito placebo fornece +1 em testes de perícia e +5 em testes de resistência contra medo até o fim da cena. Se você a beber em qualquer outra situação, nada acontece - afinal, a \"poderosa poção\" é apenas água.</p><p style=\"text-align:justify\"><em>Preparado alquímico do Empório Purpúrea. Membros da organização compram pela metade do preço.</em></p>",
+      "value": "<p style=\"text-align:justify\">O rótulo diz: \"Esta poderosa poção deve ser ingerida após se ouvir um discurso encorajador\". Se você beber a poção até uma rodada após outra pessoa ter feito um discurso (ação completa e teste de Atuação ou Diplomacia, CD 20), o efeito placebo fornece +1 em testes de perícia e +5 em testes de resistência contra medo até o fim da cena. Se você a beber em qualquer outra situação, nada acontece — afinal, a \"poderosa poção\" é apenas água.</p><p style=\"text-align:justify\"><em>Preparado alquímico do Empório Purpúrea. Membros da organização compram pela metade do preço.</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Encartes (pág. 14)",
     "tipo": "alchemy",
     "preco": 30,
-    "espacos": 0.5
+    "espacos": 0.5,
+    "ativacao": {
+      "execucao": "action",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [
+      {
+        "name": "Atuação do discurso (CD 20)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.atua.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Diplomacia do discurso (CD 20)",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.dipl.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Poção da Coragem: +1 em perícias (depois de um discurso)",
+      "origin": "Item.MZyGVvVTvR1grD6s",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/veneno.webp",
+      "_id": "wXKVUotgAMDqlfkI",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.geral",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!MZyGVvVTvR1grD6s.wXKVUotgAMDqlfkI"
+    },
+    {
+      "name": "Poção da Coragem: resistência a medo +5",
+      "origin": "Item.MZyGVvVTvR1grD6s",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": true,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Fortitude;Reflexos;Vontade",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/veneno.webp",
+      "_id": "AVMXlhsrp9qeDQSo",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!MZyGVvVTvR1grD6s.AVMXlhsrp9qeDQSo"
+    }
+  ],
   "folder": "c84t4C448CAXy4jj",
   "sort": 0,
   "flags": {},

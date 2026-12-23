@@ -4,16 +4,231 @@
   "img": "systems/tormenta20/icons/itens/gerais/veneno.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Este vidrinho possui um líquido cheiroso que pode ser aplicado em qualquer criatura adjacente com uma ação padrão. Fornece +2 em perícias baseadas em Carisma e -5 em Furtividade até o fim da cena. Contra criaturas com Faro, Sentidos Aguçados ou habilidades similares (a critério do mestre), os modificadores mudam para +5 e -10.</p><p style=\"text-align:justify\"><em>Preparado alquímico do Empório Purpúrea. Membros da organização compram pela metade do preço.</em></p>",
+      "value": "<p style=\"text-align:justify\">Este vidrinho possui um líquido cheiroso que pode ser aplicado em qualquer criatura adjacente com uma ação padrão. Fornece +2 em perícias baseadas em Carisma e –5 em Furtividade até o fim da cena. Contra criaturas com Faro, Sentidos Aguçados ou habilidades similares (a critério do mestre), os modificadores mudam para +5 e –10.</p><p style=\"text-align:justify\"><em>Preparado alquímico do Empório Purpúrea. Membros da organização compram pela metade do preço.</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Encartes (pág. 14)",
     "tipo": "alchemy",
     "preco": 30,
-    "espacos": 0.5
+    "espacos": 0.5,
+    "ativacao": {
+      "execucao": "action",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Perfume Purpúrea: +2 em perícias de Carisma, –5 em Furtividade",
+      "origin": "Item.cR4ta3NIdG6AtDQW",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/veneno.webp",
+      "_id": "Yc7Fb9tTBjxMiyw0",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.furt.bonus",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!cR4ta3NIdG6AtDQW.Yc7Fb9tTBjxMiyw0"
+    },
+    {
+      "name": "Perfume Purpúrea: criatura com faro, +3 (total +5)",
+      "origin": "Item.cR4ta3NIdG6AtDQW",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": true,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Adestramento;Atuação;Diplomacia;Enganação;Intimidação;Jogatina",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/veneno.webp",
+      "_id": "jZ2wkKcgNxWVMVgA",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!cR4ta3NIdG6AtDQW.jZ2wkKcgNxWVMVgA"
+    },
+    {
+      "name": "Perfume Purpúrea: criatura com faro, –5 (total –10)",
+      "origin": "Item.cR4ta3NIdG6AtDQW",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": true,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Furtividade",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/veneno.webp",
+      "_id": "zhaZWT6mUWceStKI",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!cR4ta3NIdG6AtDQW.zhaZWT6mUWceStKI"
+    }
+  ],
   "folder": "c84t4C448CAXy4jj",
   "sort": 0,
   "flags": {},

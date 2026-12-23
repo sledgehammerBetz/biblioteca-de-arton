@@ -1,0 +1,183 @@
+{
+  "folder": "rvPastaAlquimico",
+  "name": "Peçonha Flamejante",
+  "type": "consumivel",
+  "img": "icons/consumables/drinks/wine-amphora-clay-gray.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Veneno das serpes de fogo.</p><p style=\"text-align:justify\"><strong>Efeito.</strong> Perde 1d12 PV e fica em chamas por rodada durante 3 rodadas (Fortitude CD 24 reduz a duração para 1 rodada e evita a condição).</p><p style=\"text-align:justify\"><em>Tesouro de serpe de fogo: 1d4 doses (CD 24 para extrair). A revista não informa o preço nem o tipo do veneno.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Revista Tormenta20 #14 (pág. 21)",
+    "equipado": false,
+    "equipado2": {
+      "slot": 0,
+      "type": ""
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0.5,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "rd": 0,
+    "ativacao": {
+      "execucao": "",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": 0,
+      "width": 0,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": 0,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": 0,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Fortitude CD 24 reduz para 1 rodada e evita a condição"
+    },
+    "rolls": [
+      {
+        "name": "PV perdidos por rodada",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d12",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Doses extraídas (CD 24)",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "alchemy",
+    "uses": {
+      "autoDestroy": false
+    },
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "upgrades": {
+      "melhoria1": "",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": "",
+      "encanto1": "",
+      "encanto2": "",
+      "encanto3": ""
+    },
+    "melhorias": {},
+    "encantos": {},
+    "subtipo": "",
+    "enableAutoUpgrades": false,
+    "automationtags": []
+  },
+  "effects": [
+    {
+      "name": "Em Chamas",
+      "origin": "Item.rvPeconhaFlamej0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/em-chamas.svg",
+      "_id": "FyhogUfgHdGK30Mq",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "emchamas"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!rvPeconhaFlamej0.FyhogUfgHdGK30Mq"
+    }
+  ],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.344",
+    "systemId": "tormenta20",
+    "systemVersion": "1.4.214",
+    "createdTime": 1747838137706,
+    "modifiedTime": 1747838305879,
+    "lastModifiedBy": null,
+    "exportSource": null
+  },
+  "_id": "rvPeconhaFlamej0",
+  "sort": 300000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!rvPeconhaFlamej0"
+}
