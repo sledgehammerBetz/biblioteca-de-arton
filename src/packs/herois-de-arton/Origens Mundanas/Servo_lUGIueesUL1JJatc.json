@@ -4,7 +4,7 @@
   "img": "icons/skills/trades/construction-mason-stonecutter-sculpture.webp",
   "effects": [
     {
-      "name": "Servo: recebe +2 em testes de Diplomacia e Enganação contra alvos que tenham status ou posição superior à sua.",
+      "name": "Servo: +2 contra alvo de status ou posição superior",
       "origin": "Item.lUGIueesUL1JJatc",
       "tint": "#ffffff",
       "flags": {
@@ -35,7 +35,14 @@
       },
       "disabled": true,
       "_id": "pQuEOAotVcdSpMBd",
-      "changes": [],
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -111,13 +118,13 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify;\">Você é treinado em Diplomacia e Ofício (serviçal). Além disso, recebe +2 em testes de Diplomacia e Enganação contra alvos que tenham status ou posição superior à sua (ou que acreditam ter), e pode substituir testes de Nobreza por testes de Ofício (serviçal).</p>",
+      "value": "<p style=\"text-align: justify;\">Você é treinado em Diplomacia e Ofício (serviçal). Além disso, recebe +2 em testes de Diplomacia e Enganação contra alvos que tenham status ou posição superior à sua (ou que acreditam ter), e pode substituir testes de Nobreza por testes de Ofício (serviçal).</p><p style=\"text-align:justify\"><strong>Itens.</strong> Balde e vassoura (mesmas estatísticas de um @UUID[Compendium.tormenta20.equipamentos.Item.HyJBwTLK0vY5F1Vp]{bordão}) e @UUID[Compendium.tormenta20.equipamentos.Item.w04ErUI4RPrDP9ax]{tabardo} de seu patrono.</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 47)",
+    "source": "T20 - Heróis de Arton (pág. 53)",
     "ativacao": {
-      "execucao": "",
+      "execucao": "passive",
       "custo": 0,
       "qtd": "",
       "condicao": "",

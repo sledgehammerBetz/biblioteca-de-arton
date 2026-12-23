@@ -8,7 +8,7 @@
       "value": "<p style=\"text-align:justify\">Bajulado desde criança, você fica desconcertado sempre que percebe que não é tão bom quanto lhe diziam. Na primeira vez em cada cena que você falha em um teste de perícia, você perde 1 PM por patamar. Se já estiver sem PM, você fica frustrado por uma rodada.</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 280)",
+    "source": "T20 - Heróis de Arton (pág. 287)",
     "ativacao": {
       "execucao": "passive",
       "custo": 0,
@@ -34,7 +34,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "PM perdidos (aplique como dano)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "@patamar",
+            "curapm",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "complicacao",
     "subtipo": "Nobre",
     "origin": "",
@@ -44,7 +58,51 @@
     "chatGif": "",
     "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Frustrado",
+      "origin": "Item.SbWc4vl310Rrvbry",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/control/voodoo-doll-pain-damage-pink.webp",
+      "_id": "sGBYJ4ZnAv4GKAjG",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "frustrado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!SbWc4vl310Rrvbry.sGBYJ4ZnAv4GKAjG"
+    }
+  ],
   "flags": {
     "core": {}
   },

@@ -8,7 +8,7 @@
       "value": "<p style=\"text-align:justify\">Você serve a sua divindade com afinco, mas às vezes ela quer sua atenção exclusiva. Sempre que lançar uma magia divina, role 1d6. Em um resultado 1, você fica frustrado (essa condição é cumulativa).</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 280)",
+    "source": "T20 - Heróis de Arton (pág. 286)",
     "ativacao": {
       "execucao": "passive",
       "custo": 0,
@@ -36,16 +36,16 @@
     },
     "rolls": [
       {
-        "name": "Formula",
+        "name": "Atenção da divindade (1 = frustrado)",
         "key": "formula0",
         "type": "formula",
         "parts": [
           [
-            "1d4",
+            "1d6",
+            "",
             ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
@@ -58,7 +58,51 @@
     "chatGif": "",
     "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Frustrado",
+      "origin": "Item.JxMIp1TaSsivoCJS",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/control/voodoo-doll-pain-damage-pink.webp",
+      "_id": "9YJCOUjSpBnxQ6QL",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "frustrado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!JxMIp1TaSsivoCJS.9YJCOUjSpBnxQ6QL"
+    }
+  ],
   "flags": {
     "core": {}
   },

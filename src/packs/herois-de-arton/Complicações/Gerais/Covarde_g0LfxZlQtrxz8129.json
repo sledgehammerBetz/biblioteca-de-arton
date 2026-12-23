@@ -5,10 +5,10 @@
   "img": "icons/magic/control/voodoo-doll-pain-damage-purple.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Seu lema é “aquele que foge hoje vive para lutar amanhã”. Claro, se der para evitar a luta de amanhã também, melhor! Você sofre –5 em testes de resistência contra efeitos de medo e, no início de cada cena envolvendo qualquer tipo de risco ou perigo,, deve rolar 1d4. Em um resultado ímpar, você fica abalado (mesmo se for imune a isso).</p>",
+      "value": "<p style=\"text-align:justify\">Seu lema é “aquele que foge hoje vive para lutar amanhã”. Claro, se der para evitar a luta de amanhã também, melhor! Você sofre –5 em testes de resistência contra efeitos de medo e, no início de cada cena envolvendo qualquer tipo de risco ou perigo, deve rolar 1d4. Em um resultado ímpar, você fica abalado (mesmo se for imune a isso).</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 276)",
+    "source": "T20 - Heróis de Arton (pág. 283)",
     "ativacao": {
       "execucao": "passive",
       "custo": 0,
@@ -36,16 +36,16 @@
     },
     "rolls": [
       {
-        "name": "Formula",
+        "name": "Covardia (ímpar = abalado)",
         "key": "formula0",
         "type": "formula",
         "parts": [
           [
             "1d4",
+            "",
             ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
@@ -60,7 +60,7 @@
   },
   "effects": [
     {
-      "name": "Covarde: Você sofre –5 em testes de resistência contra efeitos de medo.",
+      "name": "Covarde: –5 contra efeito de medo",
       "origin": "Item.g0LfxZlQtrxz8129",
       "tint": "#ffffff",
       "flags": {
@@ -116,6 +116,49 @@
       "system": {},
       "sort": 0,
       "_key": "!items.effects!g0LfxZlQtrxz8129.8zVptb6AgaTewCg0"
+    },
+    {
+      "name": "Abalado",
+      "origin": "Item.g0LfxZlQtrxz8129",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/control/voodoo-doll-pain-damage-purple.webp",
+      "_id": "w3pIubD3Bk6pWtaO",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "abalado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!g0LfxZlQtrxz8129.w3pIubD3Bk6pWtaO"
     }
   ],
   "flags": {},

@@ -58,13 +58,13 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify\">Você é treinado em Cura e Ofício (barbeiro). Além disso, pode gastar uma ação completa e 2 PM para remover uma das seguintes condições de uma criatura adjacente: abalado, alquebrado, apavorado, atordoado, cego, confuso, debilitado, enjoado, envenenado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, ofuscado, paralisado, pasmo e surdo. Contudo, a criatura também perde 1d6 pontos de vida.</p>",
+      "value": "<p style=\"text-align: justify\">Você é treinado em Cura e Ofício (barbeiro). Além disso, pode gastar uma ação completa e 2 PM para remover uma das seguintes condições de uma criatura adjacente: abalado, alquebrado, apavorado, atordoado, cego, confuso, debilitado, enjoado, envenenado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, ofuscado, paralisado, pasmo e surdo. Contudo, a criatura também perde 1d6 pontos de vida.</p><p style=\"text-align:justify\"><strong>Itens.</strong> @UUID[Compendium.biblioteca-de-arton.herois-de-arton.Item.MibKODBeu41pw5DO]{Dente falso}, @UUID[Compendium.tormenta20.equipamentos.Item.mMPUi2VjdE3rNGkg]{instrumentos de ofício} (barbeiro) e @UUID[Compendium.tormenta20.equipamentos.Item.MJkN9zjZCSzauSy4]{maleta de medicamentos}.</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 47)",
+    "source": "T20 - Heróis de Arton (pág. 49)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "full",
       "custo": 2,
       "qtd": "",
       "condicao": "",
@@ -92,7 +92,7 @@
       "mpMultiplier": false
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "touch",
     "alvo": "",
     "area": "",
     "resistencia": {
@@ -101,7 +101,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "PV perdidos",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "origem",
     "subtipo": "Mundana",
     "chatFlavor": "",
