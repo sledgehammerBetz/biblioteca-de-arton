@@ -4,19 +4,269 @@
   "img": "icons/environment/people/infantry-army.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Um paladino único é um guerreiro sagrado, protetor, campeão e, muitas vezes, melhor amigo do deus menor. Cada paladino único fornece os seguintes benefícios. Iniciante: você recebe +2 em testes de ataque e na Defesa. Veterano: você pode usar a habilidade Golpe Divino* como um paladino de nível igual ao seu. Mestre: muda para +3 em testes de ataque e na Defesa, e você pode usar a habilidade Cura Pelas Mãos* como um paladino de nível igual ao seu. *Se tiver alguma dessas habilidades, em vez disso seu custo diminui em -1 PM.</p><p style=\"text-align:justify\"><em>Parceiro concedido pela dádiva Paladino Único.</em></p>",
+      "value": "<p style=\"text-align:justify\">Um paladino único é um guerreiro sagrado, protetor, campeão e, muitas vezes, melhor amigo do deus menor. Cada paladino único fornece os seguintes benefícios. Iniciante: você recebe +2 em testes de ataque e na Defesa. Veterano: você pode usar a habilidade @UUID[Compendium.tormenta20.poderes.Item.FXGduQkI6D6rGEA9]{Golpe Divino}* como um paladino de nível igual ao seu. Mestre: muda para +3 em testes de ataque e na Defesa, e você pode usar a habilidade @UUID[Compendium.tormenta20.poderes.Item.ROo7BuZfbxA21iz0]{Cura Pelas Mãos}* como um paladino de nível igual ao seu. *Se tiver alguma dessas habilidades, em vez disso seu custo diminui em –1 PM.</p><p style=\"text-align:justify\"><em>Parceiro concedido pela dádiva Paladino Único.</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "T20 - Deuses de Arton (pág. 236)",
     "tipo": "geral",
-    "subtipo": "",
+    "subtipo": "Parceiro",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Paladino Único Iniciante ou Veterano: +2 no ataque e na Defesa (só um nível ligado)",
+      "origin": "Item.wcj7tkGAv8LFZSLT",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/environment/people/infantry-army.webp",
+      "_id": "bRKlidpjVDrgsAP2",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!wcj7tkGAv8LFZSLT.bRKlidpjVDrgsAP2"
+    },
+    {
+      "name": "Paladino Único Mestre: +3 no ataque e na Defesa (só um nível ligado)",
+      "origin": "Item.wcj7tkGAv8LFZSLT",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/environment/people/infantry-army.webp",
+      "_id": "eObeMAFllaEIlW2s",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.ataque",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!wcj7tkGAv8LFZSLT.eObeMAFllaEIlW2s"
+    },
+    {
+      "name": "Paladino Único Veterano: já tem Golpe Divino, –1 PM (marque junto com ele)",
+      "origin": "Item.wcj7tkGAv8LFZSLT",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/environment/people/infantry-army.webp",
+      "_id": "QVVdrgM5mfjY3Wjf",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!wcj7tkGAv8LFZSLT.QVVdrgM5mfjY3Wjf"
+    },
+    {
+      "name": "Paladino Único Mestre: já tem Cura pelas Mãos, –1 PM",
+      "origin": "Item.wcj7tkGAv8LFZSLT",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Cura pelas Mãos;Cura Pelas Mãos",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/environment/people/infantry-army.webp",
+      "_id": "f8QuORodrqA4qT2A",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!wcj7tkGAv8LFZSLT.f8QuORodrqA4qT2A"
+    }
+  ],
   "folder": "tEPkVmlWiV1jFMEX",
   "sort": 0,
   "flags": {},
