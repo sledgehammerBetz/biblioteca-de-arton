@@ -5,7 +5,7 @@
   "img": "icons/consumables/drinks/alcohol-jar-spirits-gray.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify;\">Este veneno leve, produzido por diversas criaturas, tem efeito brando mas que não pode ser resistido. <em>Contato, perde 1d6 PV</em></p>",
+      "value": "<p style=\"text-align: justify;\">Este veneno leve, produzido por diversas criaturas, tem efeito brando mas que não pode ser resistido.</p><p style=\"text-align:justify\"><strong>Tipo:</strong> <em>Contato.</em></p><p style=\"text-align:justify\"><strong>Efeito:</strong> <em>Perde 1d6 PV (não pode ser resistido).</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -64,7 +64,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "PV perdidos",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "alchemy",
     "uses": {
       "autoDestroy": false
@@ -89,68 +103,7 @@
     "subtipo": "",
     "enableAutoUpgrades": false
   },
-  "effects": [
-    {
-      "name": "Peçonha Irritante: perde 1d6 PV",
-      "origin": "Compendium.world.ameacas-de-arton.Item.g8t8E34mCQrV8OCV",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "zmA7pFbno33kjjXP",
-      "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d6 [perda]",
-          "priority": 0
-        }
-      ],
-      "description": "",
-      "transfer": false,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "coreVersion": "13.344",
-        "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1748355393848,
-        "modifiedTime": 1748355481174,
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH",
-        "exportSource": null
-      },
-      "_key": "!items.effects!g8t8E34mCQrV8OCV.zmA7pFbno33kjjXP"
-    }
-  ],
+  "effects": [],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

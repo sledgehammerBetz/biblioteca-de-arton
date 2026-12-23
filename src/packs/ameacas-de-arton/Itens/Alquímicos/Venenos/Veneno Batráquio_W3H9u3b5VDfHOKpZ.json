@@ -5,7 +5,7 @@
   "img": "icons/consumables/drinks/alcohol-spirits-bottle-green.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify;\">Produzida a partir da saliva de sapos gigantes, esta gosma machuca e enjoa. <em>Contato, perde 1d12 PV e fica enjoado por 1 rodada (perde 1d6 PV).</em></p>",
+      "value": "<p style=\"text-align: justify;\">Produzida a partir da saliva de sapos gigantes, esta gosma machuca e enjoa.</p><p style=\"text-align:justify\"><strong>Tipo:</strong> <em>Contato.</em></p><p style=\"text-align:justify\"><strong>Efeito:</strong> <em>Perde 1d12 PV e fica enjoado por 1 rodada (perde 1d6 PV).</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -19,7 +19,7 @@
     "peso": 0,
     "espacos": 0.5,
     "qtd": 1,
-    "preco": 150,
+    "preco": 30,
     "pv": {
       "value": 0,
       "min": 0,
@@ -64,7 +64,34 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "PV perdidos (falhou em Fortitude)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d12",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "PV perdidos (passou em Fortitude)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "alchemy",
     "uses": {
       "autoDestroy": false
@@ -91,24 +118,14 @@
   },
   "effects": [
     {
-      "name": "Veneno Batráquio: perde 1d12 PV e fica enjoado por 1 rodada",
-      "origin": "Compendium.world.ameacas-de-arton.Item.W3H9u3b5VDfHOKpZ",
+      "name": "Enjoado",
+      "origin": "Item.W3H9u3b5VDfHOKpZ",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
         }
       },
       "duration": {
@@ -120,69 +137,28 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "uDNNiltJ0dG6t2xR",
-      "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d12 [perda]",
-          "priority": 0
-        }
-      ],
-      "description": "",
-      "transfer": false,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "coreVersion": "13.344",
-        "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1748355441990,
-        "modifiedTime": 1748355472831,
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH",
-        "exportSource": null
-      },
-      "_key": "!items.effects!W3H9u3b5VDfHOKpZ.uDNNiltJ0dG6t2xR"
-    },
-    {
-      "name": "Enjoado",
-      "img": "systems/tormenta20/icons/conditions/enjoado.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
       "disabled": false,
-      "changes": [],
-      "_id": "AuKz7cwYyMoZm7hE",
+      "img": "icons/consumables/drinks/alcohol-spirits-bottle-green.webp",
+      "_id": "OLXv0GozYNGi9XQt",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "enjoado"
       ],
       "sort": 0,
-      "_key": "!items.effects!W3H9u3b5VDfHOKpZ.AuKz7cwYyMoZm7hE"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!W3H9u3b5VDfHOKpZ.OLXv0GozYNGi9XQt"
     }
   ],
   "flags": {},

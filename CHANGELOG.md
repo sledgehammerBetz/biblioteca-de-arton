@@ -4,6 +4,10 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Ameaças de Arton, categoria 4, Alquímicos (23/12)**: revisados os 18 itens de ameacas-de-arton › Itens › Alquímicos (págs. 282, 396 e 397).
+  - **Erros corrigidos:** preço do Veneno Batráquio (T$ 30) e da Isca Putrefata (T$ 60); Gelo Extremo e Raio Cristalizado não tinham efeito; o Elixir Quimérico cobrava 1 PM para beber; as perdas de PV dos venenos eram opções que nunca apareciam, agora são rolagens; "Bomba de Fumaça" com maiúscula.
+  - **Automação:** ação, alcance, área, resistência e CD dos preparados arremessados; Éter Elemental com um tipo de dano por elemento; perda de PV dos venenos para quem falha e para quem passa; Soro Supremo com botões para Força, Destreza ou Constituição e o teste de Ofício; venenos com Tipo e Efeito separados, como no sistema.
+
 - **Ameaças de Arton, categoria 3, Equipamentos (23/12)**: revisados os 39 itens de ameacas-de-arton › Itens que não são alquímicos (págs. 392 a 398 e 403): armas, armaduras, escudo, esotéricos, vestuário, equipamento de aventura, alimentação e o encanto Lancinante Revisado.
   - **Erros corrigidos:** crítico da Espada Vespa (18); tipo de dano do Neko-te (corte); Traque é arma de fogo e tem alcance curto; Pistola-Punhal é ágil; Algravia dava +2 em qualquer perícia, agora +1 só nas de Carisma; Tomo do Rancor somava dados do tipo da magia em vez de 2d8+2 do tipo escolhido; Armadura de Ossos e Veste de Teia agora somam o bônus na ficha; páginas da Omelete e do Sashimi.
   - **Armas:** Lança de Fogo e Pistola-Punhal têm opção de modo arma de fogo (dano, crítico, alcance, Pontaria e sem Força); Arpão corpo a corpo; ataque adicional da Shuriken; penalidade do Açoite Finntroll em botão; opções versáteis.

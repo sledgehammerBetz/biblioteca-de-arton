@@ -19,7 +19,7 @@
     "peso": 0,
     "espacos": 0.5,
     "qtd": 1,
-    "preco": 0,
+    "preco": 60,
     "pv": {
       "value": 0,
       "min": 0,
@@ -27,7 +27,7 @@
     },
     "rd": 0,
     "ativacao": {
-      "execucao": "",
+      "execucao": "action",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -55,16 +55,30 @@
       "mpMultiplier": false
     },
     "efeito": "",
-    "alcance": "none",
-    "alvo": "",
+    "alcance": "medium",
+    "alvo": "1 criatura ou local",
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "",
+      "atributo": "des",
       "bonus": 0,
-      "txt": ""
+      "txt": "Reflexos evita"
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Duração em rodadas",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d6",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "alchemy",
     "uses": {
       "autoDestroy": false

@@ -5,7 +5,7 @@
   "img": "icons/consumables/drinks/wine-amphora-clay-gray.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify;\">Veneno poderoso, extraído de serpes anciãs, capaz de afetar até criaturas imunes. <em>Contato, perde 3d12 PV por rodada durante 3 rodadas e ignora imunidade a venenos (perde 3d12 PV).</em></p>",
+      "value": "<p style=\"text-align: justify;\">Veneno poderoso, extraído de serpes anciãs, capaz de afetar até criaturas imunes.</p><p style=\"text-align:justify\"><strong>Tipo:</strong> <em>Contato.</em></p><p style=\"text-align:justify\"><strong>Efeito:</strong> <em>Perde 3d12 PV por rodada durante 3 rodadas e ignora imunidade a venenos (perde 3d12 PV).</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -64,7 +64,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "PV perdidos (por rodada, durante 3 rodadas; 1 vez se passou em Fortitude)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "3d12",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "alchemy",
     "uses": {
       "autoDestroy": false
@@ -89,68 +103,7 @@
     "subtipo": "",
     "enableAutoUpgrades": false
   },
-  "effects": [
-    {
-      "name": "Peçonha Anciã: perde 3d12 PV por rodada durante 3 rodadas e ignora imunidade a venenos",
-      "origin": "Compendium.world.ameacas-de-arton.Item.kXIeG44r16IrmZxI",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "X248JkjFbu5hYtDN",
-      "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "3d12 [perda]",
-          "priority": 0
-        }
-      ],
-      "description": "",
-      "transfer": false,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "coreVersion": "13.344",
-        "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1748355324730,
-        "modifiedTime": 1748355386541,
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH",
-        "exportSource": null
-      },
-      "_key": "!items.effects!kXIeG44r16IrmZxI.X248JkjFbu5hYtDN"
-    }
-  ],
+  "effects": [],
   "flags": {},
   "_stats": {
     "compendiumSource": null,
