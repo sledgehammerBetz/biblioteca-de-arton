@@ -4,7 +4,7 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
-- **Ameaças de Arton, categoria 10, Montarias (23/12)**: revisadas as 37 montarias e os 4 poderes de montaria. Com isso termina a revisão do Ameaças de Arton.
+- **Ameaças de Arton, categoria 10, Montarias (23/12)**: revisadas as 40 montarias e os 4 poderes de montaria. Com isso termina a revisão do Ameaças de Arton.
   - Nova: Montaria: Mamute (pág. 351), que faltava.
   - Cada nível (Iniciante, Veterano, Mestre) virou um efeito completo: basta ligar o do seu nível ao montar. Antes alguns somavam entre si (Cavalo Glacial dava redução de frio 15 em vez de 10) e outros exigiam ligar dois ou três.
   - Corrigido: Urso das Cavernas Mestre (RD 5, dava 3 sozinho), Warg (+2 em Furtividade, dava em Acrobacia; faltava o Ataque Furtivo), Tumarkhân (a carga não funcionava), Tuntram (+2 para atropelar não funcionava), Platan (o golpe de 2d6 é do Veterano), Corcel de Kally Mestre (faltavam os 18m em terra), Dai-Kabuto e Platan (erros de digitação).
