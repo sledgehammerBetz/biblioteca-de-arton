@@ -6,7 +6,7 @@
   "img": "systems/tormenta20/icons/poderes/magia.webp",
   "system": {
     "description": {
-      "value": "<p>Como Encantar Itens Menores, mas você pode encantar itens maiores. Pré-requisitos: lançar magias de 5º círculo, Encantar Itens Médios. [Magia]</p>",
+      "value": "<p>Como Encantar Itens Menores, mas você pode encantar itens maiores. Pré-requisitos: lançar magias de 5º círculo, Encantar Itens Médios. <em>Magia.</em></p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 82)",
@@ -41,9 +41,36 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Misticismo (magias arcanas)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.mist.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Religião (magias divinas)",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.reli.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
-    "subtipo": "magia"
+    "subtipo": "Magia"
   },
   "effects": [],
   "sort": 0,

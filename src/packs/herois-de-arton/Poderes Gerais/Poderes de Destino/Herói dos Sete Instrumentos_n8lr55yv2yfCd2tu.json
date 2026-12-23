@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/poderes/destino.webp",
   "effects": [
     {
-      "name": "Herói dos Sete Instrumentos: +1 em testes de perícias nas quais não é treinado.",
+      "name": "Herói dos Sete Instrumentos: +1 em perícia não treinada (+2 no 7º nível, +3 no 15º)",
       "origin": "Compendium.world.herois-de-arton.Item.n8lr55yv2yfCd2tu",
       "tint": "#ffffff",
       "flags": {
@@ -42,8 +42,8 @@
         {
           "key": "roll",
           "mode": 2,
-          "value": "1",
-          "priority": 0
+          "value": "ceil((@nivel - (0 - 2)) / 8)",
+          "priority": null
         }
       ],
       "description": "",

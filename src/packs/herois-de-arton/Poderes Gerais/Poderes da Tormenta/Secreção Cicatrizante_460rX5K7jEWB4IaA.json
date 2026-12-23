@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/poderes/tormenta.webp",
   "effects": [
     {
-      "name": "+1d6+1 na cura",
+      "name": "+1d6+1 na cura e +1 na CD (clique 1 vez para cada dois outros poderes da Tormenta)",
       "origin": "Compendium.world.herois-de-arton.Item.460rX5K7jEWB4IaA",
       "tint": "#ffffff",
       "flags": {
@@ -43,7 +43,13 @@
           "key": "dano",
           "mode": 0,
           "value": "1d6+1",
-          "priority": 0
+          "priority": null
+        },
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
         }
       ],
       "description": "",
@@ -76,7 +82,7 @@
         }
       },
       "duration": {
-        "rounds": null,
+        "rounds": 1,
         "startTime": null,
         "combat": null,
         "seconds": null,
@@ -143,9 +149,9 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "con",
       "bonus": 0,
-      "txt": ""
+      "txt": "Fortitude evita"
     },
     "rolls": [
       {

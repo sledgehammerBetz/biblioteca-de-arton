@@ -11,7 +11,7 @@
       "value": "<p style=\"text-align:justify\">Uma vez por dia, você pode entrar em um transe místico por 1d4 minutos. Enquanto medita, você fica fascinado. Você pode interromper sua meditação a qualquer momento, mas, se concluí-la, recupera um número de pontos de mana igual ao seu nível. <em>Pré-requisitos: Sab 1, treinado em Vontade.</em></p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 84)",
+    "source": "T20 - Heróis de Arton (pág. 89)",
     "ativacao": {
       "execucao": "passive",
       "custo": 0,
@@ -37,7 +37,34 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "PM recuperados",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "@nivel",
+            "curapm",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Duração (minutos)",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Elfo",
     "chatFlavor": "",
