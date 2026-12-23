@@ -12,7 +12,7 @@
     },
     "source": "T20 - Ameaças de Arton (pág. 201)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 1,
       "qtd": "",
       "condicao": "",
@@ -60,37 +60,13 @@
   },
   "effects": [
     {
-      "name": "Asas de Abutre",
+      "name": "Asas de Abutre: pairar a 1,5m do chão, 12m",
       "origin": "Item.KhkAqVus141NeBqd",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
           "durationScene": false
-        },
-        "statuscounter": {
-          "value": 1,
-          "config": {
-            "type": "default"
-          },
-          "visible": false
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
         }
       },
       "duration": {
@@ -104,14 +80,20 @@
       },
       "disabled": false,
       "img": "icons/creatures/birds/birds-flock-fly-yellow.webp",
-      "_id": "9xYjW8qRBWW2HY2c",
+      "_id": "EZfh6NWwqGKNPAMY",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.attributes.movement.walk.base",
+          "key": "system.attributes.movement.fly.base",
           "mode": 4,
           "value": "12",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.hover",
+          "mode": 5,
+          "value": "true",
           "priority": null
         }
       ],
@@ -122,15 +104,60 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": 1747682192375,
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!KhkAqVus141NeBqd.9xYjW8qRBWW2HY2c"
+      "_key": "!items.effects!KhkAqVus141NeBqd.EZfh6NWwqGKNPAMY"
+    },
+    {
+      "name": "Asas de Abutre: voar 12m por 1 rodada (sem armadura pesada)",
+      "origin": "Item.KhkAqVus141NeBqd",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/creatures/birds/birds-flock-fly-yellow.webp",
+      "_id": "S3CmENUkWwKNjoM8",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.fly.base",
+          "mode": 4,
+          "value": "12",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!KhkAqVus141NeBqd.S3CmENUkWwKNjoM8"
     }
   ],
   "sort": 100000,

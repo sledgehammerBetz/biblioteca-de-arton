@@ -40,16 +40,30 @@
       "mpMultiplier": false
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "alvo": "",
-    "area": "",
+    "area": "esfera de 3m de raio",
     "resistencia": {
       "pericia": "",
-      "atributo": "",
+      "atributo": "des",
       "bonus": 0,
-      "txt": ""
+      "txt": "Reflexos reduz à metade"
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Dano",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "racial",
     "subtipo": "Kobolds",
     "origin": "",
@@ -58,7 +72,124 @@
     "chatFlavor": "",
     "chatGif": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "+1d6 por PV gasto além do 1º (até o seu nível; tire os PV da ficha)",
+      "origin": "Item.GO50MrwQWTDQfyOa",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/creatures/reptiles/lizard-mouth-glowing-red.webp",
+      "_id": "PP9xyHmGBXL1b8t8",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "1d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GO50MrwQWTDQfyOa.PP9xyHmGBXL1b8t8"
+    },
+    {
+      "name": "Dado que rola o máximo causa +1d6",
+      "origin": "Item.GO50MrwQWTDQfyOa",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/creatures/reptiles/lizard-mouth-glowing-red.webp",
+      "_id": "cnYSSZSg9LTIbcSn",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "x",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GO50MrwQWTDQfyOa.cnYSSZSg9LTIbcSn"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

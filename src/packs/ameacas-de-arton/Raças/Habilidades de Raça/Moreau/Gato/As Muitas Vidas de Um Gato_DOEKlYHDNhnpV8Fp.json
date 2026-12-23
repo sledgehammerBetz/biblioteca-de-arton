@@ -49,7 +49,34 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Constituição (estabilizar sangramento)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @con + @car",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Redução do dano de queda",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "3d6",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "racial",
     "subtipo": "Moreau (Gato)",
     "origin": "",
@@ -58,7 +85,55 @@
     "chatFlavor": "",
     "chatGif": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "As Muitas Vidas de Um Gato: Carisma em Acrobacia",
+      "origin": "Item.DOEKlYHDNhnpV8Fp",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/creatures/mammals/cat-hunched-glowing-red.webp",
+      "_id": "uRLebsSvfqkNwlPN",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.acro.bonus",
+          "mode": 2,
+          "value": "@car",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!DOEKlYHDNhnpV8Fp.uRLebsSvfqkNwlPN"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

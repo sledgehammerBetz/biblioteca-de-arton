@@ -2,7 +2,108 @@
   "name": "Batráquio",
   "type": "poder",
   "img": "icons/creatures/amphibians/bullfrog-glass-teal.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Batráquio: visão na penumbra",
+      "origin": "Item.lnE53FxgS02WBZos",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/creatures/amphibians/bullfrog-glass-teal.webp",
+      "_id": "XWCwaIjtL9WP03F1",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.sentidos.value",
+          "mode": 2,
+          "value": "penumbra",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!lnE53FxgS02WBZos.XWCwaIjtL9WP03F1"
+    },
+    {
+      "name": "Batráquio: natação igual ao deslocamento em terra",
+      "origin": "Item.lnE53FxgS02WBZos",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/creatures/amphibians/bullfrog-glass-teal.webp",
+      "_id": "WN7DLeBhi6TtZ6Jk",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.swim.base",
+          "mode": 4,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.swim.bonus",
+          "mode": 2,
+          "value": "@attributes.movement.walk.base - 1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!lnE53FxgS02WBZos.WN7DLeBhi6TtZ6Jk"
+    }
+  ],
   "flags": {
     "core": {}
   },
