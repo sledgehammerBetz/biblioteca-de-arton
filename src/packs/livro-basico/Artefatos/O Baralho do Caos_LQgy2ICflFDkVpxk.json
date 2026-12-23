@@ -35,7 +35,21 @@
       "qtd": "",
       "special": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Carta",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d100",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "equipado": false,
     "equipado2": {
       "slot": 0,
@@ -61,9 +75,8 @@
   },
   "effects": [
     {
-      "name": "Baralho do Caos: +10 em Jogatina (–10 se abusar da sorte)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.biblioteca-de-arton.livro-basico.Item.LQgy2ICflFDkVpxk",
+      "name": "Baralho do Caos: +10 em Jogatina",
+      "origin": "Item.LQgy2ICflFDkVpxk",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -77,27 +90,28 @@
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Jogatina",
           "aumenta": false,
           "custo": ""
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "LAJSUE2FwMMzXGeI",
+      "img": "icons/svg/d20-black.svg",
+      "_id": "0svzUosWwHZflAzl",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.pericias.joga.bonus",
+          "key": "roll",
           "mode": 2,
           "value": "10",
           "priority": null
@@ -107,7 +121,262 @@
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!LQgy2ICflFDkVpxk.LAJSUE2FwMMzXGeI"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LQgy2ICflFDkVpxk.0svzUosWwHZflAzl"
+    },
+    {
+      "name": "Baralho do Caos: –10 em Jogatina (abusou da sorte)",
+      "origin": "Item.LQgy2ICflFDkVpxk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Jogatina",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "qGROU9ED5Wsv4wgo",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "-10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LQgy2ICflFDkVpxk.qGROU9ED5Wsv4wgo"
+    },
+    {
+      "name": "Anel: +5 PM",
+      "origin": "Item.LQgy2ICflFDkVpxk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "Glnm5q94xrNBpg1t",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pm.bonus.total",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LQgy2ICflFDkVpxk.Glnm5q94xrNBpg1t"
+    },
+    {
+      "name": "Árvore: +10 PV",
+      "origin": "Item.LQgy2ICflFDkVpxk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "jwMEBskUeBqW7izE",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pv.bonus.total",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LQgy2ICflFDkVpxk.jwMEBskUeBqW7izE"
+    },
+    {
+      "name": "Noite (ou Sol, se devoto de Tenebra ou morto-vivo): –1 em testes de resistência",
+      "origin": "Item.LQgy2ICflFDkVpxk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "DCKSga6vu3GQqmmT",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.resistencia",
+          "mode": 2,
+          "value": "-1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LQgy2ICflFDkVpxk.DCKSga6vu3GQqmmT"
+    },
+    {
+      "name": "Trono: +2 em Diplomacia",
+      "origin": "Item.LQgy2ICflFDkVpxk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "9OIrz3UYFTKM2uD8",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.dipl.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LQgy2ICflFDkVpxk.9OIrz3UYFTKM2uD8"
     }
   ],
   "sort": 0,

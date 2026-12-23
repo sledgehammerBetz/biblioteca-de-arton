@@ -4,6 +4,13 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Livro Básico, categoria 3, Artefatos, itens e serviços (23/12)**: revisados os 5 artefatos, a Adaga da Tormenta e os 3 animais de `livro-basico`, e criados 12 serviços.
+  - **A Espada-Deus e Adaga da Tormenta**: os encantos valiam para todas as armas do personagem; agora são opções da própria arma. A espada ignora redução de dano e a adaga ganhou o +5 contra desarmar.
+  - **O Baralho do Caos**: o +10 em Jogatina não entrava no teste. Corrigido, com a opção de –10, a rolagem de 1d100 e as cartas permanentes (Anel, Árvore, Noite, Trono) como efeitos desligados.
+  - **A Joia da Alma e O Olho de Sszzaas**: opções para lançar magia pagando só os aprimoramentos; o Olho rola Misticismo.
+  - **Os Rubis da Virtude**: a RD 2 usava uma chave que não soma; use um item por rubi.
+  - **Pasta nova Itens › Serviços**: Estadia Comum, Confortável e Luxuosa (rolam a recuperação), Condução Terrestre, Marítima e Aérea, Tratamento de Curandeiro, Magia de 1º, 2º e 3º Círculo, Mensageiro e Estábulo. Antes ficavam de fora, mas os serviços dos outros livros já entravam.
+
 - **Livro Básico, categoria 2, Armadilhas, perigos e doenças (23/12)**: conferidas as 16 armadilhas, os 3 perigos complexos e as 8 doenças de `livro-basico`, e criados 18 itens que faltavam.
   - **Armadilhas mágicas (7 novas)**: Runa de Proteção (com o tipo de dano à escolha), Símbolo do Medo, do Sono, da Dor, do Atordoamento, da Insanidade e da Morte.
   - **Perigo Complexo: Avalanche** (novo), com os danos de cada zona e o +5 de Procurar Caminho.
