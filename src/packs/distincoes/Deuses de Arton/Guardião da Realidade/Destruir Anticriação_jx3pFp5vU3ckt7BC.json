@@ -5,8 +5,9 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/BDUt0Jo.jpeg",
   "system": {
     "description": {
-      "value": "<blockquote><p>O poder da realidade pode ser canalizado para destruir tudo aquilo que é antinatural.</p></blockquote><p>Quando faz um ataque corpo a corpo, você pode gastar 2 PM para canalizar a realidade em seu golpe. Você soma seu Carisma ao teste de ataque e +1d8 à rolagem de dano e, se o alvo for uma criatura da Tormenta, ignora sua imunidade a acertos críticos. Se possuir a habilidade Golpe Divino, em vez disso ela causa dois dados extras de dano e ignora a imunidade a acertos críticos de criaturas da Tormenta. <em>Pré-requisitos:</em> treinado em Luta, Vontade de Ferro.</p><p></p><p><em>Para a conveniência à longo prazo, o efeito de aumentar os dados de dano do Golpe Divino deve ser feito manualmente.</em></p>",
-      "unidentified": ""
+      "value": "<blockquote><p>O poder da realidade pode ser canalizado para destruir tudo aquilo que é antinatural.</p></blockquote><p>Quando faz um ataque corpo a corpo, você pode gastar 2 PM para canalizar a realidade em seu golpe. Você soma seu Carisma ao teste de ataque e +1d8 à rolagem de dano e, se o alvo for uma criatura da Tormenta, ignora sua imunidade a acertos críticos. Se possuir a habilidade Golpe Divino, em vez disso ela causa dois dados extras de dano e ignora a imunidade a acertos críticos de criaturas da Tormenta. <em>Pré-requisitos:</em> treinado em Luta, Vontade de Ferro.</p><p></p>",
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Heróis de Arton (pág. 97)",
     "origin": "",
@@ -18,7 +19,7 @@
     "chatFlavor": "",
     "chatGif": "",
     "ativacao": {
-      "custo": 2,
+      "custo": 0,
       "condicao": "",
       "execucao": "free",
       "qtd": "",
@@ -44,12 +45,24 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Guardião da Realidade"
+    "subtipo": "Guardião da Realidade",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Destruir Anticriação",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Destruir Anticriação: + Carisma no ataque e +1d8 de dano",
       "origin": "Item.jx3pFp5vU3ckt7BC",
       "tint": "#ffffff",
       "flags": {
@@ -70,15 +83,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/BDUt0Jo.jpeg",
+      "_id": "RmRTpJivdu6ecawH",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -93,9 +110,6 @@
           "priority": null
         }
       ],
-      "_id": "cDEUGdXQY6cknB88",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -104,12 +118,70 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!jx3pFp5vU3ckt7BC.cDEUGdXQY6cknB88"
+      "_key": "!items.effects!jx3pFp5vU3ckt7BC.RmRTpJivdu6ecawH"
+    },
+    {
+      "name": "Destruir Anticriação: com Golpe Divino, dois dados extras no lugar do bônus",
+      "origin": "Item.jx3pFp5vU3ckt7BC",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/BDUt0Jo.jpeg",
+      "_id": "RUcSv0ykg7VlXKC9",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2d8",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jx3pFp5vU3ckt7BC.RUcSv0ykg7VlXKC9"
     }
   ],
   "sort": 0,

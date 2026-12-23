@@ -670,9 +670,9 @@ Só o que o sistema Tormenta20 1.5 não tem.
   - Ubani (DB #233) (2)
     - Habilidades de Raça (1)
 
-## Distinções (`distincoes`, 592 itens)
+## Distinções (`distincoes`, 593 itens)
 
-- Deuses de Arton (197)
+- Deuses de Arton (198)
   - Bufão de Hyninn (14)
     - Cabriolas de Bobo (8)
   - Cavaleiro da Luz (6)
@@ -687,7 +687,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Diagrama do Akzath (Círculo Interno) (8)
   - Forjador Litúrgico (6)
   - Guardião da Realidade (6)
-  - Herói Henshin (13)
+  - Herói Henshin (14)
     - Poses de Combate (7)
   - Improvisador de Lena (6)
   - Inquisidor de Wynna (6)

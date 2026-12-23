@@ -4,6 +4,15 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Deuses de Arton, categoria 9, Distinções (23/12)**: revisados os 197 itens de `distincoes` (pasta Deuses de Arton), das 23 distinções do livro.
+  - **Item novo**: "Montaria: Birrotor Henshin" (pasta Herói Henshin, p. 101), ligado ao poder Montaria Especial.
+  - **CD que não mudava**: Quem Ri Por Último, Êxtase da Dançarina, Traçar Perfil, Autoridade Divina, Evolução Espiritual e Ira Dracônica usavam uma chave sem efeito em personagem; viraram opções ao usar.
+  - **Erros corrigidos**: Cano Serrado (dado de dano inválido), Mira Calibrável (somava no multiplicador em vez da margem de ameaça), Monstro Supremo (dava –20 no teste em vez de ignorar RD), Graça de Khalmyr, Clone Sombrio (d6), Aspecto de Kallyadranoch (RD com tipo "???", agora um efeito por tipo), Interno: Dentro (faltava o –2 PM), Órgão Elemental (um tipo por opção), página da Mordida.
+  - **Rolagens**: testes de Atuação, Investigação, Religião, Enganação, Misticismo e outros nos poderes que pedem teste; dados de Erudito, Sorte Visitante, Constante M, Meiose Glópica, Barganha Planar e Saúde Comprada.
+  - **Bônus que crescem com a distinção**: Cabriolas de Bobo, Transe Dançante, Defender o Sonho, Prata da Casa, Moldar Sombra e Traçar Perfil contam os poderes sozinhos.
+  - **Botões e opções**: Arremedar, Imitação Irritante, Predação Monstruosa, Herói da Realidade, Julgamento Heroico, Constante M, Dor sem Morte, Golpe Paralisante, Presença do Bem, Poder Monetário e os símbolos do Akzath; notas de "editar o efeito à mão" retiradas.
+  - **Texto**: links para as magias e poderes citados, pontos finais e espaços sobrando.
+
 - **Deuses de Arton, categoria 8, Parceiros (23/12)**: revisados os 8 parceiros e incluídos os 10 que faltavam.
   - Itens novos (pasta Parceiros): Aspecto de Allihanna, de Khalmyr, de Marah e de Valkaria, Montaria: Aspecto de Lin-Wu, e os gênios Yazzu, Jairuan, Gizzehi, Allaraz e Kemooz (p. 265 a 304).
   - Um efeito completo por nível nas montarias, no Pilly e no Paladino Único; antes o Pégaso Mestre já vinha ligado e o Gamo cobrava 10 PM ao ser usado em qualquer nível.

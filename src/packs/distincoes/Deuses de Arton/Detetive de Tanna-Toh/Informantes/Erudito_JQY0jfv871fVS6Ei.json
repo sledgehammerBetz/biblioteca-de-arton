@@ -6,8 +6,9 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/rEQRz4W.png",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Um acadêmico capaz de auxiliá-lo em pesquisas e estudos. Uma vez por aventura, para cada poder da distinção você recebe 4d4 dados de consulta que duram até serem gastos ou até o fim da aventura. Sempre que fizer um teste de perícia baseada em Inteligência ou Sabedoria, você pode gastar até 2d4 e adicionar o resultado como um bônus no teste. Você pode usar esses dados após ter rolado o dado, mas antes de o mestre dizer ser passou ou não.</p>",
-      "unidentified": ""
+      "value": "<p style=\"text-align:justify\">Um acadêmico capaz de auxiliá-lo em pesquisas e estudos. Uma vez por aventura, para cada poder da distinção você recebe 4d4 dados de consulta que duram até serem gastos ou até o fim da aventura. Sempre que fizer um teste de perícia baseada em Inteligência ou Sabedoria, você pode gastar até 2d4 e adicionar o resultado como um bônus no teste. Você pode usar esses dados após ter rolado o dado, mas antes de o mestre dizer se passou ou não.</p>",
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 86)",
     "origin": "",
@@ -41,11 +42,97 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Dados de consulta da aventura",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "(@Dettannatoh * 4)d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
-    "subtipo": "Informantes"
+    "subtipo": "Informantes",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Erudito: +1d4 em teste de Inteligência ou Sabedoria (máximo 2 dados)",
+      "origin": "Item.JQY0jfv871fVS6Ei",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/rEQRz4W.png",
+      "_id": "50tiI22xGb79B2Jg",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "1d4",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!JQY0jfv871fVS6Ei.50tiI22xGb79B2Jg"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

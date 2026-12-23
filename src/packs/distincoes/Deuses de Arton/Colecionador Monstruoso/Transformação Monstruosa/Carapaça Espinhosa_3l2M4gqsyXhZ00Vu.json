@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Quando você sofre dano por um ataque corpo a corpo, o atacante sofre dano de perfuração igual a 1d6 + sua Constituição. Você pode escolher esta habilidade outras vezes para aumentar o dano em +1d6.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 81)",
     "origin": "",
@@ -43,27 +44,97 @@
     },
     "rolls": [
       {
-        "name": "Dano",
+        "name": "Dano no atacante",
         "key": "dano0",
         "type": "dano",
         "parts": [
           [
-            "1d6+@con",
-            "dano"
+            "1d6 + @con",
+            "perfuracao",
+            ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
     "tipo": "geral",
-    "subtipo": "Transformação Monstruosa"
+    "subtipo": "Transformação Monstruosa",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
+      "name": "Cada escolha adicional: +1d6",
+      "origin": "Item.3l2M4gqsyXhZ00Vu",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "CpDrfaGPCQIyQval",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!3l2M4gqsyXhZ00Vu.CpDrfaGPCQIyQval"
+    },
+    {
       "name": "Transformação Monstruosa: Carapaça Espinhosa",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.3l2M4gqsyXhZ00Vu",
+      "origin": "Item.3l2M4gqsyXhZ00Vu",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -78,24 +149,25 @@
           "spell": false,
           "consumable": false,
           "items": "Forma Selvagem",
-          "aumenta": false,
+          "aumenta": true,
           "custo": "1"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
-      "_id": "qGkZfUKEujfAC448",
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "4S6vpEVVKXOzSW6O",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -104,14 +176,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762528893078,
-        "modifiedTime": 1762529546422,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!3l2M4gqsyXhZ00Vu.qGkZfUKEujfAC448"
+      "_key": "!items.effects!3l2M4gqsyXhZ00Vu.4S6vpEVVKXOzSW6O"
     }
   ],
   "sort": 0,

@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Faça um teste de Atuação oposto ao teste de Vontade de uma criatura no alcance. Se você vencer, ela fica pasma por 1 rodada (apenas uma vez por cena) e vulnerável por 1d4+1 rodadas. Se você perder, ela fica vulnerável por 1 rodada.</p><hr /><p><strong>Músicas de Bardo</strong></p><p>Alguns poderes do bardo são Músicas. Esses poderes compartilham as seguintes regras.</p><p>• Para ativar uma música, você precisa ser treinado em Atuação e empunhar um instrumento musical (veja a página 159).</p><p>• Ativar uma música gasta uma ação padrão e 1 PM.</p><p>• Efeitos de músicas têm alcance curto.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 72)",
     "origin": "",
@@ -43,61 +44,75 @@
     },
     "rolls": [
       {
-        "name": "Vulneravel",
+        "name": "Atuação (oposto à Vontade)",
         "key": "formula0",
         "type": "formula",
         "parts": [
           [
-            "1d4+1",
+            "1d20 + @pericias.atua.value",
+            "",
             ""
           ]
         ],
-        "adaptavel": "",
+        "versatil": ""
+      },
+      {
+        "name": "Rodadas vulnerável (1 se você perder)",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4+1",
+            "",
+            ""
+          ]
+        ],
         "versatil": ""
       }
     ],
     "tipo": "geral",
-    "subtipo": "Cabriolas de Bobo"
+    "subtipo": "Cabriolas de Bobo",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
       "name": "Pasmo",
-      "img": "systems/tormenta20/icons/conditions/pasmo.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.GQbncfA5ZJSaIkOb",
+      "origin": "Item.GQbncfA5ZJSaIkOb",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": true,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "",
-          "condition": true,
-          "category": "mental"
+          "durationScene": false,
+          "condition": true
         }
       },
       "duration": {
         "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "oXQiIcISZtHUK0Du",
+      "img": "systems/tormenta20/icons/conditions/pasmo.svg",
+      "_id": "04ZE8Q1CVtYimhjg",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
@@ -108,59 +123,39 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762901928194,
-        "modifiedTime": 1762901945357,
-        "lastModifiedBy": "kb3DAg2oEyOAvsQI"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!GQbncfA5ZJSaIkOb.oXQiIcISZtHUK0Du"
+      "_key": "!items.effects!GQbncfA5ZJSaIkOb.04ZE8Q1CVtYimhjg"
     },
     {
       "name": "Vulnerável",
-      "img": "systems/tormenta20/icons/conditions/vulneravel.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.GQbncfA5ZJSaIkOb",
+      "origin": "Item.GQbncfA5ZJSaIkOb",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": true,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "",
+          "durationScene": false,
           "condition": true
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [
-        {
-          "key": "system.attributes.defesa.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        }
-      ],
-      "_id": "dwdbOFdegMxXxkQv",
+      "img": "systems/tormenta20/icons/conditions/vulneravel.svg",
+      "_id": "qfgXqcEJd87AcYvY",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
@@ -171,14 +166,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762901935908,
-        "modifiedTime": 1762901938666,
-        "lastModifiedBy": "kb3DAg2oEyOAvsQI"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!GQbncfA5ZJSaIkOb.dwdbOFdegMxXxkQv"
+      "_key": "!items.effects!GQbncfA5ZJSaIkOb.qfgXqcEJd87AcYvY"
     }
   ],
   "sort": 0,

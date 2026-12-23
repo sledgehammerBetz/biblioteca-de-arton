@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p style=\"text-align:justify\">O primeiro trabalho do mestre de armearia é se livrar das velharias e criar suas próprias armas.</p></blockquote><p style=\"text-align:justify\">Você pode fabricar armas de fogo não mágicas em uma semana, em vez de um mês, e recebe +1 em testes de ataque e rolagens de dano com armas de fogo que tenha fabricado. A cada dois outros poderes da distinção, esses bônus aumentam em +1. <br /><em>Pré-requisito: Balística.</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 110)",
     "origin": "",
@@ -45,13 +46,25 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Mestre de Armearia"
+    "subtipo": "Mestre de Armearia",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Prata da Casa: +1 em testes de ataque e rolagens de dano com armas de fogo que tenha fabricado",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.bHby46SNQYQ8vJl9",
+      "name": "Prata da Casa: bônus no ataque e no dano com arma de fogo que fabricou",
+      "origin": "Item.bHby46SNQYQ8vJl9",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -71,26 +84,33 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/9D1CQ75.png",
+      "_id": "Fmq2indRSo2XkpUT",
+      "type": "base",
+      "system": {},
       "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "1 + @Mestrearma2",
+          "priority": null
+        },
         {
           "key": "dano",
           "mode": 2,
-          "value": "1+(@Mestrearma2)",
+          "value": "@Mestrearma2 + 1",
           "priority": null
         }
       ],
-      "_id": "wWGlhN6cxYG4zLPQ",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -99,14 +119,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762633723773,
-        "modifiedTime": 1762633739761,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!bHby46SNQYQ8vJl9.wWGlhN6cxYG4zLPQ"
+      "_key": "!items.effects!bHby46SNQYQ8vJl9.Fmq2indRSo2XkpUT"
     }
   ],
   "sort": 0,

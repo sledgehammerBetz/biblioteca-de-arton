@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Uma de suas armas naturais é um tentáculo (dano de impacto) com +3m de alcance. Você pode escolher esta habilidade outras vezes para armas naturais diferentes.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 81)",
     "origin": "",
@@ -43,13 +44,25 @@
     },
     "rolls": [],
     "tipo": "geral",
-    "subtipo": "Transformação Monstruosa"
+    "subtipo": "Transformação Monstruosa",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
       "name": "Transformação Monstruosa: Tentáculos",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.NuGROk52FGbDJPZF",
+      "origin": "Item.NuGROk52FGbDJPZF",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -64,24 +77,25 @@
           "spell": false,
           "consumable": false,
           "items": "Forma Selvagem",
-          "aumenta": false,
+          "aumenta": true,
           "custo": "1"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
-      "_id": "jZjUF2F4nvBfQszP",
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "Gp2Rg5WmZzUnyoBr",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -90,14 +104,70 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762529365115,
-        "modifiedTime": 1762529586765,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!NuGROk52FGbDJPZF.jZjUF2F4nvBfQszP"
+      "_key": "!items.effects!NuGROk52FGbDJPZF.Gp2Rg5WmZzUnyoBr"
+    },
+    {
+      "name": "Tentáculos: dano de impacto, +3m de alcance",
+      "origin": "Item.NuGROk52FGbDJPZF",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "1CYFhzi1Y1rG7mVG",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "impacto",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!NuGROk52FGbDJPZF.1CYFhzi1Y1rG7mVG"
     }
   ],
   "sort": 0,

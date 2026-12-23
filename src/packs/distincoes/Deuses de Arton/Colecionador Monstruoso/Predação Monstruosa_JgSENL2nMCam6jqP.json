@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p style=\"text-align:justify\">Sua voracidade não pode ser controlada.</p></blockquote><p style=\"text-align:justify\">Você pode gastar uma ação completa para devorar um monstro abatido. Se fizer isso, até o fim da aventura você recebe +10 PV e +1 em testes de ataque e rolagens de dano com armas naturais. Para cada outros dois poderes da distinção, você pode acumular esses efeitos uma vez. <br /><em>Pré-requisito: Forma Monstruosa.</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 80)",
     "origin": "",
@@ -45,20 +46,79 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Colecionador Monstruoso"
+    "subtipo": "Colecionador Monstruoso",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Predação Monstruosa",
-      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
-      "origin": "Compendium.distincoes.distincoes.Item.JgSENL2nMCam6jqP",
+      "name": "Predação Monstruosa: +10 PV até o fim da aventura (acumula 1 vez para cada dois outros poderes)",
+      "origin": "Item.JgSENL2nMCam6jqP",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "0BKwC9eJZ7aAffws",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pv.bonus.total",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!JgSENL2nMCam6jqP.0BKwC9eJZ7aAffws"
+    },
+    {
+      "name": "Predação Monstruosa: +1 no ataque e no dano com armas naturais (clique 1 vez por acúmulo)",
+      "origin": "Item.JgSENL2nMCam6jqP",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
           "durationScene": false,
           "self": false,
-          "attack": false,
+          "attack": true,
           "skill": false,
           "ability": false,
           "power": false,
@@ -66,35 +126,38 @@
           "spell": false,
           "consumable": false,
           "items": "",
-          "aumenta": false,
+          "aumenta": true,
           "custo": ""
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "system.attributes.pv.bonus.total",
-          "mode": 2,
-          "value": "10"
-        },
-        {
-          "key": "system.modificadores.pericias.ataque",
-          "mode": 2,
-          "value": "1"
-        },
-        {
-          "key": "system.modificadores.dano.geral",
-          "mode": 2,
-          "value": "1"
-        }
-      ],
-      "_id": "FOzvHwAfatFkma02",
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "YQWJGRjxw8LE6DdM",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -103,14 +166,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762530091007,
-        "modifiedTime": 1762530097661,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!JgSENL2nMCam6jqP.FOzvHwAfatFkma02"
+      "_key": "!items.effects!JgSENL2nMCam6jqP.YQWJGRjxw8LE6DdM"
     }
   ],
   "sort": 0,

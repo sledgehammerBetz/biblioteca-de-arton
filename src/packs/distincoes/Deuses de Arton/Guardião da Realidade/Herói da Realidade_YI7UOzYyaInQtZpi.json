@@ -5,8 +5,9 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/BDUt0Jo.jpeg",
   "system": {
     "description": {
-      "value": "<blockquote><p>Após tantas lutas, o guardião da realidade enfim compreende que não defende apenas um mundo, mas toda a Criação.</p></blockquote><p>Você projeta uma aura de realidade constante com 9m de raio. Criaturas a sua escolha nessa aura são protegidas dos seguintes efeitos de áreas de Tormenta e de templos de Aharadak (Ameaças de Arton, p. 60): ao entrar nesses locais elas não ficam frustradas e seus itens mágicos encantados não perdem encantos. O aumento de custo de suas habilidades por estar nesses locais diminui em 1 (+0 PM para templos e +1 PM para áreas). Por fim, dano contra criaturas da Tormenta a sua escolha dentro da aura ignora uma quantidade de RD igual ao seu Carisma e dentro da aura elas sofrem uma penalidade em rolagens de dano igual ao seu Carisma. <em>Pré-requisito:</em> Herói de Arton.</p><p></p><p>Para o efeito de uso da penalidade em rolagens de dano, o valor deve ser colocado manualmente no efeito de uso temporário e deve ser negativo, por exemplo, se você possuir 5 de carisma, coloque -5.</p>",
-      "unidentified": ""
+      "value": "<blockquote><p>Após tantas lutas, o guardião da realidade enfim compreende que não defende apenas um mundo, mas toda a Criação.</p></blockquote><p>Você projeta uma aura de realidade constante com 9m de raio. Criaturas a sua escolha nessa aura são protegidas dos seguintes efeitos de áreas de Tormenta e de templos de Aharadak (Ameaças de Arton, p. 60): ao entrar nesses locais elas não ficam frustradas e seus itens mágicos encantados não perdem encantos. O aumento de custo de suas habilidades por estar nesses locais diminui em 1 (+0 PM para templos e +1 PM para áreas). Por fim, dano contra criaturas da Tormenta a sua escolha dentro da aura ignora uma quantidade de RD igual ao seu Carisma e dentro da aura elas sofrem uma penalidade em rolagens de dano igual ao seu Carisma. <em>Pré-requisito:</em> Herói de Arton.</p><p></p>",
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Heróis de Arton (pág. 97)",
     "origin": "",
@@ -44,12 +45,24 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Guardião da Realidade"
+    "subtipo": "Guardião da Realidade",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Ignora RD de criaturas da Tormenta dentro da área.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Herói da Realidade: ignora 1 de RD de criatura da Tormenta (clique até o Carisma do guardião)",
       "origin": "Item.YI7UOzYyaInQtZpi",
       "tint": "#ffffff",
       "flags": {
@@ -65,31 +78,32 @@
           "spell": false,
           "consumable": false,
           "items": "",
-          "aumenta": false,
+          "aumenta": true,
           "custo": ""
         }
       },
       "duration": {
         "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/BDUt0Jo.jpeg",
+      "_id": "cWSY0DcVsGbi3xOL",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ignoraRD",
           "mode": 2,
-          "value": "@car",
+          "value": "1",
           "priority": null
         }
       ],
-      "_id": "D0Ymd4lRD0ljwg0n",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": false,
       "statuses": [],
@@ -98,49 +112,45 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!YI7UOzYyaInQtZpi.D0Ymd4lRD0ljwg0n"
+      "_key": "!items.effects!YI7UOzYyaInQtZpi.cWSY0DcVsGbi3xOL"
     },
     {
-      "name": "Penalidade em rolagens de dano para criaturas da Tormenta dentro da área.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Herói da Realidade: penalidade no dano igual ao Carisma do guardião (criatura da Tormenta)",
       "origin": "Item.YI7UOzYyaInQtZpi",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": true,
-          "spell": true,
-          "consumable": true,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "onuse": false,
+          "durationScene": true
         }
       },
       "duration": {
         "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "jSrmzO2xPBmhHrVu",
+      "img": "modules/biblioteca-de-arton/assets/imgur/BDUt0Jo.jpeg",
+      "_id": "SQT9NDlEfzs4RgpS",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.dano.geral",
+          "mode": 2,
+          "value": "@car * -1",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": false,
       "statuses": [],
@@ -149,12 +159,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!YI7UOzYyaInQtZpi.jSrmzO2xPBmhHrVu"
+      "_key": "!items.effects!YI7UOzYyaInQtZpi.SQT9NDlEfzs4RgpS"
     }
   ],
   "sort": 0,

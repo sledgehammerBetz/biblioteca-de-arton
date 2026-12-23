@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p style=\"text-align:justify\">“As botas do suspeito estavam sujas de lama, mas não havia chovido na noite anterior.”</p></blockquote><p style=\"text-align:justify\">Você pode usar Investigação para identificar criaturas (veja Misticismo, em Tormenta20, p. 121) em quaisquer criaturas inteligentes (Int –3 ou maior). Quando identifica uma criatura dessa forma, além das informações recebidas, você pode gastar 2 PM para traçar seu perfil: até o fim da cena, você recebe +1 em testes de perícia e na CD de suas habilidades contra ela para cada poder da distinção que você possui. <br /><em>Pré-requisitos: devoto de Tanna-Toh, Investigador, Mente Analítica.</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 86)",
     "origin": "",
@@ -21,7 +22,7 @@
     "ativacao": {
       "custo": 2,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "free",
       "qtd": "",
       "special": ""
     },
@@ -43,22 +44,106 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Investigação para identificar criatura",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.inve.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Detetive de Tanna-Toh"
+    "subtipo": "Detetive de Tanna-Toh",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Traçar Perfil",
-      "img": "modules/biblioteca-de-arton/assets/imgur/rEQRz4W.png",
-      "origin": "Compendium.distincoes.distincoes.Item.dMLCSJmdMOhOaCfk",
+      "name": "Traçar Perfil: bônus em teste de perícia contra o alvo",
+      "origin": "Item.dMLCSJmdMOhOaCfk",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
           "self": false,
           "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/rEQRz4W.png",
+      "_id": "EG1QWXhOr1yntx7V",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "@Dettannatoh",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!dMLCSJmdMOhOaCfk.EG1QWXhOr1yntx7V"
+    },
+    {
+      "name": "Traçar Perfil: bônus no ataque contra o alvo",
+      "origin": "Item.dMLCSJmdMOhOaCfk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
           "skill": false,
           "ability": false,
           "power": false,
@@ -71,42 +156,157 @@
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/rEQRz4W.png",
+      "_id": "WPezlamPzsQc4bbU",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "system.modificadores.pericias.geral",
+          "key": "ataque",
           "mode": 2,
           "value": "@Dettannatoh",
           "priority": null
         }
       ],
-      "_id": "vy5CBj9lh2goikkn",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": false,
+      "transfer": true,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762531232290,
-        "modifiedTime": 1762908188049,
-        "lastModifiedBy": "kb3DAg2oEyOAvsQI"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!dMLCSJmdMOhOaCfk.vy5CBj9lh2goikkn"
+      "_key": "!items.effects!dMLCSJmdMOhOaCfk.WPezlamPzsQc4bbU"
+    },
+    {
+      "name": "Traçar Perfil: +1 na CD contra o alvo (clique 1 vez por poder da distinção) (poder)",
+      "origin": "Item.dMLCSJmdMOhOaCfk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/rEQRz4W.png",
+      "_id": "oy8uHGKAvV8W4DcR",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!dMLCSJmdMOhOaCfk.oy8uHGKAvV8W4DcR"
+    },
+    {
+      "name": "Traçar Perfil: +1 na CD contra o alvo (clique 1 vez por poder da distinção) (magia)",
+      "origin": "Item.dMLCSJmdMOhOaCfk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/rEQRz4W.png",
+      "_id": "L8UjEh3qxyAezu2a",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!dMLCSJmdMOhOaCfk.L8UjEh3qxyAezu2a"
     }
   ],
   "sort": 0,

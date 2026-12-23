@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">O cano da arma é mais curto, o que diminui sua precisão mas torna mais fácil manuseá-la em corpo a corpo. Quando faz um ataque à distância com a arma contra um oponente adjacente, você causa um dado de dano extra do mesmo tipo. Entretanto, você sofre –2 em testes de ataque contra alvos que não estejam adjacentes.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 110)",
     "origin": "",
@@ -45,13 +46,25 @@
     },
     "rolls": [],
     "tipo": "geral",
-    "subtipo": "Inovação"
+    "subtipo": "Inovação",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Cano Serrado",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.4dUH0IBt5gbBCGfZ",
+      "name": "Cano Serrado: +1 dado de dano (oponente adjacente)",
+      "origin": "Item.4dUH0IBt5gbBCGfZ",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -71,32 +84,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/9D1CQ75.png",
+      "_id": "VoZiUNiQTVtyiIcW",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
-          "mode": 0,
-          "value": "1d1234567890",
-          "priority": null
-        },
-        {
-          "key": "ataque",
           "mode": 2,
-          "value": "-2",
+          "value": "1d",
           "priority": null
         }
       ],
-      "_id": "5F3M90CCAE9Znz6n",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -105,14 +113,70 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762634845689,
-        "modifiedTime": 1762910325560,
-        "lastModifiedBy": "kb3DAg2oEyOAvsQI"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!4dUH0IBt5gbBCGfZ.5F3M90CCAE9Znz6n"
+      "_key": "!items.effects!4dUH0IBt5gbBCGfZ.VoZiUNiQTVtyiIcW"
+    },
+    {
+      "name": "Cano Serrado: –2 no ataque (alvo não adjacente)",
+      "origin": "Item.4dUH0IBt5gbBCGfZ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/9D1CQ75.png",
+      "_id": "LO2xB6rbtLQLfMOP",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4dUH0IBt5gbBCGfZ.LO2xB6rbtLQLfMOP"
     }
   ],
   "sort": 0,

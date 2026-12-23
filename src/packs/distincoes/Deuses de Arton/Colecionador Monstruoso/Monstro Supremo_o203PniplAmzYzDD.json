@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p style=\"text-align:justify\">A fome do colecionador monstruoso não tem fim.</p></blockquote><p style=\"text-align:justify\">Quando usa Forma Selvagem Superior, você recebe o subtipo kaiju e ganha imunidade a efeitos de metabolismo e mentais, medo, metamorfose, paralisia e veneno, e seus ataques ignoram 20 pontos de RD.<br /><em>Pré-requisitos: Forma Selvagem Superior, ter usado Predação Monstruosa em um kaiju.</em></p><p style=\"text-align:justify\"></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 80)",
     "origin": "",
@@ -45,13 +46,25 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Colecionador Monstruoso"
+    "subtipo": "Colecionador Monstruoso",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Monstro Supremo: seus ataques ignoram 20 pontos de RD",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.o203PniplAmzYzDD",
+      "name": "Monstro Supremo: ignora 20 pontos de RD",
+      "origin": "Item.o203PniplAmzYzDD",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -71,32 +84,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "o4o4huKsmbkrT7Rn",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ignoraRD",
           "mode": 2,
           "value": "20",
           "priority": null
-        },
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "-20",
-          "priority": null
         }
       ],
-      "_id": "m9MlO3aF5ZR9vdfV",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -105,47 +113,37 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762529797069,
-        "modifiedTime": 1762529814102,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!o203PniplAmzYzDD.m9MlO3aF5ZR9vdfV"
+      "_key": "!items.effects!o203PniplAmzYzDD.o4o4huKsmbkrT7Rn"
     },
     {
-      "name": "Monstro Supremo (Imunidades)",
-      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
-      "origin": "Compendium.distincoes.distincoes.Item.o203PniplAmzYzDD",
+      "name": "Monstro Supremo: imunidades (ligar em Forma Selvagem Superior)",
+      "origin": "Item.o203PniplAmzYzDD",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "JlpPDqUkkEefO1s6",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.tracos.ic.value",
@@ -184,9 +182,6 @@
           "priority": null
         }
       ],
-      "_id": "6OA6bmZxbaiUETYW",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -195,14 +190,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762529872261,
-        "modifiedTime": 1762529972594,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!o203PniplAmzYzDD.6OA6bmZxbaiUETYW"
+      "_key": "!items.effects!o203PniplAmzYzDD.JlpPDqUkkEefO1s6"
     }
   ],
   "sort": 0,

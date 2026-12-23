@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p style=\"text-align:justify\">Sua transformação é pura monstruosidade.</p></blockquote><p style=\"text-align:justify\">Quando usa Forma Selvagem, para cada 1 PM gasto nessa habilidade você recebe 3 PV temporários.<br /><em>Pré-requisito: Forma Monstruosa.</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 80)",
     "origin": "",
@@ -45,33 +46,45 @@
     },
     "rolls": [
       {
-        "name": "Dano",
+        "name": "PV temporários (1 PM gasto)",
         "key": "dano0",
         "type": "dano",
         "parts": [
           [
             "3",
-            "curatpv"
+            "curatpv",
+            ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
     "tipo": "distincao",
-    "subtipo": "Colecionador Monstruoso"
+    "subtipo": "Colecionador Monstruoso",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Pm Gasto em Forma Selvagem",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.Yknai8TcVH5he8Jr",
+      "name": "Cada PM a mais gasto na Forma Selvagem: +3 PV temporários",
+      "origin": "Item.Yknai8TcVH5he8Jr",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
+          "self": true,
           "attack": false,
           "skill": false,
           "ability": false,
@@ -85,42 +98,41 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "9Zhk87ScHMSP1qr6",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "roll",
+          "value": "3",
           "priority": null
         }
       ],
-      "_id": "75u3IFfFWUJIPsne",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762907030421,
-        "modifiedTime": 1762907038757,
-        "lastModifiedBy": "kb3DAg2oEyOAvsQI"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!Yknai8TcVH5he8Jr.75u3IFfFWUJIPsne"
+      "_key": "!items.effects!Yknai8TcVH5he8Jr.9Zhk87ScHMSP1qr6"
     }
   ],
   "sort": 0,

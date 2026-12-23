@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p style=\"text-align:justify\">Para o sortudo de Nimb, a sorte é uma visita frequente.</p></blockquote><p style=\"text-align:justify\">No início de cada cena, role 1d8. Em um resultado 1, até o fim da cena você pode rolar novamente qualquer teste recém-feito. A cada dois outros poderes da distinção, esse d8 diminui em um passo. <br /><em>Pré-requisitos: Sortudo ou Sorte dos Loucos, devoto de Nimb.</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 126)",
     "origin": "",
@@ -43,9 +44,62 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Início da cena (até um outro poder; 1 = sorte)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d8",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Com dois ou três outros poderes",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d6",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Com quatro ou cinco outros poderes",
+        "key": "formula2",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Sortudo de Nimb"
+    "subtipo": "Sortudo de Nimb",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [],
   "sort": 0,

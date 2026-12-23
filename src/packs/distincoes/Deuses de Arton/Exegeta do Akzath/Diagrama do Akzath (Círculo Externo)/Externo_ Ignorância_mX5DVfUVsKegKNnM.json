@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Quando uma criatura em alcance curto faz um teste de perícia ou usa uma habilidade com CD, você pode gastar 3 PM para impor uma penalidade de –5 nesse teste ou nessa CD (apenas para esse uso).</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 90)",
     "origin": "",
@@ -21,7 +22,7 @@
     "ativacao": {
       "custo": 3,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "reaction",
       "qtd": "",
       "special": ""
     },
@@ -34,7 +35,7 @@
       "units": "",
       "value": 0
     },
-    "alcance": "none",
+    "alcance": "short",
     "area": "",
     "efeito": "",
     "resistencia": {
@@ -45,63 +46,68 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Exegeta do Akzath"
+    "subtipo": "Exegeta do Akzath",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Diagrama: Ignorância",
-      "img": "modules/biblioteca-de-arton/assets/imgur/8QIvY8x.png",
-      "origin": "Compendium.distincoes.distincoes.Item.mX5DVfUVsKegKNnM",
+      "name": "Ignorância: –5 no teste de perícia",
+      "origin": "Item.mX5DVfUVsKegKNnM",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
         "rounds": 1,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "system.pericias.*.bonus",
-          "mode": 2,
-          "value": "-5"
-        }
-      ],
-      "_id": "faQWvkSYVBFFsVO9",
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/8QIvY8x.png",
+      "_id": "TbYI2WuCWfo574qy",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.geral",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        }
+      ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762543776698,
-        "modifiedTime": 1762543844847,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!mX5DVfUVsKegKNnM.faQWvkSYVBFFsVO9"
+      "_key": "!items.effects!mX5DVfUVsKegKNnM.TbYI2WuCWfo574qy"
     }
   ],
   "sort": 0,

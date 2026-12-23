@@ -6,8 +6,9 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Uma de suas armas naturais causa +1d6 pontos de dano de um tipo escolhido ao se transformar, entre ácido, eletricidade, fogo e frio. Você pode escolher esta habilidade outras vezes para armas diferentes.</p><p style=\"text-align:justify\"><span style=\"box-sizing:border-box;user-select:text;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Nota: Para o efeito de uso funcionar corretamente, você deve editá-lo, no caso, pode substituir \"fogo\" pelo tipo que deseja.</span></p>",
-      "unidentified": ""
+      "value": "<p style=\"text-align:justify\">Uma de suas armas naturais causa +1d6 pontos de dano de um tipo escolhido ao se transformar, entre ácido, eletricidade, fogo e frio. Você pode escolher esta habilidade outras vezes para armas diferentes.</p>",
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 81)",
     "origin": "",
@@ -43,13 +44,25 @@
     },
     "rolls": [],
     "tipo": "geral",
-    "subtipo": "Transformação Monstruosa"
+    "subtipo": "Transformação Monstruosa",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
       "name": "Transformação Monstruosa: Órgão Elemental",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.F9WbaWFXXcbWcj21",
+      "origin": "Item.F9WbaWFXXcbWcj21",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -64,24 +77,25 @@
           "spell": false,
           "consumable": false,
           "items": "Forma Selvagem",
-          "aumenta": false,
+          "aumenta": true,
           "custo": "1"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
-      "_id": "8MaVmMkNpA2Mbkm6",
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "lU8gZ5XTbqy76yNh",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -90,19 +104,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762529128722,
-        "modifiedTime": 1762529570016,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!F9WbaWFXXcbWcj21.8MaVmMkNpA2Mbkm6"
+      "_key": "!items.effects!F9WbaWFXXcbWcj21.lU8gZ5XTbqy76yNh"
     },
     {
-      "name": "Órgão Elemental: +1d6 de dano elemental escolhido",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.F9WbaWFXXcbWcj21",
+      "name": "Órgão Elemental: +1d6 de ácido",
+      "origin": "Item.F9WbaWFXXcbWcj21",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -122,26 +133,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "MyjcmVC5UuaRdHlg",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "1d6[fogo]",
+          "value": "1d6[acido]",
           "priority": null
         }
       ],
-      "_id": "xhHBrmBMuq0kGEpM",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -150,14 +162,186 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762529159966,
-        "modifiedTime": 1762529172610,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!F9WbaWFXXcbWcj21.xhHBrmBMuq0kGEpM"
+      "_key": "!items.effects!F9WbaWFXXcbWcj21.MyjcmVC5UuaRdHlg"
+    },
+    {
+      "name": "Órgão Elemental: +1d6 de eletricidade",
+      "origin": "Item.F9WbaWFXXcbWcj21",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "rgek0RemmiXgGA3O",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d6[eletricidade]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!F9WbaWFXXcbWcj21.rgek0RemmiXgGA3O"
+    },
+    {
+      "name": "Órgão Elemental: +1d6 de fogo",
+      "origin": "Item.F9WbaWFXXcbWcj21",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "5L02RXic1WDU0ewd",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d6[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!F9WbaWFXXcbWcj21.5L02RXic1WDU0ewd"
+    },
+    {
+      "name": "Órgão Elemental: +1d6 de frio",
+      "origin": "Item.F9WbaWFXXcbWcj21",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "9IsLmPsIQuaRyM8R",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d6[frio]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!F9WbaWFXXcbWcj21.9IsLmPsIQuaRyM8R"
     }
   ],
   "sort": 0,

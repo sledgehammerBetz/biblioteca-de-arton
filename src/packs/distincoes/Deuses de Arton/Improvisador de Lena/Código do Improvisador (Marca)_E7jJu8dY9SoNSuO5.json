@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p style=\"text-align:justify\">O improvisador aprende como usar materiais ao seu redor para improvisar soluções.</p></blockquote><p style=\"text-align:justify\">Você segue o Código da Paz (p. 116). Além disso, uma vez por cena, pode gastar uma ação de movimento para, a partir de itens do ambiente, improvisar uma ferramenta especial que ocupa 1 espaço. Até o fim da cena, você pode gastar essa ferramenta para receber +2 em um teste de perícia ou para reduzir em –1 PM o custo de uma de suas habilidades.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 104)",
     "origin": "",
@@ -43,13 +44,25 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Improvisador de Lena"
+    "subtipo": "Improvisador de Lena",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Código do Improvisador: Gastar Ferramenta (+2 em um teste de perícia)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.E7jJu8dY9SoNSuO5",
+      "name": "Gastar a ferramenta: +2 em um teste de perícia",
+      "origin": "Item.E7jJu8dY9SoNSuO5",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -69,15 +82,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/407NQ4k.png",
+      "_id": "S3dXppGaVyPlfJk7",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "roll",
@@ -86,9 +103,6 @@
           "priority": null
         }
       ],
-      "_id": "49Z8OIgcXjTk4GQy",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -97,19 +111,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762606327979,
-        "modifiedTime": 1762606335595,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!E7jJu8dY9SoNSuO5.49Z8OIgcXjTk4GQy"
+      "_key": "!items.effects!E7jJu8dY9SoNSuO5.S3dXppGaVyPlfJk7"
     },
     {
-      "name": "Código do Improvisador: Gastar Ferramenta (redução de -1 PM no custo de uma de suas habilidades)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.E7jJu8dY9SoNSuO5",
+      "name": "Gastar a ferramenta: –1 PM em uma habilidade (poder)",
+      "origin": "Item.E7jJu8dY9SoNSuO5",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -129,19 +140,20 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
-      "_id": "EzO8H7QupL36v52m",
+      "img": "modules/biblioteca-de-arton/assets/imgur/407NQ4k.png",
+      "_id": "sSkjLmoN0DuZx5Vf",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -150,14 +162,63 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762606387254,
-        "modifiedTime": 1762606388305,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!E7jJu8dY9SoNSuO5.EzO8H7QupL36v52m"
+      "_key": "!items.effects!E7jJu8dY9SoNSuO5.sSkjLmoN0DuZx5Vf"
+    },
+    {
+      "name": "Gastar a ferramenta: –1 PM em uma habilidade (magia)",
+      "origin": "Item.E7jJu8dY9SoNSuO5",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/407NQ4k.png",
+      "_id": "Y2PJrgwZ78ULqRSW",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!E7jJu8dY9SoNSuO5.Y2PJrgwZ78ULqRSW"
     }
   ],
   "sort": 0,

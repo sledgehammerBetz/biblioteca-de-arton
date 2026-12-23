@@ -6,7 +6,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p>Tão importante quanto não matar seus inimigos é garantir que seus amigos não morram.</p></blockquote><p>Você pode gastar uma ação de movimento e 1 PM para fornecer +2 na Defesa e em testes de resistência a você e todos os aliados adjacentes até o fim da cena. O bônus se encerra para uma criatura se ela causar dano letal. <em>Pré-requisito:</em> Combate Pacífico.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 117)",
     "origin": "",
@@ -44,41 +45,46 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Pacificador"
+    "subtipo": "Pacificador",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Presença do Bem",
-      "img": "icons/equipment/shield/heater-wooden-sword-green.webp",
-      "origin": "Compendium.world.distincoes.Item.I8pZSCKuGVvcCocA",
+      "name": "Presença do Bem: +2 na Defesa e em testes de resistência (1 cena)",
+      "origin": "Item.I8pZSCKuGVvcCocA",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": true
         }
       },
       "duration": {
+        "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/782fYIq.png",
+      "_id": "qKyoYw7wZClBUuJi",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.attributes.defesa.bonus",
@@ -93,9 +99,6 @@
           "priority": null
         }
       ],
-      "_id": "pgdtNNjMy9wnpPvO",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": false,
       "statuses": [],
@@ -104,12 +107,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!I8pZSCKuGVvcCocA.pgdtNNjMy9wnpPvO"
+      "_key": "!items.effects!I8pZSCKuGVvcCocA.qKyoYw7wZClBUuJi"
     }
   ],
   "flags": {},

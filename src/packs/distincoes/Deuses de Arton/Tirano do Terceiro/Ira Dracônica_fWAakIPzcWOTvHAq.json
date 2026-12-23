@@ -6,7 +6,8 @@
   "system": {
     "description": {
       "value": "<p>Os músculos do tirano incham enquanto energia arcana corre em suas veias.</p><hr /><p>Você pode gastar 3 PM para invocar o aspecto combativo de Kallyadranoch até o fim da cena. Você recebe redução de dano 5 e +2 em testes de ataque, rolagens de dano e na CD de seu Sopro Compartilhado e de suas habilidades mágicas. <em>Pré-requisitos:</em> treinado em Luta, Aspecto de Kallyadranoch.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 141)",
     "origin": "",
@@ -18,7 +19,7 @@
     "ativacao": {
       "custo": 3,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "free",
       "qtd": "",
       "special": ""
     },
@@ -42,23 +43,94 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Tirano do Terceiro"
+    "subtipo": "Tirano do Terceiro",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Ira Dracônica",
-      "img": "icons/creatures/eyes/lizard-single-slit-pink.webp",
-      "origin": "Item.pJrQwSti8SKoLba2",
+      "name": "Ira Dracônica: RD 5, +2 no ataque e no dano (1 cena)",
+      "origin": "Item.fWAakIPzcWOTvHAq",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/creatures/eyes/lizard-single-slit-pink.webp",
+      "_id": "loJSm5WKk43YoIee",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.dano.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.dano.geral",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!fWAakIPzcWOTvHAq.loJSm5WKk43YoIee"
+    },
+    {
+      "name": "Ira Dracônica: +2 na CD (Sopro Compartilhado e habilidades mágicas) (poder)",
+      "origin": "Item.fWAakIPzcWOTvHAq",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
           "durationScene": false,
           "self": false,
           "attack": false,
           "skill": false,
           "ability": false,
-          "power": false,
+          "power": true,
           "equipment": false,
           "spell": false,
           "consumable": false,
@@ -68,64 +140,99 @@
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
+      "disabled": true,
+      "img": "icons/creatures/eyes/lizard-single-slit-pink.webp",
+      "_id": "L8CnxHsTx7ZWL7FU",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "system.tracos.resistencias.dano.bonus",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.dano.geral",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.ataque.cac",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.ataque.ad",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.cd",
+          "key": "cd",
           "mode": 2,
           "value": "2",
           "priority": null
         }
       ],
-      "_id": "jdSl9QOO7oz2hhzY",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": false,
+      "transfer": true,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!fWAakIPzcWOTvHAq.jdSl9QOO7oz2hhzY"
+      "_key": "!items.effects!fWAakIPzcWOTvHAq.L8CnxHsTx7ZWL7FU"
+    },
+    {
+      "name": "Ira Dracônica: +2 na CD (Sopro Compartilhado e habilidades mágicas) (magia)",
+      "origin": "Item.fWAakIPzcWOTvHAq",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/creatures/eyes/lizard-single-slit-pink.webp",
+      "_id": "urd350rB1QVzDIb8",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!fWAakIPzcWOTvHAq.urd350rB1QVzDIb8"
     }
   ],
   "flags": {},

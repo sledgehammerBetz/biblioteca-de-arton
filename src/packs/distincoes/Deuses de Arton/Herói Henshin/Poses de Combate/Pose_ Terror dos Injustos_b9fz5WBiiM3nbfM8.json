@@ -6,7 +6,8 @@
   "system": {
     "description": {
       "value": "<p>Qualquer criatura em alcance curto que faça uma ação hostil contra você ou um de seus aliados fica abalada (Von CD Car evita e a criatura não pode mais ser afetada por esta pose por 1 dia).</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 100)",
     "origin": "",
@@ -31,7 +32,7 @@
       "units": "",
       "value": 0
     },
-    "alcance": "self",
+    "alcance": "short",
     "area": "",
     "efeito": "",
     "resistencia": {
@@ -42,55 +43,48 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Herói Henshin"
+    "subtipo": "Herói Henshin",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
       "name": "Abalado",
-      "img": "systems/tormenta20/icons/conditions/abalado.svg",
       "origin": "Item.b9fz5WBiiM3nbfM8",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
           "durationScene": true,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "",
-          "condition": true,
-          "stack": "apavorado",
-          "category": "medo"
+          "condition": true
         }
       },
       "duration": {
         "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [
-        {
-          "key": "system.pericias.*.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        }
-      ],
-      "_id": "EiCMir21A96Xm4NB",
+      "img": "systems/tormenta20/icons/conditions/abalado.svg",
+      "_id": "6Qf8pq8XHmPR0Nm6",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
@@ -101,63 +95,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!b9fz5WBiiM3nbfM8.EiCMir21A96Xm4NB"
-    },
-    {
-      "name": "Terror dos Injustos",
-      "img": "modules/biblioteca-de-arton/assets/imgur/E1jPVFE.jpeg",
-      "origin": "Item.b9fz5WBiiM3nbfM8",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [],
-      "_id": "pvMIZuB6ER6JgrjW",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": false,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.348",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!b9fz5WBiiM3nbfM8.pvMIZuB6ER6JgrjW"
+      "_key": "!items.effects!b9fz5WBiiM3nbfM8.6Qf8pq8XHmPR0Nm6"
     }
   ],
   "sort": 0,

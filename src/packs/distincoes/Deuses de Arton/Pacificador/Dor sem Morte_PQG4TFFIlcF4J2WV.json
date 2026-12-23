@@ -6,7 +6,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p>Você domina técnicas complexas e elaboradas para não matar.</p></blockquote><hr /><p>Quando faz um ataque que causa dano não letal, você pode gastar 1 PM. Se fizer isso e acertar o ataque, o oponente sofre uma condição a sua escolha entre fraco, frustrado ou lento (Fortitude CD For ou Des evita). Para cada poder da distinção que você possui, a CD para resistir a este efeito aumenta em +1. Pré-requisito: Combate Pacífico.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 117)",
     "origin": "",
@@ -18,7 +19,7 @@
     "chatFlavor": "",
     "chatGif": "",
     "ativacao": {
-      "custo": null,
+      "custo": 0,
       "condicao": "",
       "execucao": "passive",
       "qtd": "",
@@ -44,13 +45,25 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Pacificador"
+    "subtipo": "Pacificador",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Dor sem Morte",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.PQG4TFFIlcF4J2WV",
+      "name": "Dor sem Morte: fraco (Fort CD For ou Des evita, +1 na CD por poder da distinção)",
+      "origin": "Item.PQG4TFFIlcF4J2WV",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -70,19 +83,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
-      "_id": "L2WNiiDrF5WtNxkc",
+      "img": "modules/biblioteca-de-arton/assets/imgur/782fYIq.png",
+      "_id": "3ECrOPs11gCJTASv",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "fraco",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -91,116 +112,128 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762911978103,
-        "modifiedTime": 1762911988153,
-        "lastModifiedBy": "kb3DAg2oEyOAvsQI"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!PQG4TFFIlcF4J2WV.L2WNiiDrF5WtNxkc"
+      "_key": "!items.effects!PQG4TFFIlcF4J2WV.3ECrOPs11gCJTASv"
     },
     {
-      "name": "Fraco",
-      "img": "systems/tormenta20/icons/conditions/fraco.svg",
-      "origin": null,
+      "name": "Dor sem Morte: frustrado (Fort CD For ou Des evita, +1 na CD por poder da distinção)",
+      "origin": "Item.PQG4TFFIlcF4J2WV",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
-          "condition": true
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
         }
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "changes": [],
-      "_id": "ZoBSfx0STuuEEKkD",
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/782fYIq.png",
+      "_id": "Mqp2yVixHz45dGzN",
       "type": "base",
       "system": {},
-      "description": "",
-      "transfer": false,
-      "statuses": [
-        "fraco"
+      "changes": [
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "frustrado",
+          "priority": null
+        }
       ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!PQG4TFFIlcF4J2WV.ZoBSfx0STuuEEKkD"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!PQG4TFFIlcF4J2WV.Mqp2yVixHz45dGzN"
     },
     {
-      "name": "Frustrado",
-      "img": "systems/tormenta20/icons/conditions/frustrado.svg",
-      "origin": null,
+      "name": "Dor sem Morte: lento (Fort CD For ou Des evita, +1 na CD por poder da distinção)",
+      "origin": "Item.PQG4TFFIlcF4J2WV",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
-          "condition": true
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
         }
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "changes": [],
-      "_id": "juxurAjMuBKMcRds",
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/782fYIq.png",
+      "_id": "GT4HvjqhoHlmbII5",
       "type": "base",
       "system": {},
-      "description": "",
-      "transfer": false,
-      "statuses": [
-        "frustrado"
-      ],
-      "sort": 0,
-      "_key": "!items.effects!PQG4TFFIlcF4J2WV.juxurAjMuBKMcRds"
-    },
-    {
-      "name": "Lento",
-      "img": "systems/tormenta20/icons/conditions/lento.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
+      "changes": [
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "lento",
+          "priority": null
         }
-      },
-      "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [],
-      "_id": "JoLD5zaqEW17aLup",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": false,
-      "statuses": [
-        "lento"
       ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!PQG4TFFIlcF4J2WV.JoLD5zaqEW17aLup"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!PQG4TFFIlcF4J2WV.GT4HvjqhoHlmbII5"
     }
   ],
   "flags": {},
