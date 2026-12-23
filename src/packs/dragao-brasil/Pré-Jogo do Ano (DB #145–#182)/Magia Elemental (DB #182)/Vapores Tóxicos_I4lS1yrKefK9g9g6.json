@@ -4,8 +4,8 @@
   "img": "systems/tormenta20/icons/poderes/magia.webp",
   "effects": [
     {
-      "name": "Vapores Tóxicos (+1 PM): alvo que falhar fica enjoado",
-      "origin": "Compendium.biblioteca-de-arton.dragao-brasil.Item.I4lS1yrKefK9g9g6",
+      "name": "Vapores Tóxicos: quem falhar na resistência fica enjoado por 1 rodada",
+      "origin": "Item.I4lS1yrKefK9g9g6",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -33,12 +33,19 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "T1JquZuxg8EuvQO6",
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/magia.webp",
+      "_id": "gGfDNNWjBzqP6lUo",
       "type": "base",
       "system": {},
-      "changes": [],
+      "changes": [
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "enjoado",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -47,48 +54,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!I4lS1yrKefK9g9g6.T1JquZuxg8EuvQO6"
-    },
-    {
-      "name": "Enjoado",
-      "img": "systems/tormenta20/icons/conditions/enjoado.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [],
-      "_id": "id3Q39FO99gD1n9Z",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": false,
-      "statuses": [
-        "enjoado"
-      ],
-      "sort": 0,
-      "_key": "!items.effects!I4lS1yrKefK9g9g6.id3Q39FO99gD1n9Z"
+      "_key": "!items.effects!I4lS1yrKefK9g9g6.gGfDNNWjBzqP6lUo"
     }
   ],
   "system": {

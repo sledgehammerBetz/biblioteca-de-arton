@@ -2,7 +2,51 @@
   "name": "Trauma: Estômago Fraco",
   "type": "poder",
   "img": "icons/magic/control/fear-fright-monster-grin-purple-blue.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Enjoado",
+      "origin": "Item.sJKXRCjVmEPUsLaF",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/enjoado.svg",
+      "_id": "adlYTTe3Uj6EAN1O",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "enjoado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!sJKXRCjVmEPUsLaF.adlYTTe3Uj6EAN1O"
+    }
+  ],
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Sempre que vê uma cena de violência, faça Vontade CD 15; se falhar, fica enjoado por 1d4 rodadas.</p><p style=\"text-align:justify\"><em>Regra opcional de Traumas (Berserk): ao ficar com PV negativos, faça Vontade (CD = PV negativos); se falhar, sofra um trauma (role 1d6 ou o mestre escolhe). Limite de traumas: 3 + Sabedoria; acima disso, o personagem deixa a vida de aventuras.</em></p>",
@@ -48,7 +92,34 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Vontade CD 15",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.vont.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Rodadas enjoado",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "complicacao",
     "subtipo": "",
     "origin": "",

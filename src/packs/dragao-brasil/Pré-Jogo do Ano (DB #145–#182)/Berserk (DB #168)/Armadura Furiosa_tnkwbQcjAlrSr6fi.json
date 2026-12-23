@@ -2,7 +2,112 @@
   "name": "Armadura Furiosa",
   "type": "equipamento",
   "img": "icons/equipment/chest/breastplate-layered-leather-studded-black.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Armadura Furiosa: imune a medo e condições mentais",
+      "origin": "Item.tnkwbQcjAlrSr6fi",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/equipment/chest/breastplate-layered-leather-studded-black.webp",
+      "_id": "UUsIikSivRxFSg4Z",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.ic.value",
+          "mode": 2,
+          "value": "medo",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.ic.value",
+          "mode": 2,
+          "value": "mental",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!tnkwbQcjAlrSr6fi.UUsIikSivRxFSg4Z"
+    },
+    {
+      "name": "Armadura Furiosa: rolar de novo o teste em que falhou",
+      "origin": "Item.tnkwbQcjAlrSr6fi",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Fortitude;Reflexos;Vontade",
+          "aumenta": false,
+          "custo": "3"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/chest/breastplate-layered-leather-studded-black.webp",
+      "_id": "CwCV00pDQJx3QoHg",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!tnkwbQcjAlrSr6fi.CwCV00pDQJx3QoHg"
+    }
+  ],
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Imponente armadura de metal preto coberta de espinhos: uma armadura completa reforçada guardiã. Em combate, crava espigões na carne do usuário e o alimenta com adrenalina sobrenatural. O usuário fica imune a condições mentais e de medo e recebe 2 PV temporários por nível de personagem no início de cada turno. Sempre que falha num teste de resistência, pode gastar 3 PM para rolar de novo.</p><p style=\"text-align:justify\">Ao fim de um combate com ela, um personagem com Constituição 4 ou menos (19 ou menos na escala antiga) morre e é consumido pela armadura; com Constituição maior, tem PV e PM reduzidos a zero. Só pode ser removida por <em>Dissipar Magia</em> dentro de uma área de <em>Consagrar</em>.</p><p style=\"text-align:justify\"><em>Item mágico maior.</em></p><p style=\"text-align:justify\"><em>Material de antes do Jogo do Ano (pode usar regras ou nomes antigos).</em></p>",
@@ -32,7 +137,21 @@
       "penalidade": -5,
       "maxAtr": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "PV temporários (início do turno)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "2 * @nivel",
+            "curatpv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "origin": "",
     "tags": [],
     "chatFlavor": "",

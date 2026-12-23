@@ -2,7 +2,66 @@
   "name": "Detetive Arcano",
   "type": "poder",
   "img": "systems/tormenta20/icons/poderes/magia.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Detetive Arcano: +5 contra ilusão avaliada por mais de 1 minuto",
+      "origin": "Item.tOCpXSkIo4FFMp7K",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Fortitude;Reflexos;Vontade",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/magia.webp",
+      "_id": "4nLLIH7XjOOglPCy",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!tOCpXSkIo4FFMp7K.4nLLIH7XjOOglPCy"
+    }
+  ],
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Você foi treinado em investigação de crimes mágicos (como pelo governo de Wynlla ou a milícia de Vectora). Recebe +5 em testes de resistência contra ilusões que tenha avaliado por mais de um minuto e, depois de um minuto de conversa, pode fazer Percepção CD 20 para perceber se uma pessoa está sob efeito de magia de encantamento. Você também aprende uma magia de adivinhação de qualquer círculo que possa lançar. <em>Pré-requisitos:</em> treinado em Investigação, capaz de lançar magias arcanas.</p><p style=\"text-align:justify\"><em>Material de antes do Jogo do Ano (pode usar regras ou nomes antigos).</em></p>",
@@ -48,7 +107,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Percepção (CD 20) para notar encantamento",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.perc.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Magia",
     "origin": "",

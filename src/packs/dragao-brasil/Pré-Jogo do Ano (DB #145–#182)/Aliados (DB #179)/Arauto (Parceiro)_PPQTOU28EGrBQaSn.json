@@ -4,24 +4,13 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "effects": [
     {
-      "name": "Iniciante: +2 perícias",
-      "origin": "Compendium.biblioteca-de-arton.dragao-brasil.Item.PPQTOU28EGrBQaSn",
+      "name": "Qualquer nível: +2 em Diplomacia, Intuição e Nobreza",
+      "origin": "Item.PPQTOU28EGrBQaSn",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "onuse": false,
+          "durationScene": false
         }
       },
       "duration": {
@@ -34,8 +23,8 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "f3epfDlH0CGVInAR",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "n4HtmRhMU5vl28rZ",
       "type": "base",
       "system": {},
       "changes": [
@@ -66,14 +55,121 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!PPQTOU28EGrBQaSn.f3epfDlH0CGVInAR"
+      "_key": "!items.effects!PPQTOU28EGrBQaSn.n4HtmRhMU5vl28rZ"
+    },
+    {
+      "name": "Mestre: +2 em perícia de Carisma (2 PM, até o fim da cena)",
+      "origin": "Item.PPQTOU28EGrBQaSn",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Adestramento;Atuação;Diplomacia;Enganação;Intimidação;Jogatina",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "VcsLwUGmmls24ZyI",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!PPQTOU28EGrBQaSn.VcsLwUGmmls24ZyI"
+    },
+    {
+      "name": "Mestre: ativar o bônus nas perícias de Carisma",
+      "origin": "Item.PPQTOU28EGrBQaSn",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "7spIx5r5CAVfCpv3",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!PPQTOU28EGrBQaSn.7spIx5r5CAVfCpv3"
     }
   ],
   "system": {
@@ -85,7 +181,7 @@
     "source": "Dragão Brasil #179 (pág. 19)",
     "ativacao": {
       "execucao": "passive",
-      "custo": 2,
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""

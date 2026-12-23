@@ -4,20 +4,20 @@
   "img": "systems/tormenta20/icons/poderes/magia.webp",
   "effects": [
     {
-      "name": "Véu do Inverno: 5 PV temporários por carga",
+      "name": "mais uma carga de geada: +5 PV temporários",
       "origin": "Item.4an2oNtBQ0as8kBw",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
+          "self": true,
           "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
           "equipment": false,
-          "spell": true,
+          "spell": false,
           "consumable": false,
           "items": "",
           "aumenta": true,
@@ -25,34 +25,41 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "knpM1Mjbnc8CbKXt",
-      "changes": [],
+      "img": "systems/tormenta20/icons/poderes/magia.webp",
+      "_id": "eTmCeWaeeP3ZbrTn",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!4an2oNtBQ0as8kBw.knpM1Mjbnc8CbKXt"
+      "_key": "!items.effects!4an2oNtBQ0as8kBw.eTmCeWaeeP3ZbrTn"
     }
   ],
   "flags": {},
@@ -101,7 +108,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "PV temporários (1 carga)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "5",
+            "curatpv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Magia",
     "origin": "",

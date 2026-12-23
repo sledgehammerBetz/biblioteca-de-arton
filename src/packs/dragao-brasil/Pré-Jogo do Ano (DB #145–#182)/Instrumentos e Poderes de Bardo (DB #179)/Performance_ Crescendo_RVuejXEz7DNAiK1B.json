@@ -3,7 +3,66 @@
   "name": "Performance: Crescendo",
   "type": "poder",
   "img": "systems/tormenta20/icons/classes/bardo.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Crescendo: +1 dado de dano em ataques e magias",
+      "origin": "Item.RVuejXEz7DNAiK1B",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": true,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/classes/bardo.webp",
+      "_id": "eZwBLyGy7cU4AftO",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!RVuejXEz7DNAiK1B.eZwBLyGy7cU4AftO"
+    }
+  ],
   "folder": "uMsS3LT44iDxAFGS",
   "sort": 0,
   "flags": {},
@@ -52,7 +111,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Atuação (CD 15, +5 por performance já usada na cena)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.atua.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Bardo",
     "chatFlavor": "",

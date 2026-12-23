@@ -3,7 +3,113 @@
   "name": "Apresentação Avassaladora",
   "type": "poder",
   "img": "systems/tormenta20/icons/classes/bardo.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Inspiração +1: –1 em testes de perícia",
+      "origin": "Item.GOpW8ddrJWdV5S5L",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/classes/bardo.webp",
+      "_id": "LJa4vUUtWleYBd9e",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.geral",
+          "mode": 2,
+          "value": "-1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GOpW8ddrJWdV5S5L.LJa4vUUtWleYBd9e"
+    },
+    {
+      "name": "+1 no bônus de Inspiração (penalidade maior)",
+      "origin": "Item.GOpW8ddrJWdV5S5L",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/classes/bardo.webp",
+      "_id": "RHWDPjYSAleBKS29",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.geral",
+          "mode": 2,
+          "value": "-1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GOpW8ddrJWdV5S5L.RHWDPjYSAleBKS29"
+    }
+  ],
   "folder": "uMsS3LT44iDxAFGS",
   "sort": 0,
   "flags": {},
@@ -48,11 +154,25 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
-      "txt": ""
+      "txt": "Vontade evita (CD igual ao teste de Atuação)"
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Atuação",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.atua.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Bardo",
     "chatFlavor": "",

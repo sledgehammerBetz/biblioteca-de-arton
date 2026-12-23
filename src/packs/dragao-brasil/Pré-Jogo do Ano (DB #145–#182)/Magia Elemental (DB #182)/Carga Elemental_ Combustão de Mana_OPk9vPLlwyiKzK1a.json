@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/poderes/magia.webp",
   "effects": [
     {
-      "name": "Combustão de Mana: +1 dado de fogo por carga",
+      "name": "Combustão de Mana: +1d6 de fogo por carga (magia com d6)",
       "origin": "Item.OPk9vPLlwyiKzK1a",
       "tint": "#ffffff",
       "flags": {
@@ -25,41 +25,99 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "65qXMD6YHkytJCAN",
+      "img": "systems/tormenta20/icons/poderes/magia.webp",
+      "_id": "FDGmGofT7zbsMmGi",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "1d6",
+          "value": "1d6[fogo]",
           "priority": null
         }
       ],
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
+      "_key": "!items.effects!OPk9vPLlwyiKzK1a.FDGmGofT7zbsMmGi"
+    },
+    {
+      "name": "Combustão de Mana: +1d8 de fogo por carga (magia com d8)",
+      "origin": "Item.OPk9vPLlwyiKzK1a",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/magia.webp",
+      "_id": "o8bEJeRAomnKc0Al",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d8[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!OPk9vPLlwyiKzK1a.65qXMD6YHkytJCAN"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!OPk9vPLlwyiKzK1a.o8bEJeRAomnKc0Al"
     }
   ],
   "flags": {},
