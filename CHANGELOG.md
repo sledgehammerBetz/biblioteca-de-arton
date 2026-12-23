@@ -4,6 +4,15 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Heróis de Arton, categoria Treinador (23/12)**: terceira categoria da revisão PDF por PDF. Os 66 itens de herois-de-arton › Classes › Treinador foram lidos contra as págs. 16 a 21 do livro; 35 mudaram e 1 saiu:
+  - **Saiu**: Comandos Distantes da pasta Truques. O livro só tem o poder de treinador (pasta Poderes), que continua.
+  - **Texto e nome**: Tipo: Morto-Vivo tinha o texto do Construto; Mascote: Ossinho virou Mascote: Ossinhos; Mascote explica as regras e tem links para os 8 mascotes; Melhor Amigo tem links para a ficha e os 5 tipos.
+  - **Números**: Espírito com Carisma 1 (dava 2); Anatomia Humanoide dá mesmo a proficiência com armaduras leves; Domador Lendário rola todos os dados em d12 (rolava 1d12) e cobra +2 PM só ao usar; Domador Cativante soma o Carisma; Treinamento Marcial sobe com o patamar (+2 a +5); a metade do nível na Defesa do amigo é arredondada para baixo (Treinamento Defensivo completa o nível inteiro); Amigo Divino cobra 2 PM; Bicho Preguiça cobra 1 PM e rola o ataque e o dano da garra; Sopro mostra a CD de Carisma.
+  - **Testes de Adestramento no cartão**: Domar Criatura, Comando Defensivo e Veterinário de Campo (este já como cura).
+  - **Botões no cartão do chat** (selecione o melhor amigo e clique): Carisma do treinador em Direcionar, em Direcionamento Marcial (dano) e na Defesa (item Melhor Amigo); aumento de tamanho da Sincronia Perfeita; forma incorpórea e energias positiva e negativa do Espírito (os dois bônus vão para o treinador).
+  - **Opções ao usar**: Comandos Distantes (alcance médio), Reanimação Sombria (+3 PM por patamar), tipo de dano do Sopro, dano maior das armas naturais em Amigão.
+  - **Ligar quando valer**: escalada e natação de Deslocamento Especial, proficiências de Treinamento Marcial com Anatomia Humanoide, +2 em Atletismo de Veloz.
+- **Ficou de fora (de propósito)** em Treinador: Cura Acelerada de Amigo Divino, PM gastos para controlar a criatura rendida (dependem do ND), divisão do dano de Amigo Protetor, melhor resultado de Proteção Fraterna, limite de parceiros, ações extras. O Sopro deve ficar na ficha do treinador, porque usa os PM e o Carisma dele.
 - **Heróis de Arton, categoria Classes Variantes (23/12)**: segunda categoria da revisão PDF por PDF. Os 129 itens de herois-de-arton › Classes Variantes foram lidos contra as págs. 22 a 45 do livro; 70 mudaram e 4 entraram:
   - **Itens novos**: Façanha Atlética (Atleta; a opção estava perdida dentro de Poderio Muscular). Casca Grossa (Atleta), Esquiva Sagaz (Duelista) e Instinto Selvagem (Machado de Pedra): as versões do sistema contam o nível da classe básica e davam +0 para quem só tem a classe variante; estas contam o nível da variante.
   - **Efeitos trocados**: Necropotência repetia os bônus de Necrologia (dobrava Cura, Fortitude e CD); Escola de Duelo: Tiro tinha o dano da Escola Clássica (agora dá a proficiência com armas de fogo); Grunhidos tinha os efeitos da Fúria.

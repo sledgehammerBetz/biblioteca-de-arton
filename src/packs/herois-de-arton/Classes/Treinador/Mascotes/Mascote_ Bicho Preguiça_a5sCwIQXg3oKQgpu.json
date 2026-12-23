@@ -10,8 +10,8 @@
     },
     "source": "T20 - Heróis de Arton (pág. 19)",
     "ativacao": {
-      "execucao": "",
-      "custo": 0,
+      "execucao": "free",
+      "custo": 1,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -29,7 +29,42 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+          [
+            "1d20",
+            ""
+          ],
+          [
+            "luta",
+            ""
+          ],
+          [
+            "",
+            ""
+          ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+      },
+      {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6+@for",
+            "corte"
+          ]
+        ],
+        "adaptavel": "",
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Treinador",
     "origin": "",
@@ -39,59 +74,7 @@
     "chatGif": "",
     "automationtags": []
   },
-  "effects": [
-    {
-      "name": "Bicho Preguiça: ataque extra de garra.",
-      "origin": "Item.a5sCwIQXg3oKQgpu",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "1"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "0CeMo4RdvOBjz5J0",
-      "type": "base",
-      "system": {},
-      "changes": [],
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.345",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!a5sCwIQXg3oKQgpu.0CeMo4RdvOBjz5J0"
-    }
-  ],
+  "effects": [],
   "flags": {},
   "_stats": {
     "compendiumSource": null,
