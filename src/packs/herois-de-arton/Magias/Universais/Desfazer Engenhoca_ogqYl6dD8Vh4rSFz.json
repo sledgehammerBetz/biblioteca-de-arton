@@ -9,7 +9,7 @@
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 252)",
+    "source": "T20 - Heróis de Arton (pág. 253)",
     "ativacao": {
       "execucao": "action",
       "custo": 3,
@@ -40,8 +40,8 @@
     },
     "efeito": "",
     "alcance": "medium",
-    "alvo": "esfera com 3m de raio ou 1 criatura ou engenhoca",
-    "area": "",
+    "alvo": "1 criatura ou engenhoca",
+    "area": "esfera com 3m de raio",
     "resistencia": {
       "pericia": "",
       "atributo": "",
@@ -50,22 +50,12 @@
     },
     "rolls": [
       {
-        "name": "Teste de Misticismo",
-        "key": "ataque0",
-        "type": "ataque",
+        "name": "Misticismo (dissipar)",
+        "key": "formula0",
+        "type": "formula",
         "parts": [
           [
-            "1d20",
-            "",
-            ""
-          ],
-          [
-            "mist",
-            "",
-            ""
-          ],
-          [
-            "",
+            "1d20 + @pericias.mist.value",
             "",
             ""
           ]
@@ -149,7 +139,7 @@
       "_key": "!items.effects!ogqYl6dD8Vh4rSFz.RcqUiCAXGiJ84uXo"
     },
     {
-      "name": "além do normal, a magia ignora qualquer efeito ativo gerado por\nengenhocas (por exemplo, um Campo Antimagia).",
+      "name": "além do normal, a magia ignora qualquer efeito ativo gerado por engenhocas (por exemplo, um Campo Antimagia).",
       "origin": "Item.ogqYl6dD8Vh4rSFz",
       "tint": "#ffffff",
       "flags": {
@@ -241,12 +231,6 @@
           "key": "area",
           "mode": 5,
           "value": "esfera com 9m de raio",
-          "priority": 0
-        },
-        {
-          "key": "efeito",
-          "mode": 5,
-          "value": "disjunção",
           "priority": 0
         }
       ],

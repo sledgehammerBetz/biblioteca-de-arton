@@ -48,7 +48,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Cura ao chegar a 0 PV (aprimoramento)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "30",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "uni",
     "circulo": "3",
     "preparada": false,
@@ -159,7 +173,14 @@
       "_id": "TxbxR5bfWLs7thzh",
       "type": "base",
       "system": {},
-      "changes": [],
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": false,
       "statuses": [],
@@ -229,6 +250,59 @@
         "exportSource": null
       },
       "_key": "!items.effects!73MBJ2genGdtZXIX.QQziRKnvp3Uw9RqQ"
+    },
+    {
+      "name": "Coração Imortal: fortificação 100% e imunidade a sangramento",
+      "origin": "Item.73MBJ2genGdtZXIX",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/life/heart-cross-strong-purple-orange.webp",
+      "_id": "V3yNJLPMUJ1743HM",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.ic.custom",
+          "mode": 2,
+          "value": "Fortificação 100%",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.ic.value",
+          "mode": 2,
+          "value": "sangrando",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!73MBJ2genGdtZXIX.V3yNJLPMUJ1743HM"
     }
   ],
   "sort": 500000,
