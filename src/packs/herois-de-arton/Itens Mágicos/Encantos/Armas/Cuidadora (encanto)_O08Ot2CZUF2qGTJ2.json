@@ -4,14 +4,184 @@
   "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\"><strong>Encanto para armas.</strong> Esta arma acumula a energia de ataques falhos para protegê-lo. Quando você erra um ataque, recebe +2 na Defesa por 1 rodada. Uma vez por rodada, quando sofre dano, você pode gastar 2 PM para receber RD 10 contra esse dano.</p><p style=\"text-align:justify\"><em>Novo encanto. Aplica-se a um item mágico como os encantos do livro básico (conta como um encanto no preço do item).</em></p>",
+      "value": "<p style=\"text-align:justify\"><strong>Encanto para armas.</strong> Esta arma acumula a energia de ataques falhos para protegê-lo. Quando você erra um ataque, recebe +2 na Defesa por 1 rodada. Uma vez por rodada, quando sofre dano, você pode gastar 2 PM para receber RD 10 contra esse dano.</p><p style=\"text-align:justify\"><em>Novo encanto. Aplica-se a um item mágico como os encantos do livro básico (conta como um encanto no preço do item).</em></p><p style=\"text-align:justify\"><em>A quantidade 100 serve só para o botão de usar não acabar.</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 256)",
-    "tipo": "material"
+    "equipado": false,
+    "equipado2": {
+      "slot": 0,
+      "type": ""
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 100,
+    "preco": 0,
+    "pv": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "rd": 0,
+    "ativacao": {
+      "execucao": "",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "material",
+    "uses": {
+      "autoDestroy": false
+    },
+    "origin": "",
+    "chatFlavor": "",
+    "subtipo": "",
+    "tags": [],
+    "chatGif": "",
+    "upgrades": {
+      "melhoria1": "",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": "",
+      "encanto1": "",
+      "encanto2": "",
+      "encanto3": ""
+    },
+    "melhorias": {},
+    "encantos": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Cuidadora: errou o ataque, +2 na Defesa por 1 rodada",
+      "origin": "Item.O08Ot2CZUF2qGTJ2",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
+      "_id": "4k6ML5BlKzvwJMFd",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!O08Ot2CZUF2qGTJ2.4k6ML5BlKzvwJMFd"
+    },
+    {
+      "name": "Cuidadora: RD 10 contra o dano sofrido (2 PM, 1 vez por rodada)",
+      "origin": "Item.O08Ot2CZUF2qGTJ2",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
+      "_id": "t6F6jbvES2vX5sV4",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.dano.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!O08Ot2CZUF2qGTJ2.t6F6jbvES2vX5sV4"
+    }
+  ],
   "folder": "aH0vXNejA7kXhzZb",
   "sort": 0,
   "flags": {},

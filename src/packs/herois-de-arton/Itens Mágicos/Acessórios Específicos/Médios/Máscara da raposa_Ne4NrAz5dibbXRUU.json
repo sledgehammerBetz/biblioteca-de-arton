@@ -6,7 +6,7 @@
   "img": "icons/equipment/head/mask-carved-gargoyle-grey.webp",
   "system": {
     "description": {
-      "value": "<p>Esta máscara de marfim ornada com linhas em vermelho vivo é muitas vezes vista em representações recentes de Hyninn. Usando-a, você parece estar em vários lugares, e em nenhum. Você pode lançar <em>Imagem Espelhada</em> (se já puder lançar essa magia, pode lançá-la como uma ação de movimento e seu custo diminui em –1 PM)</p>",
+      "value": "<p>Esta máscara de marfim ornada com linhas em vermelho vivo é muitas vezes vista em representações recentes de Hyninn. Usando-a, você parece estar em vários lugares, e em nenhum. Você pode lançar <em>@UUID[Compendium.tormenta20.magias.Item.secWy6zyYamo3Xnx]{Imagem Espelhada}</em> (se já puder lançar essa magia, pode lançá-la como uma ação de movimento e seu custo diminui em –1 PM).</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 267)",
@@ -57,7 +57,66 @@
     },
     "tipo": "acessorio"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Já conhece Imagem Espelhada: –1 PM e ação de movimento",
+      "origin": "Item.Ne4NrAz5dibbXRUU",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Imagem Espelhada",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/head/mask-carved-gargoyle-grey.webp",
+      "_id": "YDPlpX2QUwYAr09R",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "execucao",
+          "mode": 5,
+          "value": "movimento",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Ne4NrAz5dibbXRUU.YDPlpX2QUwYAr09R"
+    }
+  ],
   "sort": 106250,
   "ownership": {
     "default": 0

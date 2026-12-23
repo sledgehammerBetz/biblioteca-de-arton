@@ -27,9 +27,9 @@
     },
     "rd": 0,
     "ativacao": {
-      "custo": 0,
+      "custo": 2,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "reaction",
       "qtd": "",
       "special": ""
     },
@@ -44,7 +44,21 @@
       "encanto3": ""
     },
     "enableAutoUpgrades": true,
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Cura (luz), ao chegar a 0 PV ou menos",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "2d8+2",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "equipado": false,
     "equipado2": {
       "slot": 0,
@@ -59,7 +73,7 @@
   },
   "effects": [
     {
-      "name": "Bracelete do Coração Vivaz",
+      "name": "Bracelete do Coração Vivaz: +10 PV (após 1 dia de uso)",
       "img": "icons/equipment/wrist/bracer-ornate-gold-purple.webp",
       "origin": "Item.HYBExPFChZ1NjoX4",
       "tint": "#ffffff",
@@ -109,58 +123,6 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!HYBExPFChZ1NjoX4.B7VxDDtydgVnThIB"
-    },
-    {
-      "name": "Bracelete do Coração Vivaz",
-      "img": "icons/equipment/wrist/bracer-ornate-gold-purple.webp",
-      "origin": "Item.HYBExPFChZ1NjoX4",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null
-      },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.attributes.pv.bonus.total",
-          "mode": 2,
-          "value": "10"
-        }
-      ],
-      "_id": "x2IQd6vg50eaIsIX",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.348",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!HYBExPFChZ1NjoX4.x2IQd6vg50eaIsIX"
     }
   ],
   "sort": 0,

@@ -5,7 +5,7 @@
   "img": "icons/weapons/wands/wand-gem-violet.webp",
   "system": {
     "description": {
-      "value": "<p>Este <em>cajado arcano glacial</em> é feito de coral azul e conchas. Você recebe deslocamento de natação 9m (se já possui deslocamento de natação, ele aumenta em +3m). Além disso, você pode gastar uma ação de movimento e 2 PM para conjurar um redemoinho que empurra todos os inimigos adjacentes 4,5m para longe de você (Ref CD Int evita)</p><p></p><p><strong>Encantos:</strong> <em>Glacial</em></p>",
+      "value": "<p>Este <em>cajado arcano glacial</em> é feito de coral azul e conchas. Você recebe deslocamento de natação 9m (se já possui deslocamento de natação, ele aumenta em +3m). Além disso, você pode gastar uma ação de movimento e 2 PM para conjurar um redemoinho que empurra todos os inimigos adjacentes 4,5m para longe de você (Ref CD Int evita).</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 262)",
@@ -26,9 +26,9 @@
     },
     "rd": 0,
     "ativacao": {
-      "custo": 0,
+      "custo": 2,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "move",
       "qtd": "",
       "special": ""
     },
@@ -58,9 +58,8 @@
   },
   "effects": [
     {
-      "name": "Cajado das Marés",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.8OPYKXm5D9sxU449",
+      "name": "Cajado arcano: +1 na CD (magias arcanas)",
+      "origin": "Item.vDIVhnMYSFo7IbkK",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -80,26 +79,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
+      "disabled": true,
+      "img": "icons/weapons/wands/wand-gem-violet.webp",
+      "_id": "bcmj5WoFamEZ0Qzj",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "system.attributes.cd",
+          "key": "cd",
           "mode": 2,
           "value": "1",
           "priority": null
         }
       ],
-      "_id": "ONq7y0gwkkisUmbJ",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -108,21 +108,20 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!vDIVhnMYSFo7IbkK.ONq7y0gwkkisUmbJ"
+      "_key": "!items.effects!vDIVhnMYSFo7IbkK.bcmj5WoFamEZ0Qzj"
     },
     {
-      "name": "Cajado das Marés",
-      "img": "icons/weapons/wands/wand-gem-violet.webp",
-      "origin": "Item.8OPYKXm5D9sxU449",
+      "name": "Glacial: +1 dado de dano de frio e alvos vulneráveis por 1 rodada",
+      "origin": "Item.vDIVhnMYSFo7IbkK",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
           "self": false,
           "attack": false,
@@ -130,7 +129,7 @@
           "ability": false,
           "power": false,
           "equipment": false,
-          "spell": false,
+          "spell": true,
           "consumable": false,
           "items": "",
           "aumenta": false,
@@ -138,15 +137,72 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/wands/wand-gem-violet.webp",
+      "_id": "8ceSGYmHGhwC1rsC",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d",
+          "priority": null
+        },
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "vulneravel",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vDIVhnMYSFo7IbkK.8ceSGYmHGhwC1rsC"
+    },
+    {
+      "name": "Cajado das Marés: natação 9m",
+      "origin": "Item.vDIVhnMYSFo7IbkK",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/weapons/wands/wand-gem-violet.webp",
+      "_id": "GfXuOmw45GMzauO9",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.attributes.movement.swim.base",
@@ -155,9 +211,6 @@
           "priority": null
         }
       ],
-      "_id": "uwmfjbL7v3SMLp7M",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -166,13 +219,59 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "lastModifiedBy": "G5EaYf87n6aQWlD8",
-        "modifiedTime": 1759500282187
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!vDIVhnMYSFo7IbkK.uwmfjbL7v3SMLp7M"
+      "_key": "!items.effects!vDIVhnMYSFo7IbkK.GfXuOmw45GMzauO9"
+    },
+    {
+      "name": "Cajado das Marés: +3m de natação (se já tem natação)",
+      "origin": "Item.vDIVhnMYSFo7IbkK",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/wands/wand-gem-violet.webp",
+      "_id": "1ofxS0HVDj9MBIof",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.swim.bonus",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vDIVhnMYSFo7IbkK.1ofxS0HVDj9MBIof"
     }
   ],
   "flags": {},

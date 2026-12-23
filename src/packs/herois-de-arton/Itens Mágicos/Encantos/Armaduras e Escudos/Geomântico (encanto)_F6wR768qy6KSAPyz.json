@@ -4,14 +4,202 @@
   "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\"><strong>Encanto para armaduras e escudos.</strong> Você recebe redução de dano 10/ impacto e fortificação 25%. Além disso, você pode lançar a magia Controlar Terra (CD Car). Caso já conheça essa magia, o custo para lançá-la diminui em -1 PM.</p><p style=\"text-align:justify\"><em>Novo encanto. Aplica-se a um item mágico como os encantos do livro básico (conta como um encanto no preço do item).</em></p>",
+      "value": "<p style=\"text-align:justify\"><strong>Encanto para armaduras e escudos.</strong> Você recebe redução de dano 10/impacto e fortificação 25%. Além disso, você pode lançar a magia @UUID[Compendium.tormenta20.magias.Item.Zi46sKpwydfQdIJt]{Controlar Terra} (CD Car). Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM.</p><p style=\"text-align:justify\"><em>Novo encanto. Aplica-se a um item mágico como os encantos do livro básico (conta como um encanto no preço do item).</em></p><p style=\"text-align:justify\"><em>A quantidade 100 serve só para o botão de usar não acabar.</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 259)",
-    "tipo": "material"
+    "equipado": false,
+    "equipado2": {
+      "slot": 0,
+      "type": ""
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 100,
+    "preco": 0,
+    "pv": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "rd": 0,
+    "ativacao": {
+      "execucao": "",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [
+      {
+        "name": "Fortificação 25% (25 ou menos ignora o crítico ou ataque furtivo)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d100",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "material",
+    "uses": {
+      "autoDestroy": false
+    },
+    "origin": "",
+    "chatFlavor": "",
+    "subtipo": "",
+    "tags": [],
+    "chatGif": "",
+    "upgrades": {
+      "melhoria1": "",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": "",
+      "encanto1": "",
+      "encanto2": "",
+      "encanto3": ""
+    },
+    "melhorias": {},
+    "encantos": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Geomântico: redução de impacto 10",
+      "origin": "Item.F6wR768qy6KSAPyz",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
+      "_id": "CIhrZHkSKIt9WotD",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.impacto.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!F6wR768qy6KSAPyz.CIhrZHkSKIt9WotD"
+    },
+    {
+      "name": "Já conhece a magia: –1 PM em Controlar Terra",
+      "origin": "Item.F6wR768qy6KSAPyz",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Controlar Terra",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
+      "_id": "cUQ5SHUUNY1G3Bpz",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!F6wR768qy6KSAPyz.cUQ5SHUUNY1G3Bpz"
+    }
+  ],
   "folder": "EbxGbtVKtj95SC5c",
   "sort": 0,
   "flags": {},

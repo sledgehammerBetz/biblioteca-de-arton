@@ -1,5 +1,5 @@
 {
-  "folder": "iGhsT6mLySZ7nItm",
+  "folder": "68PZKqA7dN0RPWSk",
   "name": "Florete do Vendaval",
   "type": "arma",
   "_id": "8HH0NH5SOZKJaaJx",
@@ -27,9 +27,9 @@
     },
     "rd": 0,
     "ativacao": {
-      "custo": 3,
+      "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -98,7 +98,7 @@
       "type": "hand"
     },
     "tipoUso": "sim",
-    "proficiencia": "simples",
+    "proficiencia": "marcial",
     "proposito": "corpo-a-corpo",
     "empunhadura": "uma",
     "criticoM": 17,
@@ -116,16 +116,15 @@
   },
   "effects": [
     {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.8HH0NH5SOZKJaaJx",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.8HH0NH5SOZKJaaJx",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -138,15 +137,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
+      "disabled": false,
+      "img": "icons/weapons/swords/shortsword-guard-green.webp",
+      "_id": "mCMDYQiZrF71WFJo",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -161,36 +164,30 @@
           "priority": null
         }
       ],
-      "_id": "clU4SozcrFntmmXt",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759433101313,
-        "modifiedTime": 1759433115158,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!8HH0NH5SOZKJaaJx.clU4SozcrFntmmXt"
+      "_key": "!items.effects!8HH0NH5SOZKJaaJx.mCMDYQiZrF71WFJo"
     },
     {
-      "name": "Florete do Vendaval",
-      "img": "icons/weapons/swords/shortsword-guard-green.webp",
-      "origin": "Compendium.world.herois-de-arton.Item.8HH0NH5SOZKJaaJx",
+      "name": "Vendaval: voo 12m por 2 rodadas (use o botão)",
+      "origin": "Item.8HH0NH5SOZKJaaJx",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
-          "self": false,
+          "self": true,
           "attack": false,
           "skill": false,
           "ability": false,
@@ -200,36 +197,24 @@
           "consumable": false,
           "items": "",
           "aumenta": false,
-          "custo": ""
+          "custo": "3"
         }
       },
       "duration": {
-        "rounds": 2,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.movement.fly.base",
-          "mode": 5,
-          "value": "12",
-          "priority": null
-        }
-      ],
-      "_id": "OATNxzaxvRbzjug8",
+      "disabled": true,
+      "img": "icons/weapons/swords/shortsword-guard-green.webp",
+      "_id": "M4iyzvZkmKfSpVCE",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [],
@@ -238,14 +223,106 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759433157544,
-        "modifiedTime": 1759433166659,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!8HH0NH5SOZKJaaJx.OATNxzaxvRbzjug8"
+      "_key": "!items.effects!8HH0NH5SOZKJaaJx.M4iyzvZkmKfSpVCE"
+    },
+    {
+      "name": "Vendaval: voo 12m por 2 rodadas",
+      "origin": "Item.8HH0NH5SOZKJaaJx",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 2,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/swords/shortsword-guard-green.webp",
+      "_id": "t1hSQvALM4VL4CUy",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.fly.base",
+          "mode": 4,
+          "value": "12",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!8HH0NH5SOZKJaaJx.t1hSQvALM4VL4CUy"
+    },
+    {
+      "name": "Vendaval: +5 na Defesa contra ataques à distância (use ao ser alvo)",
+      "origin": "Item.8HH0NH5SOZKJaaJx",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/swords/shortsword-guard-green.webp",
+      "_id": "XaB5lDFKFLEJKt9R",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!8HH0NH5SOZKJaaJx.XaB5lDFKFLEJKt9R"
     }
   ],
   "sort": 0,

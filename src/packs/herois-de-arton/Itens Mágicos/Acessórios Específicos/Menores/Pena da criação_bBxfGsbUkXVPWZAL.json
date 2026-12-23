@@ -6,7 +6,7 @@
   "img": "icons/commodities/biological/wing-bird-white.webp",
   "system": {
     "description": {
-      "value": "<p>Esta pena, que brilha em tom roxo escuro, pertencia a um malafex — tipo de corvo mágico sagrado de Nimb. Conta como instrumentos de Ofício (escriba) aprimorado. Uma vez por cena, você pode gastar uma ação completa para desenhar um monstro em um pergaminho ou outra superfície que aceite tinta. Faça um teste de Ofício (escriba) com CD 10. Se passar, você lança o efeito básico de Conjurar Monstro sem gastar PM. Para cada 5 pontos pelos quais o resultado do teste exceder a CD, você recebe +1 PM para gastar em aprimoramentos. Você pode usar esse efeito mesmo sem ser treinado no Ofício apropriado (mas talvez o monstro invocado seja um pouco… esquisito).</p>",
+      "value": "<p>Esta pena, que brilha em tom roxo escuro, pertencia a um malafex — tipo de corvo mágico sagrado de Nimb. Conta como instrumentos de Ofício (escriba) aprimorado. Uma vez por cena, você pode gastar uma ação completa para desenhar um monstro em um pergaminho ou outra superfície que aceite tinta. Faça um teste de Ofício (escriba) com CD 10. Se passar, você lança o efeito básico de @UUID[Compendium.tormenta20.magias.Item.X89YrsleSF5Ulsa1]{Conjurar Monstro} sem gastar PM. Para cada 5 pontos pelos quais o resultado do teste exceder a CD, você recebe +1 PM para gastar em aprimoramentos. Você pode usar esse efeito mesmo sem ser treinado no Ofício apropriado (mas talvez o monstro invocado seja um pouco… esquisito).</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 268)",
@@ -29,7 +29,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "full",
       "qtd": "",
       "special": ""
     },
@@ -46,27 +46,16 @@
     "enableAutoUpgrades": true,
     "rolls": [
       {
-        "name": "Desenhar monstro",
-        "key": "ataque0",
-        "type": "ataque",
+        "name": "Ofício (escriba) CD 10, +1 PM de aprimoramento para cada 5 acima",
+        "key": "formula0",
+        "type": "formula",
         "parts": [
           [
-            "1d20",
-            "",
-            ""
-          ],
-          [
-            "alfa",
-            "",
-            ""
-          ],
-          [
-            "",
+            "1d20 + @pericias.alfa.value",
             "",
             ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
@@ -84,7 +73,7 @@
   },
   "effects": [
     {
-      "name": "Pena da criação",
+      "name": "Pena da Criação: instrumento aprimorado, +1 em Ofício (escriba)",
       "img": "systems/tormenta20/icons/svg/armor-vest.svg",
       "origin": "Item.bBxfGsbUkXVPWZAL",
       "tint": "#ffffff",
@@ -140,6 +129,57 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!bBxfGsbUkXVPWZAL.gxp1YOkjeV3Z60La"
+    },
+    {
+      "name": "Pena da Criação: Conjurar Monstro sem gastar PM",
+      "origin": "Item.bBxfGsbUkXVPWZAL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Conjurar Monstro",
+          "aumenta": false,
+          "custo": "Truque"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/biological/wing-bird-white.webp",
+      "_id": "wVTEU0Ns4NW7qmaf",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!bBxfGsbUkXVPWZAL.wVTEU0Ns4NW7qmaf"
     }
   ],
   "sort": 1200000,

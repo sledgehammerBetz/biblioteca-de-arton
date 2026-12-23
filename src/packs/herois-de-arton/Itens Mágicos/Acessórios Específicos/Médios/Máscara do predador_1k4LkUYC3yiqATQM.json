@@ -6,7 +6,7 @@
   "img": "icons/equipment/head/mask-tiger-silver.webp",
   "system": {
     "description": {
-      "value": "<p>Esta máscara metálica rústica amplifica os sentidos do caçador, facilitando o rastreio de sua presa. Você recebe +5 em testes de Investigação para procurar e em testes de Sobrevivência para rastrear. Você também recebe a habilidade <strong>Marca da Presa</strong> do caçador. Se já a possui, o custo para usá-la diminui em –1 PM (essa redução não conta para suas habilidades baseadas no total de PM gastos em Marca da Presa).</p>",
+      "value": "<p>Esta máscara metálica rústica amplifica os sentidos do caçador, facilitando o rastreio de sua presa. Você recebe +5 em testes de Investigação para procurar e em testes de Sobrevivência para rastrear. Você também recebe a habilidade <strong>@UUID[Compendium.tormenta20.poderes.Item.KCcnANguX0TehmNR]{Marca da Presa}</strong> do caçador. Se já a possui, o custo para usá-la diminui em –1 PM (essa redução não conta para suas habilidades baseadas no total de PM gastos em Marca da Presa).</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 267)",
@@ -59,8 +59,7 @@
   },
   "effects": [
     {
-      "name": "+5 para Procurar",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Máscara do Predador: +5 para procurar",
       "origin": "Item.1k4LkUYC3yiqATQM",
       "tint": "#ffffff",
       "flags": {
@@ -69,38 +68,39 @@
           "durationScene": false,
           "self": false,
           "attack": false,
-          "skill": false,
+          "skill": true,
           "ability": false,
           "power": false,
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Investigação",
           "aumenta": false,
           "custo": ""
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/equipment/head/mask-tiger-silver.webp",
+      "_id": "P91JH0Si6mCZhtPb",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "system.pericias.inve.bonus",
+          "key": "roll",
           "mode": 2,
           "value": "5",
           "priority": null
         }
       ],
-      "_id": "RZmtP52YCdfjJaRj",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -109,16 +109,73 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!1k4LkUYC3yiqATQM.RZmtP52YCdfjJaRj"
+      "_key": "!items.effects!1k4LkUYC3yiqATQM.P91JH0Si6mCZhtPb"
     },
     {
-      "name": "+5 para Rastrear",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Máscara do Predador: +5 para rastrear",
+      "origin": "Item.1k4LkUYC3yiqATQM",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Sobrevivência",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/head/mask-tiger-silver.webp",
+      "_id": "wMbDYVMroWeA1Aj4",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1k4LkUYC3yiqATQM.wMbDYVMroWeA1Aj4"
+    },
+    {
+      "name": "Já tem Marca da Presa: –1 PM",
       "origin": "Item.1k4LkUYC3yiqATQM",
       "tint": "#ffffff",
       "flags": {
@@ -129,30 +186,30 @@
           "attack": false,
           "skill": false,
           "ability": false,
-          "power": false,
+          "power": true,
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Marca da Presa",
           "aumenta": false,
-          "custo": ""
+          "custo": "-1"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "system.pericias.sobr.bonus",
-          "mode": 2,
-          "value": "5"
-        }
-      ],
-      "_id": "xw6Lb3hWVKNS9wKU",
+      "img": "icons/equipment/head/mask-tiger-silver.webp",
+      "_id": "dpMhwwUnIUho2H5T",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -161,12 +218,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!1k4LkUYC3yiqATQM.xw6Lb3hWVKNS9wKU"
+      "_key": "!items.effects!1k4LkUYC3yiqATQM.dpMhwwUnIUho2H5T"
     }
   ],
   "sort": 103125,

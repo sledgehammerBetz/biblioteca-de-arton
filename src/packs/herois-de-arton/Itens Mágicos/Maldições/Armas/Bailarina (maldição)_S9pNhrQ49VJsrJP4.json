@@ -4,14 +4,151 @@
   "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\"><strong>Maldição de arma.</strong> Apesar de soar como \"dançarina\", não se assemelha em nada com esse poderoso encanto. A arma causa uma compulsão irresistível por dançar. Sempre que você quiser se mover em combate, precisa passar em um teste de Atuação (CD 10 + seu nível). Isso representa os passos de dança que você realiza ao bailar pelo campo de batalha. Se não passar no teste, você não consegue se mover. Além disso, seu deslocamento é diminuído à metade (pois você dá dois passinhos para a frente e um passinho para trás).</p>",
+      "value": "<p style=\"text-align:justify\"><strong>Maldição de arma.</strong> Apesar de soar como \"dançarina\", não se assemelha em nada com esse poderoso encanto. A arma causa uma compulsão irresistível por dançar. Sempre que você quiser se mover em combate, precisa passar em um teste de Atuação (CD 10 + seu nível). Isso representa os passos de dança que você realiza ao bailar pelo campo de batalha. Se não passar no teste, você não consegue se mover. Além disso, seu deslocamento é diminuído à metade (pois você dá dois passinhos para a frente e um passinho para trás).</p><p style=\"text-align:justify\"><em>A quantidade 100 serve só para o botão de usar não acabar.</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 271)",
-    "tipo": "material"
+    "equipado": false,
+    "equipado2": {
+      "slot": 0,
+      "type": ""
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 100,
+    "preco": 0,
+    "pv": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "rd": 0,
+    "ativacao": {
+      "execucao": "",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [
+      {
+        "name": "Atuação (CD 10 + seu nível)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.atua.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "material",
+    "uses": {
+      "autoDestroy": false
+    },
+    "origin": "",
+    "chatFlavor": "",
+    "subtipo": "",
+    "tags": [],
+    "chatGif": "",
+    "upgrades": {
+      "melhoria1": "",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": "",
+      "encanto1": "",
+      "encanto2": "",
+      "encanto3": ""
+    },
+    "melhorias": {},
+    "encantos": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Bailarina: deslocamento pela metade",
+      "origin": "Item.S9pNhrQ49VJsrJP4",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
+      "_id": "QPbfzN818aWSHDlZ",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.*.base",
+          "mode": 1,
+          "value": "0.5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!S9pNhrQ49VJsrJP4.QPbfzN818aWSHDlZ"
+    }
+  ],
   "folder": "coQCKueEbJBucaOz",
   "sort": 0,
   "flags": {},

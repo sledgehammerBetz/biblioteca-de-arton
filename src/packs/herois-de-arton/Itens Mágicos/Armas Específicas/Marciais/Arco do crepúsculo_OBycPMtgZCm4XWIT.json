@@ -1,12 +1,12 @@
 {
-  "folder": "iGhsT6mLySZ7nItm",
+  "folder": "68PZKqA7dN0RPWSk",
   "name": "Arco do crepúsculo",
   "type": "arma",
   "_id": "OBycPMtgZCm4XWIT",
   "img": "icons/weapons/bows/shortbow-recurve-blue.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Um <em>arco longo formidável</em> que muda de cor conforme o sol se põe. Quando ataca com esta arma, você pode gastar 1 PM. Se fizer isso e acertar o ataque, o alvo fica ofuscado por 1d4 rodadas.</p>",
+      "value": "<p style=\"text-align:justify\">Um <em>arco longo formidável</em> que muda de cor conforme o sol se põe. Quando ataca com esta arma, você pode gastar 1 PM. Se fizer isso e acertar o ataque, o alvo fica ofuscado por [[/r 1d4]] rodadas.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 257)",
@@ -27,9 +27,9 @@
     },
     "rd": 0,
     "ativacao": {
-      "custo": 1,
+      "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -83,7 +83,7 @@
             "perfuracao"
           ],
           [
-            "padrao",
+            "@for",
             ""
           ]
         ],
@@ -98,7 +98,7 @@
       "type": "hand"
     },
     "tipoUso": "sim",
-    "proficiencia": "simples",
+    "proficiencia": "marcial",
     "proposito": "disparo",
     "empunhadura": "duas",
     "criticoM": 20,
@@ -116,16 +116,15 @@
   },
   "effects": [
     {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.OBycPMtgZCm4XWIT",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.OBycPMtgZCm4XWIT",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
           "self": true,
-          "attack": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -138,15 +137,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
+      "disabled": false,
+      "img": "icons/weapons/bows/shortbow-recurve-blue.webp",
+      "_id": "E9GhQJvbZdDYrD9P",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -161,59 +164,78 @@
           "priority": null
         }
       ],
-      "_id": "UtGQajJtKgJL8wls",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759430697133,
-        "modifiedTime": 1759430732642,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!OBycPMtgZCm4XWIT.UtGQajJtKgJL8wls"
+      "_key": "!items.effects!OBycPMtgZCm4XWIT.E9GhQJvbZdDYrD9P"
     },
     {
-      "name": "Ofuscado",
-      "img": "systems/tormenta20/icons/conditions/ofuscado.svg",
-      "origin": null,
+      "name": "Se acertar: alvo ofuscado por 1d4 rodadas",
+      "origin": "Item.OBycPMtgZCm4XWIT",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
-          "condition": true
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
         }
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "changes": [],
-      "_id": "lVEoRcx0bQg8726k",
+      "disabled": true,
+      "img": "icons/weapons/bows/shortbow-recurve-blue.webp",
+      "_id": "SmQlBy7xSNuKfq06",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "ofuscado",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": false,
-      "statuses": [
-        "ofuscado"
-      ],
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!OBycPMtgZCm4XWIT.lVEoRcx0bQg8726k"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!OBycPMtgZCm4XWIT.SmQlBy7xSNuKfq06"
     }
   ],
   "sort": 0,

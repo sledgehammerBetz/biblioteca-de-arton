@@ -5,7 +5,7 @@
   "img": "icons/equipment/shield/heater-wooden-boss-brown.webp",
   "system": {
     "description": {
-      "value": "<p>Feito de rocha vulcânica e gravado com runas de magma, este <em>escudo pesado guardião</em> fornece redução de fogo 10 e permite que você lance Explosão de Chamas como uma ação de movimento (Ref CD Car; se já puder lançar essa magia, sua área é dobrada).</p><p></p><p><strong>Encantos:</strong> <em>Defensor, Guardião</em></p>",
+      "value": "<p>Feito de rocha vulcânica e gravado com runas de magma, este <em>escudo pesado guardião</em> fornece redução de fogo 10 e permite que você lance @UUID[Compendium.tormenta20.magias.Item.PXR8dRhDk8Z0mtck]{Explosão de Chamas} como uma ação de movimento (Ref CD Car; se já puder lançar essa magia, sua área é dobrada).</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 260)",
@@ -38,8 +38,8 @@
       "melhoria3": "",
       "melhoria4": "",
       "material": "",
-      "encanto1": "",
-      "encanto2": "",
+      "encanto1": "defending",
+      "encanto2": "guardian",
       "encanto3": ""
     },
     "enableAutoUpgrades": true,
@@ -58,7 +58,7 @@
   },
   "effects": [
     {
-      "name": "Escudo da Ira Vulcânica",
+      "name": "Escudo da Ira Vulcânica: redução de fogo 10",
       "img": "icons/equipment/shield/heater-wooden-boss-brown.webp",
       "origin": "Item.7zvrIzywCuzx3y82",
       "tint": "#ffffff",
@@ -115,6 +115,115 @@
         "modifiedTime": 1759499984869
       },
       "_key": "!items.effects!vVtZEIkreifUktb5.7OiwAICI7PZNSU7I"
+    },
+    {
+      "name": "Explosão de Chamas como ação de movimento",
+      "origin": "Item.vVtZEIkreifUktb5",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Explosão de Chamas",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/shield/heater-wooden-boss-brown.webp",
+      "_id": "ZAkDkGd3l4mdKdYt",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "execucao",
+          "mode": 5,
+          "value": "movimento",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vVtZEIkreifUktb5.ZAkDkGd3l4mdKdYt"
+    },
+    {
+      "name": "Já conhece Explosão de Chamas: área dobrada",
+      "origin": "Item.vVtZEIkreifUktb5",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Explosão de Chamas",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/shield/heater-wooden-boss-brown.webp",
+      "_id": "6uw1SdSg8uZVXeUV",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vVtZEIkreifUktb5.6uw1SdSg8uZVXeUV"
     }
   ],
   "flags": {},

@@ -27,9 +27,9 @@
     },
     "rd": 0,
     "ativacao": {
-      "custo": 2,
+      "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -80,10 +80,10 @@
         "parts": [
           [
             "1d6",
-            "dano"
+            "perfuracao"
           ],
           [
-            "padrao",
+            "",
             ""
           ]
         ],
@@ -116,48 +116,95 @@
   },
   "effects": [
     {
-      "name": "Sombrio",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.YljHxz9TEXWOjUZ3",
+      "name": "Se acertar: alvo cego por 1 rodada (Fort CD Des evita)",
+      "origin": "Item.YljHxz9TEXWOjUZ3",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
+          "self": true,
           "attack": false,
-          "skill": true,
+          "skill": false,
           "ability": false,
           "power": false,
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "Furtividade",
+          "items": "",
           "aumenta": false,
-          "custo": ""
+          "custo": "2"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/weapons/bows/longbow-recurve-skull-brown.webp",
+      "_id": "wnEvtFnS71uFjxmg",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "roll",
+          "key": "condicao",
+          "mode": 0,
+          "value": "cego",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!YljHxz9TEXWOjUZ3.wnEvtFnS71uFjxmg"
+    },
+    {
+      "name": "Sombria: +2 em Furtividade",
+      "origin": "Item.YljHxz9TEXWOjUZ3",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/bows/longbow-recurve-skull-brown.webp",
+      "_id": "zKeOSgJgqa5iUszy",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.furt.bonus",
           "mode": 2,
           "value": "2",
           "priority": null
         }
       ],
-      "_id": "T091R3JLqVotEnAt",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -166,48 +213,63 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759430510086,
-        "modifiedTime": 1759430547220,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!YljHxz9TEXWOjUZ3.T091R3JLqVotEnAt"
+      "_key": "!items.effects!YljHxz9TEXWOjUZ3.zKeOSgJgqa5iUszy"
     },
     {
-      "name": "Cego",
-      "img": "systems/tormenta20/icons/conditions/cego.svg",
-      "origin": null,
+      "name": "Sombria: –1 PM em Escuridão (se já conhece a magia)",
+      "origin": "Item.YljHxz9TEXWOjUZ3",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
-          "condition": true
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Escuridão",
+          "aumenta": false,
+          "custo": "-1"
         }
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "changes": [],
-      "_id": "g09nvJyu4OpYq3CJ",
+      "disabled": true,
+      "img": "icons/weapons/bows/longbow-recurve-skull-brown.webp",
+      "_id": "e1O6wEEZLGbn8bUR",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
-      "transfer": false,
-      "statuses": [
-        "cego"
-      ],
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!YljHxz9TEXWOjUZ3.g09nvJyu4OpYq3CJ"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!YljHxz9TEXWOjUZ3.e1O6wEEZLGbn8bUR"
     }
   ],
   "sort": 0,

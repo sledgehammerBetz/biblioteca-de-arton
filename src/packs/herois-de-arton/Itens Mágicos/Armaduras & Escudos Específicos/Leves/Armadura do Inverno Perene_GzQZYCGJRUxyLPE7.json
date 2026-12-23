@@ -6,7 +6,7 @@
   "img": "icons/equipment/chest/breastplate-purple.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Esta <em>couraça defensora gélida de gelo eterno</em> é coberta por névoa gelada. Quando você usa a habilidade ativada do encanto gélido, recebe 20 PV (em vez de 10). Além disso, pode lançar Área Escorregadia (CD Sab) como uma ação de movimento — o efeito assume a forma de uma fina camada de gelo escorregadio. Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM.</p>",
+      "value": "<p style=\"text-align:justify\">Esta <em>couraça defensora gélida de gelo eterno</em> é coberta por névoa gelada. Quando você usa a habilidade ativada do encanto gélido, recebe 20 PV (em vez de 10). Além disso, pode lançar @UUID[Compendium.tormenta20.magias.Item.nJsZgECVcjg9jwCz]{Área Escorregadia} (CD Sab) como uma ação de movimento — o efeito assume a forma de uma fina camada de gelo escorregadio. Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 259)",
@@ -27,9 +27,9 @@
     },
     "rd": 0,
     "ativacao": {
-      "custo": 0,
+      "custo": 2,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "move",
       "qtd": "",
       "special": ""
     },
@@ -59,7 +59,7 @@
   },
   "effects": [
     {
-      "name": "Armadura do Inverno Perene",
+      "name": "Defensora e Gélida: +2 na Defesa, redução de frio 10",
       "img": "icons/equipment/chest/breastplate-purple.webp",
       "origin": "Compendium.world.herois-de-arton.Item.GzQZYCGJRUxyLPE7",
       "tint": "#ffffff",
@@ -118,7 +118,7 @@
       "_key": "!items.effects!GzQZYCGJRUxyLPE7.R9wAST44N0uT8Wzq"
     },
     {
-      "name": "Armadura do Inverno Perene",
+      "name": "Gelo eterno: redução de fogo 5",
       "img": "icons/equipment/chest/breastplate-purple.webp",
       "origin": "Compendium.world.herois-de-arton.Item.GzQZYCGJRUxyLPE7",
       "tint": "#ffffff",
@@ -170,6 +170,162 @@
         "lastModifiedBy": "G5EaYf87n6aQWlD8"
       },
       "_key": "!items.effects!GzQZYCGJRUxyLPE7.xY4SR7JlFGk3E9zL"
+    },
+    {
+      "name": "Gélida (ação de movimento, 2 PM): 20 PV temporários",
+      "origin": "Item.GzQZYCGJRUxyLPE7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/equipment/chest/breastplate-purple.webp",
+      "_id": "jXwFhmycksJdhZaq",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pv.temp",
+          "mode": 2,
+          "value": "20",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GzQZYCGJRUxyLPE7.jXwFhmycksJdhZaq"
+    },
+    {
+      "name": "Área Escorregadia como ação de movimento",
+      "origin": "Item.GzQZYCGJRUxyLPE7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Área Escorregadia",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/chest/breastplate-purple.webp",
+      "_id": "KMixsU6uQpIBVCJq",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "execucao",
+          "mode": 5,
+          "value": "movimento",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GzQZYCGJRUxyLPE7.KMixsU6uQpIBVCJq"
+    },
+    {
+      "name": "Já conhece a magia: –1 PM em Área Escorregadia",
+      "origin": "Item.GzQZYCGJRUxyLPE7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Área Escorregadia",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/chest/breastplate-purple.webp",
+      "_id": "PORfLuOdhQAofELq",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GzQZYCGJRUxyLPE7.PORfLuOdhQAofELq"
     }
   ],
   "sort": 300000,

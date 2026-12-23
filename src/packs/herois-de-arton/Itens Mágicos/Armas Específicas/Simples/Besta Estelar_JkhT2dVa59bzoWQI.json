@@ -6,7 +6,7 @@
   "img": "icons/weapons/crossbows/crossbow-golden-bolt.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Incrustada com gemas que brilham como estrelas, esta é uma <em>besta leve cravejada de gemas formidável</em>. Você pode gastar 3 PM para disparar um projétil mágico que não causa dano, mas emite luzes coloridas, deixando inimigos em um raio de 9m do ponto de impacto fascinados por 1d4 rodadas (Von CD Des evita).</p>",
+      "value": "<p style=\"text-align:justify\">Incrustada com gemas que brilham como estrelas, esta é uma <em>besta leve cravejada de gemas formidável</em>. Você pode gastar 3 PM para disparar um projétil mágico que não causa dano, mas emite luzes coloridas, deixando inimigos em um raio de 9m do ponto de impacto fascinados por [[/r 1d4]] rodadas (Von CD Des evita).</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 257)",
@@ -27,9 +27,9 @@
     },
     "rd": 0,
     "ativacao": {
-      "custo": 3,
+      "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -177,16 +177,15 @@
       "_key": "!items.effects!JkhT2dVa59bzoWQI.V2fj21ZSSDN7xjJU"
     },
     {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.JkhT2dVa59bzoWQI",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.JkhT2dVa59bzoWQI",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -199,15 +198,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
+      "disabled": false,
+      "img": "icons/weapons/crossbows/crossbow-golden-bolt.webp",
+      "_id": "eFg22KXUuZrgiJOk",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -222,59 +225,78 @@
           "priority": null
         }
       ],
-      "_id": "xSrJ8J22CY3vssrE",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759431129765,
-        "modifiedTime": 1759431140643,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!JkhT2dVa59bzoWQI.xSrJ8J22CY3vssrE"
+      "_key": "!items.effects!JkhT2dVa59bzoWQI.eFg22KXUuZrgiJOk"
     },
     {
-      "name": "Fascinado",
-      "img": "systems/tormenta20/icons/conditions/fascinado.svg",
-      "origin": null,
+      "name": "Projétil mágico: sem dano, inimigos a até 9m do impacto fascinados por 1d4 rodadas (Von CD Des evita)",
+      "origin": "Item.JkhT2dVa59bzoWQI",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
-          "condition": true
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "3"
         }
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "changes": [],
-      "_id": "9UY46NBWIVpWPKMU",
+      "disabled": true,
+      "img": "icons/weapons/crossbows/crossbow-golden-bolt.webp",
+      "_id": "i9t3S2PUS8I3nbGH",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "fascinado",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": false,
-      "statuses": [
-        "fascinado"
-      ],
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!JkhT2dVa59bzoWQI.9UY46NBWIVpWPKMU"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!JkhT2dVa59bzoWQI.i9t3S2PUS8I3nbGH"
     }
   ],
   "sort": 0,

@@ -6,7 +6,7 @@
   "img": "icons/commodities/gems/gem-faceted-round-black.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Este amuleto de cristal translúcido é preso a uma corrente de prata e brilha quando exposto à luz. Você recebe resistência a ilusões +5 e pode lançar <em>Visão Mística</em>. Caso já conheça essa magia, pode lançá-la como uma ação livre.</p>",
+      "value": "<p style=\"text-align:justify\">Este amuleto de cristal translúcido é preso a uma corrente de prata e brilha quando exposto à luz. Você recebe resistência a ilusões +5 e pode lançar <em>@UUID[Compendium.tormenta20.magias.Item.GDlkTth7oEnb5d0Y]{Visão Mística}</em>. Caso já conheça essa magia, pode lançá-la como uma ação livre.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 263)",
@@ -59,7 +59,7 @@
   },
   "effects": [
     {
-      "name": "Resistência a Ilusões +5",
+      "name": "Amuleto da Visão Etérea: resistência a ilusões +5",
       "img": "icons/svg/upgrade.svg",
       "origin": "Item.za88hmYM5TNRMnST",
       "tint": "#ffffff",
@@ -115,6 +115,64 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!za88hmYM5TNRMnST.W6992h4PJS3KAV4G"
+    },
+    {
+      "name": "Já conhece Visão Mística: lança como ação livre",
+      "origin": "Item.za88hmYM5TNRMnST",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Visão Mística",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/gems/gem-faceted-round-black.webp",
+      "_id": "ip108OfCKYGFZnV5",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "execucao",
+          "mode": 5,
+          "value": "livre",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!za88hmYM5TNRMnST.ip108OfCKYGFZnV5"
     }
   ],
   "sort": 400000,

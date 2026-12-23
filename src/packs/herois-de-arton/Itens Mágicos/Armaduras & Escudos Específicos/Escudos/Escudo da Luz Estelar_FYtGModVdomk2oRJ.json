@@ -5,7 +5,7 @@
   "img": "icons/equipment/shield/targe-steel-blue.webp",
   "system": {
     "description": {
-      "value": "<p>Este <em>escudo leve defensor</em> parece feito de cristal e brilha com a luz das estrelas. Você recebe +5 em Percepção. Além disso, pode lançar Luz e usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um arcanista de seu nível (CD Int). Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM</p><p></p><p><strong>Encantos: </strong><em>Defensor</em></p>",
+      "value": "<p>Este <em>escudo leve defensor</em> parece feito de cristal e brilha com a luz das estrelas. Você recebe +5 em Percepção. Além disso, pode lançar @UUID[Compendium.tormenta20.magias.Item.eJcIYwz9CthoWZs4]{Luz} e usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um arcanista de seu nível (CD Int). Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 260)",
@@ -58,7 +58,7 @@
   },
   "effects": [
     {
-      "name": "Escudo da Luz Estelar",
+      "name": "Escudo da Luz Estelar: +5 em Percepção",
       "img": "icons/equipment/shield/targe-steel-blue.webp",
       "origin": "Item.DBkWwDbTknOBEDdb",
       "tint": "#ffffff",
@@ -115,6 +115,57 @@
         "modifiedTime": 1759500037444
       },
       "_key": "!items.effects!FYtGModVdomk2oRJ.kWRlHDicj2k0uBdg"
+    },
+    {
+      "name": "Já conhece a magia: –1 PM em Luz",
+      "origin": "Item.FYtGModVdomk2oRJ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Luz",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/shield/targe-steel-blue.webp",
+      "_id": "lmThlQrN0QjzM86y",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!FYtGModVdomk2oRJ.lmThlQrN0QjzM86y"
     }
   ],
   "flags": {},

@@ -6,7 +6,7 @@
   "img": "icons/equipment/neck/amulet-engraved-wood-blue.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Este cristal azul claro é muito frio ao toque, parecendo emitir uma aura gélida. Se estiver empunhando o cristal, você pode lançar <em>Raio Polar</em> (CD Int ou Car; se já puder lançar essa magia, seus dados de dano aumentam em um passo). Deixado em um aposento fechado e pequeno (equivalente a no máximo uma área de 9m de raio), faz com que seu interior se torne muito frio (abaixo de –10ºC).</p>",
+      "value": "<p style=\"text-align:justify\">Este cristal azul claro é muito frio ao toque, parecendo emitir uma aura gélida. Se estiver empunhando o cristal, você pode lançar <em>@UUID[Compendium.tormenta20.magias.Item.KQTBh5aVCqDUSpvr]{Raio Polar}</em> (CD Int ou Car; se já puder lançar essa magia, seus dados de dano aumentam em um passo). Deixado em um aposento fechado e pequeno (equivalente a no máximo uma área de 9m de raio), faz com que seu interior se torne muito frio (abaixo de –10ºC).</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 266)",
@@ -48,7 +48,7 @@
     "equipado": false,
     "equipado2": {
       "slot": 0,
-      "type": "body"
+      "type": "hand"
     },
     "armadura": {
       "maxAtr": 0,
@@ -57,7 +57,66 @@
     },
     "tipo": "acessorio"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Já conhece Raio Polar: +1 passo nos dados de dano",
+      "origin": "Item.zAZkH2ZmMx7ZK6LK",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Raio Polar",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/neck/amulet-engraved-wood-blue.webp",
+      "_id": "CH49CBWjZ1FlZyyX",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "passos",
+          "mode": 0,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!zAZkH2ZmMx7ZK6LK.CH49CBWjZ1FlZyyX"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

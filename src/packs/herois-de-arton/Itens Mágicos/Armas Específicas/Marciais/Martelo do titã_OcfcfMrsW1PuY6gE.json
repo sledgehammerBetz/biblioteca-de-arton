@@ -29,7 +29,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -83,7 +83,7 @@
             "impacto"
           ],
           [
-            "padrao",
+            "@for",
             ""
           ]
         ],
@@ -116,16 +116,15 @@
   },
   "effects": [
     {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.OcfcfMrsW1PuY6gE",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.OcfcfMrsW1PuY6gE",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -138,15 +137,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/weapons/hammers/shorthammer-embossed-white.webp",
+      "_id": "d2THcQWE4n0UyYUL",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -161,25 +164,71 @@
           "priority": null
         }
       ],
-      "_id": "1OcqfAFk1dx6Gv4S",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759435807559,
-        "modifiedTime": 1759435820856,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!OcfcfMrsW1PuY6gE.1OcqfAFk1dx6Gv4S"
+      "_key": "!items.effects!OcfcfMrsW1PuY6gE.d2THcQWE4n0UyYUL"
+    },
+    {
+      "name": "Em acerto crítico: empurra o alvo 6m para trás",
+      "origin": "Item.OcfcfMrsW1PuY6gE",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/hammers/shorthammer-embossed-white.webp",
+      "_id": "DnmESqUh8xWlRgfk",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!OcfcfMrsW1PuY6gE.DnmESqUh8xWlRgfk"
     }
   ],
   "sort": 0,

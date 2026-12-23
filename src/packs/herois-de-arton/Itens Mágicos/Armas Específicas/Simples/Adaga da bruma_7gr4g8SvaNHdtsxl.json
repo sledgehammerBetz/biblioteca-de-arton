@@ -27,9 +27,9 @@
     },
     "rd": 0,
     "ativacao": {
-      "custo": 2,
+      "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -39,7 +39,7 @@
       "target": "",
       "type": ""
     },
-    "alcance": "",
+    "alcance": "short",
     "upgrades": {
       "melhoria1": "",
       "melhoria2": "",
@@ -101,7 +101,7 @@
     "proficiencia": "simples",
     "proposito": "corpo-a-corpo",
     "empunhadura": "leve",
-    "criticoM": 20,
+    "criticoM": 19,
     "criticoX": 2,
     "propriedades": {
       "ada": false,
@@ -116,9 +116,8 @@
   },
   "effects": [
     {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.7gr4g8SvaNHdtsxl",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.7gr4g8SvaNHdtsxl",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -138,15 +137,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/weapons/daggers/dagger-blue.webp",
+      "_id": "ThbQqSZ7sfLBRipj",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -161,59 +164,78 @@
           "priority": null
         }
       ],
-      "_id": "xcWp5361S4juxpZF",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759429739752,
-        "modifiedTime": 1759440725061,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!7gr4g8SvaNHdtsxl.xcWp5361S4juxpZF"
+      "_key": "!items.effects!7gr4g8SvaNHdtsxl.ThbQqSZ7sfLBRipj"
     },
     {
-      "name": "Invisível",
-      "img": "icons/svg/invisible.svg",
-      "origin": null,
+      "name": "Se acertar: você fica invisível por 1 rodada",
+      "origin": "Item.7gr4g8SvaNHdtsxl",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
-          "condition": true
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
         }
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "changes": [],
-      "_id": "h6zfny1g5EEuPSRM",
+      "disabled": true,
+      "img": "icons/weapons/daggers/dagger-blue.webp",
+      "_id": "BsTEfxVr7iOpeEEI",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "invisivel",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": false,
-      "statuses": [
-        "invisivel"
-      ],
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!7gr4g8SvaNHdtsxl.h6zfny1g5EEuPSRM"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!7gr4g8SvaNHdtsxl.BsTEfxVr7iOpeEEI"
     }
   ],
   "sort": 0,
