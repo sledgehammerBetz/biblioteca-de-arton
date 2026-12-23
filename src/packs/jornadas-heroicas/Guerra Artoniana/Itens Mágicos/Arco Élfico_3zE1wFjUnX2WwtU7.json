@@ -3,7 +3,194 @@
   "name": "Arco Élfico",
   "type": "arma",
   "img": "systems/tormenta20/icons/itens/equipamentos/arco-longo.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Arco Élfico: soma a Inteligência no dano",
+      "origin": "Item.3zE1wFjUnX2WwtU7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/equipamentos/arco-longo.webp",
+      "_id": "A1h0F7Y1y4HLUOhl",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "@int",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!3zE1wFjUnX2WwtU7.A1h0F7Y1y4HLUOhl"
+    },
+    {
+      "name": "Arco Élfico: já soma Inteligência por outra habilidade, +2 no dano",
+      "origin": "Item.3zE1wFjUnX2WwtU7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/equipamentos/arco-longo.webp",
+      "_id": "Ao9h8q2Cnpgx7egC",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!3zE1wFjUnX2WwtU7.Ao9h8q2Cnpgx7egC"
+    },
+    {
+      "name": "Corpo a corpo: 1d6 de impacto (crítico x2), usa Luta no lugar de Pontaria",
+      "origin": "Item.3zE1wFjUnX2WwtU7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/equipamentos/arco-longo.webp",
+      "_id": "9uUx60DBHky3ZcNG",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "@pericias.luta.value - @pericias.pont.value",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "1d6",
+          "priority": null
+        },
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "impacto",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!3zE1wFjUnX2WwtU7.9uUx60DBHky3ZcNG"
+    }
+  ],
   "folder": "C3amYY0pidPSBoyD",
   "sort": 0,
   "flags": {},
@@ -62,6 +249,7 @@
           ],
           [
             "@for",
+            "",
             ""
           ]
         ],
@@ -99,7 +287,7 @@
       "lancinating": false
     },
     "ativacao": {
-      "custo": null,
+      "custo": 0,
       "condicao": "",
       "execucao": "",
       "qtd": "",

@@ -34,7 +34,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -49,11 +49,6 @@
           [
             "2d12",
             "perfuracao",
-            ""
-          ],
-          [
-            "",
-            "",
             ""
           ]
         ],
@@ -76,20 +71,54 @@
       "encanto3": ""
     },
     "enableAutoUpgrades": true,
-    "alcance": "medio",
-    "tipoUso": "sim"
+    "alcance": "medium",
+    "tipoUso": "sim",
+    "propriedades": {
+      "ada": false,
+      "agi": false,
+      "alo": false,
+      "dup": false,
+      "ver": false,
+      "adaptavel": false,
+      "agil": false,
+      "alongada": false,
+      "arremesso": false,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": false,
+      "des": false,
+      "hib": false
+    },
+    "ativacao": {
+      "execucao": "",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "encantos": {},
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "size": "normal"
   },
   "effects": [
     {
-      "name": "Artefato de Cross: +10 no ataque, desbalanceada (−2)",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.6lr4ogOVH81u97mg",
+      "name": "+10 no ataque, desbalanceada (–2)",
+      "origin": "Item.6lr4ogOVH81u97mg",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -111,8 +140,8 @@
         "startTurn": null
       },
       "disabled": false,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "LyAuIl0zoMYBkd8B",
+      "img": "icons/weapons/guns/gun-blunderbuss-gold.webp",
+      "_id": "T5Sl23o6pDIs0Gvr",
       "type": "base",
       "system": {},
       "changes": [
@@ -124,10 +153,77 @@
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!6lr4ogOVH81u97mg.LyAuIl0zoMYBkd8B"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!6lr4ogOVH81u97mg.T5Sl23o6pDIs0Gvr"
+    },
+    {
+      "name": "Acerto: +1d12 para cada 2 pontos acima da Defesa",
+      "origin": "Item.6lr4ogOVH81u97mg",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/guns/gun-blunderbuss-gold.webp",
+      "_id": "0aBo49ZbQYhFd1VV",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "1d12",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!6lr4ogOVH81u97mg.0aBo49ZbQYhFd1VV"
     }
   ],
   "folder": "CHHAWzdInNwg11US",

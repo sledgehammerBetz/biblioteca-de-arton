@@ -9,7 +9,7 @@
   "flags": {},
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Ao ser ativada com uma ação padrão, a miniatura cresce até atingir o tamanho de uma pequena cabana. O item reproduz os mesmos efeitos da magia Refúgio, com o aprimoramento para criar uma cabana (veja Tormenta20, p. 203). Porém, o item foi modificado pela magia de Fiz-Grin. Sempre que um personagem descansar na Cabana do Mago, deve rolar 1d4. Se o resultado for 1, o personagem se torna vítima de uma pegadinha de Fiz-Grin; por um mês, pequenos itens inofensivos, como pedrinhas, flores ou cogumelos, ficam “surgindo” entre seu equipamento, efetivamente ocupando 1 espaço de sua capacidade de carga. Um personagem só pode ser vítima de uma dessas pegadinhas por vez.</p><p style=\"text-align:justify\"><em>Acessório maior, 0,5 espaço. O livro não dá preço; use o de um acessório maior.</em></p>",
+      "value": "<p style=\"text-align:justify\">Ao ser ativada com uma ação padrão, a miniatura cresce até atingir o tamanho de uma pequena cabana. O item reproduz os mesmos efeitos da magia @UUID[Compendium.tormenta20.magias.Item.FWtt8quRlKs3OTYF]{Refúgio}, com o aprimoramento para criar uma cabana (veja Tormenta20, p. 203). Porém, o item foi modificado pela magia de Fiz-Grin. Sempre que um personagem descansar na Cabana do Mago, deve rolar 1d4. Se o resultado for 1, o personagem se torna vítima de uma pegadinha de Fiz-Grin; por um mês, pequenos itens inofensivos, como pedrinhas, flores ou cogumelos, ficam “surgindo” entre seu equipamento, efetivamente ocupando 1 espaço de sua capacidade de carga. Um personagem só pode ser vítima de uma dessas pegadinhas por vez.</p><p style=\"text-align:justify\"><em>Acessório maior, 0,5 espaço. O livro não dá preço; use o de um acessório maior.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -36,7 +36,21 @@
       "penalidade": 0,
       "maxAtr": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Descansou na cabana (1 = pegadinha de Fiz-Grin)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "melhorias": {
       "enhanced": null,
       "golden": null,
@@ -65,7 +79,40 @@
       "encanto2": "",
       "encanto3": ""
     },
-    "encantos": {}
+    "encantos": {},
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolltags": [],
+    "automationtags": []
   },
   "ownership": {
     "default": 0

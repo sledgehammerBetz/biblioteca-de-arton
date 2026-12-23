@@ -12,30 +12,74 @@
     "tipo": "geral",
     "subtipo": "Parceiros",
     "ativacao": {
-      "execucao": "passive",
-      "custo": 0
-    }
+      "execucao": "free",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [
+      {
+        "name": "PM temporários (início do combate)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "2d6",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "effects": [
     {
       "name": "Shivara: Defesa +4 e Carisma +9",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.g8OgMmTQ61YsTaXF",
+      "origin": "Item.g8OgMmTQ61YsTaXF",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
@@ -47,9 +91,9 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "NqjcB8TzFy7goc5D",
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "H1GWhWbaBRemzhEF",
       "type": "base",
       "system": {},
       "changes": [
@@ -70,25 +114,34 @@
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!g8OgMmTQ61YsTaXF.NqjcB8TzFy7goc5D"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!g8OgMmTQ61YsTaXF.H1GWhWbaBRemzhEF"
     },
     {
-      "name": "Shivara: início do combate (+5 em perícias)",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.g8OgMmTQ61YsTaXF",
+      "name": "Shivara: dois dados, usa o melhor",
+      "origin": "Item.g8OgMmTQ61YsTaXF",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
           "self": false,
           "attack": false,
-          "skill": false,
+          "skill": true,
           "ability": false,
           "power": false,
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Diplomacia;Guerra;Nobreza;Vontade",
           "aumenta": false,
           "custo": ""
         }
@@ -103,8 +156,106 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "210GnnXqHxUBWWeS",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "trweh7SMzfFxhENo",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 0,
+          "value": "kh",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!g8OgMmTQ61YsTaXF.trweh7SMzfFxhENo"
+    },
+    {
+      "name": "Shivara: ataque adicional (uma vez por rodada)",
+      "origin": "Item.g8OgMmTQ61YsTaXF",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "3"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "6NAjIMQqDJVbgkwa",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!g8OgMmTQ61YsTaXF.6NAjIMQqDJVbgkwa"
+    },
+    {
+      "name": "Shivara: +5 em testes de perícia (início do combate)",
+      "origin": "Item.g8OgMmTQ61YsTaXF",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "9yixVUWjQ5tZpEdE",
       "type": "base",
       "system": {},
       "changes": [
@@ -116,10 +267,19 @@
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!g8OgMmTQ61YsTaXF.210GnnXqHxUBWWeS"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!g8OgMmTQ61YsTaXF.9yixVUWjQ5tZpEdE"
     }
   ],
   "folder": "eOpv0mcWAasAzs3Q",

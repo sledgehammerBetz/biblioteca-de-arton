@@ -4,7 +4,7 @@
   "img": "icons/weapons/swords/greatsword-crossguard-blue.webp",
   "system": {
     "description": {
-      "value": "<p>Espada bastarda de adamante pungente maciça formidável de arremesso, arma do Coronel Reggar Wortric. Pode ser usada para fazer ataques à distância em alcance curto, sendo lançada e rodopiando através do ar. Em vez de voltar voando, a espada se teletransporta para a mão do portador, independente de qualquer obstáculo, desde que ele pronuncie a ordem de retorno.</p><p>A arma tem uma conexão arcana com Wortric e se desintegra junto com ele quando o vilão é derrotado. Porém, se o grupo jogou a aventura no modo “A vida é desafio”, ela permanece ao final do combate. Para conectar a arma a alguém, fazendo o teletransporte funcionar com o novo portador, é necessário um ritual que exige passar em um teste de Misticismo (CD 30) e uma semana de trabalho.</p>",
+      "value": "<p>Espada bastarda de adamante pungente maciça formidável de arremesso, arma do Coronel Reggar Wortric. Pode ser usada para fazer ataques à distância em alcance curto, sendo lançada e rodopiando através do ar. Em vez de voltar voando, a espada se teletransporta para a mão do portador, independente de qualquer obstáculo, desde que ele pronuncie a ordem de retorno.</p><p>A arma tem uma conexão arcana com Wortric e se desintegra junto com ele quando o vilão é derrotado. Porém, se o grupo jogou a aventura no modo “A vida é desafio”, ela permanece ao final do combate. Para conectar a arma a alguém, fazendo o teletransporte funcionar com o novo portador, é necessário um ritual que exige passar em um teste de Misticismo (CD 30) e uma semana de trabalho.</p><p style=\"text-align:justify\"><em>O dano já inclui o adamante (um passo maior) e o crítico já inclui a melhoria maciça.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -34,7 +34,7 @@
             ""
           ],
           [
-            "",
+            "0",
             "",
             ""
           ]
@@ -57,13 +57,13 @@
             ""
           ]
         ],
-        "versatil": ""
+        "versatil": "3d6"
       }
     ],
     "criticoM": 19,
-    "criticoX": 2,
+    "criticoX": 3,
     "proficiencia": "exotica",
-    "proposito": "corpo",
+    "proposito": "corpo-a-corpo-arremesso",
     "empunhadura": "uma",
     "upgrades": {
       "melhoria1": "pungent",
@@ -75,9 +75,168 @@
       "encanto2": "throwable",
       "encanto3": ""
     },
-    "enableAutoUpgrades": true
+    "enableAutoUpgrades": true,
+    "propriedades": {
+      "ada": true,
+      "agi": false,
+      "alo": false,
+      "dup": false,
+      "ver": false,
+      "adaptavel": true,
+      "agil": false,
+      "alongada": false,
+      "arremesso": true,
+      "ataqueDistancia": false,
+      "duasMaos": false,
+      "dupla": false,
+      "leve": false,
+      "municao": false,
+      "versatil": false,
+      "des": false,
+      "hib": false
+    },
+    "ativacao": {
+      "execucao": "",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "encantos": {},
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "size": "normal",
+    "tipoUso": "sim",
+    "alcance": "short"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Pungente: +2 no ataque",
+      "origin": "Item.GbB4LdZOWHnXob1J",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/swords/greatsword-crossguard-blue.webp",
+      "_id": "zOuKHEIFkIyMgBGP",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GbB4LdZOWHnXob1J.zOuKHEIFkIyMgBGP"
+    },
+    {
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.GbB4LdZOWHnXob1J",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/swords/greatsword-crossguard-blue.webp",
+      "_id": "igFhvsTsG64eT2WS",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!GbB4LdZOWHnXob1J.igFhvsTsG64eT2WS"
+    }
+  ],
   "folder": "C3amYY0pidPSBoyD",
   "sort": 0,
   "flags": {},

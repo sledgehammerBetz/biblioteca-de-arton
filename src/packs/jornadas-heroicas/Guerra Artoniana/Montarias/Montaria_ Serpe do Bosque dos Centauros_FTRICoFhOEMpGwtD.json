@@ -12,12 +12,15 @@
     "tipo": "geral",
     "subtipo": "Montaria",
     "ativacao": {
-      "execucao": "passive",
-      "custo": 0
+      "execucao": "free",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
     },
     "rolls": [
       {
-        "name": "Veneno da serpe",
+        "name": "Veneno da serpe (uma vez por rodada)",
         "key": "dano0",
         "type": "dano",
         "parts": [
@@ -29,19 +32,103 @@
         ],
         "versatil": ""
       }
-    ]
+    ],
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Montaria: Serpe do Bosque dos Centauros (veterano): voo 18m",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.FTRICoFhOEMpGwtD",
+      "name": "Serpe (veterano e mestre): voo 18m",
+      "origin": "Item.FTRICoFhOEMpGwtD",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "Cx7k9WWKJ4bnUBtE",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.fly.base",
+          "mode": 5,
+          "value": "18",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!FTRICoFhOEMpGwtD.Cx7k9WWKJ4bnUBtE"
+    },
+    {
+      "name": "Serpe: alvo perde 1d12 PV por veneno (uma vez por rodada)",
+      "origin": "Item.FTRICoFhOEMpGwtD",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
           "durationScene": false,
           "self": false,
-          "attack": false,
+          "attack": true,
           "skill": false,
           "ability": false,
           "power": false,
@@ -63,15 +150,15 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "WQ0iv7In5BIaKvvP",
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "xZDXnpv9i7SAg1bT",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.attributes.movement.fly.base",
-          "mode": 5,
-          "value": "18",
+          "key": "dano",
+          "mode": 2,
+          "value": "1d12[perda]",
           "priority": null
         }
       ],
@@ -79,7 +166,67 @@
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!FTRICoFhOEMpGwtD.WQ0iv7In5BIaKvvP"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!FTRICoFhOEMpGwtD.xZDXnpv9i7SAg1bT"
+    },
+    {
+      "name": "Serpe (mestre): ataque corpo a corpo extra (uma vez por rodada)",
+      "origin": "Item.FTRICoFhOEMpGwtD",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "5"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "xTxhsvuPj0Wc1IqK",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!FTRICoFhOEMpGwtD.xTxhsvuPj0Wc1IqK"
     }
   ],
   "folder": "QvKfvenalbP3t1Jp",

@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "system": {
     "description": {
-      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Ayleth é uma parceira valente. Ela fornece +2 em testes de ataque e Defesa (temporariamente reduzidos para +1 enquanto estiver ferida, na Aventura 4). Além disso, por sua capacidade de liderança (ou teimosia…), uma vez por cena fornece +4 em um teste à escolha do personagem.</p><p><em>Mais tarde, Ayleth atua como parceira do personagem com quem tiver a categoria de atitude mais elevada.</em></p>",
+      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>Ayleth é uma parceira valente. Ela fornece +2 em testes de ataque e Defesa (temporariamente reduzidos para +1 enquanto estiver ferida, na Aventura 4). Além disso, por sua capacidade de liderança (ou teimosia…), uma vez por cena fornece +4 em um teste à escolha do personagem.</p><p><em>Mais tarde, Ayleth atua como parceira do personagem com quem tiver a categoria de atitude mais elevada.</em></p><p style=\"text-align:justify\"><strong>Depois de Karst (pág. 355).</strong> Com a espada do pai, Ayleth passa a fornecer +4 em testes de ataque e, uma vez por rodada, permite que você pague 3 PM para fazer um ataque corpo a corpo extra. Uma vez por aventura, ela pode falar com o espírito do Barão Abelard, o que funciona como a magia @UUID[Compendium.tormenta20.magias.Item.GuHLeMskEm21WzFv]{Augúrio}, sem gasto de PM.</p><p style=\"text-align:justify\"><strong>Rainha Ayleth (pág. 269).</strong> Na batalha do Iörvaen, ela é uma parceira combatente mestre (+4 em testes de ataque e, uma vez por rodada, 5 PM para um ataque extra) que também fornece +2 na Defesa e, uma vez por cena, +4 em um teste à sua escolha.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -13,29 +13,59 @@
     "subtipo": "Parceiros",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Ayleth: +2 ataque e Defesa",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.LYsyCwnxrJyQdIWf",
+      "name": "Ayleth: +2 em ataque e Defesa (só um nível ligado)",
+      "origin": "Item.LYsyCwnxrJyQdIWf",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
@@ -47,14 +77,14 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "HJCYf1B4p8xAPRUQ",
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "j3TV678SeDEWmUdQ",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.modificadores.ataque.geral",
+          "key": "system.modificadores.pericias.ataque",
           "mode": 2,
           "value": "2",
           "priority": null
@@ -70,27 +100,25 @@
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!LYsyCwnxrJyQdIWf.HJCYf1B4p8xAPRUQ"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LYsyCwnxrJyQdIWf.j3TV678SeDEWmUdQ"
     },
     {
-      "name": "Ayleth ferida: +1 ataque e Defesa",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.LYsyCwnxrJyQdIWf",
+      "name": "Ayleth ferida (Aventura 4): +1 em ataque e Defesa (só um nível ligado)",
+      "origin": "Item.LYsyCwnxrJyQdIWf",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
@@ -103,13 +131,13 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "yza9DCSifCrbP5eM",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "tr4emGPEE00EIIhB",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.modificadores.ataque.geral",
+          "key": "system.modificadores.pericias.ataque",
           "mode": 2,
           "value": "1",
           "priority": null
@@ -125,18 +153,80 @@
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!LYsyCwnxrJyQdIWf.yza9DCSifCrbP5eM"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LYsyCwnxrJyQdIWf.tr4emGPEE00EIIhB"
     },
     {
-      "name": "Ayleth: +4 em um teste (1x por cena)",
-      "origin": "Compendium.biblioteca-de-arton.jornadas-heroicas.Item.LYsyCwnxrJyQdIWf",
+      "name": "Ayleth (depois de Karst, ou mestre): +4 em ataque e +2 na Defesa (só um nível ligado)",
+      "origin": "Item.LYsyCwnxrJyQdIWf",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "uLMswkvApIQsp09W",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.ataque",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LYsyCwnxrJyQdIWf.uLMswkvApIQsp09W"
+    },
+    {
+      "name": "Ayleth: +4 em um teste (uma vez por cena)",
+      "origin": "Item.LYsyCwnxrJyQdIWf",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
           "self": false,
-          "attack": false,
+          "attack": true,
           "skill": true,
           "ability": false,
           "power": false,
@@ -158,13 +248,19 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "yrEDVFcS9P2gmP2y",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "X76pewP9kvhJbke8",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "roll",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        },
+        {
+          "key": "ataque",
           "mode": 2,
           "value": "4",
           "priority": null
@@ -174,7 +270,118 @@
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!LYsyCwnxrJyQdIWf.yrEDVFcS9P2gmP2y"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LYsyCwnxrJyQdIWf.X76pewP9kvhJbke8"
+    },
+    {
+      "name": "Ayleth (depois de Karst): ataque adicional (uma vez por rodada)",
+      "origin": "Item.LYsyCwnxrJyQdIWf",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "3"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "MtsomT3djd8K4ze6",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LYsyCwnxrJyQdIWf.MtsomT3djd8K4ze6"
+    },
+    {
+      "name": "Ayleth (combatente mestre): ataque adicional (uma vez por rodada)",
+      "origin": "Item.LYsyCwnxrJyQdIWf",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "5"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "3xGaxwCgU0wSEUWy",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LYsyCwnxrJyQdIWf.3xGaxwCgU0wSEUWy"
     }
   ],
   "folder": "eOpv0mcWAasAzs3Q",

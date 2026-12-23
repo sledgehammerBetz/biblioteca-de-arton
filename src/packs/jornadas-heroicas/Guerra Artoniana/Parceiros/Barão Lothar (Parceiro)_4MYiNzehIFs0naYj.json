@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p style=\"text-align:justify\">Como parceiro, Lothar fornece +2 em Defesa e permite que o personagem use o poder Golpe Divino como um paladino de 1º nível. Se o personagem já possuir esse poder, o custo para ativá-lo diminui em -1 PM.</p><p style=\"text-align:justify\"><em>Lothar só acompanha o grupo se for bem tratado (cinco sucessos no tratamento).</em></p>",
+      "value": "<p style=\"text-align:justify\">Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p style=\"text-align:justify\">Como parceiro, Lothar fornece +2 em Defesa e permite que o personagem use o poder @UUID[Compendium.tormenta20.poderes.Item.FXGduQkI6D6rGEA9]{Golpe Divino} como um paladino de 1º nível. Se o personagem já possuir esse poder, o custo para ativá-lo diminui em –1 PM.</p><p style=\"text-align:justify\"><em>Lothar só acompanha o grupo se for bem tratado (cinco sucessos no tratamento).</em></p><p style=\"text-align:justify\"><strong>Mais tarde na campanha (pág. 258).</strong> Quando recebe o título de barão, Lothar passa a contar como um parceiro guardião veterano (+3 na Defesa) e ajudante iniciante. Se for convencido a empunhar a espada (Diplomacia CD 25), torna-se guardião mestre (+4 na Defesa e +2 em testes de resistência) e ajudante veterano. O livro não diz em quais perícias ele ajuda.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -13,10 +13,250 @@
     "subtipo": "Parceiros",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Lothar: Defesa +2 (só um nível ligado)",
+      "origin": "Item.4MYiNzehIFs0naYj",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "eHCSjTUiBLaZSdSD",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4MYiNzehIFs0naYj.eHCSjTUiBLaZSdSD"
+    },
+    {
+      "name": "Lothar barão (guardião veterano): Defesa +3 (só um nível ligado)",
+      "origin": "Item.4MYiNzehIFs0naYj",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "Pu1AYyy2DDOx5wbT",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4MYiNzehIFs0naYj.Pu1AYyy2DDOx5wbT"
+    },
+    {
+      "name": "Lothar com a espada (guardião mestre): Defesa +4 e +2 em resistência (só um nível ligado)",
+      "origin": "Item.4MYiNzehIFs0naYj",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "CThxYq9NA4KPynnk",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.resistencia",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4MYiNzehIFs0naYj.CThxYq9NA4KPynnk"
+    },
+    {
+      "name": "Lothar: já tem Golpe Divino, –1 PM",
+      "origin": "Item.4MYiNzehIFs0naYj",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Golpe Divino",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "KcwncgDZpAb6TIh1",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4MYiNzehIFs0naYj.KcwncgDZpAb6TIh1"
+    }
+  ],
   "folder": "eOpv0mcWAasAzs3Q",
   "sort": 0,
   "flags": {},
