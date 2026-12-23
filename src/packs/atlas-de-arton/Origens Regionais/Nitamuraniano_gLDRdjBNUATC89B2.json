@@ -4,7 +4,7 @@
   "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
   "effects": [
     {
-      "name": "Nitamuraniano: +2 em rolagens com katanas e arcos se for proficiente com tais.",
+      "name": "Nitamuraniano: +2 no dano com katana e arco longo (se já tinha a proficiência)",
       "origin": "Item.gLDRdjBNUATC89B2",
       "tint": "#ffffff",
       "flags": {
@@ -25,43 +25,92 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "OT7yw3XufVfjfZ1L",
+      "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
+      "_id": "Y80cAg3dQ0BJADm5",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
           "value": "2",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": 1747669955087,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
+      "_key": "!items.effects!gLDRdjBNUATC89B2.Y80cAg3dQ0BJADm5"
+    },
+    {
+      "name": "Nitamuraniano: refazendo um teste de perícia de Sabedoria",
+      "origin": "Item.gLDRdjBNUATC89B2",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Cura;Intuição;Percepção;Religião;Sobrevivência;Vontade",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
+      "_id": "KGrkAe1obyN0pW3d",
       "type": "base",
       "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!gLDRdjBNUATC89B2.OT7yw3XufVfjfZ1L"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gLDRdjBNUATC89B2.KGrkAe1obyN0pW3d"
     }
   ],
   "flags": {
@@ -69,14 +118,14 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify\">Você foi criado na maior comunidade tamuraniana fora do próprio Império de Jade. Seus valores culturais misturam as complexas e distintas tradições deheoni e tamuranianas.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você recebe proficiência em katana e arco longo. Caso receba proficiência nessas armas novamente, recebe +2 em rolagens de dano com elas. Além disso, quando falha em um teste de perícia originalmente baseada em Sabedoria, você pode gastar 2 PM para refazer esse teste (apenas uma vez por teste).</p>",
+      "value": "<p style=\"text-align: justify\">Você foi criado na maior comunidade tamuraniana fora do próprio Império de Jade. Seus valores culturais misturam as complexas e distintas tradições deheoni e tamuranianas.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você recebe proficiência em katana e arco longo. Caso receba proficiência nessas armas novamente, recebe +2 em rolagens de dano com elas. Além disso, quando falha em um teste de perícia originalmente baseada em Sabedoria, você pode gastar 2 PM para refazer esse teste (apenas uma vez por teste).</p><p style=\"text-align:justify\"><strong>Itens.</strong> @UUID[Compendium.tormenta20.equipamentos.Item.B1hiWU8eEI1NHwcv]{Arco longo} ou @UUID[Compendium.tormenta20.equipamentos.Item.Flif0uZZpMv1qcQw]{katana}, @UUID[Compendium.tormenta20.equipamentos.Item.KnKvwLyvuko20Huj]{camisa bufante} ou @UUID[Compendium.tormenta20.equipamentos.Item.xp0RnbT05IAeH8cg]{traje de seda}.</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Atlas de Arton (pág. 472)",
+    "source": "T20 - Atlas de Arton (pág. 476)",
     "ativacao": {
-      "execucao": "",
-      "custo": 2,
+      "execucao": "passive",
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -108,7 +157,7 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
@@ -119,7 +168,8 @@
     "origin": "",
     "tags": [],
     "chatGif": "",
-    "rolltags": []
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.poderes.Item.RXMivc0GvxCfnItR",

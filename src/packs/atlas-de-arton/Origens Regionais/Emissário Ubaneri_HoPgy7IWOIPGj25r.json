@@ -2,19 +2,67 @@
   "name": "Emissário Ubaneri",
   "type": "poder",
   "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Emissário Ubaneri: Misticismo usa Sabedoria",
+      "origin": "Item.HoPgy7IWOIPGj25r",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
+      "_id": "oFk6lGYZ9wDuBdyI",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.mist.atributo",
+          "mode": 5,
+          "value": "sab",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!HoPgy7IWOIPGj25r.oFk6lGYZ9wDuBdyI"
+    }
+  ],
   "flags": {
     "core": {}
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify\">Você foi preparado para percorrer as terras distantes e conhecer mais sobre o mundo além da Savana. Você nunca fica solitário, pois está acompanhado de um alikunhá, um pequeno pedaço de Ubani.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você recebe um alikunhá, um parceiro iniciante que não conta em seu limite de parceiros (veja o quadro na página 471) e pode usar Sabedoria como atributo-chave de Misticismo (em vez de Inteligência).</p>",
+      "value": "<p style=\"text-align: justify\">Você foi preparado para percorrer as terras distantes e conhecer mais sobre o mundo além da Savana. Você nunca fica solitário, pois está acompanhado de um alikunhá, um pequeno pedaço de Ubani.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você recebe um @UUID[Compendium.biblioteca-de-arton.atlas-de-arton.Item.7XmkZ5pZaPQyVjPw]{alikunhá}, um parceiro iniciante que não conta em seu limite de parceiros (veja o quadro na página 471) e pode usar Sabedoria como atributo-chave de Misticismo (em vez de Inteligência).</p><p style=\"text-align:justify\"><strong>Itens.</strong> @UUID[Compendium.tormenta20.equipamentos.Item.JC6bm2uh4g7oaGge]{Essência de mana}, @UUID[Compendium.tormenta20.equipamentos.Item.pteAAJNAkuo7C2Uv]{mochila de aventureiro}.</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Atlas de Arton (pág. 472)",
+    "source": "T20 - Atlas de Arton (pág. 474)",
     "ativacao": {
-      "execucao": "",
+      "execucao": "passive",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -47,7 +95,7 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
@@ -58,7 +106,8 @@
     "origin": "",
     "tags": [],
     "chatGif": "",
-    "rolltags": []
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.poderes.Item.RXMivc0GvxCfnItR",

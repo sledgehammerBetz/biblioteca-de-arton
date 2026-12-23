@@ -5,7 +5,7 @@
   "effects": [
     {
       "name": "Rebelde Agitador",
-      "origin": "Compendium.world.atlas-de-arton.Item.nkYNlbzMGRzxO0FC",
+      "origin": "Item.nkYNlbzMGRzxO0FC",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -24,7 +24,7 @@
       },
       "disabled": false,
       "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
-      "_id": "B7pbR0BkDTDMF6Gk",
+      "_id": "8mp0VikwR9Bwns5d",
       "type": "base",
       "system": {},
       "changes": [
@@ -42,15 +42,13 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1747672633314,
-        "modifiedTime": 1747672671035,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!nkYNlbzMGRzxO0FC.B7pbR0BkDTDMF6Gk"
+      "_key": "!items.effects!nkYNlbzMGRzxO0FC.8mp0VikwR9Bwns5d"
     }
   ],
   "flags": {
@@ -58,13 +56,13 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify\">Sua terra natal, Sckharshantallas, está sob o jugo permanente de um monstro tirano. Você fez parte de grupos rebeldes, mas agora partiu para se aventurar. Espera se tornar forte para, um dia, depor o Dragão-Rei.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você é treinado em Iniciativa e, uma vez por aventura, pode gastar um dia para convencer pessoas comuns a ajudá-lo. Faça um teste de Diplomacia (CD 10). Se passar, você convence uma pessoa, mais uma para cada 10 pontos acima da CD (duas pessoas com resultado 20, três com resultado 30 e assim por diante). Cada pessoa pode ser usada como um parceiro iniciante de um tipo à sua escolha por uma cena. As pessoas não contam em seu limite de parceiros e ficam com você até serem usadas ou até o fim da aventura.</p>",
+      "value": "<p style=\"text-align: justify\">Sua terra natal, Sckharshantallas, está sob o jugo permanente de um monstro tirano. Você fez parte de grupos rebeldes, mas agora partiu para se aventurar. Espera se tornar forte para, um dia, depor o Dragão-Rei.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você é treinado em Iniciativa e, uma vez por aventura, pode gastar um dia para convencer pessoas comuns a ajudá-lo. Faça um teste de Diplomacia (CD 10). Se passar, você convence uma pessoa, mais uma para cada 10 pontos acima da CD (duas pessoas com resultado 20, três com resultado 30 e assim por diante). Cada pessoa pode ser usada como um parceiro iniciante de um tipo à sua escolha por uma cena. As pessoas não contam em seu limite de parceiros e ficam com você até serem usadas ou até o fim da aventura.</p><p style=\"text-align:justify\"><strong>Itens.</strong> Arma simples ou marcial, panfleto revolucionário, T$ 6d12 (impostos que você deixou de pagar).</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Atlas de Arton (pág. 472)",
+    "source": "T20 - Atlas de Arton (pág. 477)",
     "ativacao": {
-      "execucao": "",
+      "execucao": "passive",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -97,18 +95,33 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Diplomacia (CD 10, +1 pessoa a cada 10 acima)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.dipl.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "origem",
     "subtipo": "Sckharshantallas",
     "chatFlavor": "",
     "origin": "",
     "tags": [],
     "chatGif": "",
-    "rolltags": []
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.poderes.Item.RXMivc0GvxCfnItR",

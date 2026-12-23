@@ -4,8 +4,8 @@
   "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
   "effects": [
     {
-      "name": "Aristocrata Dai’zenshi - Perícias Treinadas",
-      "origin": "Compendium.world.atlas-de-arton.Item.cE8d4Bc3bdIucy1W",
+      "name": "Aristocrata Dai’zenshi",
+      "origin": "Item.cE8d4Bc3bdIucy1W",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -24,7 +24,7 @@
       },
       "disabled": false,
       "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
-      "_id": "vqrzG8BKq4mjS8DG",
+      "_id": "ZLrVfyZQ6N3J6fie",
       "type": "base",
       "system": {},
       "changes": [
@@ -42,15 +42,13 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1747665786633,
-        "modifiedTime": 1747665825027,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!cE8d4Bc3bdIucy1W.vqrzG8BKq4mjS8DG"
+      "_key": "!items.effects!cE8d4Bc3bdIucy1W.ZLrVfyZQ6N3J6fie"
     }
   ],
   "flags": {
@@ -58,13 +56,13 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify\">Você faz parte da nobreza tamuraniana, como descendente direto de um dos três Grandes Clãs ou como vassalo em alguma família samurai. Assim, é visto como um exemplo a ser seguido.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você é treinado em Nobreza. Além disso, ao completar um descanso, caso não tenha feito nenhum teste de Enganação, Furtividade ou Ladinagem desde seu último descanso, você recebe +1 PM temporário para cada dois níveis.</p>",
+      "value": "<p style=\"text-align: justify\">Você faz parte da nobreza tamuraniana, como descendente direto de um dos três Grandes Clãs ou como vassalo em alguma família samurai. Assim, é visto como um exemplo a ser seguido.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você é treinado em Nobreza. Além disso, ao completar um descanso, caso não tenha feito nenhum teste de Enganação, Furtividade ou Ladinagem desde seu último descanso, você recebe +1 PM temporário para cada dois níveis.</p><p style=\"text-align:justify\"><strong>Itens.</strong> @UUID[Compendium.tormenta20.equipamentos.Item.JwWMw9SpTVXSVIBp]{Traje da corte}, @UUID[Compendium.tormenta20.equipamentos.Item.Flif0uZZpMv1qcQw]{katana} superior com uma melhoria (exceto material especial).</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Atlas de Arton (pág. 472)",
+    "source": "T20 - Atlas de Arton (pág. 471)",
     "ativacao": {
-      "execucao": "",
+      "execucao": "passive",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -97,18 +95,33 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "PM temporários",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "floor(@nivel / 2)",
+            "curatpm",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "origem",
     "subtipo": "Tamu-ra",
     "chatFlavor": "",
     "origin": "",
     "tags": [],
     "chatGif": "",
-    "rolltags": []
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.poderes.Item.RXMivc0GvxCfnItR",

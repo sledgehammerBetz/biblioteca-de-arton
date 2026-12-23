@@ -5,7 +5,7 @@
   "effects": [
     {
       "name": "Membro do Principado",
-      "origin": "Compendium.world.atlas-de-arton.Item.yOqAlrtXE5WgZmfU",
+      "origin": "Item.yOqAlrtXE5WgZmfU",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -24,7 +24,7 @@
       },
       "disabled": false,
       "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
-      "_id": "3PwUf0OVFiKprNfV",
+      "_id": "tZgx57GcR565H5Fs",
       "type": "base",
       "system": {},
       "changes": [
@@ -48,15 +48,13 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1747669850362,
-        "modifiedTime": 1747669914924,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!yOqAlrtXE5WgZmfU.3PwUf0OVFiKprNfV"
+      "_key": "!items.effects!yOqAlrtXE5WgZmfU.tZgx57GcR565H5Fs"
     }
   ],
   "flags": {
@@ -64,14 +62,14 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify\">Você faz parte do Principado Mercante, uma das organizações mais poderosas das Repúblicas Livres. Ainda está longe do topo, mas até mesmo os Príncipes Mercantes começaram em algum lugar.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você é treinado em Diplomacia e Intuição. Quando chega em uma cidade pela primeira vez em cada aventura, pode fazer um teste de Diplomacia (CD 20). Se passar, recebe 10% de desconto em todos os itens que comprar neste lugar (cumulativo com barganha).</p>",
+      "value": "<p style=\"text-align: justify\">Você faz parte do Principado Mercante, uma das organizações mais poderosas das Repúblicas Livres. Ainda está longe do topo, mas até mesmo os Príncipes Mercantes começaram em algum lugar.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você é treinado em Diplomacia e Intuição. Quando chega em uma cidade pela primeira vez em cada aventura, pode fazer um teste de Diplomacia (CD 20). Se passar, recebe 10% de desconto em todos os itens que comprar neste lugar (cumulativo com barganha).</p><p style=\"text-align:justify\"><strong>Itens.</strong> @UUID[Compendium.tormenta20.equipamentos.Item.9AshEQWx8xIxDXj2]{Carroça}, mercadorias sortidas (8 espaços, T$ 400).</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Atlas de Arton (pág. 472)",
+    "source": "T20 - Atlas de Arton (pág. 476)",
     "ativacao": {
-      "execucao": "",
-      "custo": null,
+      "execucao": "passive",
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -103,18 +101,33 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Diplomacia (CD 20): 10% de desconto",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.dipl.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "origem",
     "subtipo": "Sambúrdia",
     "chatFlavor": "",
     "origin": "",
     "tags": [],
     "chatGif": "",
-    "rolltags": []
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.poderes.Item.RXMivc0GvxCfnItR",

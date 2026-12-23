@@ -4,8 +4,8 @@
   "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
   "effects": [
     {
-      "name": "Filhote da Revoada (Perícias Treinadas)",
-      "origin": "Compendium.world.atlas-de-arton.Item.TJMOqFhYw2c0xc61",
+      "name": "Filhote da Revoada",
+      "origin": "Item.TJMOqFhYw2c0xc61",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -24,7 +24,7 @@
       },
       "disabled": false,
       "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
-      "_id": "4Sru0u8WLnbaX5QL",
+      "_id": "WFTz2UVRpRsvDqCw",
       "type": "base",
       "system": {},
       "changes": [
@@ -48,15 +48,71 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1747668457419,
-        "modifiedTime": 1747668506253,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!TJMOqFhYw2c0xc61.4Sru0u8WLnbaX5QL"
+      "_key": "!items.effects!TJMOqFhYw2c0xc61.WFTz2UVRpRsvDqCw"
+    },
+    {
+      "name": "Filhote da Revoada: rola dois dados e usa o melhor",
+      "origin": "Item.TJMOqFhYw2c0xc61",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Acrobacia;Pilotagem",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
+      "_id": "2LbLyvvVEEjamlkb",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 0,
+          "value": "kh",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!TJMOqFhYw2c0xc61.2LbLyvvVEEjamlkb"
     }
   ],
   "flags": {
@@ -64,14 +120,14 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify\">Você passou grande parte de sua juventude entre a Revoada Carnívora e seus perigosos e fantásticos engenhos voadores. Você ainda não tem seu próprio veículo, mas aprendeu duras lições entre voos e quedas.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você é treinado em Acrobacia e Pilotagem. Quando faz um teste de uma dessas perícias, pode gastar 1 PM para rolar um dado adicional e usar o melhor resultado.</p>",
+      "value": "<p style=\"text-align: justify\">Você passou grande parte de sua juventude entre a Revoada Carnívora e seus perigosos e fantásticos engenhos voadores. Você ainda não tem seu próprio veículo, mas aprendeu duras lições entre voos e quedas.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você é treinado em Acrobacia e Pilotagem. Quando faz um teste de uma dessas perícias, pode gastar 1 PM para rolar um dado adicional e usar o melhor resultado.</p><p style=\"text-align:justify\"><strong>Itens.</strong> @UUID[Compendium.tormenta20.equipamentos.Item.mMPUi2VjdE3rNGkg]{Instrumentos de Ofício} (artesão), T$ 100 (que você está juntando para fabricar seu primeiro veículo aéreo).</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Atlas de Arton (pág. 472)",
+    "source": "T20 - Atlas de Arton (pág. 475)",
     "ativacao": {
-      "execucao": "",
-      "custo": 1,
+      "execucao": "passive",
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -103,7 +159,7 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
@@ -114,7 +170,8 @@
     "origin": "",
     "tags": [],
     "chatGif": "",
-    "rolltags": []
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.poderes.Item.RXMivc0GvxCfnItR",

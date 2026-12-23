@@ -5,37 +5,26 @@
   "effects": [
     {
       "name": "Plebeu Arcano",
-      "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
-      "origin": "Compendium.world.atlas-de-arton.Item.1P48QxrtOrAri8Cf",
+      "origin": "Item.1P48QxrtOrAri8Cf",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "ikT7hzJxhvbRazl2",
+      "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
+      "_id": "T5n4pj6nh1QJX16o",
       "type": "base",
       "system": {},
       "changes": [
@@ -57,11 +46,60 @@
         "coreVersion": "13.345",
         "systemId": "tormenta20",
         "systemVersion": "1.5.002",
-        "createdTime": 1750681703427,
-        "modifiedTime": 1750681708509,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!1P48QxrtOrAri8Cf.ikT7hzJxhvbRazl2"
+      "_key": "!items.effects!1P48QxrtOrAri8Cf.T5n4pj6nh1QJX16o"
+    },
+    {
+      "name": "Plebeu Arcano: refazendo um teste de resistência contra efeito mágico",
+      "origin": "Item.1P48QxrtOrAri8Cf",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Fortitude;Reflexos;Vontade",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/trades/academics-astronomy-navigation-purple.webp",
+      "_id": "mrKrks7ARkALOvdd",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1P48QxrtOrAri8Cf.mrKrks7ARkALOvdd"
     }
   ],
   "flags": {
@@ -69,14 +107,14 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify\">Crescer em Wynlla é estar próximo da magia. Esse contato o deixou mais acostumado aos aspectos místicos de Arton.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você recebe +2 PM. Além disso, uma vez por rodada, quando falha em um teste de resistência contra um efeito mágico, você pode gastar 1 PM para rolar novamente esse teste.</p>",
+      "value": "<p style=\"text-align: justify\">Crescer em Wynlla é estar próximo da magia. Esse contato o deixou mais acostumado aos aspectos místicos de Arton.</p><p style=\"text-align: justify\"><strong>Benefício.</strong> Você recebe +2 PM. Além disso, uma vez por rodada, quando falha em um teste de resistência contra um efeito mágico, você pode gastar 1 PM para rolar novamente esse teste.</p><p style=\"text-align:justify\"><strong>Itens.</strong> @UUID[Compendium.tormenta20.equipamentos.Item.MXbMLLc2MxQwENbh]{Bandoleira de poções}, @UUID[Compendium.tormenta20.equipamentos.Item.vfgEloFPf9c65ui9]{gorro de ervas}, poção arcana de 1º círculo.</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Atlas de Arton (pág. 472)",
+    "source": "T20 - Atlas de Arton (pág. 477)",
     "ativacao": {
       "execucao": "passive",
-      "custo": 1,
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -108,7 +146,7 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
@@ -119,7 +157,8 @@
     "origin": "",
     "tags": [],
     "chatGif": "",
-    "rolltags": []
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.poderes.Item.RXMivc0GvxCfnItR",
