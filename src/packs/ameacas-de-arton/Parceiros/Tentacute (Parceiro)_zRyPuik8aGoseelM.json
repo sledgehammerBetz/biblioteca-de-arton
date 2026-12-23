@@ -4,48 +4,37 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "effects": [
     {
-      "name": "Tentacute Iniciante: você recebe +2 em Percepção.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Tentacute Iniciante: +2 em Percepção",
       "origin": "Item.zRyPuik8aGoseelM",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Percepção",
-          "aumenta": false,
-          "custo": ""
+          "onuse": false,
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "Ma2nqe64XRZxDX3a",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "roll",
+          "key": "system.pericias.perc.bonus",
           "mode": 2,
           "value": "2",
           "priority": null
         }
       ],
-      "_id": "cs9Kzf7yg9ZoVTaF",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -54,16 +43,62 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!zRyPuik8aGoseelM.cs9Kzf7yg9ZoVTaF"
+      "_key": "!items.effects!zRyPuik8aGoseelM.Ma2nqe64XRZxDX3a"
     },
     {
-      "name": "Tentacute Mestre: você recebe +4 em Percepção.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Tentacute Mestre: +4 em Percepção (ligar no lugar do Iniciante)",
+      "origin": "Item.zRyPuik8aGoseelM",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "9o51AIBi26iJOBIS",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.perc.bonus",
+          "mode": 2,
+          "value": "4",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!zRyPuik8aGoseelM.9o51AIBi26iJOBIS"
+    },
+    {
+      "name": "Tentacute: punga com dois dados (melhor resultado)",
       "origin": "Item.zRyPuik8aGoseelM",
       "tint": "#ffffff",
       "flags": {
@@ -78,32 +113,33 @@
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "Percepção",
+          "items": "Ladinagem",
           "aumenta": false,
           "custo": ""
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "Hz4NuCoOUKGhevDq",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "roll",
-          "mode": 2,
-          "value": "4",
+          "mode": 0,
+          "value": "kh",
           "priority": null
         }
       ],
-      "_id": "dKF1ss3lw7JvoHQa",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -112,12 +148,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!zRyPuik8aGoseelM.dKF1ss3lw7JvoHQa"
+      "_key": "!items.effects!zRyPuik8aGoseelM.Hz4NuCoOUKGhevDq"
     }
   ],
   "flags": {
@@ -129,7 +165,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena (para fazer isso com um animal, você precisa ser treinado em Adestramento).</p><p>O tentacute é um parceiro especial (vigilante) que fornece os benefícios a seguir.</p><p><strong>Iniciante</strong>: você recebe +2 em Percepção e, quando faz um teste de Ladinagem para punga, pode rolar dois dados e usar o melhor resultado.</p><p><strong>Veterano</strong>: uma vez por rodada, você pode gastar uma ação de movimento e 1 PM para fazer um teste de Ladinagem para punga contra um alvo em alcance curto que possa ser alcançado pelo tentacute.</p><p><strong>Mestre</strong>: o bônus em Percepção se torna +4 e o alcanc da punga muda para médio.</p>",
+      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena (para fazer isso com um animal, você precisa ser treinado em Adestramento).</p><p>O tentacute é um parceiro especial (vigilante) que fornece os benefícios a seguir.</p><p><strong>Iniciante</strong>: você recebe +2 em Percepção e, quando faz um teste de Ladinagem para punga, pode rolar dois dados e usar o melhor resultado.</p><p><strong>Veterano</strong>: uma vez por rodada, você pode gastar uma ação de movimento e 1 PM para fazer um teste de Ladinagem para punga contra um alvo em alcance curto que possa ser alcançado pelo tentacute.</p><p><strong>Mestre</strong>: o bônus em Percepção se torna +4 e o alcance da punga muda para médio.</p>",
       "unidentified": ""
     },
     "source": "T20 - Ameaças de Arton (pág. 195)",
@@ -150,7 +186,7 @@
       "units": ""
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "area": "",
     "resistencia": {
       "pericia": "",
@@ -158,7 +194,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Ladinagem (punga)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.ladi.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Parceiros",
     "chatFlavor": "",
@@ -166,7 +216,20 @@
     "tags": [],
     "chatGif": "",
     "rolltags": [],
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "_stats": {
     "duplicateSource": null,

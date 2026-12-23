@@ -5,36 +5,28 @@
   "effects": [
     {
       "name": "Hiena Iniciante: +2 em Furtividade e Sobrevivência",
-      "img": "icons/svg/upgrade.svg",
       "origin": "Item.HokonopfVkyZ1KpU",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "3AvQorx05sAtaZMb",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.pericias.furt.bonus",
@@ -49,20 +41,77 @@
           "priority": null
         }
       ],
-      "_id": "It8PJ3wEp0BBzrHV",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!HokonopfVkyZ1KpU.It8PJ3wEp0BBzrHV"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!HokonopfVkyZ1KpU.3AvQorx05sAtaZMb"
+    },
+    {
+      "name": "Hiena Veterano: já tem Oportunismo, –1 PM",
+      "origin": "Item.HokonopfVkyZ1KpU",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Oportunismo",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "Pu1KlIoA8ouEc8ki",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!HokonopfVkyZ1KpU.Pu1KlIoA8ouEc8ki"
     }
   ],
   "flags": {},
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">A hiena é um parceiro especial (perseguidor) que fornece os benefícios a seguir.</p><p><strong>Iniciante</strong>: +2 em Furtividade e Sobrevivência.</p><p><strong>Veterano</strong>: você pode usar Oportunismo. Se já possui esse poder, o custo dele diminui em –1 PM.</p><p><strong>Mestre</strong>: você pode usar Sentidos Aguçados.</p><p style=\"text-align:justify\">Alternativamente, uma hiena pode ser uma montaria Média com as estatísticas de um hienodonte (veja Montaria: Hienodonte).</p><p style=\"text-align:justify\"><em>Cada parceiro ajuda apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro a outro personagem em alcance curto até o fim da cena (com um animal, é preciso ser treinado em Adestramento).</em></p>",
+      "value": "<p style=\"text-align: justify\">A hiena é um parceiro especial (perseguidor) que fornece os benefícios a seguir.</p><p><strong>Iniciante</strong>: +2 em Furtividade e Sobrevivência.</p><p><strong>Veterano</strong>: você pode usar @UUID[Compendium.tormenta20.poderes.Item.qAwrR5hdSn9WHrQf]{Oportunismo}. Se já possui esse poder, o custo dele diminui em –1 PM.</p><p><strong>Mestre</strong>: você pode usar @UUID[Compendium.tormenta20.poderes.Item.QEkw59wKjXEN2IMZ]{Sentidos Aguçados}.</p><p style=\"text-align: justify\">Alternativamente, uma hiena pode ser uma montaria Média com as estatísticas de um hienodonte (veja Montaria: Hienodonte).</p><p style=\"text-align: justify\"><em>Cada parceiro ajuda apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro a outro personagem em alcance curto até o fim da cena (com um animal, é preciso ser treinado em Adestramento).</em></p>",
       "unidentified": ""
     },
     "source": "T20 - Ameaças de Arton (pág. 120)",
@@ -99,7 +148,20 @@
     "tags": [],
     "chatGif": "",
     "rolltags": [],
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "_stats": {
     "compendiumSource": null,
