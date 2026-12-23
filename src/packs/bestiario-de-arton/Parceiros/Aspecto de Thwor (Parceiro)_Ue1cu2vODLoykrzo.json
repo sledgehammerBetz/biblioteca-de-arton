@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "effects": [
     {
-      "name": "Aspecto de Thwor: +2 Defesa",
+      "name": "Aspecto de Thwor: +2 na Defesa",
       "origin": "Item.Ue1cu2vODLoykrzo",
       "tint": "#ffffff",
       "flags": {
@@ -14,16 +14,19 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "RRmk7s3Vz7U2L2Ng",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "iPgpRaUmtk9nzvJP",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.attributes.defesa.bonus",
@@ -35,23 +38,78 @@
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!Ue1cu2vODLoykrzo.RRmk7s3Vz7U2L2Ng"
+      "_key": "!items.effects!Ue1cu2vODLoykrzo.iPgpRaUmtk9nzvJP"
     },
     {
-      "name": "Aspecto de Thwor: +1d12 impacto (1 PM)",
+      "name": "Aspecto de Thwor: +2 para empurrar",
+      "origin": "Item.Ue1cu2vODLoykrzo",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Luta",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "hWi1RPgn0Kky5okI",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Ue1cu2vODLoykrzo.hWi1RPgn0Kky5okI"
+    },
+    {
+      "name": "Aspecto de Thwor: +1d12 de impacto e empurrar (corpo a corpo)",
       "origin": "Item.Ue1cu2vODLoykrzo",
       "tint": "#ffffff",
       "flags": {
@@ -72,52 +130,53 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "YLDtPEByT8ayHmXN",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "QY1BV0PzVJOUwQ3T",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "1d12",
+          "value": "1d12[impacto]",
           "priority": null
         }
       ],
       "description": "",
-      "transfer": false,
+      "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!Ue1cu2vODLoykrzo.YLDtPEByT8ayHmXN"
+      "_key": "!items.effects!Ue1cu2vODLoykrzo.QY1BV0PzVJOUwQ3T"
     }
   ],
   "flags": {},
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">O aspecto de Thwor é um parceiro veterano que fornece +2 na Defesa e em testes para empurrar. Além disso, sempre que faz um ataque corpo a corpo, você pode gastar 1 PM. Se fizer isso e acertar o ataque, você causa +1d12 pontos de dano de impacto e pode fazer uma manobra empurrar contra o alvo como uma ação livre. Caso você viole as Obrigações &amp; Restrições de Thwor, o aspecto deixa de apoiá-lo.</p><p style=\"text-align:justify\"><em>Parceiro do Bestiário de Arton (Apêndice A, Tabela A-2). Segue as regras de parceiros de Tormenta20, p. 260.</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
-    "source": "Bestiário de Arton (pág. 33)",
+    "source": "Bestiário de Arton (pág. 34)",
     "ativacao": {
-      "execucao": "",
+      "execucao": "passive",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -131,7 +190,8 @@
     "target": {
       "value": null,
       "width": null,
-      "type": ""
+      "type": "",
+      "units": ""
     },
     "range": {
       "value": null,
@@ -159,7 +219,9 @@
     "chatFlavor": "",
     "origin": "",
     "tags": [],
-    "chatGif": ""
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": null,

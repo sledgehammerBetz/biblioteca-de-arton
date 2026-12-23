@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/itens/gerais/cavalo.webp",
   "effects": [
     {
-      "name": "Hipogrifo de Nimb: 18m, voo 36m",
+      "name": "Hipogrifo de Nimb: deslocamento 18m, voo 36m (ligue ao montar)",
       "origin": "Item.Ogojv0LgDEB8GrKC",
       "tint": "#ffffff",
       "flags": {
@@ -14,26 +14,29 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "mUbB3Z6Hxj5NkA7B",
+      "img": "systems/tormenta20/icons/itens/gerais/cavalo.webp",
+      "_id": "MR0WdEWWfNpCnUlt",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.attributes.movement.walk.base",
-          "mode": 4,
+          "mode": 5,
           "value": "18",
           "priority": null
         },
         {
           "key": "system.attributes.movement.fly.base",
-          "mode": 4,
+          "mode": 5,
           "value": "36",
           "priority": null
         }
@@ -41,31 +44,80 @@
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
+      "_key": "!items.effects!Ogojv0LgDEB8GrKC.MR0WdEWWfNpCnUlt"
+    },
+    {
+      "name": "Hipogrifo de Nimb: já conhece Sussurros Insanos, –1 PM",
+      "origin": "Item.Ogojv0LgDEB8GrKC",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Sussurros Insanos",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/cavalo.webp",
+      "_id": "VjM7En5zJQCUzJB3",
       "type": "base",
       "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!Ogojv0LgDEB8GrKC.mUbB3Z6Hxj5NkA7B"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Ogojv0LgDEB8GrKC.VjM7En5zJQCUzJB3"
     }
   ],
   "flags": {},
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">O Hipogrifo de Nimb é um parceiro montaria (Grande) que aceita ser montado apenas por quem ele quiser. Ele fornece os seguintes benefícios: seu deslocamento muda para 18m (voo 36m) e você recebe uma ação de movimento extra por turno (apenas para se deslocar). Além disso, você pode lançar Sussurros Insanos. Caso aprenda essa magia, seu custo diminui em –1 PM.</p><p style=\"text-align:justify\"><em>Parceiro do Bestiário de Arton (Apêndice A, Tabela A-2). Segue as regras de parceiros de Tormenta20, p. 260.</em></p>",
-      "unidentified": ""
+      "value": "<p style=\"text-align:justify\">O Hipogrifo de Nimb é um parceiro montaria (Grande) que aceita ser montado apenas por quem ele quiser. Ele fornece os seguintes benefícios: seu deslocamento muda para 18m (voo 36m) e você recebe uma ação de movimento extra por turno (apenas para se deslocar). Além disso, você pode lançar @UUID[Compendium.tormenta20.magias.Item.s9z7z8KtujpICCZw]{Sussurros Insanos}. Caso aprenda essa magia, seu custo diminui em –1 PM.</p><p style=\"text-align:justify\"><em>Parceiro do Bestiário de Arton (Apêndice A, Tabela A-2). Segue as regras de parceiros de Tormenta20, p. 260.</em></p>",
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Bestiário de Arton (pág. 95)",
     "ativacao": {
-      "execucao": "",
+      "execucao": "passive",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -79,7 +131,8 @@
     "target": {
       "value": null,
       "width": null,
-      "type": ""
+      "type": "",
+      "units": ""
     },
     "range": {
       "value": null,
@@ -107,7 +160,9 @@
     "chatFlavor": "",
     "origin": "",
     "tags": [],
-    "chatGif": ""
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": null,
