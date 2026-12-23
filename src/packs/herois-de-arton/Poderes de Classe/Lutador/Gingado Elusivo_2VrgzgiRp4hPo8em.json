@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/classes/lutador.webp",
   "effects": [
     {
-      "name": "Gingado Elusivo: uma vez por rodada, recebe +5 na Defesa ou em um teste de reflexo contra um efeito hostil, se deslocando 1,5m após a resolução do efeito..",
+      "name": "Gingado Elusivo: +5 em Reflexos contra o efeito hostil",
       "origin": "Item.2VrgzgiRp4hPo8em",
       "tint": "#ffffff",
       "flags": {
@@ -60,6 +60,53 @@
       "system": {},
       "sort": 0,
       "_key": "!items.effects!2VrgzgiRp4hPo8em.492VxCgrlIqmIjPt"
+    },
+    {
+      "name": "Gingado Elusivo: +5 na Defesa contra o efeito",
+      "origin": "Item.2VrgzgiRp4hPo8em",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/classes/lutador.webp",
+      "_id": "j7bXOAUFM1trIY3N",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2VrgzgiRp4hPo8em.j7bXOAUFM1trIY3N"
     }
   ],
   "folder": "nu7s8xEs0vFiVfOh",
@@ -74,7 +121,7 @@
     "source": "T20 - Heróis de Arton (pág. 72)",
     "ativacao": {
       "execucao": "reaction",
-      "custo": 0,
+      "custo": 2,
       "qtd": "",
       "condicao": "",
       "special": ""

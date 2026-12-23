@@ -42,7 +42,7 @@
         {
           "key": "system.modificadores.ataque.cac",
           "mode": 2,
-          "value": "(min(@nvl.lutador, @con))",
+          "value": "(min(@nvl.lutador + @nvl.atleta, @con))",
           "priority": null
         }
       ],
@@ -99,7 +99,7 @@
         "type": "dano",
         "parts": [
           [
-            "@con+@nvl.lutador",
+            "@con + @nvl.lutador + @nvl.atleta",
             "curatpv",
             ""
           ]

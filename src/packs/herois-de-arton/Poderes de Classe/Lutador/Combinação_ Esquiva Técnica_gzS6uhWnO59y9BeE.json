@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/classes/lutador.webp",
   "effects": [
     {
-      "name": "Esquiva Técnica: faz um teste contra a Percepção do atacante com um bônus igual a sua contagem de combinações, se passar, evita o ataque e recebe +5 em seu próximo teste de ataque desarmado contra ele nessa rodada.",
+      "name": "Esquiva Técnica: Reflexos oposto à Percepção do atacante para evitar o ataque",
       "origin": "Item.gzS6uhWnO59y9BeE",
       "tint": "#ffffff",
       "flags": {
@@ -35,14 +35,7 @@
       },
       "disabled": true,
       "_id": "otFqks3y8Q7jTY1v",
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "5",
-          "priority": 0
-        }
-      ],
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -60,6 +53,122 @@
       "system": {},
       "sort": 0,
       "_key": "!items.effects!gzS6uhWnO59y9BeE.otFqks3y8Q7jTY1v"
+    },
+    {
+      "name": "Contagem de combinações: +1 em Reflexos por ponto",
+      "origin": "Item.gzS6uhWnO59y9BeE",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Reflexos",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/classes/lutador.webp",
+      "_id": "OdvNEnw8PXWHgHfb",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gzS6uhWnO59y9BeE.OdvNEnw8PXWHgHfb"
+    },
+    {
+      "name": "Esquiva Técnica: +5 no próximo ataque desarmado contra o atacante",
+      "origin": "Item.gzS6uhWnO59y9BeE",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/classes/lutador.webp",
+      "_id": "1C8842m3RxS2NP3V",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gzS6uhWnO59y9BeE.1C8842m3RxS2NP3V"
     }
   ],
   "folder": "nu7s8xEs0vFiVfOh",
@@ -68,7 +177,7 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Uma vez por rodada, quando sofre um ataque corpo a corpo, você pode gastar 2 PM para fazer um teste de Reflexos oposto ao teste de Percepção do atacante. Você recebe um bônus nesse teste igual à sua contagem de combinações. Se vencer o teste oposto, você evita o ataque e recebe +5 em seu próximo teste de ataque desarmado contra o atacante nessa rodada. <em>Pré-requisito: um poder de Combinação.</em></p><p style=\"text-align:justify\"><strong>Nota:</strong> Como não há campo direto para um número de <em>\"Combinações\"</em>, essa parte terá que ser feita manualmente, assim para como outros poderes que influenciem nas <em>\"Combinações\"</em>.</p><hr /><p>Poderes de Combinação representam golpes que se aproveitam dos efeitos de ataques anteriores sobre seu oponente. Eles compartilham as seguintes regras.</p><ul><li><p>Combinações só podem ser usadas com ataques desarmados.</p></li><li><p>Cada Combinação só pode ser usada uma vez por rodada, e apenas uma Combinação pode ser usada por ataque.</p></li><li><p style=\"text-align:justify\">Quando acerta um ataque usando um poder de Combinação, você começa uma contagem (individual por oponente). O próximo ataque de Combinação recebe um bônus de contagem (descrito em cada poder). A contagem zera se você passar uma rodada sem acertar um ataque usando um poder de combinação.</p></li></ul>",
+      "value": "<p style=\"text-align:justify\">Uma vez por rodada, quando sofre um ataque corpo a corpo, você pode gastar 2 PM para fazer um teste de Reflexos oposto ao teste de Percepção do atacante. Você recebe um bônus nesse teste igual à sua contagem de combinações. Se vencer o teste oposto, você evita o ataque e recebe +5 em seu próximo teste de ataque desarmado contra o atacante nessa rodada. <em>Pré-requisito: um poder de Combinação.</em></p><p style=\"text-align:justify\"><strong>Nota:</strong> marque a opção de contagem uma vez para cada ponto da sua contagem de combinações.</p><hr /><p>Poderes de Combinação representam golpes que se aproveitam dos efeitos de ataques anteriores sobre seu oponente. Eles compartilham as seguintes regras.</p><ul><li><p>Combinações só podem ser usadas com ataques desarmados.</p></li><li><p>Cada Combinação só pode ser usada uma vez por rodada, e apenas uma Combinação pode ser usada por ataque.</p></li><li><p style=\"text-align:justify\">Quando acerta um ataque usando um poder de Combinação, você começa uma contagem (individual por oponente). O próximo ataque de Combinação recebe um bônus de contagem (descrito em cada poder). A contagem zera se você passar uma rodada sem acertar um ataque usando um poder de combinação.</p></li></ul>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 72)",

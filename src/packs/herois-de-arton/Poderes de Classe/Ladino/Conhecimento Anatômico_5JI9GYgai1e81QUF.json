@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/classes/ladino.webp",
   "effects": [
     {
-      "name": "Ataque Furtivo — Conhecimento Anatômico",
+      "name": "Conhecimento Anatômico: Ataque Furtivo com d8 (contra humanoides)",
       "origin": "Item.5JI9GYgai1e81QUF",
       "tint": "#ffffff",
       "flags": {
@@ -39,7 +39,7 @@
         {
           "key": "dano",
           "mode": 2,
-          "value": "(nº de dados)d(8 ou 10)",
+          "value": "(ceil(max(@nvl.ladino, @nvl.ventanista) / 2))d8",
           "priority": 0
         }
       ],
@@ -70,7 +70,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>Contra humanoides, os dados do seu Ataque Furtivo aumentam em um passo. <em>Pré-requisito: treinado em Cura.</em></p><p></p><p><em>Para esse poder funcionar, coloque o dano do seu ataque furtivo aumentado em um passo (d6&gt;d8&gt;d10) no efeito de uso do poder depois de jogá-lo para a ficha.</em></p>",
+      "value": "<p>Contra humanoides, os dados do seu Ataque Furtivo aumentam em um passo. <em>Pré-requisito: treinado em Cura.</em></p><p></p><p style=\"text-align:justify\"><strong>Nota:</strong> contra humanoides, use a opção deste poder no lugar da opção Ataque Furtivo.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 71)",

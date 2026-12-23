@@ -4,6 +4,18 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Heróis de Arton, categoria Poderes de Classe (23/12)**: quarta categoria da revisão PDF por PDF. Os 289 itens de herois-de-arton › Poderes de Classe foram lidos contra as págs. 54 a 77 do livro; 143 mudaram:
+  - **Cobravam ou somavam errado**: Arremesso de Investida e Linhagem Distinta vinham marcados em toda rolagem; Transliteração Impossível cobrava 2 PM e Canalizar Concentrado 1 PM sem o livro pedir; Saraivada Alquímica e Golpe de Gênio não cobravam os 2 PM; Brado: Assombroso agora custa 1 PM por dado; Retribuição não cobra ao marcar o alvo.
+  - **Efeito errado**: Discurso de Batalha dava PV em vez de PM; Esquiva Técnica somava em Reflexos; Chute Circular dobrava os dados; Forma Esquelética dava imunidade a trevas em vez de veneno; Mestre Envenenador não tinha o +5 na CD; Missa: Mente Abençoada e Paixão: Hospitalidade ficavam ligadas em quem usa, não nos aliados.
+  - **Não apareciam**: Fulgor Ardente, Sucesso Atrai Sucesso, Insuflar Investida e Missa: Imposição da Vontade.
+  - **CD, execução e alcance**: saiu a CD de Vontade que estava em 20 poderes de bardo sem o livro pedir; CD certa em Brado: Assombroso, Brado Sísmico, Presença de Muralha, Enganar os Olhos, Investida Rasteira, Cobrir de Pólvora, Estampido e Transformação Repugnante; ação corrigida em poderes de nobre, bardo, caçador e outros; alcance curto em 21 poderes.
+  - **Sobem sozinhos**: dano de Acorde Místico (pelo círculo), Executor, Sacrifício, Transformação Repugnante e os poderes que usam o Ataque Furtivo (Ataque Furtivo Letal, Conhecimento Anatômico, Bombardeiro Furtivo, Cavaleiro Bandido). Os poderes que contam o nível da classe servem também para a classe variante; com as duas classes, o Ataque Furtivo, Executor e Recuperação Gutural usam o maior nível.
+  - **Opções ao usar**: contagem de combinações do lutador, Fúria Elemental por tipo de dano, Ampliar Brado, Lobo do Mar, Representante Divino, Bênção de Batalha, Palavras Ressonantes e Acorde Poderoso; Mestre das Posturas e Sentença Dobrada só aparecem nos poderes certos.
+  - **Botões no cartão do chat**: Espada Encantada, Apresentação Impactante, Especialista em Invocações, Xadrez de Batalha, Resiliência Marcial, Rilhar os Dentes, Sequência Defensiva, Gingado Elusivo, Bloqueio Divino, Ordens Agressivas, Ordens Encorajadoras, Presença de Muralha e Enganar os Olhos.
+  - **Testes no cartão**: Guardião Celestial, Protocolo Impecável, Paixões, Celebridade, Ressoar, Sonata e Líder Impiedoso.
+  - **Ligar quando valer**: Triunfo do Amor e Lâminas Guardiãs. **Links** para as magias e os poderes citados.
+- **Conserto de Magificação (23/12)** (Magimarcialista, herois-de-arton): a fórmula do bônus tinha um "+" dentro de parênteses, que o sistema separa ao rolar o dano; reescrita com o mesmo resultado.
+- **Ficou de fora (de propósito)** em Poderes de Classe: os cerca de 25 efeitos de Golpe Pessoal (Novos Efeitos), que encheriam a janela de todo ataque; Cura Acelerada; camuflagem; +50% de dano de Saraivada Alquímica; ações extras; limite de parceiros; escolhas de poder e magia. Forma Aberrante ainda precisa dos 2 poderes da Tormenta vazios na ficha.
 - **Heróis de Arton, categoria Treinador (23/12)**: terceira categoria da revisão PDF por PDF. Os 66 itens de herois-de-arton › Classes › Treinador foram lidos contra as págs. 16 a 21 do livro; 35 mudaram e 1 saiu:
   - **Saiu**: Comandos Distantes da pasta Truques. O livro só tem o poder de treinador (pasta Poderes), que continua.
   - **Texto e nome**: Tipo: Morto-Vivo tinha o texto do Construto; Mascote: Ossinho virou Mascote: Ossinhos; Mascote explica as regras e tem links para os 8 mascotes; Melhor Amigo tem links para a ficha e os 5 tipos.

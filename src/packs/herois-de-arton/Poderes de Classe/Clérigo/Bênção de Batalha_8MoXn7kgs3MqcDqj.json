@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/classes/clerigo.webp",
   "effects": [
     {
-      "name": "Bênção de Batalha: na primeira rodada de um combate, a execução se torna movimento.",
+      "name": "Bênção de Batalha: ação de movimento (só na primeira rodada do combate)",
       "img": "icons/svg/upgrade.svg",
       "origin": "Item.8MoXn7kgs3MqcDqj",
       "tint": "#ffffff",
@@ -34,11 +34,18 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
+      "disabled": true,
       "_id": "WzCTaPHR7SYaSffm",
       "type": "base",
       "system": {},
-      "changes": [],
+      "changes": [
+        {
+          "key": "execucao",
+          "mode": 5,
+          "value": "movimento",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -61,7 +68,7 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Bênção passa a afetar também você (em vez de apenas seus aliados). Além disso, na primeira rodada de combate, você pode lançar essa magia como ação de movimento (em vez de padrão). <em>Pré-requisito: Bênção.</em></p>",
+      "value": "<p style=\"text-align:justify\">@UUID[Compendium.tormenta20.magias.Item.OTsBw84Ci2IKPStn]{Bênção} passa a afetar também você (em vez de apenas seus aliados). Além disso, na primeira rodada de combate, você pode lançar essa magia como ação de movimento (em vez de padrão). <em>Pré-requisito: Bênção.</em></p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 64)",

@@ -2,7 +2,124 @@
   "name": "Ataque Furtivo Letal",
   "type": "poder",
   "img": "systems/tormenta20/icons/classes/ladino.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Ataque Furtivo Letal: Ataque Furtivo com dados extras em 5 ou 6",
+      "origin": "Item.KY35KCPdbAQWX1QL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/classes/ladino.webp",
+      "_id": "JEdry1oFntYxKqdh",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "(ceil(max(@nvl.ladino, @nvl.ventanista) / 2))d6x>=5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!KY35KCPdbAQWX1QL.JEdry1oFntYxKqdh"
+    },
+    {
+      "name": "Ataque Furtivo Letal com Conhecimento Anatômico (humanoides): d8, dados extras em 7 ou 8",
+      "origin": "Item.KY35KCPdbAQWX1QL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/classes/ladino.webp",
+      "_id": "EIdLADaA8F3Mwx1T",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "(ceil(max(@nvl.ladino, @nvl.ventanista) / 2))d8x>=7",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!KY35KCPdbAQWX1QL.EIdLADaA8F3Mwx1T"
+    }
+  ],
   "folder": "pOCWpD1ccgd8ekqc",
   "flags": {
     "core": {},
@@ -10,7 +127,7 @@
   },
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Quando você faz um ataque furtivo, sempre que rolar o resultado máximo ou um ponto abaixo em um dado da habilidade (por exemplo, um 5 ou 6 ao rolar 1d6), role um dado extra. <em>Pré-requisito: 5º nível de ladino.</em></p><p></p><p><em>Tentei automatizar o efeito, mas acabei não conseguindo, quando adquirir esse poder, basta colocar x5x6 na frente do dano de seu ataque furtivo (como por exemplo, um ladino de 7º nível ficaria 4d6x5x6) que o efeito irá funcionar.</em></p><p><em>Lembre-se de mudar isso caso os dados de seu ataque furtivo aumentem de passo (x7x8 para d8 e x9x10 para d10).</em></p>",
+      "value": "<p style=\"text-align:justify\">Quando você faz um ataque furtivo, sempre que rolar o resultado máximo ou um ponto abaixo em um dado da habilidade (por exemplo, um 5 ou 6 ao rolar 1d6), role um dado extra. <em>Pré-requisito: 5º nível de ladino.</em></p><p></p><p style=\"text-align:justify\"><strong>Nota:</strong> use as opções deste poder no lugar da opção Ataque Furtivo.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 71)",

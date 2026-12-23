@@ -19,7 +19,7 @@
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Adestramento;Atuação;Diplomacia;Enganação;Intimidação;Jogatina",
           "aumenta": false,
           "custo": "2"
         }
@@ -92,7 +92,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Recuperação de PV",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "floor(@attributes.pv.max / 2)",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Lutador",
     "origin": "",
