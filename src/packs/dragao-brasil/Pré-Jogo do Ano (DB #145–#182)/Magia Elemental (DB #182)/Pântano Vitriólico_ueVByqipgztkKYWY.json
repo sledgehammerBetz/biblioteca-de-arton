@@ -38,38 +38,120 @@
       "_key": "!items.effects!ueVByqipgztkKYWY.JX1XLWjRl5jus7SR"
     },
     {
-      "name": "Confuso",
-      "img": "systems/tormenta20/icons/conditions/confuso.svg",
-      "origin": null,
+      "name": "aumenta o dano inicial e o do deslocamento em +1d8.",
+      "origin": "Item.ueVByqipgztkKYWY",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
-          "condition": true
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": "2"
         }
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "changes": [],
-      "_id": "enevkJzVk0olkm6L",
+      "disabled": true,
+      "img": "icons/magic/acid/projectile-smoke-glowing.webp",
+      "_id": "9mFCcu3R462UylHv",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d8",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": false,
-      "statuses": [
-        "confuso"
-      ],
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!ueVByqipgztkKYWY.enevkJzVk0olkm6L"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ueVByqipgztkKYWY.9mFCcu3R462UylHv"
+    },
+    {
+      "name": "gases alucinógenos: quem falhar em Fortitude fica confuso por uma rodada.",
+      "origin": "Item.ueVByqipgztkKYWY",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "5"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/acid/projectile-smoke-glowing.webp",
+      "_id": "jjsGY8yTHNzGE1Pd",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "confuso",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ueVByqipgztkKYWY.jjsGY8yTHNzGE1Pd"
     }
   ],
   "system": {
@@ -125,6 +207,19 @@
         "parts": [
           [
             "5d8",
+            "acido",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Deslocar-se na área (a cada 1,5m)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d8",
             "acido",
             ""
           ]

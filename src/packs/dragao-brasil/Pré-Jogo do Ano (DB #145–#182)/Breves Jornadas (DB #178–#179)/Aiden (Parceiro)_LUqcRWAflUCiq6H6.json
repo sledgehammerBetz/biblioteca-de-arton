@@ -2,7 +2,61 @@
   "name": "Aiden (Parceiro)",
   "type": "poder",
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Aiden: +2 em perícias de Inteligência e Sabedoria",
+      "origin": "Item.LUqcRWAflUCiq6H6",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "BanczHVxi9AISf93",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.atr.int",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.sab",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LUqcRWAflUCiq6H6.BanczHVxi9AISf93"
+    }
+  ],
   "system": {
     "description": {
       "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena (para fazer isso com um animal, você precisa ser treinado em Adestramento).</p><p style=\"text-align:justify\">O médico de Salistick é um parceiro veterano.</p><p style=\"text-align:justify\"><strong>Veterano</strong>: uma vez por turno, como ação livre, você pode gastar 2 PM para recuperar 2d8+2 PV, e recebe +2 em perícias baseadas em Inteligência ou Sabedoria.</p><p style=\"text-align:justify\"><em>NPC de uma Breve Jornada da DB. A ficha de criatura fica de fora; só entra o parceiro.</em></p>",
@@ -48,7 +102,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Cura (2 PM)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "2d8 + 2",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Parceiros",
     "origin": "",

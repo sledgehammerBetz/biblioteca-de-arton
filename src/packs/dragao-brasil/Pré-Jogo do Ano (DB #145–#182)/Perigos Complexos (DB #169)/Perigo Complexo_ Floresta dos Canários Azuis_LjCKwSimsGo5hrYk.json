@@ -2,7 +2,137 @@
   "name": "Perigo Complexo: Floresta dos Canários Azuis",
   "type": "poder",
   "img": "icons/environment/wilderness/tree-oak.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Fatigado",
+      "origin": "Item.LjCKwSimsGo5hrYk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/fatigado.svg",
+      "_id": "rWQOghQorg76W5pU",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "fatigado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LjCKwSimsGo5hrYk.rWQOghQorg76W5pU"
+    },
+    {
+      "name": "Exausto",
+      "origin": "Item.LjCKwSimsGo5hrYk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/exausto.svg",
+      "_id": "DQheTvO2n3MTPbbo",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "exausto"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LjCKwSimsGo5hrYk.DQheTvO2n3MTPbbo"
+    },
+    {
+      "name": "Inconsciente",
+      "origin": "Item.LjCKwSimsGo5hrYk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/inconsciente.svg",
+      "_id": "gK4MyRqSF32OyiiE",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "inconsciente"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LjCKwSimsGo5hrYk.gK4MyRqSF32OyiiE"
+    }
+  ],
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\"><strong>ND 7. Objetivo.</strong> Explorar a floresta mágica até encontrar o templo perdido de Allihanna.</p><p style=\"text-align:justify\"><strong>Efeito.</strong> O grupo precisa somar 10 sucessos coletivos em Encontrar o Caminho. No fim de cada rodada, todos fazem Vontade (CD 15 + 1 por teste já feito); quem falha fica sonolento pelo canto mágico dos Canários Azuis: fatigado até o fim da cena; novas falhas progridem para exausto e inconsciente. Só sair da floresta e descansar 8 horas remove essas condições. Um personagem inconsciente precisa ser acordado ou carregado, senão dorme na floresta até morrer de inanição.</p><p style=\"text-align:justify\"><strong>Encontrar o Caminho (Sobrevivência ou outra, CD 25).</strong> Outras perícias justificadas pelo jogador e aprovadas pelo mestre (como Atletismo para escalar uma árvore) só podem ser usadas uma vez na cena.</p><p style=\"text-align:justify\"><strong>Acordar Aliado (Cura CD 20).</strong> Desperta um aliado inconsciente, que não pode agir na mesma rodada.</p><p style=\"text-align:justify\"><strong>Carregar Aliado Adormecido.</strong> Carrega um aliado inconsciente enquanto faz Encontrar o Caminho, com –5 no teste.</p>",
@@ -48,7 +178,47 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Encontrar o Caminho (CD 25)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.sobr.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Acordar Aliado (CD 20)",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.cura.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Vontade (CD 15 + 1 por teste já feito)",
+        "key": "formula2",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.vont.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "ability",
     "subtipo": "Perigo Complexo",
     "origin": "",

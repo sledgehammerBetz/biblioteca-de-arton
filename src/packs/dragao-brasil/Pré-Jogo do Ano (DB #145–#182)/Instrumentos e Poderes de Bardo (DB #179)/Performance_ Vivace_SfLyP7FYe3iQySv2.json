@@ -3,7 +3,66 @@
   "name": "Performance: Vivace",
   "type": "poder",
   "img": "systems/tormenta20/icons/classes/bardo.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "+1 no bônus de Inspiração (marque uma vez por ponto acima de +1)",
+      "origin": "Item.SfLyP7FYe3iQySv2",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/classes/bardo.webp",
+      "_id": "94v1YlpvwdIhM6z5",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!SfLyP7FYe3iQySv2.94v1YlpvwdIhM6z5"
+    }
+  ],
   "folder": "uMsS3LT44iDxAFGS",
   "sort": 0,
   "flags": {},
@@ -52,7 +111,34 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Atuação (CD 15, +5 por performance já usada na cena)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.atua.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "PM temporários (Inspiração +1)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "2",
+            "curatpm",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Bardo",
     "chatFlavor": "",

@@ -2,7 +2,94 @@
   "name": "Trauma: Algoz",
   "type": "poder",
   "img": "icons/magic/control/fear-fright-monster-grin-purple-blue.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Abalado",
+      "origin": "Item.NIutANPHKkOneXsu",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/abalado.svg",
+      "_id": "6f3cQeTOV7qEY47b",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "abalado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!NIutANPHKkOneXsu.6f3cQeTOV7qEY47b"
+    },
+    {
+      "name": "Apavorado",
+      "origin": "Item.NIutANPHKkOneXsu",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/apavorado.svg",
+      "_id": "NMkbuXA4yXUC7wsq",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "apavorado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!NIutANPHKkOneXsu.NMkbuXA4yXUC7wsq"
+    }
+  ],
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Medo profundo do tipo de criatura que o deixou perto da morte. Sempre que vir uma criatura desse tipo, faça Vontade CD 10 ou fique abalado. Se for da mesma espécie (mesmo nome), a CD é 20 e você fica apavorado.</p><p style=\"text-align:justify\"><em>Regra opcional de Traumas (Berserk): ao ficar com PV negativos, faça Vontade (CD = PV negativos); se falhar, sofra um trauma (role 1d6 ou o mestre escolhe). Limite de traumas: 3 + Sabedoria; acima disso, o personagem deixa a vida de aventuras.</em></p>",
@@ -48,7 +135,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Vontade CD 10 (20 se for da mesma espécie)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.vont.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "complicacao",
     "subtipo": "",
     "origin": "",

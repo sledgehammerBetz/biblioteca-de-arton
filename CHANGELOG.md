@@ -4,6 +4,13 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Dragão Brasil, revisão do pré-Jogo do Ano (#145 a #182) (23/12)**: última parte da revisão do pack `dragao-brasil`, com texto conferido, automação e 19 itens novos.
+  - **Itens novos, parceiros**: Celene, Daeniel, Lauss, Sho Manuke, Sinistro, Noah, Grakgran Khore e Vondo Benthoneri (Arco da Fé, #177), Rei Tonberry (#180), Sir Lucian (#181) e Gorr (#182).
+  - **Itens novos, equipamentos e poderes**: Espada Dorcha (#181), Lanterna da Culpa e Necroespada (#182), Bastão Mágico e Nuvem Voadora (Artefatos › Sun Wukong, #204), e os poderes Especialista em Itens Mágicos, Maestria em Itens Mágicos e Afinidade com Magia (#175).
+  - **Correções**: Garra do Dragão diminuía a margem de ameaça em vez de aumentar, e não aumentava o multiplicador. Amigo da Magia dava +2 em toda resistência, e não só contra magia. Os bônus de Mata-Dragões e Excalibur contavam em dobro e entravam em outros itens nas rolagens rápidas (sem a janela de opções). Urso da Neve, Arauto e Sábio tinham efeitos que não faziam nada. Bastão de Mitral, Tomo de Especialista, Varinha de Aço-Rubi, Raios e Trovões e Vapores Tóxicos já vinham marcados em toda magia.
+  - **Magias da #182 e Disparo Gélido**: aprimoramentos com custo em PM e aumento de dano.
+  - **Comidas, armadilhas, traumas, perigos, golpes sujos, performances de bardo, gênios e Pacto Elemental**: botões no chat, testes, condições e rolagens.
+
 - **Dragão Brasil #222 a #233: correção, automação e itens que faltavam (23/12)**: pack `dragao-brasil`, sem mudar nome nem pasta dos itens que já existiam.
   - **Cartas Clow, segunda parte (#216, pág. 33–52)**: 31 cartas novas, de Flor a Voz, em Artefatos › Cartas Clow (DB #215). A coleção fica com 52 cartas.
   - **Parceiros novos**: Nahobino, Aogami, Leanan Sidhe, Lilith e Ishtar (#205, pasta nova Parceiros › Shin Megami Tensei (DB #205)); Trilobita e Nautilon (#193) e Jagualle (#206), em Parceiros › Avulsos.

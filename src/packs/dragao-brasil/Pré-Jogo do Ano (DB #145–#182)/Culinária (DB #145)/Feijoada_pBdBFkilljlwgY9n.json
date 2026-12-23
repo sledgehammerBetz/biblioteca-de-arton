@@ -11,9 +11,79 @@
     "source": "Dragão Brasil #145 (pág. 41)",
     "tipo": "food",
     "preco": 5,
-    "espacos": 0.5
+    "espacos": 0.5,
+    "ativacao": {
+      "custo": 0,
+      "condicao": "",
+      "execucao": "action",
+      "qtd": "",
+      "special": ""
+    },
+    "rolls": [
+      {
+        "name": "PV temporários (1 dia)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "10",
+            "curatpv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ]
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Feijoada: deslocamento –1,5m (1 dia)",
+      "origin": "Item.pBdBFkilljlwgY9n",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/food/bowl-stew-tofu-potato-red.webp",
+      "_id": "y2OsFkvZmG1uJkYw",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk.bonus",
+          "mode": 2,
+          "value": "-1.5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!pBdBFkilljlwgY9n.y2OsFkvZmG1uJkYw"
+    }
+  ],
   "folder": "xdl5AJNk1vghJ4dR",
   "sort": 0,
   "flags": {},

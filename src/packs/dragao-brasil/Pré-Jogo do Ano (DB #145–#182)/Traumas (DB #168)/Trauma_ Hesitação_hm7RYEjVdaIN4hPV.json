@@ -2,7 +2,51 @@
   "name": "Trauma: Hesitação",
   "type": "poder",
   "img": "icons/magic/control/fear-fright-monster-grin-purple-blue.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Abalado",
+      "origin": "Item.hm7RYEjVdaIN4hPV",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/abalado.svg",
+      "_id": "aRW7gQBRQYGMFtiO",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "abalado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!hm7RYEjVdaIN4hPV.aRW7gQBRQYGMFtiO"
+    }
+  ],
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Sempre que estiver numa situação de perigo (combate ou perigo complexo), faça Vontade CD 10 na primeira rodada; se falhar, fica abalado pelo resto da cena.</p><p style=\"text-align:justify\"><em>Regra opcional de Traumas (Berserk): ao ficar com PV negativos, faça Vontade (CD = PV negativos); se falhar, sofra um trauma (role 1d6 ou o mestre escolhe). Limite de traumas: 3 + Sabedoria; acima disso, o personagem deixa a vida de aventuras.</em></p>",
@@ -48,7 +92,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Vontade CD 10",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.vont.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "complicacao",
     "subtipo": "",
     "origin": "",
