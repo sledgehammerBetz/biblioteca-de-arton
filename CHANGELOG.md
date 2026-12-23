@@ -4,6 +4,12 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Ameaças de Arton, categoria 3, Equipamentos (23/12)**: revisados os 39 itens de ameacas-de-arton › Itens que não são alquímicos (págs. 392 a 398 e 403): armas, armaduras, escudo, esotéricos, vestuário, equipamento de aventura, alimentação e o encanto Lancinante Revisado.
+  - **Erros corrigidos:** crítico da Espada Vespa (18); tipo de dano do Neko-te (corte); Traque é arma de fogo e tem alcance curto; Pistola-Punhal é ágil; Algravia dava +2 em qualquer perícia, agora +1 só nas de Carisma; Tomo do Rancor somava dados do tipo da magia em vez de 2d8+2 do tipo escolhido; Armadura de Ossos e Veste de Teia agora somam o bônus na ficha; páginas da Omelete e do Sashimi.
+  - **Armas:** Lança de Fogo e Pistola-Punhal têm opção de modo arma de fogo (dano, crítico, alcance, Pontaria e sem Força); Arpão corpo a corpo; ataque adicional da Shuriken; penalidade do Açoite Finntroll em botão; opções versáteis.
+  - **Alimentação:** o bônus não vale mais só por ter a comida no inventário; agora sai em botão ao consumir. Omelete ganhou a versão com ovos de dragão; Banquete, a versão com Mestre Cuca; Gorlogg, a recuperação extra.
+  - **Outros:** cargas da Caixa de Voz e da Gema de Força, aumento de alcance da Caixa de Voz, bônus do Dente de Wisphago, e em Lancinante Revisado a indicação da configuração do sistema que faz a conta.
+
 - **Ameaças de Arton, categoria 2, Magias (23/12)**: revisadas as 8 magias do livro (págs. 404 e 405), em ameacas-de-arton › Magias.
   - **Erros corrigidos:** em Transformação em Dragão, os aprimoramentos de Defesa e de asas trocavam o dano por 4d6 e 6d6, agora dão +1 na Defesa e voo 18m; dois aprimoramentos dela e quatro de Conjurar Mortos-Vivos apareciam fora da magia; o aprimoramento de dano de Momento de Tormenta não tinha efeito e o de alquebrar trocava o dano; os aprimoramentos de Dardo Gélido agora podem ser usados mais de uma vez; resistência de Açoite Flamejante e alcance de Momento de Tormenta; páginas.
   - **Automação:** Transformação em Dragão rola o sopro e tem opção de elemento (muda o dano e dá redução 30); Momento de Tormenta rola os quatro fenômenos; em Conjurar Mortos-Vivos, cada tipo de morto-vivo traz o próprio dano, resistência e condição; Katana Celestial tem opção contra mortos-vivos (d12); Jato Corrosivo, contra construtos e a condição vulnerável; Invocar Fagulha Elemental, a redução 10 por elemento.

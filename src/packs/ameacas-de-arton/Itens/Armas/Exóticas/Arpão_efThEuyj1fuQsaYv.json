@@ -68,6 +68,32 @@
           ]
         ],
         "versatil": ""
+      },
+      {
+        "name": "Força (oposto, para prender o alvo à corda)",
+        "key": "formula2",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @for",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "PV perdidos se o alvo se soltar",
+        "key": "formula3",
+        "type": "formula",
+        "parts": [
+          [
+            "1d10",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
       }
     ],
     "criticoM": 20,
@@ -120,7 +146,72 @@
     "empunhadura": "uma",
     "size": "normal"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Corpo a corpo: usa Luta, com –5 no ataque",
+      "origin": "Item.efThEuyj1fuQsaYv",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/polearms/spear-hooked-double.webp",
+      "_id": "qXxrtU76JvqyHZsR",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "pericia",
+          "mode": 5,
+          "value": "luta",
+          "priority": null
+        },
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!efThEuyj1fuQsaYv.qXxrtU76JvqyHZsR"
+    }
+  ],
   "sort": 150000,
   "ownership": {
     "default": 0

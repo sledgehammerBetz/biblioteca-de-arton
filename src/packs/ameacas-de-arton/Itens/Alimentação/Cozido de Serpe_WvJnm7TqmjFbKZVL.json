@@ -64,7 +64,47 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Ofício (cozinheiro), CD 20 (3 sucessos antes de 3 falhas)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.cozi.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Fortitude, CD 20 (se o preparo falhar)",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.fort.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "PV perdidos por rodada (veneno)",
+        "key": "formula2",
+        "type": "formula",
+        "parts": [
+          [
+            "1d12",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "food",
     "uses": {
       "autoDestroy": false
@@ -91,8 +131,8 @@
   },
   "effects": [
     {
-      "name": "Cozido de Serpe",
-      "origin": "Item.es3uWvAwzbNDn9bB",
+      "name": "Cozido de Serpe: +1 em perícias",
+      "origin": "Item.WvJnm7TqmjFbKZVL",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -101,16 +141,19 @@
         }
       },
       "duration": {
-        "rounds": 1,
-        "startTime": null,
+        "rounds": null,
         "seconds": null,
+        "startTime": null,
         "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "ggwo0bkARX9s45hH",
+      "img": "icons/consumables/meat/hock-bone-raw-pink.webp",
+      "_id": "kCt1G77dAbggXAEH",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.modificadores.pericias.geral",
@@ -120,24 +163,19 @@
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "img": "icons/consumables/meat/hock-bone-raw-pink.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!WvJnm7TqmjFbKZVL.ggwo0bkARX9s45hH"
+      "_key": "!items.effects!WvJnm7TqmjFbKZVL.kCt1G77dAbggXAEH"
     }
   ],
   "flags": {},
