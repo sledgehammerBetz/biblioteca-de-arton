@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p style=\"text-align:justify\">Um com a escuridão, sempre.</p></blockquote><p style=\"text-align:justify\">Enquanto estiver sob efeito de Manto de Sombras, você causa +1 ponto de dano por dado de dano de trevas. Além disso, quando faz um ataque, você pode gastar 1 PM para cobrir sua arma de sombras. Se fizer isso, esse ataque pode afetar uma criatura normal e, se for um ataque furtivo, o dano extra dessa habilidade se torna dano de trevas. <br /><em>Pré-requisitos: Ataque Furtivo, Sombra Espreitadora.</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 123)",
     "origin": "",
@@ -19,9 +20,9 @@
     "chatFlavor": "",
     "chatGif": "",
     "ativacao": {
-      "custo": 1,
+      "custo": 0,
       "condicao": "",
-      "execucao": "free",
+      "execucao": "passive",
       "qtd": "",
       "special": ""
     },
@@ -45,13 +46,25 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Sombra de Tenebra"
+    "subtipo": "Sombra de Tenebra",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Forma de Sombra",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.NVTkJF5AdD8BgAfe",
+      "name": "Forma de Sombra: +1 por dado de dano de trevas (sob Manto de Sombras; ataque)",
+      "origin": "Item.NVTkJF5AdD8BgAfe",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -71,15 +84,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/Mtfeyvi.png",
+      "_id": "hCnytbPYMmoSWvxN",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
@@ -88,9 +105,6 @@
           "priority": null
         }
       ],
-      "_id": "sTAdoWXMWR39wgoB",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -99,14 +113,179 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762645689267,
-        "modifiedTime": 1762645723643,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!NVTkJF5AdD8BgAfe.sTAdoWXMWR39wgoB"
+      "_key": "!items.effects!NVTkJF5AdD8BgAfe.hCnytbPYMmoSWvxN"
+    },
+    {
+      "name": "Forma de Sombra: +1 por dado de dano de trevas (sob Manto de Sombras; magia)",
+      "origin": "Item.NVTkJF5AdD8BgAfe",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/Mtfeyvi.png",
+      "_id": "7RpsKuPvlIMGAHr2",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "d*1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!NVTkJF5AdD8BgAfe.7RpsKuPvlIMGAHr2"
+    },
+    {
+      "name": "Forma de Sombra: +1 por dado de dano de trevas (sob Manto de Sombras; poder)",
+      "origin": "Item.NVTkJF5AdD8BgAfe",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/Mtfeyvi.png",
+      "_id": "nhUeiqaOIvTDJuAA",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "d*1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!NVTkJF5AdD8BgAfe.nhUeiqaOIvTDJuAA"
+    },
+    {
+      "name": "Forma de Sombra: cobre a arma de sombras neste ataque (afeta criatura normal)",
+      "origin": "Item.NVTkJF5AdD8BgAfe",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/Mtfeyvi.png",
+      "_id": "8SvhM4ESXKmYPxur",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!NVTkJF5AdD8BgAfe.8SvhM4ESXKmYPxur"
     }
   ],
   "sort": 0,

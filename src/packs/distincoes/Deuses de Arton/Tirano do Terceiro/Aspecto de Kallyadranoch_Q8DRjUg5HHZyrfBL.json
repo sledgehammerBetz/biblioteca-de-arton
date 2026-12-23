@@ -6,7 +6,8 @@
   "system": {
     "description": {
       "value": "<p>O corpo do tirano manifesta o elemento de seu companheiro dragão.</p><hr /><p>Você se torna imune à Aura Aterradora de dragões e recebe redução de dano 10 contra o tipo de dano do sopro do seu companheiro dragão. Além disso, se possuir o poder Escamas Dracônicas, os bônus fornecidos por ele aumentam para +5. <em>Pré-requisitos</em>: devoto de Kallyadranoch, treinado em Cavalgar.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 141)",
     "origin": "",
@@ -42,11 +43,24 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Tirano do Terceiro"
+    "subtipo": "Tirano do Terceiro",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Aspecto de Kallyadranoch: RD 10 contra o sopro do dragão (troque ??? pelo tipo)",
+      "name": "Aspecto de Kallyadranoch: RD 10 de ácido (ligue só o tipo do dragão)",
       "origin": "Item.Q8DRjUg5HHZyrfBL",
       "tint": "#ffffff",
       "flags": {
@@ -56,19 +70,22 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "_id": "4iOmSpnXJzjdO9Kn",
+      "disabled": true,
+      "img": "icons/creatures/eyes/lizard-single-slit-pink.webp",
+      "_id": "2ayCzwnkY7Cd4wxE",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "system.tracos.resistencias.???.bonus",
+          "key": "system.tracos.resistencias.acido.bonus",
           "mode": 2,
           "value": "10",
           "priority": null
@@ -77,20 +94,252 @@
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.351",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
+      "_key": "!items.effects!Q8DRjUg5HHZyrfBL.2ayCzwnkY7Cd4wxE"
+    },
+    {
+      "name": "Aspecto de Kallyadranoch: RD 10 de eletricidade (ligue só o tipo do dragão)",
+      "origin": "Item.Q8DRjUg5HHZyrfBL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
       "img": "icons/creatures/eyes/lizard-single-slit-pink.webp",
+      "_id": "aTeJCZscYaK0sCzG",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.eletricidade.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!Q8DRjUg5HHZyrfBL.4iOmSpnXJzjdO9Kn"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Q8DRjUg5HHZyrfBL.aTeJCZscYaK0sCzG"
+    },
+    {
+      "name": "Aspecto de Kallyadranoch: RD 10 de fogo (ligue só o tipo do dragão)",
+      "origin": "Item.Q8DRjUg5HHZyrfBL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/creatures/eyes/lizard-single-slit-pink.webp",
+      "_id": "RZoloavfKcsYy9lR",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.fogo.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Q8DRjUg5HHZyrfBL.RZoloavfKcsYy9lR"
+    },
+    {
+      "name": "Aspecto de Kallyadranoch: RD 10 de frio (ligue só o tipo do dragão)",
+      "origin": "Item.Q8DRjUg5HHZyrfBL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/creatures/eyes/lizard-single-slit-pink.webp",
+      "_id": "ZU4z1ZgJn7ZryfGR",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.frio.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Q8DRjUg5HHZyrfBL.ZU4z1ZgJn7ZryfGR"
+    },
+    {
+      "name": "Aspecto de Kallyadranoch: RD 10 de luz (ligue só o tipo do dragão)",
+      "origin": "Item.Q8DRjUg5HHZyrfBL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/creatures/eyes/lizard-single-slit-pink.webp",
+      "_id": "03CjxD3JD3BW8hz8",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.luz.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Q8DRjUg5HHZyrfBL.03CjxD3JD3BW8hz8"
+    },
+    {
+      "name": "Aspecto de Kallyadranoch: RD 10 de trevas (ligue só o tipo do dragão)",
+      "origin": "Item.Q8DRjUg5HHZyrfBL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/creatures/eyes/lizard-single-slit-pink.webp",
+      "_id": "wIzIXbelLCkoh1SN",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.trevas.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Q8DRjUg5HHZyrfBL.wIzIXbelLCkoh1SN"
     }
   ],
   "flags": {},

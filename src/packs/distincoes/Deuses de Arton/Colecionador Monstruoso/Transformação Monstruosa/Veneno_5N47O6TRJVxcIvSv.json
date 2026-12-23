@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Uma de suas armas naturais causa 1d12 de perda de vida por veneno. Você pode escolher esta habilidade outras vezes para armas naturais diferentes.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 81)",
     "origin": "",
@@ -41,29 +42,27 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [
-      {
-        "name": "Dano",
-        "key": "dano0",
-        "type": "dano",
-        "parts": [
-          [
-            "1d12",
-            "perda"
-          ]
-        ],
-        "adaptavel": "",
-        "versatil": ""
-      }
-    ],
+    "rolls": [],
     "tipo": "geral",
-    "subtipo": "Transformação Monstruosa"
+    "subtipo": "Transformação Monstruosa",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Transformação Monstruosa: Transformação Monstruosa: Veneno",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.5N47O6TRJVxcIvSv",
+      "name": "Transformação Monstruosa: Veneno",
+      "origin": "Item.5N47O6TRJVxcIvSv",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -78,24 +77,25 @@
           "spell": false,
           "consumable": false,
           "items": "Forma Selvagem",
-          "aumenta": false,
+          "aumenta": true,
           "custo": "2"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
-      "_id": "xBKr4itMvBIH2vZv",
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "X1H0J5j90i4wIpd9",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -104,19 +104,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762529463346,
-        "modifiedTime": 1762529595904,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!5N47O6TRJVxcIvSv.xBKr4itMvBIH2vZv"
+      "_key": "!items.effects!5N47O6TRJVxcIvSv.X1H0J5j90i4wIpd9"
     },
     {
-      "name": "Veneno: Uma de suas armas naturais causa 1d12 de perda de vida por veneno",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.5N47O6TRJVxcIvSv",
+      "name": "Veneno: a arma natural causa 1d12 de perda de vida",
+      "origin": "Item.5N47O6TRJVxcIvSv",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -136,26 +133,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "AOorp2dmAt77CE0m",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "roll",
+          "value": "1d12[perda]",
           "priority": null
         }
       ],
-      "_id": "5HSWAYbJNiAk3j6D",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -164,14 +162,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762529483360,
-        "modifiedTime": 1762529490753,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!5N47O6TRJVxcIvSv.5HSWAYbJNiAk3j6D"
+      "_key": "!items.effects!5N47O6TRJVxcIvSv.AOorp2dmAt77CE0m"
     }
   ],
   "sort": 0,

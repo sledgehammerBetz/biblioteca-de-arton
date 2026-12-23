@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p style=\"text-align:justify\">O mestre de armearia não depende de treinamento para lutar, valendo-se de seu conhecimento e olhar de artesão.</p></blockquote><p style=\"text-align:justify\">Quando ataca com uma arma de fogo que tenha fabricado, você pode substituir testes de Pontaria por testes de Ofício (armeiro), e pode usar Maestria em Perícia nos ataques com ela. <br /><em>Pré-requisitos: Prata da Casa, Maestria em Perícia (Ofício [armeiro]).</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 110)",
     "origin": "",
@@ -45,9 +46,81 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Mestre de Armearia"
+    "subtipo": "Mestre de Armearia",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Profissional Completo: usa Ofício (armeiro) no lugar de Pontaria",
+      "origin": "Item.ZmemI1EYOjSIMMuG",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/9D1CQ75.png",
+      "_id": "KWDMP2vBZZGPaQIX",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "pericia",
+          "mode": 5,
+          "value": "arme",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ZmemI1EYOjSIMMuG.KWDMP2vBZZGPaQIX"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

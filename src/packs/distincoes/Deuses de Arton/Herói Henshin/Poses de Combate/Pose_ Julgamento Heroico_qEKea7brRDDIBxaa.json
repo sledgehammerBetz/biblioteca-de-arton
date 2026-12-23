@@ -5,8 +5,9 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/zj9rT1e.jpeg",
   "system": {
     "description": {
-      "value": "<p>Ao assumir esta pose, escolha um inimigo em alcance curto. Suas rolagens de dano contra esse inimigo recebem +1d8 de luz, mas você sofre –2 em testes de ataque contra outras criaturas. Para cada dois outros poderes da distinção, esse dado de dano de luz aumenta em um passo.</p><p></p><p><em>O aumento do passo do dano de luz deve ser mudado manualmente, assim como a penalidade ao atacar outras criaturas.</em></p>",
-      "unidentified": ""
+      "value": "<p>Ao assumir esta pose, escolha um inimigo em alcance curto. Suas rolagens de dano contra esse inimigo recebem +1d8 de luz, mas você sofre –2 em testes de ataque contra outras criaturas. Para cada dois outros poderes da distinção, esse dado de dano de luz aumenta em um passo.</p><p></p>",
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 100)",
     "origin": "",
@@ -31,7 +32,7 @@
       "units": "",
       "value": 0
     },
-    "alcance": "self",
+    "alcance": "short",
     "area": "",
     "efeito": "",
     "resistencia": {
@@ -42,12 +43,198 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Herói Henshin"
+    "subtipo": "Herói Henshin",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Julgamento Heroico",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Julgamento Heroico: +1d8 de luz contra o inimigo escolhido (até um outro poder da distinção)",
+      "origin": "Item.qEKea7brRDDIBxaa",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": true,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/zj9rT1e.jpeg",
+      "_id": "2RA5YT65kHSxYuSZ",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d8[luz]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!qEKea7brRDDIBxaa.2RA5YT65kHSxYuSZ"
+    },
+    {
+      "name": "Julgamento Heroico: +1d10 de luz contra o inimigo escolhido (dois ou três outros poderes)",
+      "origin": "Item.qEKea7brRDDIBxaa",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": true,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/zj9rT1e.jpeg",
+      "_id": "fmm5X94D4RBwLKyC",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d10[luz]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!qEKea7brRDDIBxaa.fmm5X94D4RBwLKyC"
+    },
+    {
+      "name": "Julgamento Heroico: +1d12 de luz contra o inimigo escolhido (quatro ou cinco outros poderes)",
+      "origin": "Item.qEKea7brRDDIBxaa",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": true,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/zj9rT1e.jpeg",
+      "_id": "nH4sZV3RAQlGVwMz",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d12[luz]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!qEKea7brRDDIBxaa.nH4sZV3RAQlGVwMz"
+    },
+    {
+      "name": "Julgamento Heroico: –2 no ataque contra outras criaturas",
       "origin": "Item.qEKea7brRDDIBxaa",
       "tint": "#ffffff",
       "flags": {
@@ -69,25 +256,26 @@
       },
       "duration": {
         "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/zj9rT1e.jpeg",
+      "_id": "CSBjdSXKvrgb89UM",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "dano",
+          "key": "ataque",
           "mode": 2,
-          "value": "1d8[luz]",
+          "value": "-2",
           "priority": null
         }
       ],
-      "_id": "uOZAFBodTJMTRJ5l",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": false,
       "statuses": [],
@@ -96,12 +284,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!qEKea7brRDDIBxaa.uOZAFBodTJMTRJ5l"
+      "_key": "!items.effects!qEKea7brRDDIBxaa.CSBjdSXKvrgb89UM"
     }
   ],
   "sort": 0,

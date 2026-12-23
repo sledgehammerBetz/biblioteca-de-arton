@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Quando se transforma, você invoca 1d4+2 glops capangas em espaços desocupados em alcance curto. Você pode gastar uma ação de movimento para fazer os glops andarem (eles têm deslocamento normal e de escalada 6m) ou uma ação padrão para fazê-los causar dano a criaturas adjacentes (1d4 impacto mais 1d4 ácido cada). Os glops têm Defesa 10, 1 PV e falham automaticamente em qualquer teste de resistência ou oposto. Eles não contam em seu limite de parceiros e desaparecem quando morrem ou no fim da cena. Uma vez por rodada, quando sofre dano, você pode sacrificar um glop em alcance curto para reduzir o dano à metade.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 81)",
     "origin": "",
@@ -43,27 +44,65 @@
     },
     "rolls": [
       {
-        "name": "Formula",
+        "name": "Quantidade de glops",
         "key": "formula0",
         "type": "formula",
         "parts": [
           [
             "1d4+2",
+            "",
             ""
           ]
         ],
-        "adaptavel": "",
+        "versatil": ""
+      },
+      {
+        "name": "Dano de cada glop",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d4",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Dano de cada glop",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "1d4",
+            "acido",
+            ""
+          ]
+        ],
         "versatil": ""
       }
     ],
     "tipo": "geral",
-    "subtipo": "Transformação Monstruosa"
+    "subtipo": "Transformação Monstruosa",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
       "name": "Transformação Monstruosa: Meiose Glópica",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.L3h2ctNGyS1e1o3K",
+      "origin": "Item.L3h2ctNGyS1e1o3K",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -83,19 +122,20 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
-      "_id": "PRLoxDYopCvsSXLT",
+      "img": "modules/biblioteca-de-arton/assets/imgur/PIPiFT0.png",
+      "_id": "OkUgL7wadHzudjQ5",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -104,14 +144,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762529065275,
-        "modifiedTime": 1762529560806,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!L3h2ctNGyS1e1o3K.PRLoxDYopCvsSXLT"
+      "_key": "!items.effects!L3h2ctNGyS1e1o3K.OkUgL7wadHzudjQ5"
     }
   ],
   "sort": 0,

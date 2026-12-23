@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p style=\"text-align:justify\">…ri melhor.</p></blockquote><p style=\"text-align:justify\">Enquanto você for o último na ordem de iniciativa, você recebe +1 em testes de perícia e na CD de suas habilidades contra criaturas que já tenham agido na rodada. Esses bônus aumentam em +1 para cada dois outros poderes da distinção que você possui.<br /><em>Pré-requisito: Cabriolas de Bobo.</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 71)",
     "origin": "",
@@ -45,20 +46,90 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Bufão de Hyninn"
+    "subtipo": "Bufão de Hyninn",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Quem Ri Por Último…",
-      "img": "modules/biblioteca-de-arton/assets/imgur/xu2u2k1.png",
-      "origin": "Compendium.distincoes.distincoes.Item.vQhW3IYjJnkCMWON",
+      "name": "Quem Ri Por Último…: bônus em teste contra quem já agiu na rodada",
+      "origin": "Item.vQhW3IYjJnkCMWON",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
           "self": false,
           "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/xu2u2k1.png",
+      "_id": "GlV6dFJ6MNIGpYw9",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "1 + @Bufaohyninn2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vQhW3IYjJnkCMWON.GlV6dFJ6MNIGpYw9"
+    },
+    {
+      "name": "Quem Ri Por Último…: bônus no ataque contra quem já agiu na rodada",
+      "origin": "Item.vQhW3IYjJnkCMWON",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
           "skill": false,
           "ability": false,
           "power": false,
@@ -71,48 +142,157 @@
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/xu2u2k1.png",
+      "_id": "cKnxzmka25ysGCkV",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "system.attributes.cd",
+          "key": "ataque",
           "mode": 2,
-          "value": "(@Bufaohyninn)",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.pericias.geral",
-          "mode": 2,
-          "value": "(@Bufaohyninn)",
+          "value": "1 + @Bufaohyninn2",
           "priority": null
         }
       ],
-      "_id": "2Sh3aqojxvfQYKN9",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": false,
+      "transfer": true,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762903102946,
-        "modifiedTime": 1762903195272,
-        "lastModifiedBy": "kb3DAg2oEyOAvsQI"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!vQhW3IYjJnkCMWON.2Sh3aqojxvfQYKN9"
+      "_key": "!items.effects!vQhW3IYjJnkCMWON.cKnxzmka25ysGCkV"
+    },
+    {
+      "name": "Quem Ri Por Último…: +1 na CD (e mais 1 para cada dois outros poderes de bufão) (poder)",
+      "origin": "Item.vQhW3IYjJnkCMWON",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/xu2u2k1.png",
+      "_id": "mArKLN5guSkjUqOY",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vQhW3IYjJnkCMWON.mArKLN5guSkjUqOY"
+    },
+    {
+      "name": "Quem Ri Por Último…: +1 na CD (e mais 1 para cada dois outros poderes de bufão) (magia)",
+      "origin": "Item.vQhW3IYjJnkCMWON",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/xu2u2k1.png",
+      "_id": "KzoZyK43fVQUOsBo",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vQhW3IYjJnkCMWON.KzoZyK43fVQUOsBo"
     }
   ],
   "sort": 0,

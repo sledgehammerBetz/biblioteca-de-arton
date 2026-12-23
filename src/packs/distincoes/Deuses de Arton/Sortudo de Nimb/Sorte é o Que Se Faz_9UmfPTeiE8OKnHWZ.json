@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p style=\"text-align:justify\">Até a sorte pode receber um empurrãozinho.</p></blockquote><p style=\"text-align:justify\">Uma vez por rodada, quando uma criatura em alcance curto faz um teste de perícia, você pode gastar 3 PM para influenciar a sorte, ou o azar, dela. Se fizer isso, role 1d20. Você pode trocar os resultados das duas rolagens (a criatura usa o resultado do seu d20 e você fica com o resultado do d20 dela). Até o fim da cena, você pode usar o resultado trocado como a rolagem de um de seus testes de perícia. Você só pode usar este poder uma vez por teste de perícia na mesma cena para cada criatura. <br /><em>Pré-requisito: Bênção de Nimb.</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 126)",
     "origin": "",
@@ -21,7 +22,7 @@
     "ativacao": {
       "custo": 3,
       "condicao": "",
-      "execucao": "free",
+      "execucao": "reaction",
       "qtd": "",
       "special": ""
     },
@@ -43,9 +44,36 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Dado da sorte (pode trocar com o da criatura)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Sortudo de Nimb"
+    "subtipo": "Sortudo de Nimb",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [],
   "sort": 0,

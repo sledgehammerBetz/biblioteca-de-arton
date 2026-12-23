@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p style=\"text-align:justify\">Um bufão consegue achar graça de tudo, mesmo da própria desgraça.</p></blockquote><p style=\"text-align:justify\">Uma vez por cena, quando fizer um teste de resistência contra uma habilidade de um inimigo, você pode gastar 3 PM para usar Atuação no lugar da perícia apropriada. Se fizer isso e passar no teste, você reverte o efeito: qualquer dano ou perda de vida se torna pontos de vida temporários (que desaparecem ao fim da cena) e qualquer penalidade numérica se torna um bônus equivalente até o fim da cena.<br /><em>Pré-requisito: Arremedar.</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 71)",
     "origin": "",
@@ -21,7 +22,7 @@
     "ativacao": {
       "custo": 3,
       "condicao": "",
-      "execucao": "special",
+      "execucao": "reaction",
       "qtd": "",
       "special": "1x cena"
     },
@@ -43,9 +44,36 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Atuação no lugar do teste de resistência",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.atua.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Bufão de Hyninn"
+    "subtipo": "Bufão de Hyninn",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [],
   "sort": 0,

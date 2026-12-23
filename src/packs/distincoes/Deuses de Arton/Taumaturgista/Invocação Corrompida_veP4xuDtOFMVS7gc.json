@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p style=\"text-align:justify\">Em suas pesquisas, o taumaturgista pode encontrar coisas terríveis… que podem ser invocadas.</p></blockquote><p style=\"text-align:justify\">Um ou mais dos seus amigos de outro mundo se tornam corrompidos pela Tormenta. Quando esse amigo é invocado, criaturas a sua escolha em um raio de 6m dele perdem 2d4 PM (CD Sab reduz à metade). Se isso zerar seus PM, a criatura fica confusa. Além disso, enquanto esse amigo estiver presente, você recebe +5 em Percepção e não pode ser flanqueado. <br /><em>Pré-requisitos: Amigo de Outro Mundo, dois poderes da Tormenta.</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 132)",
     "origin": "",
@@ -38,62 +39,67 @@
     "area": "",
     "efeito": "",
     "resistencia": {
-      "txt": "Vont CD Sab reduz à metade",
+      "txt": "Vontade reduz à metade",
       "pericia": "",
       "atributo": "sab",
       "bonus": 0
     },
     "rolls": [
       {
-        "name": "Dano",
-        "key": "dano0",
-        "type": "dano",
+        "name": "PM perdidos (Von CD Sab reduz à metade)",
+        "key": "formula0",
+        "type": "formula",
         "parts": [
           [
             "2d4",
-            "curapm"
+            "",
+            ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
     "tipo": "distincao",
-    "subtipo": "Taumaturgista"
+    "subtipo": "Taumaturgista",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Invocação Corrompida",
-      "img": "modules/biblioteca-de-arton/assets/imgur/xNOKKlN.png",
-      "origin": "Compendium.distincoes.distincoes.Item.veP4xuDtOFMVS7gc",
+      "name": "Invocação Corrompida: +5 em Percepção (com o amigo presente)",
+      "origin": "Item.veP4xuDtOFMVS7gc",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/xNOKKlN.png",
+      "_id": "YGotssTFS5izuVqa",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.pericias.perc.bonus",
@@ -102,9 +108,6 @@
           "priority": null
         }
       ],
-      "_id": "nTWJc4IIfOT3RGyk",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -113,14 +116,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762647491778,
-        "modifiedTime": 1762913898108,
-        "lastModifiedBy": "kb3DAg2oEyOAvsQI"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!veP4xuDtOFMVS7gc.nTWJc4IIfOT3RGyk"
+      "_key": "!items.effects!veP4xuDtOFMVS7gc.YGotssTFS5izuVqa"
     }
   ],
   "sort": 0,

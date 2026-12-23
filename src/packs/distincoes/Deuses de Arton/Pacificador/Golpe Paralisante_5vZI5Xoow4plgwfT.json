@@ -6,7 +6,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p>O melhor jeito de não matar em uma batalha é evitar que ela aconteça.</p></blockquote><hr /><p>Você pode gastar uma ação padrão e 3 PM para interromper o fluxo de energia corporal de uma criatura adjacente. A vítima fica paralisada (Fortitude CD For ou Des reduz para lenta). A cada rodada, a criatura pode gastar uma ação completa para fazer um novo teste de Fortitude. Se passar, liberta-se do efeito. Para cada poder da distinção que você possui, a CD para resistir a este efeito aumenta em +1. <em>Metabolismo.</em> <em>Pré-requisito</em>: Dor sem Morte.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 117)",
     "origin": "",
@@ -37,58 +38,55 @@
     "area": "",
     "efeito": "",
     "resistencia": {
-      "txt": "Fortitude CD For ou Des reduz para lenta",
+      "txt": "Fortitude reduz para lento",
       "pericia": "",
-      "atributo": "",
+      "atributo": "for",
       "bonus": 0
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Pacificador"
+    "subtipo": "Pacificador",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
       "name": "Paralisado",
-      "img": "systems/tormenta20/icons/conditions/paralisado.svg",
-      "origin": "Item.0E96w8tLopgRPIsk",
+      "origin": "Item.5vZI5Xoow4plgwfT",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": true,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "",
-          "condition": true,
-          "childEffect": [
-            "imovel",
-            "indefeso"
-          ],
-          "category": "movimento"
+          "durationScene": false,
+          "condition": true
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "KxuW7t07tASxShhA",
+      "img": "systems/tormenta20/icons/conditions/paralisado.svg",
+      "_id": "sFiUnknPiPgbgCPd",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
@@ -99,51 +97,39 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!5vZI5Xoow4plgwfT.KxuW7t07tASxShhA"
+      "_key": "!items.effects!5vZI5Xoow4plgwfT.sFiUnknPiPgbgCPd"
     },
     {
       "name": "Lento",
-      "img": "systems/tormenta20/icons/conditions/lento.svg",
-      "origin": "Compendium.world.distincoes.Item.5vZI5Xoow4plgwfT",
+      "origin": "Item.5vZI5Xoow4plgwfT",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": true,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "",
-          "condition": true,
-          "category": "movimento"
+          "durationScene": false,
+          "condition": true
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "Bkbgav3uQdnLAta8",
+      "img": "systems/tormenta20/icons/conditions/lento.svg",
+      "_id": "rsTlxqvHLtRwFdoQ",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
@@ -154,12 +140,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!5vZI5Xoow4plgwfT.Bkbgav3uQdnLAta8"
+      "_key": "!items.effects!5vZI5Xoow4plgwfT.rsTlxqvHLtRwFdoQ"
     }
   ],
   "flags": {},

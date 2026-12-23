@@ -6,8 +6,9 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/rEQRz4W.png",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Alguém com laços nas camadas mais elevadas da sociedade. Você pode usar o poder Favor (Tormenta20, p. 79). Se já tiver esse poder, em vez disso recebe +5 no teste de Diplomacia para obter o favor.</p>",
-      "unidentified": ""
+      "value": "<p style=\"text-align:justify\">Alguém com laços nas camadas mais elevadas da sociedade. Você pode usar o poder @UUID[Compendium.tormenta20.poderes.Item.VeSEifB3u1jZlzSK]{Favor} (Tormenta20, p. 79). Se já tiver esse poder, em vez disso recebe +5 no teste de Diplomacia para obter o favor.</p>",
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 86)",
     "origin": "",
@@ -43,9 +44,81 @@
     },
     "rolls": [],
     "tipo": "geral",
-    "subtipo": "Informantes"
+    "subtipo": "Informantes",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Aristocrata: já tem Favor, +5 em Diplomacia para o favor",
+      "origin": "Item.bHpxJ449rZLKC2ZI",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Diplomacia",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/rEQRz4W.png",
+      "_id": "xSbGXfSVVSfBusmH",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!bHpxJ449rZLKC2ZI.xSbGXfSVVSfBusmH"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

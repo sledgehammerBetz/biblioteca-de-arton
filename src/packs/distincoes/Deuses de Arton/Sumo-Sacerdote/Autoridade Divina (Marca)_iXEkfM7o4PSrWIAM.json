@@ -6,7 +6,8 @@
   "system": {
     "description": {
       "value": "<blockquote><p>“Eu falo em nome do seu deus. Desrespeitar-me é desrespeitar sua fé.”</p></blockquote><p>Você é a autoridade máxima em uma igreja reconhecida pelos outros membros de sua fé. Você recebe o poder Autoridade Eclesiástica para sua divindade. Se já tiver esse poder, em vez disso recebe +2 em Religião e na CD de suas magias divinas.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 129)",
     "ativacao": {
@@ -42,51 +43,54 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Autoridade Divina (Marca)",
-      "img": "modules/biblioteca-de-arton/assets/imgur/ZHyTLCX.png",
-      "origin": "Compendium.distincoes.distincoes.Item.iXEkfM7o4PSrWIAM",
+      "name": "Autoridade Divina: +2 em Religião (já tinha Autoridade Eclesiástica)",
+      "origin": "Item.iXEkfM7o4PSrWIAM",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/ZHyTLCX.png",
+      "_id": "VQyVG7CoalCsJGVd",
+      "type": "base",
+      "system": {},
       "changes": [
-        {
-          "key": "system.attributes.cd",
-          "mode": 2,
-          "value": "2"
-        },
         {
           "key": "system.pericias.reli.bonus",
           "mode": 2,
-          "value": "2"
+          "value": "2",
+          "priority": null
         }
       ],
-      "_id": "YLSfRTqMMMjNZDKr",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -95,14 +99,70 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762913192505,
-        "modifiedTime": 1762913197248,
-        "lastModifiedBy": "kb3DAg2oEyOAvsQI"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!iXEkfM7o4PSrWIAM.YLSfRTqMMMjNZDKr"
+      "_key": "!items.effects!iXEkfM7o4PSrWIAM.VQyVG7CoalCsJGVd"
+    },
+    {
+      "name": "Autoridade Divina: +2 na CD de magia divina (já tinha Autoridade Eclesiástica)",
+      "origin": "Item.iXEkfM7o4PSrWIAM",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/ZHyTLCX.png",
+      "_id": "KBdBJ0b8mvFRLdVJ",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!iXEkfM7o4PSrWIAM.KBdBJ0b8mvFRLdVJ"
     }
   ],
   "flags": {},

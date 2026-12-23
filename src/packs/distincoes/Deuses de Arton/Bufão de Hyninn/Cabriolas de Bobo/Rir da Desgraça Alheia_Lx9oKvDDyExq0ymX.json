@@ -7,7 +7,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Faça um teste de Atuação oposto ao teste de Vontade de uma criatura no alcance. Se você vencer, até o fim da cena, sempre que ela falhar em um teste de perícia, sofre uma penalidade cumulativa de –1 nessa perícia até o fim da cena (limitada por seu total de poderes da distinção). <em>Mental.</em></p><hr /><p><strong>Músicas de Bardo</strong></p><p>Alguns poderes do bardo são Músicas. Esses poderes compartilham as seguintes regras.</p><p>• Para ativar uma música, você precisa ser treinado em Atuação e empunhar um instrumento musical (veja a página 159).</p><p>• Ativar uma música gasta uma ação padrão e 1 PM.</p><p>• Efeitos de músicas têm alcance curto.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "T20 - Deuses de Arton (pág. 72)",
     "origin": "",
@@ -41,9 +42,36 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Atuação (oposto à Vontade)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.atua.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Cabriolas de Bobo"
+    "subtipo": "Cabriolas de Bobo",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [],
   "sort": 0,
