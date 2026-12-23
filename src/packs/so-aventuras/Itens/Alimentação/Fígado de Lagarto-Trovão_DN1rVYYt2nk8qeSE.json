@@ -5,7 +5,7 @@
   "img": "icons/consumables/meat/hock-leg-pink-brown.webp",
   "system": {
     "description": {
-      "value": "<p>Fígado abençoado de um lagarto-trovão. Comer aumenta sua <strong>Força em +1</strong>. Um personagem só pode aumentar a Força desta forma uma vez.</p>",
+      "value": "<p>Fígado abençoado de um lagarto-trovão. Comer aumenta sua <strong>Força em +1</strong>. Um personagem só pode aumentar a Força desta forma uma vez.</p><p style=\"text-align:justify\"><em>Depois de comer, copie o efeito para a ficha do personagem (ou aumente a Força nela): o efeito some junto com o item.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -17,7 +17,7 @@
     },
     "carregado": true,
     "peso": 0,
-    "espacos": 0.5,
+    "espacos": 0,
     "qtd": 1,
     "preco": 30000,
     "pv": {
@@ -85,9 +85,59 @@
       "encanto3": ""
     },
     "melhorias": {},
-    "encantos": {}
+    "encantos": {},
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Fígado de Lagarto-Trovão: +1 em Força (permanente, só uma vez)",
+      "origin": "Item.DN1rVYYt2nk8qeSE",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/consumables/meat/hock-leg-pink-brown.webp",
+      "_id": "iRqLdgW3j6ohovnP",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.atributos.for.bonus",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!DN1rVYYt2nk8qeSE.iRqLdgW3j6ohovnP"
+    }
+  ],
   "folder": "ZZjUIaIgqgTcVKSd",
   "sort": 0,
   "ownership": {

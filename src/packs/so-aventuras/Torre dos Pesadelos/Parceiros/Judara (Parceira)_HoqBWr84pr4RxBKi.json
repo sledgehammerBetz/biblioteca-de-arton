@@ -5,13 +5,13 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "system": {
     "description": {
-      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>O fantasma de Judara é uma parceira médica <strong>veterana</strong> que aparece em intervalos irregulares: no início de cada combate, role 1d4; com resultado par, ela aparece acompanhando o personagem com menos PV.</p>",
+      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p>O fantasma de Judara é uma parceira médica <strong>veterana</strong> que aparece em intervalos irregulares: no início de cada combate, role 1d4; com resultado par, ela aparece acompanhando o personagem com menos PV.</p><p style=\"text-align:justify\"><strong>Médica veterana</strong> (Tormenta20, cap. 6). Uma vez por rodada, você pode gastar 1 PM para curar 1d8+1 PV de uma criatura adjacente, ou 3 PM para curar 3d8+3 PV ou remover uma condição prejudicial (como abalado ou fatigado).</p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Torre dos Pesadelos (pág. 6)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -35,7 +35,47 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Aparece com resultado par (início do combate)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Cura por 1 PM (criatura adjacente)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d8+1",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Cura por 3 PM (ou remove uma condição)",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "3d8+3",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Parceiros",
     "chatFlavor": "",
@@ -43,9 +83,125 @@
     "tags": [],
     "chatGif": "",
     "rolltags": [],
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Judara: cura 1d8+1 PV",
+      "origin": "Item.HoqBWr84pr4RxBKi",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "m0mYtaKPRfvvscbS",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!HoqBWr84pr4RxBKi.m0mYtaKPRfvvscbS"
+    },
+    {
+      "name": "Judara: cura 3d8+3 PV ou remove uma condição prejudicial",
+      "origin": "Item.HoqBWr84pr4RxBKi",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "3"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "3c1YoRJN02g9eq89",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!HoqBWr84pr4RxBKi.3c1YoRJN02g9eq89"
+    }
+  ],
   "folder": "nLCbKFYP4sGZiL5J",
   "sort": 0,
   "ownership": {
