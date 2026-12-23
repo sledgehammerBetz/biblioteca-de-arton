@@ -11,7 +11,7 @@
     },
     "source": "T20 - Deuses de Arton (pág. 45)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 2,
       "qtd": "",
       "condicao": "",
@@ -19,7 +19,7 @@
     },
     "duracao": {
       "value": 0,
-      "units": "",
+      "units": "scene",
       "special": ""
     },
     "target": {
@@ -55,12 +55,13 @@
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Exaltar Honra (Pessoas Honradas)",
-      "origin": "Item.NziVnPeHD7QcuBYV",
+      "name": "Exaltar Honra: +5 em Diplomacia e Nobreza (honrados)",
+      "origin": "Item.RRnilM5qOfqqERXZ",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -70,15 +71,18 @@
       },
       "duration": {
         "rounds": 1,
-        "startTime": null,
         "seconds": null,
+        "startTime": null,
         "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "MSJNwFS6zDfpUdq3",
+      "img": "systems/tormenta20/icons/poderes/concedidos-samurai.webp",
+      "_id": "dK6n7BawjWUwLtFh",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.pericias.dipl.bonus",
@@ -96,26 +100,21 @@
       "description": "",
       "transfer": false,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "img": "systems/tormenta20/icons/poderes/concedidos-samurai.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!RRnilM5qOfqqERXZ.MSJNwFS6zDfpUdq3"
+      "_key": "!items.effects!RRnilM5qOfqqERXZ.dK6n7BawjWUwLtFh"
     },
     {
-      "name": "Exaltar Honra (Pessoas Desonradas)",
-      "origin": "Item.NziVnPeHD7QcuBYV",
+      "name": "Exaltar Honra: –5 em Enganação, Furtividade e Ladinagem (todos na área)",
+      "origin": "Item.RRnilM5qOfqqERXZ",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -125,16 +124,25 @@
       },
       "duration": {
         "rounds": 1,
-        "startTime": null,
         "seconds": null,
+        "startTime": null,
         "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "0lhUqNtEozRCAVuz",
+      "img": "systems/tormenta20/icons/poderes/concedidos-samurai.webp",
+      "_id": "Y9hN0RsJH8yAMCrL",
+      "type": "base",
+      "system": {},
       "changes": [
+        {
+          "key": "system.pericias.enga.bonus",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        },
         {
           "key": "system.pericias.furt.bonus",
           "mode": 2,
@@ -151,22 +159,17 @@
       "description": "",
       "transfer": false,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "img": "systems/tormenta20/icons/poderes/concedidos-samurai.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!RRnilM5qOfqqERXZ.0lhUqNtEozRCAVuz"
+      "_key": "!items.effects!RRnilM5qOfqqERXZ.Y9hN0RsJH8yAMCrL"
     }
   ],
   "flags": {},

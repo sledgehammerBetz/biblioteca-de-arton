@@ -6,13 +6,13 @@
   "img": "systems/tormenta20/icons/poderes/concedidos-tormenta.webp",
   "system": {
     "description": {
-      "value": "<p>Você pode gastar 2 PM para cobrir uma arma, um escudo ou um esotérico que esteja empunhando com carapaça quitinosa. Até o fim da cena, o item recebe os benefícios de matéria vermelha (Tormenta20, p. 167), cumulativo com outros materiais especiais. Se usar este poder em uma arma produzida com Armamento Aberrante, seu custo é reduzido em –1 PM.</p>",
+      "value": "<p>Você pode gastar 2 PM para cobrir uma arma, um escudo ou um esotérico que esteja empunhando com carapaça quitinosa. Até o fim da cena, o item recebe os benefícios de matéria vermelha (Tormenta20, p. 167), cumulativo com outros materiais especiais. Se usar este poder em uma arma produzida com @UUID[Compendium.tormenta20.poderes.Item.pS2CX9symlHOrucD]{Armamento Aberrante}, seu custo é reduzido em –1 PM.</p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "T20 - Deuses de Arton (pág. 44)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 2,
       "qtd": "",
       "condicao": "",
@@ -20,7 +20,7 @@
     },
     "duracao": {
       "value": 0,
-      "units": "",
+      "units": "scene",
       "special": ""
     },
     "target": {
@@ -56,9 +56,62 @@
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "–1 PM em arma feita com Armamento Aberrante",
+      "origin": "Item.9uTytUs9zBShzHyD",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/concedidos-tormenta.webp",
+      "_id": "9rGTYOAQsFj9h1Ly",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!9uTytUs9zBShzHyD.9rGTYOAQsFj9h1Ly"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

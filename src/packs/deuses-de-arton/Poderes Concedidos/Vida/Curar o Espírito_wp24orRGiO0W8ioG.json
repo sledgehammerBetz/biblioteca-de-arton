@@ -12,7 +12,7 @@
     },
     "source": "T20 - Deuses de Arton (pág. 44)",
     "ativacao": {
-      "execucao": "",
+      "execucao": "full",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -40,7 +40,7 @@
       "mpMultiplier": false
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "touch",
     "alvo": "",
     "area": "",
     "resistencia": {
@@ -51,12 +51,25 @@
     },
     "rolls": [
       {
-        "name": "Dano",
-        "key": "dano0",
+        "name": "Carisma (CD 10)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @car",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "PM recuperados",
+        "key": "dano1",
         "type": "dano",
         "parts": [
           [
-            "1d4+1",
+            "1d4 + 1",
             "curapm",
             ""
           ]
@@ -70,7 +83,8 @@
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [],
   "sort": 0,

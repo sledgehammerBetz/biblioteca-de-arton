@@ -20,7 +20,7 @@
     },
     "duracao": {
       "value": 0,
-      "units": "",
+      "units": "scene",
       "special": ""
     },
     "target": {
@@ -49,41 +49,39 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Dano no atacante",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "(@patamar)d6 + @con",
+            "perfuracao",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "concedido",
     "subtipo": "Oceano",
     "origin": "",
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "Barreira de Coral",
+      "name": "Barreira de Coral: +5 na Defesa",
       "origin": "Item.A6oLIPlmW7Z2Edcx",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
           "durationScene": true
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
         }
       },
       "duration": {
@@ -97,7 +95,7 @@
       },
       "disabled": false,
       "img": "systems/tormenta20/icons/poderes/concedidos-mares.webp",
-      "_id": "yq5T6a5mwiTUAIBn",
+      "_id": "iX9CFpRnmcYEuR9T",
       "type": "base",
       "system": {},
       "changes": [
@@ -115,15 +113,13 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!A6oLIPlmW7Z2Edcx.yq5T6a5mwiTUAIBn"
+      "_key": "!items.effects!A6oLIPlmW7Z2Edcx.iX9CFpRnmcYEuR9T"
     }
   ],
   "sort": 0,

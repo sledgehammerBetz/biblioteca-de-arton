@@ -12,7 +12,7 @@
     },
     "source": "T20 - Deuses de Arton (pág. 42)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 1,
       "qtd": "",
       "condicao": "",
@@ -40,18 +40,18 @@
       "mpMultiplier": false
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "short",
     "alvo": "",
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "",
+      "atributo": "con",
       "bonus": 0,
-      "txt": ""
+      "txt": "Reflexos reduz à metade"
     },
     "rolls": [
       {
-        "name": "Dano",
+        "name": "Sopro",
         "key": "dano0",
         "type": "dano",
         "parts": [
@@ -70,11 +70,12 @@
     "tags": [],
     "rolltags": [],
     "chatFlavor": "",
-    "chatGif": ""
+    "chatGif": "",
+    "automationtags": []
   },
   "effects": [
     {
-      "name": "+1d10",
+      "name": "+1d10 (limite de PM: Constituição)",
       "origin": "Item.1vay843eZkJ9fXK2",
       "tint": "#ffffff",
       "flags": {
@@ -92,23 +93,6 @@
           "items": "",
           "aumenta": true,
           "custo": "1"
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
         }
       },
       "duration": {
@@ -121,8 +105,8 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "70raZ6YcWbf7SLdQ",
+      "img": "systems/tormenta20/icons/poderes/concedidos-dragoes.webp",
+      "_id": "zgfDQsgZJBXvyQex",
       "type": "base",
       "system": {},
       "changes": [
@@ -130,7 +114,7 @@
           "key": "dano",
           "mode": 0,
           "value": "1d10",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
@@ -140,15 +124,361 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!1vay843eZkJ9fXK2.70raZ6YcWbf7SLdQ"
+      "_key": "!items.effects!1vay843eZkJ9fXK2.zgfDQsgZJBXvyQex"
+    },
+    {
+      "name": "Elemento escolhido: ácido",
+      "origin": "Item.1vay843eZkJ9fXK2",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/concedidos-dragoes.webp",
+      "_id": "5BbpGk2tgK1xZZdk",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "acido",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1vay843eZkJ9fXK2.5BbpGk2tgK1xZZdk"
+    },
+    {
+      "name": "Elemento escolhido: eletricidade",
+      "origin": "Item.1vay843eZkJ9fXK2",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/concedidos-dragoes.webp",
+      "_id": "VhCW0irWfjHVsUCd",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "eletricidade",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1vay843eZkJ9fXK2.VhCW0irWfjHVsUCd"
+    },
+    {
+      "name": "Elemento escolhido: fogo",
+      "origin": "Item.1vay843eZkJ9fXK2",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/concedidos-dragoes.webp",
+      "_id": "NcT6auCO1gVzHXF4",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "fogo",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1vay843eZkJ9fXK2.NcT6auCO1gVzHXF4"
+    },
+    {
+      "name": "Elemento escolhido: frio",
+      "origin": "Item.1vay843eZkJ9fXK2",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/concedidos-dragoes.webp",
+      "_id": "otSbPzfQ6RcmeFsL",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "frio",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1vay843eZkJ9fXK2.otSbPzfQ6RcmeFsL"
+    },
+    {
+      "name": "Elemento escolhido: luz",
+      "origin": "Item.1vay843eZkJ9fXK2",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/concedidos-dragoes.webp",
+      "_id": "zUtRYYqfd9ojiwLz",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "luz",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1vay843eZkJ9fXK2.zUtRYYqfd9ojiwLz"
+    },
+    {
+      "name": "Elemento escolhido: trevas",
+      "origin": "Item.1vay843eZkJ9fXK2",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/concedidos-dragoes.webp",
+      "_id": "GtWU7Wqvh5MaSr8n",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "trevas",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1vay843eZkJ9fXK2.GtWU7Wqvh5MaSr8n"
     }
   ],
   "sort": 100000,

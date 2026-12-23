@@ -5,15 +5,15 @@
   "img": "systems/tormenta20/icons/poderes/concedidos-ambicao.webp",
   "effects": [
     {
-      "name": "Convicção Ambiciosa: você recebe +2 em testes de perícia até o fim da cena.",
-      "origin": "Compendium.world.deuses-de-arton.Item.YPsrVripghfsiLk2",
+      "name": "Convicção Ambiciosa: +2 em testes de perícia (lutando em desvantagem)",
+      "origin": "Item.YPsrVripghfsiLk2",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
           "self": false,
-          "attack": false,
+          "attack": true,
           "skill": true,
           "ability": false,
           "power": false,
@@ -35,8 +35,8 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "ivAjb8s4Jx6dGFvS",
+      "img": "systems/tormenta20/icons/poderes/concedidos-ambicao.webp",
+      "_id": "QJciTklqsVcGPRSZ",
       "type": "base",
       "system": {},
       "changes": [
@@ -44,7 +44,13 @@
           "key": "roll",
           "mode": 2,
           "value": "2",
-          "priority": 0
+          "priority": null
+        },
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
         }
       ],
       "description": "",
@@ -54,15 +60,13 @@
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": 1747925758028,
-        "modifiedTime": 1747925769117,
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!YPsrVripghfsiLk2.ivAjb8s4Jx6dGFvS"
+      "_key": "!items.effects!YPsrVripghfsiLk2.QJciTklqsVcGPRSZ"
     }
   ],
   "folder": "qjIFdcdUBShPWU6Q",
@@ -112,7 +116,7 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
@@ -123,7 +127,8 @@
     "origin": "",
     "tags": [],
     "chatGif": "",
-    "rolltags": []
+    "rolltags": [],
+    "automationtags": []
   },
   "ownership": {
     "default": 0
