@@ -4,15 +4,61 @@
   "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
   "effects": [
     {
-      "name": "Montaria: Galhada (Fêmea) Iniciante",
-      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "name": "Galhada (Fêmea): ligar ao montar (qualquer nível)",
       "origin": "Item.eTXjKuU2FvmVOAMy",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "hL4ET0FVHGRwKvuE",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk.base",
+          "mode": 5,
+          "value": "12",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!eTXjKuU2FvmVOAMy.hL4ET0FVHGRwKvuE"
+    },
+    {
+      "name": "Galhada Veterano: cura 3d8+3 PV (total 3 PM)",
+      "origin": "Item.eTXjKuU2FvmVOAMy",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
           "durationScene": false,
-          "self": false,
+          "self": true,
           "attack": false,
           "skill": false,
           "ability": false,
@@ -22,38 +68,173 @@
           "consumable": false,
           "items": "",
           "aumenta": false,
-          "custo": ""
+          "custo": "2"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "system.attributes.movement.walk.base",
-          "mode": 5,
-          "value": "12"
-        }
-      ],
-      "_id": "Hj5bvYrirdc50IdZ",
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "nWG0xBqaDt44ewUv",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2d8",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!eTXjKuU2FvmVOAMy.Hj5bvYrirdc50IdZ"
+      "_key": "!items.effects!eTXjKuU2FvmVOAMy.nWG0xBqaDt44ewUv"
+    },
+    {
+      "name": "Galhada Mestre: cura 6d8+6 PV (total 5 PM)",
+      "origin": "Item.eTXjKuU2FvmVOAMy",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "4"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "HghioiX04ApS0sGM",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "5d8",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!eTXjKuU2FvmVOAMy.HghioiX04ApS0sGM"
+    },
+    {
+      "name": "Galhada Veterano: no lugar da cura, remove doença, fadiga, paralisia ou veneno (total 3 PM) (desmarque os outros bônus)",
+      "origin": "Item.eTXjKuU2FvmVOAMy",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "3WuwwYDJVwbffKxo",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "-",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!eTXjKuU2FvmVOAMy.3WuwwYDJVwbffKxo"
     }
   ],
   "flags": {
@@ -101,7 +282,6 @@
             ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],

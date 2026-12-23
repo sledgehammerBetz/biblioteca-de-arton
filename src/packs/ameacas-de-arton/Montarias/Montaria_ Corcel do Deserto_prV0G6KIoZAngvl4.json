@@ -4,42 +4,37 @@
   "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
   "effects": [
     {
-      "name": "Montaria: Corcel do Deserto Iniciante",
-      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "name": "Corcel do Deserto Iniciante ou Veterano (ligar ao montar)",
       "origin": "Item.prV0G6KIoZAngvl4",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "HTMrsXJmKC2A1Gcv",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.attributes.movement.walk.base",
           "mode": 5,
-          "value": "12"
+          "value": "12",
+          "priority": null
         }
       ],
-      "_id": "9MFB4MSzaj7Mc7YU",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -48,16 +43,62 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!prV0G6KIoZAngvl4.9MFB4MSzaj7Mc7YU"
+      "_key": "!items.effects!prV0G6KIoZAngvl4.HTMrsXJmKC2A1Gcv"
     },
     {
-      "name": "Corcel do Deserto: +2d6 pontos de dano de impacto em uma criatura adjacente.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Corcel do Deserto Mestre (ligar ao montar)",
+      "origin": "Item.prV0G6KIoZAngvl4",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "e6qkxpyYdvhBpHz0",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk.base",
+          "mode": 5,
+          "value": "15",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!prV0G6KIoZAngvl4.e6qkxpyYdvhBpHz0"
+    },
+    {
+      "name": "Corcel do Deserto Mestre: +5 para resistir a clima, calor e frio",
       "origin": "Item.prV0G6KIoZAngvl4",
       "tint": "#ffffff",
       "flags": {
@@ -65,91 +106,40 @@
           "onuse": true,
           "durationScene": false,
           "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "1"
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2d6",
-          "priority": null
-        }
-      ],
-      "_id": "BQgHCMNRhqDKqSf2",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!prV0G6KIoZAngvl4.BQgHCMNRhqDKqSf2"
-    },
-    {
-      "name": "Montaria: Corcel do Deserto Mestre",
-      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
-      "origin": "Item.prV0G6KIoZAngvl4",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
           "attack": false,
-          "skill": false,
+          "skill": true,
           "ability": false,
           "power": false,
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Fortitude;Reflexos;Vontade",
           "aumenta": false,
           "custo": ""
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "system.attributes.movement.walk.base",
-          "mode": 5,
-          "value": "15"
-        }
-      ],
-      "_id": "KJE6SzbFqmSkniV4",
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "S3erkoDgtDLmJX8x",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -158,12 +148,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!prV0G6KIoZAngvl4.KJE6SzbFqmSkniV4"
+      "_key": "!items.effects!prV0G6KIoZAngvl4.S3erkoDgtDLmJX8x"
     }
   ],
   "flags": {
@@ -180,8 +170,8 @@
     },
     "source": "T20 - Ameaças de Arton (pág. 215)",
     "ativacao": {
-      "execucao": "passive",
-      "custo": 0,
+      "execucao": "free",
+      "custo": 1,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -199,7 +189,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Veterano: dano (criatura adjacente)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "2d6",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Montaria",
     "chatFlavor": "",

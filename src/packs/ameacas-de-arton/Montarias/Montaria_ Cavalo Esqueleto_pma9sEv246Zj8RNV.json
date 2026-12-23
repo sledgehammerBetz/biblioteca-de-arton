@@ -4,19 +4,118 @@
   "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
   "effects": [
     {
-      "name": "Montaria: Cavalo Esqueleto Iniciante",
-      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "name": "Cavalo Esqueleto Iniciante (ligar ao montar)",
       "origin": "Item.pma9sEv246Zj8RNV",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "0rTDTjITShhdLsDs",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk.base",
+          "mode": 5,
+          "value": "12",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!pma9sEv246Zj8RNV.0rTDTjITShhdLsDs"
+    },
+    {
+      "name": "Cavalo Esqueleto Veterano ou Mestre (ligar ao montar)",
+      "origin": "Item.pma9sEv246Zj8RNV",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "FC4SuEjf8VfAlcDN",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk.base",
+          "mode": 5,
+          "value": "12",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.inti.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!pma9sEv246Zj8RNV.FC4SuEjf8VfAlcDN"
+    },
+    {
+      "name": "Cavalo Esqueleto Veterano: +2 na CD de efeito de medo (poder)",
+      "origin": "Item.pma9sEv246Zj8RNV",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
           "durationScene": false,
           "self": false,
           "attack": false,
           "skill": false,
           "ability": false,
-          "power": false,
+          "power": true,
           "equipment": false,
           "spell": false,
           "consumable": false,
@@ -26,20 +125,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "system.attributes.movement.walk.base",
-          "mode": 5,
-          "value": "12"
-        }
-      ],
-      "_id": "YMgiMNUz6Qjeenq6",
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "uvX1KGNylUJYPo2L",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -48,16 +154,15 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!pma9sEv246Zj8RNV.YMgiMNUz6Qjeenq6"
+      "_key": "!items.effects!pma9sEv246Zj8RNV.uvX1KGNylUJYPo2L"
     },
     {
-      "name": "Cavalo Esqueleto Veterano: +2 em Intimidação.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Cavalo Esqueleto Veterano: +2 na CD de efeito de medo (magia)",
       "origin": "Item.pma9sEv246Zj8RNV",
       "tint": "#ffffff",
       "flags": {
@@ -66,38 +171,39 @@
           "durationScene": false,
           "self": false,
           "attack": false,
-          "skill": true,
+          "skill": false,
           "ability": false,
           "power": false,
           "equipment": false,
-          "spell": false,
+          "spell": true,
           "consumable": false,
-          "items": "Intimidação",
+          "items": "",
           "aumenta": false,
           "custo": ""
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "awM2zUotAsnRZxkB",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "roll",
+          "key": "cd",
           "mode": 2,
           "value": "2",
           "priority": null
         }
       ],
-      "_id": "xkLPdVJXQ6MMknaa",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -106,12 +212,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!pma9sEv246Zj8RNV.xkLPdVJXQ6MMknaa"
+      "_key": "!items.effects!pma9sEv246Zj8RNV.awM2zUotAsnRZxkB"
     }
   ],
   "flags": {

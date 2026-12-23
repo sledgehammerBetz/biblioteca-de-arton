@@ -4,52 +4,49 @@
   "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
   "effects": [
     {
-      "name": "Montaria: Cavalo Glacial Iniciante",
-      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "name": "Cavalo Glacial Iniciante ou Veterano (ligar ao montar)",
       "origin": "Item.TaIgi8VeVfDqYqMO",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "wMxtTQ3hG0OBWIMy",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.attributes.movement.walk.base",
           "mode": 5,
-          "value": "9"
+          "value": "9",
+          "priority": null
         },
         {
           "key": "system.attributes.movement.swim.base",
           "mode": 5,
-          "value": "12"
+          "value": "12",
+          "priority": null
         },
         {
           "key": "system.tracos.resistencias.frio.bonus",
           "mode": 2,
-          "value": "5"
+          "value": "5",
+          "priority": null
         }
       ],
-      "_id": "G1bVu6Crb6yvOKNp",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -58,16 +55,74 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!TaIgi8VeVfDqYqMO.G1bVu6Crb6yvOKNp"
+      "_key": "!items.effects!TaIgi8VeVfDqYqMO.wMxtTQ3hG0OBWIMy"
     },
     {
-      "name": "Cavalo Glacial Veterano: você causa +2d6 pontos de dano de frio.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Cavalo Glacial Mestre (ligar ao montar)",
+      "origin": "Item.TaIgi8VeVfDqYqMO",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "zvZP7JL6tk1nA9ag",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk.base",
+          "mode": 5,
+          "value": "9",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.swim.base",
+          "mode": 5,
+          "value": "12",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.resistencias.frio.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!TaIgi8VeVfDqYqMO.zvZP7JL6tk1nA9ag"
+    },
+    {
+      "name": "Cavalo Glacial Veterano: +2d6 de frio (corpo a corpo, 1 vez por rodada)",
       "origin": "Item.TaIgi8VeVfDqYqMO",
       "tint": "#ffffff",
       "flags": {
@@ -88,26 +143,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "JLKgrfyMD8CXRpR4",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "2d6",
+          "value": "2d6[frio]",
           "priority": null
         }
       ],
-      "_id": "Gd0t0CVUvjzP08JW",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -116,64 +172,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!TaIgi8VeVfDqYqMO.Gd0t0CVUvjzP08JW"
-    },
-    {
-      "name": "Montaria: Cavalo Glacial Mestre",
-      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
-      "origin": "Item.TaIgi8VeVfDqYqMO",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "system.tracos.resistencias.frio.bonus",
-          "mode": 2,
-          "value": "10"
-        }
-      ],
-      "_id": "LdokiPnhAn1tl6Ad",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!TaIgi8VeVfDqYqMO.LdokiPnhAn1tl6Ad"
+      "_key": "!items.effects!TaIgi8VeVfDqYqMO.JLKgrfyMD8CXRpR4"
     }
   ],
   "flags": {
