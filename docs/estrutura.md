@@ -213,7 +213,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Golem (1)
     - Variantes de Suraggel (22)
 
-## Heróis de Arton (`herois-de-arton`, 1542 itens)
+## Heróis de Arton (`herois-de-arton`, 1541 itens)
 
 - Artefatos (8)
 - Bases (72)
@@ -273,8 +273,8 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Nobre (2)
     - Paladino (1)
   - Gerais (32)
-- Domínios (81)
-  - Construções (81)
+- Domínios (80)
+  - Construções (80)
 - Itens (253)
   - Alimentação (61)
     - Comidas e Bebidas (14)

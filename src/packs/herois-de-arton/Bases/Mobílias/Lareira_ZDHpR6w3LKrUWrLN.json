@@ -1,70 +1,182 @@
 {
   "name": "Lareira",
-  "type": "tesouro",
+  "type": "mobilia",
   "img": "icons/commodities/tech/coil-steel-grey.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Uma chaminé e um pequeno espaço para fazer fogo. Aquece o ambiente e faz com que os moradores se acostumem com a presença do calor. Instalada na sala de estar, na cozinha ou em uma suíte, fornece +1 na CD de efeitos de fogo e redução de fogo 2. Preço T$ 2.500.</p><p style=\"text-align:justify\"><em>Mobília de base: De tapeçarias a cabeças de monstros empalhadas, mobílias são objetos que podem ser incluídos em um cômodo para melhorar suas funcionalidades. Mobílias são adquiridas como itens comuns, podendo ser compradas, fabricadas (contam como equipamentos de aventura) ou mesmo encontradas como tesouros. Cada cômodo pode conter uma mobília, e os efeitos da mobília se acumulam com aqueles fornecidos pelo cômodo. Mobílias podem ser movidas de um cômodo para outro entre aventuras, mas uma mesma mobília só pode afetar um único cômodo a cada aventura.</em></p>",
+      "value": "<p style=\"text-align:justify\">Uma chaminé e um pequeno espaço para fazer fogo. Aquece o ambiente e faz com que os moradores se acostumem com a presença do calor. Instalada na sala de estar, na cozinha ou em uma suíte, fornece +1 na CD de efeitos de fogo e redução de fogo 2. Preço T$ 2.500.</p><p style=\"text-align:justify\"><em>Mobília de base: De tapeçarias a cabeças de monstros empalhadas, mobílias são objetos que podem ser incluídos em um cômodo para melhorar suas funcionalidades. Mobílias são adquiridas como itens comuns, podendo ser compradas, fabricadas (contam como equipamentos de aventura) ou mesmo encontradas como tesouros. Cada cômodo pode conter uma mobília, e os efeitos da mobília se acumulam com aqueles fornecidos pelo cômodo. Mobílias podem ser movidas de um cômodo para outro entre aventuras, mas uma mesma mobília só pode afetar um único cômodo a cada aventura. Arraste para a ficha de ator do tipo Base. O T20 Toolkit já soma os bônus sozinho; sem ele, use o botão “Adicionar Efeitos aos Residentes”.</em></p>",
+      "chat": "",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 251)",
-    "origin": "",
-    "tags": [],
-    "rolltags": [],
-    "automationtags": [],
-    "chatFlavor": "",
-    "chatGif": "",
-    "carregado": true,
-    "espacos": 0,
-    "peso": 0,
-    "qtd": 1,
     "preco": 2500,
-    "pv": {
-      "value": 0,
-      "max": 0
-    },
-    "rd": 0,
-    "ativacao": {
-      "custo": 0,
-      "condicao": "",
-      "execucao": "passive",
-      "qtd": "",
-      "special": ""
-    },
-    "consume": {
-      "amount": 0,
-      "mpMultiplier": false,
-      "target": "",
-      "type": ""
-    },
-    "duracao": {
-      "units": "",
-      "value": 0,
-      "special": ""
-    },
-    "range": {
-      "units": "",
-      "value": 0
-    },
-    "target": {
-      "type": "",
-      "value": 0,
-      "width": 0
-    },
-    "alcance": "",
-    "alvo": "",
-    "area": "",
-    "efeito": "",
-    "resistencia": {
-      "txt": "",
-      "pericia": "",
-      "atributo": "",
-      "bonus": 0
-    },
-    "rolls": [],
-    "container": false
+    "residentes": true
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Lareira: redução de fogo 2",
+      "origin": "Item.ZDHpR6w3LKrUWrLN",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/commodities/tech/coil-steel-grey.webp",
+      "_id": "9K55yXv93kkzK3zB",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.fogo.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ZDHpR6w3LKrUWrLN.9K55yXv93kkzK3zB"
+    },
+    {
+      "name": "Lareira: +1 na CD de efeito de fogo (poder)",
+      "origin": "Item.ZDHpR6w3LKrUWrLN",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/tech/coil-steel-grey.webp",
+      "_id": "L245nbJQODkWCd8O",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ZDHpR6w3LKrUWrLN.L245nbJQODkWCd8O"
+    },
+    {
+      "name": "Lareira: +1 na CD de efeito de fogo (magia)",
+      "origin": "Item.ZDHpR6w3LKrUWrLN",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/tech/coil-steel-grey.webp",
+      "_id": "CL8Mk69YRxim8PVR",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ZDHpR6w3LKrUWrLN.CL8Mk69YRxim8PVR"
+    }
+  ],
   "folder": "T13uVSSmoqyOqnSD",
   "flags": {},
   "_stats": {
