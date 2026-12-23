@@ -41,7 +41,7 @@
   },
   "effects": [
     {
-      "name": "Magificação: Se tiver pelo menos 1 carga arcana e 1 carga marcial, você recebe +2 em testes de ataque e rolagens de dano",
+      "name": "Magificação: com 1 carga de cada tipo, +2 em ataque e dano (+1 a cada cinco níveis)",
       "origin": "Item.PibHQ5e0O8UuRxVp",
       "tint": "#ffffff",
       "flags": {
@@ -76,13 +76,13 @@
         {
           "key": "ataque",
           "mode": 2,
-          "value": "2",
+          "value": "2 + floor((@nvl.magimarcialista - 1) / 5)",
           "priority": 0
         },
         {
           "key": "dano",
           "mode": 2,
-          "value": "2",
+          "value": "2 + floor((@nvl.magimarcialista - 1) / 5)",
           "priority": 0
         }
       ],

@@ -41,7 +41,7 @@
   },
   "effects": [
     {
-      "name": "Ostentação: a CD para resistir às suas habilidades de burguês aumenta em +1 se você possuir um item banhado a ouro, cravejado de gemas ou de mitral.",
+      "name": "Ostentação: CD +1 por tipo de item (banhado a ouro, cravejado de gemas, de mitral; máximo +3)",
       "origin": "Item.d3nP8ecbU96IuGGW",
       "tint": "#ffffff",
       "flags": {
@@ -52,11 +52,11 @@
           "attack": false,
           "skill": false,
           "ability": false,
-          "power": true,
+          "power": false,
           "equipment": false,
-          "spell": false,
+          "spell": true,
           "consumable": false,
-          "items": "",
+          "items": "Enfeitiçar",
           "aumenta": true,
           "custo": ""
         }
@@ -97,6 +97,53 @@
       "system": {},
       "sort": 0,
       "_key": "!items.effects!Jifg4Smwee4Rj6Ox.6GroI1qy9y3M0NZe"
+    },
+    {
+      "name": "Ostentação (um item vestido adicional)",
+      "origin": "Item.Jifg4Smwee4Rj6Ox",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/commodities/currency/coins-crown-stack-gold.webp",
+      "_id": "RnCSg0z5lUcZjfst",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.equipamentos.limiteVestido",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Jifg4Smwee4Rj6Ox.RnCSg0z5lUcZjfst"
     }
   ],
   "flags": {},

@@ -4,13 +4,13 @@
   "img": "icons/magic/defensive/barrier-shield-dome-pink.webp",
   "effects": [
     {
-      "name": "Ladainha de Combate (Nível 1)",
+      "name": "Ladainha de Combate",
       "origin": "Item.XFfiDiAqLjPIMtmd",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false
+          "durationScene": true
         }
       },
       "duration": {
@@ -32,7 +32,7 @@
           "priority": null
         },
         {
-          "key": "system.modificadores.dano.ad",
+          "key": "system.modificadores.dano.geral",
           "mode": 2,
           "value": "1",
           "priority": null
@@ -63,13 +63,13 @@
       "_key": "!items.effects!sE6lsiYFzQp5qSjH.DM3jhdwYYeZCQ0zQ"
     },
     {
-      "name": "Ladainha de Combate (Nível 5)",
+      "name": "Ladainha de Combate: +1d8 de luz (5º nível; contra devotos de energia negativa e criaturas malignas)",
       "origin": "Item.XFfiDiAqLjPIMtmd",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false
+          "durationScene": true
         }
       },
       "duration": {
@@ -84,6 +84,12 @@
       "disabled": false,
       "_id": "R0MbMZlq3863nAdE",
       "changes": [
+        {
+          "key": "system.modificadores.dano.cac",
+          "mode": 2,
+          "value": "1d8",
+          "priority": null
+        },
         {
           "key": "system.modificadores.dano.ad",
           "mode": 2,
@@ -108,6 +114,76 @@
       "system": {},
       "sort": 0,
       "_key": "!items.effects!sE6lsiYFzQp5qSjH.R0MbMZlq3863nAdE"
+    },
+    {
+      "name": "aumenta os bônus em +1 (uma vez a cada quatro níveis)",
+      "origin": "Item.sE6lsiYFzQp5qSjH",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/defensive/barrier-shield-dome-pink.webp",
+      "_id": "p663x48SNu6FybLc",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.ataque",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.dano.geral",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!sE6lsiYFzQp5qSjH.p663x48SNu6FybLc"
     }
   ],
   "folder": "omBT2jtoUxSILkj7",
@@ -121,7 +197,7 @@
     },
     "source": "T20 - Heróis de Arton (pág. 38)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "action",
       "custo": 2,
       "qtd": "",
       "condicao": "",
@@ -133,7 +209,7 @@
       "special": ""
     },
     "efeito": "",
-    "alcance": "none",
+    "alcance": "self",
     "resistencia": {
       "pericia": "",
       "atributo": "sab",
