@@ -47,66 +47,6 @@
   },
   "effects": [
     {
-      "name": "Amo: Amo sob perigo.",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.ImsSGtVWUuYA6bT0",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "-2",
-          "priority": null
-        }
-      ],
-      "_id": "9TNpsjFNyXJ39wws",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.348",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759406475247,
-        "modifiedTime": 1759406481720,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
-      },
-      "_key": "!items.effects!ImsSGtVWUuYA6bT0.9TNpsjFNyXJ39wws"
-    },
-    {
       "name": "Amo: Quando usa a habilidade Desejos a pedido do seu amo, o custo da magia diminui em –2 PM",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.herois-de-arton.Item.ImsSGtVWUuYA6bT0",
@@ -158,6 +98,53 @@
         "lastModifiedBy": "G5EaYf87n6aQWlD8"
       },
       "_key": "!items.effects!ImsSGtVWUuYA6bT0.QpK4UlGnTKB10UqR"
+    },
+    {
+      "name": "Amo: –2 em testes de perícias (amo em perigo ou sob condição)",
+      "origin": "Item.ImsSGtVWUuYA6bT0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/racas/qareen.webp",
+      "_id": "PPcUs9pebkFvUYcl",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.geral",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ImsSGtVWUuYA6bT0.PPcUs9pebkFvUYcl"
     }
   ],
   "sort": 200000,

@@ -43,7 +43,7 @@
     },
     "rolls": [
       {
-        "name": "Formula",
+        "name": "Sobrecarga (com 1, fica frustrado)",
         "key": "formula0",
         "type": "formula",
         "parts": [
@@ -59,7 +59,109 @@
     "tipo": "geral",
     "subtipo": "Golem"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Programação Holística: treinado na perícia escolhida (até o fim do dia)",
+      "origin": "Item.V7RXjhE6QPdzEoXg",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/racas/golem.webp",
+      "_id": "Ktn1BZqVtbZegu0N",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "@treino",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!V7RXjhE6QPdzEoXg.Ktn1BZqVtbZegu0N"
+    },
+    {
+      "name": "Frustrado",
+      "origin": "Item.V7RXjhE6QPdzEoXg",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/racas/golem.webp",
+      "_id": "UmB7Inxyr8E9AKwc",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "frustrado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!V7RXjhE6QPdzEoXg.UmB7Inxyr8E9AKwc"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

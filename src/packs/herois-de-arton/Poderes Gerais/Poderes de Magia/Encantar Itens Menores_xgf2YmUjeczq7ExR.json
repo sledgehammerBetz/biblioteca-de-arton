@@ -6,7 +6,7 @@
   "img": "systems/tormenta20/icons/poderes/magia.webp",
   "system": {
     "description": {
-      "value": "<p>Você pode encantar itens mágicos menores permanentes. Fazer isso segue as mesmas regras para fabricar esses itens, mas você usa Misticismo (se lança magias arcanas) ou Religião (se lança magias divinas) no lugar de Ofício e precisa já possuir o item base (você não fabrica o item, apenas adiciona os efeitos mágicos a ele). Pré-requisitos: lançar magias de 3º círculo, treinado em Misticismo ou Religião. [Magia]</p>",
+      "value": "<p>Você pode encantar itens mágicos menores permanentes. Fazer isso segue as mesmas regras para fabricar esses itens, mas você usa Misticismo (se lança magias arcanas) ou Religião (se lança magias divinas) no lugar de Ofício e precisa já possuir o item base (você não fabrica o item, apenas adiciona os efeitos mágicos a ele). Pré-requisitos: lançar magias de 3º círculo, treinado em Misticismo ou Religião. <em>Magia.</em></p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 82)",
@@ -41,9 +41,36 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Misticismo (magias arcanas)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.mist.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Religião (magias divinas)",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.reli.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
-    "subtipo": "magia"
+    "subtipo": "Magia"
   },
   "effects": [],
   "sort": 0,

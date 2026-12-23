@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/racas/dahllan.webp",
   "effects": [
     {
-      "name": "Gavinhas: +2 em testes para de desarmar e derrubar.",
+      "name": "Gavinhas: +2 em testes para desarmar e derrubar",
       "origin": "Item.t7YspXfiEE9iOaQM",
       "tint": "#ffffff",
       "flags": {
@@ -12,14 +12,14 @@
           "onuse": true,
           "durationScene": false,
           "self": false,
-          "attack": false,
+          "attack": true,
           "skill": true,
           "ability": false,
           "power": false,
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "Luta",
+          "items": "",
           "aumenta": false,
           "custo": ""
         }
@@ -37,10 +37,16 @@
       "_id": "TSuhLobRcTDl1sLS",
       "changes": [
         {
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
           "key": "roll",
           "mode": 2,
           "value": "2",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
@@ -70,7 +76,7 @@
       "value": "<p style=\"text-align:justify\">Quando você usa Armadura de Allihanna, duas gavinhas crescem de suas costas. Cada gavinha é uma arma natural (dano 1d4 cada, crítico x2, impacto) com 3m de alcance e versátil, fornecendo +2 em testes para desarmar e derrubar. Uma vez por rodada, quando usa a ação agredir para atacar com uma arma, você pode gastar 1 PM por gavinha para fazer um ataque corpo a corpo extra com ela (desde que ela já não tenha sido usada na rodada). <em>Pré-requisito: 5º nível de personagem.</em></p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 84)",
+    "source": "T20 - Heróis de Arton (pág. 88)",
     "ativacao": {
       "execucao": "passive",
       "custo": 1,
@@ -120,15 +126,15 @@
       },
       {
         "name": "Dano",
-        "key": "dano1",
+        "key": "dano0",
         "type": "dano",
         "parts": [
           [
-            "1d4",
-            "impacto"
+            "1d4+@for",
+            "impacto",
+            ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],

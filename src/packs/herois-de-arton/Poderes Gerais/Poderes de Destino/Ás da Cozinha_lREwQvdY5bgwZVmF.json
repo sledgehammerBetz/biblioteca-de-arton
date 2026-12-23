@@ -6,7 +6,7 @@
   "img": "systems/tormenta20/icons/poderes/destino.webp",
   "system": {
     "description": {
-      "value": "<p>Você aprende três novas receitas. Quando atinge o patamar campeão, e novamente quando atinge o patamar lendário, aprende mais três novas receitas. Além disso, quando prepara um prato especial, você pode acumular os benefícios de dois pratos (bônus  iguais não se acumulam). Por exemplo, pode preparar  um sashimi com salada élfica que fornece +1 em testes de ataque à distância e +2 em rolagens de dano. A CD do teste de Ofício (cozinheiro) é igual à CD do prato mais difícil +5 e você deve gastar os ingredientes de ambos os pratos. <em>Pré-requisitos:</em> treinado em Ofício (cozinheiro), 5º nível de personagem</p>",
+      "value": "<p>Você aprende três novas receitas. Quando atinge o patamar campeão, e novamente quando atinge o patamar lendário, aprende mais três novas receitas. Além disso, quando prepara um prato especial, você pode acumular os benefícios de dois pratos (bônus iguais não se acumulam). Por exemplo, pode preparar um sashimi com salada élfica que fornece +1 em testes de ataque à distância e +2 em rolagens de dano. A CD do teste de Ofício (cozinheiro) é igual à CD do prato mais difícil +5 e você deve gastar os ingredientes de ambos os pratos. <em>Pré-requisitos:</em> treinado em Ofício (cozinheiro), 5º nível de personagem.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 309)",
@@ -41,9 +41,23 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Ofício (cozinheiro)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.cozi.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
-    "subtipo": "destino"
+    "subtipo": "Destino"
   },
   "effects": [],
   "sort": 0,

@@ -4,59 +4,62 @@
   "img": "systems/tormenta20/icons/poderes/destino.webp",
   "effects": [
     {
-      "name": "Diligente",
+      "name": "Diligente: +2 em um teste de perícia (exceto ataque) de até uma ação completa",
       "origin": "Item.GZwad3JJWoqyyBTk",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
-          "durationScene": false
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
         }
       },
       "duration": {
-        "rounds": 1,
-        "startTime": null,
+        "rounds": null,
         "seconds": null,
+        "startTime": null,
         "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "_id": "nkrln6sVhgqz6E3u",
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "_id": "BfW3k0NkfC3aiI5g",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "system.modificadores.pericias.geral",
+          "key": "roll",
           "mode": 2,
           "value": "2",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.pericias.ataque",
-          "mode": 2,
-          "value": "-2",
           "priority": null
         }
       ],
       "description": "",
-      "transfer": false,
+      "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": 1748136511569,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8",
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "img": "systems/tormenta20/icons/poderes/destino.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!GZwad3JJWoqyyBTk.nkrln6sVhgqz6E3u"
+      "_key": "!items.effects!GZwad3JJWoqyyBTk.BfW3k0NkfC3aiI5g"
     }
   ],
   "folder": "slfes46wnofSexgJ",
@@ -71,7 +74,7 @@
     },
     "source": "T20 - Heróis de Arton (pág. 80)",
     "ativacao": {
-      "execucao": "",
+      "execucao": "move",
       "custo": 0,
       "qtd": "",
       "condicao": "",
