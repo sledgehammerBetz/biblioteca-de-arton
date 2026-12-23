@@ -29,7 +29,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Dano por rodada (empunhar ou vestir ferro)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "racial",
     "subtipo": "Duende",
     "origin": "",
@@ -39,7 +53,67 @@
     "chatGif": "",
     "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Aversão a Ferro: ligue quando o ataque for com arma de ferro ou aço (+1 de dano por dado)",
+      "origin": "Item.QeZsPjP24bhTMv5h",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/social/diplomacy-peace-alliance.webp",
+      "_id": "xka3Hf2dZf5hvgS1",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.corte.danoPorDado",
+          "mode": 5,
+          "value": "true",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.resistencias.impacto.danoPorDado",
+          "mode": 5,
+          "value": "true",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.resistencias.perfuracao.danoPorDado",
+          "mode": 5,
+          "value": "true",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!QeZsPjP24bhTMv5h.xka3Hf2dZf5hvgS1"
+    }
+  ],
   "flags": {
     "core": {}
   },
