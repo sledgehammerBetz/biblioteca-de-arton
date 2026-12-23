@@ -4,13 +4,13 @@
   "img": "icons/skills/ranged/arrow-flying-gray-brown.webp",
   "effects": [
     {
-      "name": "Tiro de Supressão",
+      "name": "Tiro de Supressão (–1 em dano; um clique por ataque)",
       "origin": "Item.z3xGhnQSnlwMhCWL",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false
+          "durationScene": true
         }
       },
       "duration": {
@@ -26,7 +26,7 @@
       "_id": "aSHRqP5tGoC92n8k",
       "changes": [
         {
-          "key": "system.modificadores.dano.ad",
+          "key": "system.modificadores.dano.geral",
           "mode": 2,
           "value": "-1",
           "priority": null
@@ -62,7 +62,7 @@
     },
     "source": "T20 - Heróis de Arton (pág. 39)",
     "ativacao": {
-      "execucao": "move",
+      "execucao": "passive",
       "custo": 0,
       "qtd": "",
       "condicao": "",

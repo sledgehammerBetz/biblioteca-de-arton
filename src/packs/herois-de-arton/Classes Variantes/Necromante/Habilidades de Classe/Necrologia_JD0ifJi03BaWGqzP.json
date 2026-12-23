@@ -28,13 +28,13 @@
         {
           "key": "system.pericias.cura.bonus",
           "mode": 2,
-          "value": "2",
+          "value": "(max(0, floor((@nvl.necromante + 7)/5)))",
           "priority": null
         },
         {
           "key": "system.pericias.fort.bonus",
           "mode": 2,
-          "value": "2",
+          "value": "(max(0, floor((@nvl.necromante + 7)/5)))",
           "priority": null
         }
       ],
@@ -57,7 +57,7 @@
       "_key": "!items.effects!JD0ifJi03BaWGqzP.o4Bx4P4nHVA8GuQ5"
     },
     {
-      "name": "Necrologia: +2 na CD para resistir às suas magias de necromancia.",
+      "name": "Necrologia: +2 na CD das magias de necromancia",
       "origin": "Item.SoViXPqWhusgxxn7",
       "tint": "#ffffff",
       "flags": {
@@ -113,6 +113,64 @@
       "system": {},
       "sort": 0,
       "_key": "!items.effects!JD0ifJi03BaWGqzP.rfoEVDueZV9GN92J"
+    },
+    {
+      "name": "Necrologia: mais +1 na CD (uma vez no 8º nível, duas no 13º, três no 18º)",
+      "origin": "Item.JD0ifJi03BaWGqzP",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/death/hand-withered-gray.webp",
+      "_id": "WP9zTCyUy2dYXh5e",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!JD0ifJi03BaWGqzP.WP9zTCyUy2dYXh5e"
     }
   ],
   "folder": "iXtqNnxDNDzafi5h",

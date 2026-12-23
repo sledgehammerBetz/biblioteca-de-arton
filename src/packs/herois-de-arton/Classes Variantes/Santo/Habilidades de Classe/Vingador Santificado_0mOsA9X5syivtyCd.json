@@ -4,13 +4,13 @@
   "img": "icons/magic/fire/flame-burning-hand-white.webp",
   "effects": [
     {
-      "name": "Vingador Santificado",
+      "name": "Vingador Santificado (RD 5 + Carisma)",
       "origin": "Item.KlwoLAn6CIIZCR0u",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false
+          "durationScene": true
         }
       },
       "duration": {
@@ -28,7 +28,7 @@
         {
           "key": "system.tracos.resistencias.dano.bonus",
           "mode": 2,
-          "value": "(@car)+5",
+          "value": "@car+5",
           "priority": null
         }
       ],
@@ -49,6 +49,76 @@
       "system": {},
       "sort": 0,
       "_key": "!items.effects!0mOsA9X5syivtyCd.4CxFZ6EA7p2WhoCT"
+    },
+    {
+      "name": "Vingador Santificado: dobra os bônus da Ladainha (5 PM)",
+      "origin": "Item.0mOsA9X5syivtyCd",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Ladainha de Combate",
+          "aumenta": false,
+          "custo": "5"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/fire/flame-burning-hand-white.webp",
+      "_id": "2tL2zcuw4o1UNdYt",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.ataque",
+          "mode": 0,
+          "value": "*2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.dano.geral",
+          "mode": 0,
+          "value": "*2",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 0,
+          "value": "*2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!0mOsA9X5syivtyCd.2tL2zcuw4o1UNdYt"
     }
   ],
   "folder": "omBT2jtoUxSILkj7",
