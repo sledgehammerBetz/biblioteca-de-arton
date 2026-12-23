@@ -5,8 +5,9 @@
   "img": "icons/magic/control/silhouette-aura-energy.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Você pode lançar duas das magias a seguir (atributo-chave Carisma): Criar Ilusão, Compreensão, Disfarce Ilusório ou Visão Mística. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.</p>",
-      "unidentified": ""
+      "value": "<p style=\"text-align:justify\">Você pode lançar duas das magias a seguir (atributo-chave Carisma): @UUID[Compendium.tormenta20.magias.Item.q6jHyHSI2hWrZGE9]{Criar Ilusão}, @UUID[Compendium.tormenta20.magias.Item.eXSBd4j6jFuwbKIc]{Compreensão}, @UUID[Compendium.tormenta20.magias.Item.19donXyns0pliwj9]{Disfarce Ilusório} ou @UUID[Compendium.tormenta20.magias.Item.GDlkTth7oEnb5d0Y]{Visão Mística}. Caso aprenda novamente essa magia, seu custo diminui em –1 PM.</p>",
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Bestiário de Arton (pág. 101)",
     "ativacao": {
@@ -42,9 +43,74 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Magia das Lâmias: já conhece a magia, –1 PM",
+      "origin": "Item.B10OyRccGnthYSx7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Criar Ilusão;Compreensão;Disfarce Ilusório;Visão Mística",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "_id": "pjE7u2hIO5ZfNFTa",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!B10OyRccGnthYSx7.pjE7u2hIO5ZfNFTa"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

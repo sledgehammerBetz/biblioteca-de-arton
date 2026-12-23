@@ -7,9 +7,10 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Você se torna treinado em uma perícia (não precisa ser da sua classe) ou recebe um poder geral à sua escolha. Como alternativa, você pode ser um vampiro de outra raça humanoide ou monstro que não humano. Neste caso, você ganha uma habilidade dessa raça à sua escolha (e aprovada pelo mestre). Se a raça era de tamanho diferente de Médio, você também possui sua categoria de tamanho.</p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
-    "source": "Bestiário de Arton (pág. 163)",
+    "source": "Bestiário de Arton (pág. 162)",
     "origin": "",
     "tags": [],
     "rolltags": [],
@@ -42,10 +43,71 @@
       "bonus": 0
     },
     "rolls": [],
-    "tipo": "geral",
-    "subtipo": ""
+    "tipo": "racial",
+    "subtipo": "Vampiro",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Resquícios da Outra Vida: treinado na perícia escolhida (troque ??? pela perícia)",
+      "origin": "Item.xsKyBQslDCcY0ykO",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/tBxVWSK.png",
+      "_id": "ZVZKkai2P8xFhbNC",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.???.treinado",
+          "mode": 5,
+          "value": "true",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!xsKyBQslDCcY0ykO.ZVZKkai2P8xFhbNC"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

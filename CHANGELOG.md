@@ -4,6 +4,15 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Bestiário de Arton, categoria 1, Raças e habilidades de raça (23/12)**: 5 raças e 41 habilidades revisadas com o texto do livro.
+  - **Armas naturais que não rolavam nada**: Cascos, Chifres, Cauda, Toque Psíquico, Forma Híbrida e as Formas de Lobo agora rolam ataque e dano com Força.
+  - **Elfo-do-gelo**: a redução de frio 10 não somava na ficha e o +1d4 de frio não aparecia na janela de ataque; agora vale para ataques (já vem marcado), magias, poderes e consumíveis.
+  - **Salamandra**: redução de fogo 10 e imunidade de Alma da Fornalha corrigidas; Calor Natural tem botões de +1d6 e +2d6 pela cena; Fraqueza Glacial soma +1 de dano de frio por dado.
+  - **Vampiro**: as bênçãos contam para Chamado das Trevas (–1 por bênção) e Sensibilidade ao Sol (1d6 por bênção). Cura Acelerada passa a 10 PV no 11º nível, Forma de Morcego ganhou o +2 em Destreza que faltava, Drenar Sangue e Dominação custam a ação certa, Predador Sorrateiro ignora a penalidade de armadura, e Sede de Sangue tem botões para cada tipo de sangue e para a fome.
+  - **Lobisomem**: botões para as duas formas, dois dados de Controlar Licantropia e a –5 da noite da transformação. As formas não cobram mais 1 PM à toa.
+  - **Lâmia e Manotauro**: –1 PM em magia já conhecida, com links; penalidade ao carregar cavaleiro; botão de Abalado em Medo de Altura.
+- **Redução de dano em outros packs (23/12)**: 9 itens usavam uma chave que o sistema recalcula, e o bônus sumia: Glop de Guarda, Criação dos Deuses, Essência Gélida, Proteção da Terra, Ser das Sombras, Vitarium, Comunhão Elétrica, Abraço da Chama e Proteger Sempre. Herança de Arbória: o tamanho Pequeno da forma Sorrateira também não era aplicado.
+
 - **Atlas de Arton, categoria 2, Itens regionais e alimentação (23/12)**: 11 itens revisados.
   - Assado Deheoni, Buquê de Thantalla e Macarrão de Caravana ganharam botão no chat: quem come recebe a opção do prato na janela de uso. O +2 do Macarrão não entrava no teste.
   - Ferramenta agrícola custava T$ 100 (esse valor é o dinheiro que a origem dá); agora T$ 2, como a lança, com texto próprio. Treckod ocupava 10 espaços; agora ocupa ½, como as outras refeições.

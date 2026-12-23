@@ -5,7 +5,8 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Você recebe +5 em testes de Adestramento com lobos e lobos-das-cavernas e pode usar esta perícia para mudar atitude e persuasão com estas criaturas.</p><p style=\"text-align:justify\"><em>Personagens licantropos: um humanoide acometido por licantropia recebe certas habilidades, conforme o tipo de licantropo de quem contraiu a maldição. As habilidades deste pack refletem um lobisomem; outros licantropos recebem habilidades diferentes (veja a versão geral da Dragão Brasil #232).</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Bestiário de Arton (pág. 111)",
     "ativacao": {
@@ -41,33 +42,60 @@
     "rolltags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Empatia com Lobos: +5 Adestramento (lobos)",
+      "name": "Empatia com Lobos: +5 com lobos e lobos-das-cavernas",
       "origin": "Item.vE9fnhfIDRfzr4eK",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
-          "durationScene": false
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Adestramento",
+          "aumenta": false,
+          "custo": ""
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "lJe145LnGR71wr72",
+      "img": "icons/creatures/mammals/humanoid-wolf-dog-blue.webp",
+      "_id": "HRJOtl1l7wwyTPw8",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "system.pericias.ades.bonus",
+          "key": "roll",
           "mode": 2,
           "value": "5",
           "priority": null
@@ -76,20 +104,17 @@
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/creatures/mammals/humanoid-wolf-dog-blue.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!vE9fnhfIDRfzr4eK.lJe145LnGR71wr72"
+      "_key": "!items.effects!vE9fnhfIDRfzr4eK.HRJOtl1l7wwyTPw8"
     }
   ],
   "flags": {},

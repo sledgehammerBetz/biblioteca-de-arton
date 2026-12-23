@@ -6,13 +6,16 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/tBxVWSK.png",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Você pode gastar uma ação padrão e 3 PM para se transformar em um lobo. Isso funciona como o efeito básico da Forma Selvagem Feroz (Tormenta20, p. 63); exceto que você se torna Médio (se já não for), recebe +3m em seu deslocamento e a arma natural recebida é uma mordida que causa 1d6 pontos de dano (se já tiver uma mordida, em vez disso, o dano dela aumenta em um passo).</p><p style=\"text-align:justify\"><em>Bênçãos Vampíricas: escolha uma delas ao criar o personagem. Você pode escolher outras no lugar de poderes de classe.</em></p>",
-      "unidentified": ""
+      "value": "<p style=\"text-align:justify\">Você pode gastar uma ação padrão e 3 PM para se transformar em um lobo. Isso funciona como o efeito básico da @UUID[Compendium.tormenta20.poderes.Item.vfR7gweTOfgnna8G]{Forma Selvagem} Feroz (Tormenta20, p. 63); exceto que você se torna Médio (se já não for), recebe +3m em seu deslocamento e a arma natural recebida é uma mordida que causa 1d6 pontos de dano (se já tiver uma mordida, em vez disso, o dano dela aumenta em um passo).</p><p style=\"text-align:justify\"><em>Bênçãos Vampíricas: escolha uma delas ao criar o personagem. Você pode escolher outras no lugar de poderes de classe.</em></p>",
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Bestiário de Arton (pág. 162)",
     "origin": "",
     "tags": [],
-    "rolltags": [],
+    "rolltags": [
+      "Bencao"
+    ],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
@@ -41,50 +44,86 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+          [
+            "1d20",
+            "",
+            ""
+          ],
+          [
+            "luta",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Dano (mordida)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6+@for",
+            "perfuracao",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
-    "subtipo": ""
+    "subtipo": "Raça (Vampiro)",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Forma de Lobo",
-      "img": "modules/biblioteca-de-arton/assets/imgur/tBxVWSK.png",
-      "origin": "Compendium.world.guia-de-npcs-and-dbs.Item.G3KJ3psb8cy8VhLM",
+      "name": "Forma de Lobo: Força +3, Defesa +2, Médio, deslocamento +3m",
+      "origin": "Item.G3KJ3psb8cy8VhLM",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/tBxVWSK.png",
+      "_id": "D54AA6bLspwgcTeK",
+      "type": "base",
+      "system": {},
       "changes": [
-        {
-          "key": "system.attributes.movement.walk.bonus",
-          "mode": 2,
-          "value": "3",
-          "priority": null
-        },
         {
           "key": "system.atributos.for.bonus",
           "mode": 2,
@@ -96,11 +135,20 @@
           "mode": 2,
           "value": "2",
           "priority": null
+        },
+        {
+          "key": "system.tracos.tamanho",
+          "mode": 5,
+          "value": "med",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.walk.bonus",
+          "mode": 2,
+          "value": "3",
+          "priority": null
         }
       ],
-      "_id": "x63r7gyKnGQrZCfh",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": false,
       "statuses": [],
@@ -109,14 +157,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762373963958,
-        "modifiedTime": 1763338981380,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!G3KJ3psb8cy8VhLM.x63r7gyKnGQrZCfh"
+      "_key": "!items.effects!G3KJ3psb8cy8VhLM.D54AA6bLspwgcTeK"
     }
   ],
   "sort": 900000,

@@ -6,13 +6,16 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/tBxVWSK.png",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Você recebe a habilidade Presença Aristocrática (Tormenta20, p. 80). Se já possuir essa habilidade, seu custo diminui em –1 PM e a CD para resistir a ela aumenta em +2.</p><p style=\"text-align:justify\"><em>Bênçãos Vampíricas: escolha uma delas ao criar o personagem. Você pode escolher outras no lugar de poderes de classe.</em></p>",
-      "unidentified": ""
+      "value": "<p style=\"text-align:justify\">Você recebe a habilidade @UUID[Compendium.tormenta20.poderes.Item.OuuBxkiipKEs4ycx]{Presença Aristocrática} (Tormenta20, p. 80). Se já possuir essa habilidade, seu custo diminui em –1 PM e a CD para resistir a ela aumenta em +2.</p><p style=\"text-align:justify\"><em>Bênçãos Vampíricas: escolha uma delas ao criar o personagem. Você pode escolher outras no lugar de poderes de classe.</em></p>",
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Bestiário de Arton (pág. 162)",
     "origin": "",
     "tags": [],
-    "rolltags": [],
+    "rolltags": [
+      "Bencao"
+    ],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
@@ -43,9 +46,81 @@
     },
     "rolls": [],
     "tipo": "geral",
-    "subtipo": ""
+    "subtipo": "Raça (Vampiro)",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Presença Majestosa: já tinha a habilidade, –1 PM e +2 na CD",
+      "origin": "Item.amNz6RQzlVY5Nw7w",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Presença Aristocrática",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/tBxVWSK.png",
+      "_id": "TopocOlVsbwfOT8a",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!amNz6RQzlVY5Nw7w.TopocOlVsbwfOT8a"
+    }
+  ],
   "sort": 300000,
   "ownership": {
     "default": 0

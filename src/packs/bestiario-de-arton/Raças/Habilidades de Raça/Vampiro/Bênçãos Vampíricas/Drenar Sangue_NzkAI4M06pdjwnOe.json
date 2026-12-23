@@ -7,19 +7,22 @@
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Você pode gastar uma ação padrão para drenar sangue de uma criatura viva que esteja agarrando. Você causa 2d6 pontos de dano de perfuração por patamar e recupera a mesma quantidade de PV. Drenar sangue dessa forma não conta como se alimentar.</p><p style=\"text-align:justify\"><em>Bênçãos Vampíricas: escolha uma delas ao criar o personagem. Você pode escolher outras no lugar de poderes de classe.</em></p>",
-      "unidentified": ""
+      "unidentified": "",
+      "chat": ""
     },
     "source": "Bestiário de Arton (pág. 162)",
     "origin": "",
     "tags": [],
-    "rolltags": [],
+    "rolltags": [
+      "Bencao"
+    ],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "action",
       "qtd": "",
       "special": ""
     },
@@ -43,84 +46,36 @@
     },
     "rolls": [
       {
-        "name": "Dano",
+        "name": "Dano (recupera a mesma quantidade de PV)",
         "key": "dano0",
         "type": "dano",
         "parts": [
           [
-            "(2*(@patamar))d6",
-            "perfuracao"
+            "(2 * @patamar)d6",
+            "perfuracao",
+            ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
     "tipo": "geral",
-    "subtipo": ""
+    "subtipo": "Raça (Vampiro)",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [
-    {
-      "name": "Drenar Sangue",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.guia-de-npcs-and-dbs.Item.NzkAI4M06pdjwnOe",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "roll",
-          "priority": null
-        }
-      ],
-      "_id": "CWu4a1EmORNZh8Eq",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.348",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
-        "createdTime": 1762373861410,
-        "modifiedTime": 1762373871374,
-        "lastModifiedBy": "kb3DAg2oEyOAvsQI"
-      },
-      "_key": "!items.effects!NzkAI4M06pdjwnOe.CWu4a1EmORNZh8Eq"
-    }
-  ],
+  "effects": [],
   "sort": 1000000,
   "ownership": {
     "default": 0
