@@ -2,7 +2,72 @@
   "name": "Esqueletos Animados (Capangas)",
   "type": "poder",
   "img": "icons/magic/death/undead-skeleton-rags-fire-green.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Mestre: dano de cada capanga vira 1d8+2",
+      "origin": "Item.tTASgS37MqqrqfOs",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/death/undead-skeleton-rags-fire-green.webp",
+      "_id": "7YRDMOvekqNGF7XW",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "-",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d8+2[corte]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!tTASgS37MqqrqfOs.7YRDMOvekqNGF7XW"
+    }
+  ],
   "flags": {},
   "system": {
     "description": {
@@ -11,7 +76,7 @@
     },
     "source": "T20 - Heróis de Arton (pág. 241)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "action",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -35,7 +100,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Dano de cada capanga (automático)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6+1",
+            "corte",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Parceiros",
     "chatFlavor": "",
