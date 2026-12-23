@@ -4,7 +4,7 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/0PVQvSC.png",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Em suas andanças, o andarilho do horizonte entra em contato com tudo que o universo tem a mostrar. Você pode usar Sobrevivência para identificar qualquer tipo de criatura como uma ação de movimento (em vez de padrão). Além disso, aprende e pode lançar Suporte Ambiental. Caso aprenda novamente a magia, seu custo diminui em -1 PM. Pré-requisito: Domínio de Terreno.</p>",
+      "value": "<p style=\"text-align:justify\">Em suas andanças, o andarilho do horizonte entra em contato com tudo que o universo tem a mostrar. Você pode usar Sobrevivência para identificar qualquer tipo de criatura como uma ação de movimento (em vez de padrão). Além disso, aprende e pode lançar @UUID[Compendium.tormenta20.magias.Item.f5swL7i71uhFJ8UE]{Suporte Ambiental}. Caso aprenda novamente a magia, seu custo diminui em –1 PM. Pré-requisito: Domínio de Terreno.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -13,10 +13,105 @@
     "subtipo": "Andarilho do Horizonte",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [
+      "Andarilho"
+    ],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Já Vi de Tudo: aprendeu a magia de novo, –1 PM",
+      "origin": "Item.6xC2mRmlx48192OT",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Suporte Ambiental",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/0PVQvSC.png",
+      "_id": "wNooAeGHsMWJS3Ym",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!6xC2mRmlx48192OT.wNooAeGHsMWJS3Ym"
+    }
+  ],
   "folder": "hUBZal0IQ3LqCnxb",
   "sort": 0,
   "flags": {},

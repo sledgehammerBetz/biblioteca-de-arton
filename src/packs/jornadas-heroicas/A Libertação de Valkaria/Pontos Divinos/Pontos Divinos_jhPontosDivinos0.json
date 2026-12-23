@@ -1,0 +1,155 @@
+{
+  "name": "Pontos Divinos",
+  "type": "poder",
+  "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Medida da gratidão dos deuses aos aventureiros. Você começa com 0 Pontos Divinos (PD) e só pode usá-los no Labirinto de Valkaria. Ao vencer uma masmorra cumprindo o Agrado aos Deuses do patrono, recebe 1 PD (2 PD se todos os personagens cumprirem). Se ninguém cumprir, todos os PD de todos os personagens são zerados.</p><p style=\"text-align:justify\">Você pode gastar <strong>1 PD</strong> para um destes usos:</p><p style=\"text-align:justify\">• Somar sua Sabedoria (mínimo 1) em um teste de perícia (cumulativo com outras habilidades que somam este atributo).<br>• Rolar novamente um teste de resistência.<br>• Recuperar PV iguais ao triplo de seu nível.<br>• Recuperar PM iguais à metade do seu nível.<br>• Realizar, no seu turno, uma ação padrão ou de movimento adicional.<br>• Usar, por uma cena, um poder concedido à sua escolha de qualquer divindade cuja masmorra você já tenha visitado.</p><p style=\"text-align:justify\"><em>Anote na ficha quantos PD você tem: o sistema não controla esses pontos.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria (pág. 52)",
+    "tipo": "geral",
+    "subtipo": "Pontos Divinos",
+    "ativacao": {
+      "execucao": "free",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [
+      {
+        "name": "PV recuperados (1 PD)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "3 * @nivel",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "PM recuperados (1 PD)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "@meionivel",
+            "curapm",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "effects": [
+    {
+      "name": "Ponto Divino: soma sua Sabedoria no teste (1 PD)",
+      "origin": "Item.jhPontosDivinos0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+      "_id": "sQmBAGYmtmgK4lYN",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "max(1, @sab)",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jhPontosDivinos0.sQmBAGYmtmgK4lYN"
+    }
+  ],
+  "folder": "jhPastaPontosDiv",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "jhPontosDivinos0",
+  "_key": "!items!jhPontosDivinos0"
+}

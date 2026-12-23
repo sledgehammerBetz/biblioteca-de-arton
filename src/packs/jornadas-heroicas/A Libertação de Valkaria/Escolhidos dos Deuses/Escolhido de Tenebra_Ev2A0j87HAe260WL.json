@@ -5,40 +5,38 @@
   "img": "systems/tormenta20/icons/poderes/destino.webp",
   "effects": [
     {
-      "name": "Escolhido de Tenebra: aura de sombras (+5 Furtividade)",
+      "name": "Escolhido de Tenebra: aura de sombras (+5 em Furtividade, redução de luz 5)",
       "origin": "Item.Ev2A0j87HAe260WL",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
+          "onuse": false,
+          "durationScene": false
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "_id": "U7lhThiLIA3ItJUu",
+      "disabled": false,
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "_id": "0z3J3QCrNqB9o4Ij",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.pericias.furt.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        },
+        {
+          "key": "system.tracos.resistencias.luz.bonus",
           "mode": 2,
           "value": "5",
           "priority": null
@@ -47,20 +45,17 @@
       "description": "",
       "transfer": false,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!Ev2A0j87HAe260WL.U7lhThiLIA3ItJUu"
+      "_key": "!items.effects!Ev2A0j87HAe260WL.0z3J3QCrNqB9o4Ij"
     }
   ],
   "folder": "0IsLch9VQeQ2wZLi",
@@ -107,7 +102,7 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
@@ -117,7 +112,9 @@
     "chatFlavor": "",
     "origin": "",
     "tags": [],
-    "chatGif": ""
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "ownership": {
     "default": 0

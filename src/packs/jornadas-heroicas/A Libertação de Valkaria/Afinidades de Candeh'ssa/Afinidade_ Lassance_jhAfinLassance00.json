@@ -1,0 +1,174 @@
+{
+  "name": "Afinidade: Lassance",
+  "type": "poder",
+  "img": "icons/skills/social/diplomacy-handshake.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Morador de Candeh’ssa: bosque.</p><p style=\"text-align:justify\"><strong>Cordial (1 a 3 PA).</strong> Você recebe +2 em Adestramento e Cura.</p><p style=\"text-align:justify\"><strong>Leal (4 a 6 PA).</strong> Você pode lançar @UUID[Compendium.tormenta20.magias.Item.sSUOYxFZVrthYvfn]{Controlar Plantas}. Caso já conheça essa magia, seu custo diminui em –1 PM.</p><p style=\"text-align:justify\"><strong>Íntimo (7 PA).</strong> Você pode usar o poder @UUID[Compendium.tormenta20.poderes.Item.K25mVu65RhOOQUNO]{Companheiro Animal} como um druida de mesmo nível.</p><p style=\"text-align:justify\"><em>Você recebe os benefícios de afinidade de um NPC de Candeh’ssa por vez e pode trocar de NPC a cada retorno à cidade. Cada ação interagir concede 1 PA (2 PA se envolver os gostos do NPC). O benefício de 7 PA exige cumprir a Última Demanda. Ligue só os efeitos dos níveis já alcançados.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "A Libertação de Valkaria (pág. 40)",
+    "tipo": "geral",
+    "subtipo": "Afinidade",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "effects": [
+    {
+      "name": "Cordial: +2 em Adestramento e Cura",
+      "origin": "Item.jhAfinLassance00",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/skills/social/diplomacy-handshake.webp",
+      "_id": "1z0jQDjJOs2ZIlf0",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.ades.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.cura.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jhAfinLassance00.1z0jQDjJOs2ZIlf0"
+    },
+    {
+      "name": "Leal: Controlar Plantas, já conhece a magia, –1 PM",
+      "origin": "Item.jhAfinLassance00",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Controlar Plantas",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/social/diplomacy-handshake.webp",
+      "_id": "HbOhO46ocW2jiJ3K",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jhAfinLassance00.HbOhO46ocW2jiJ3K"
+    }
+  ],
+  "folder": "jhPastaAfinidade",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "jhAfinLassance00",
+  "_key": "!items!jhAfinLassance00"
+}

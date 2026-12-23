@@ -4,7 +4,7 @@
   "img": "icons/commodities/treasure/medal-ribbon-star-gold-red.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\"><strong>Honraria.</strong> Uma vez por dia, você obtém o resultado máximo nos dados de cura de uma de suas habilidades de cura.</p><p style=\"text-align:justify\"><em>Honraria de Candeh'ssa: serviço exclusivo para os aventureiros, liberado depois que o grupo conclui uma missão para o estabelecimento (veja \"Aventuras Sem Fim!\"). Cada personagem só se beneficia de uma honraria por vez, e cada estabelecimento só a fornece a um personagem por vez. O efeito dura até o personagem deixar uma masmorra.</em></p>",
+      "value": "<p style=\"text-align:justify\"><strong>Honraria.</strong> Uma vez por dia, você obtém o resultado máximo nos dados de cura de uma de suas habilidades de cura.</p><p style=\"text-align:justify\"><em>Honraria de Candeh'ssa: serviço exclusivo para os aventureiros, liberado depois que o grupo conclui uma missão para o estabelecimento (veja \"Aventuras Sem Fim!\"). Cada personagem só se beneficia de uma honraria por vez, e cada estabelecimento só a fornece a um personagem por vez. O efeito dura até o personagem deixar uma masmorra.</em></p><p style=\"text-align:justify\"><strong>Serviço.</strong> Quem usa a casa de banho tem os PV máximos aumentados em +5 por patamar. Uma noite aqui também remove qualquer condição temporária.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -16,7 +16,55 @@
       "custo": 0
     }
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Casa de Banho (serviço): +5 PV por patamar",
+      "origin": "Item.P3YOue4FoHiKrOjK",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/treasure/medal-ribbon-star-gold-red.webp",
+      "_id": "wkeYp1XA0Nn0JXBC",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pv.bonus.total",
+          "mode": 2,
+          "value": "5*@patamar",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!P3YOue4FoHiKrOjK.wkeYp1XA0Nn0JXBC"
+    }
+  ],
   "folder": "OCRXqgMUB7MnOXgX",
   "sort": 0,
   "flags": {},

@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/poderes/concedidos.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Você pode usar Destreza em vez de Força nos testes de ataque e rolagens de dano com espada curta, espada longa e florete. Se possuir o poder Acuidade com Arma, em vez disso recebe +1 nos testes de ataque e rolagens de dano com essas armas.</p><p style=\"text-align:justify\"><em>Poder concedido de Glórienn, antecessora no Panteão, para a campanha A Libertação de Valkaria (devotos: apenas elfos).</em></p>",
+      "value": "<p style=\"text-align:justify\">Você pode usar Destreza em vez de Força nos testes de ataque e rolagens de dano com espada curta, espada longa e florete. Se possuir o poder @UUID[Compendium.tormenta20.poderes.Item.ma3p9pqGlGsneo2Q]{Acuidade com Arma}, em vez disso recebe +1 nos testes de ataque e rolagens de dano com essas armas.</p><p style=\"text-align:justify\"><em>Poder concedido de Glórienn, antecessora no Panteão, para a campanha A Libertação de Valkaria (devotos: apenas elfos).</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -13,10 +13,180 @@
     "subtipo": "Glórienn",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Esgrima do Povo Ancestral: Destreza no ataque e no dano",
+      "origin": "Item.VsGuNuhnX4eSGF8n",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Espada Curta;Espada Longa;Florete",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/concedidos.webp",
+      "_id": "w2aSge903H7UhSWb",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "@des - @for",
+          "priority": null
+        },
+        {
+          "key": "atributoDano",
+          "mode": 5,
+          "value": "des",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!VsGuNuhnX4eSGF8n.w2aSge903H7UhSWb"
+    },
+    {
+      "name": "Esgrima do Povo Ancestral (com Acuidade com Arma): +1 no ataque e no dano",
+      "origin": "Item.VsGuNuhnX4eSGF8n",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Espada Curta;Espada Longa;Florete",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/concedidos.webp",
+      "_id": "ltzBd48dVmqWccyo",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!VsGuNuhnX4eSGF8n.ltzBd48dVmqWccyo"
+    }
+  ],
   "folder": "NaG1kWNirLUqpneq",
   "sort": 0,
   "flags": {},

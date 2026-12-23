@@ -5,7 +5,7 @@
   "img": "icons/weapons/maces/flail-ball-grey.webp",
   "system": {
     "description": {
-      "value": "<p>O mangual de Valkaria. É um <strong>mangual preciso energético anticriatura</strong> (todas, exceto humanos e devotos de Valkaria) que conta como um <strong>cajado arcano</strong>.</p><p>Permite lançar <em>Amedrontar</em>, <em>Imobilizar</em> e <em>Dissipar Magia</em> (CD Car). Suas magias de dano causam <strong>+1 por dado</strong>.</p><p>Com uma ação de movimento, transforma-se em <strong>espada longa flamejante</strong>, <strong>lança congelante</strong>, <strong>maça elétrica</strong>, <strong>machado de guerra ameaçador</strong> ou <strong>pique defensor</strong>, mantendo as propriedades acima e ganhando as características da nova arma e o encanto indicado.</p><p><em>Artefato.</em></p>",
+      "value": "<p>O mangual de Valkaria. É um <strong>mangual preciso energético anticriatura</strong> (todas, exceto humanos e devotos de Valkaria) que conta como um <strong>cajado arcano</strong>.</p><p>Permite lançar <em>@UUID[Compendium.tormenta20.magias.Item.m14TgW19d1JTBz8U]{Amedrontar}</em>, <em>@UUID[Compendium.tormenta20.magias.Item.vwpjRRdyR0iHI1TH]{Imobilizar}</em> e <em>@UUID[Compendium.tormenta20.magias.Item.rfTGYwrXLjcIAIP5]{Dissipar Magia}</em> (CD Car). Suas magias de dano causam <strong>+1 por dado</strong>.</p><p>Com uma ação de movimento, transforma-se em <strong>espada longa flamejante</strong>, <strong>lança congelante</strong>, <strong>maça elétrica</strong>, <strong>machado de guerra ameaçador</strong> ou <strong>pique defensor</strong>, mantendo as propriedades acima e ganhando as características da nova arma e o encanto indicado.</p><p><em>Artefato.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -71,7 +71,7 @@
         "adaptavel": ""
       }
     ],
-    "criticoM": 19,
+    "criticoM": 20,
     "criticoX": 2,
     "alcance": "",
     "tipoUso": "sim",
@@ -132,9 +132,8 @@
   },
   "effects": [
     {
-      "name": "Precisa",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Precisa: +1 na margem de ameaça",
+      "origin": "Item.4h6Ak0xLf7DWTcod",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -154,16 +153,17 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "_id": "6svBNwaIsTf60Kxq",
+      "img": "icons/weapons/maces/flail-ball-grey.webp",
+      "_id": "S4M2Q2rAIwd46O1x",
       "type": "base",
       "system": {},
       "changes": [
@@ -175,33 +175,30 @@
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!4h6Ak0xLf7DWTcod.6svBNwaIsTf60Kxq"
+      "_key": "!items.effects!4h6Ak0xLf7DWTcod.S4M2Q2rAIwd46O1x"
     },
     {
-      "name": "Anticriatura: +2d8 (exceto humanos e devotos de Valkaria)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Anticriatura: +4d8 (uma vez por rodada; não afeta humanos nem devotos de Valkaria)",
+      "origin": "Item.4h6Ak0xLf7DWTcod",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -210,58 +207,56 @@
           "consumable": false,
           "items": "",
           "aumenta": false,
-          "custo": ""
+          "custo": "2"
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "vjIU0ZeLJccagw92",
+      "img": "icons/weapons/maces/flail-ball-grey.webp",
+      "_id": "Aos1AGWGI0OCgjie",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "2d8",
+          "value": "4d8",
           "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!4h6Ak0xLf7DWTcod.vjIU0ZeLJccagw92"
+      "_key": "!items.effects!4h6Ak0xLf7DWTcod.Aos1AGWGI0OCgjie"
     },
     {
-      "name": "Forma espada longa flamejante: +1d6 fogo",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Forma: espada longa flamejante (+1d6 de fogo)",
+      "origin": "Item.4h6Ak0xLf7DWTcod",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -274,54 +269,146 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "Egl8k6CXBLF0uzTq",
+      "img": "icons/weapons/maces/flail-ball-grey.webp",
+      "_id": "0oV4T2uislMIsveL",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
+          "mode": 5,
+          "value": "1d8",
+          "priority": null
+        },
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "corte",
+          "priority": null
+        },
+        {
+          "key": "criticoM",
           "mode": 2,
+          "value": "-1",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d6[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4h6Ak0xLf7DWTcod.0oV4T2uislMIsveL"
+    },
+    {
+      "name": "Forma: lança congelante (+1d6 de frio, arremesso em alcance curto)",
+      "origin": "Item.4h6Ak0xLf7DWTcod",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/maces/flail-ball-grey.webp",
+      "_id": "CX3Peh8dUSsJWsJT",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
           "value": "1d6",
           "priority": null
+        },
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "perfuracao",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d6[frio]",
+          "priority": null
+        },
+        {
+          "key": "alcance",
+          "mode": 5,
+          "value": "curto",
+          "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!4h6Ak0xLf7DWTcod.Egl8k6CXBLF0uzTq"
+      "_key": "!items.effects!4h6Ak0xLf7DWTcod.CX3Peh8dUSsJWsJT"
     },
     {
-      "name": "Forma lança congelante: +1d6 frio",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Forma: maça elétrica (+1d6 de eletricidade)",
+      "origin": "Item.4h6Ak0xLf7DWTcod",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -334,54 +421,64 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "DsUadvlr9R8Hgryi",
+      "img": "icons/weapons/maces/flail-ball-grey.webp",
+      "_id": "Ld6I1FStgJTiyDaB",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
+          "mode": 5,
+          "value": "1d8",
+          "priority": null
+        },
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "impacto",
+          "priority": null
+        },
+        {
+          "key": "dano",
           "mode": 2,
-          "value": "1d6",
+          "value": "1d6[eletricidade]",
           "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!4h6Ak0xLf7DWTcod.DsUadvlr9R8Hgryi"
+      "_key": "!items.effects!4h6Ak0xLf7DWTcod.Ld6I1FStgJTiyDaB"
     },
     {
-      "name": "Forma maça elétrica: +1d6 eletricidade",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Forma: machado de guerra ameaçador (margem duplicada, crítico x3)",
+      "origin": "Item.4h6Ak0xLf7DWTcod",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -394,47 +491,127 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "h3ewX6oRrKHNLSu5",
+      "img": "icons/weapons/maces/flail-ball-grey.webp",
+      "_id": "MVhtlXS3LjdE806j",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
+          "mode": 5,
+          "value": "1d12",
+          "priority": null
+        },
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "corte",
+          "priority": null
+        },
+        {
+          "key": "criticoM",
           "mode": 2,
-          "value": "1d6",
+          "value": "-1",
+          "priority": null
+        },
+        {
+          "key": "criticoX",
+          "mode": 2,
+          "value": "1",
           "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!4h6Ak0xLf7DWTcod.h3ewX6oRrKHNLSu5"
+      "_key": "!items.effects!4h6Ak0xLf7DWTcod.MVhtlXS3LjdE806j"
     },
     {
-      "name": "Forma pique defensor: +2 Defesa",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Forma: pique defensor (ligue também o +2 na Defesa)",
+      "origin": "Item.4h6Ak0xLf7DWTcod",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/maces/flail-ball-grey.webp",
+      "_id": "03Sem8G5bTQQWzXi",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "1d8",
+          "priority": null
+        },
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "perfuracao",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4h6Ak0xLf7DWTcod.03Sem8G5bTQQWzXi"
+    },
+    {
+      "name": "Forma pique defensor: +2 na Defesa",
+      "origin": "Item.4h6Ak0xLf7DWTcod",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -443,16 +620,17 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "qFQqcoOc0Ec1twwL",
+      "img": "icons/weapons/maces/flail-ball-grey.webp",
+      "_id": "l8T3WteuiyZx7bEW",
       "type": "base",
       "system": {},
       "changes": [
@@ -471,14 +649,186 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!4h6Ak0xLf7DWTcod.qFQqcoOc0Ec1twwL"
+      "_key": "!items.effects!4h6Ak0xLf7DWTcod.l8T3WteuiyZx7bEW"
+    },
+    {
+      "name": "O Desbravador: +1 de dano por dado",
+      "origin": "Item.4h6Ak0xLf7DWTcod",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/maces/flail-ball-grey.webp",
+      "_id": "SgfIjNWgJG3xoUe7",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "d*1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4h6Ak0xLf7DWTcod.SgfIjNWgJG3xoUe7"
+    },
+    {
+      "name": "O Desbravador (energético): magia de dano, +1d6 do mesmo tipo",
+      "origin": "Item.4h6Ak0xLf7DWTcod",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/maces/flail-ball-grey.webp",
+      "_id": "17WZAhxVgTL3BlnF",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4h6Ak0xLf7DWTcod.17WZAhxVgTL3BlnF"
+    },
+    {
+      "name": "O Desbravador (cajado arcano): +1 na CD",
+      "origin": "Item.4h6Ak0xLf7DWTcod",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/maces/flail-ball-grey.webp",
+      "_id": "HdhTkusK09IrtQL3",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4h6Ak0xLf7DWTcod.HdhTkusK09IrtQL3"
     }
   ],
   "folder": "e4DfvCA425B3M3Zc",

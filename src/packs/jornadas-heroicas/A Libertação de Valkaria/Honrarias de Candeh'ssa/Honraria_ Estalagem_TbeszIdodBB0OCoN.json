@@ -4,7 +4,7 @@
   "img": "icons/commodities/treasure/medal-ribbon-star-gold-red.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\"><strong>Honraria.</strong> Seu descanso recupera 1 PM e 1 PV adicional por nível.</p><p style=\"text-align:justify\"><em>Honraria de Candeh'ssa: serviço exclusivo para os aventureiros, liberado depois que o grupo conclui uma missão para o estabelecimento (veja \"Aventuras Sem Fim!\"). Cada personagem só se beneficia de uma honraria por vez, e cada estabelecimento só a fornece a um personagem por vez. O efeito dura até o personagem deixar uma masmorra.</em></p>",
+      "value": "<p style=\"text-align:justify\"><strong>Honraria.</strong> Seu descanso recupera 1 PM e 1 PV adicional por nível.</p><p style=\"text-align:justify\"><em>Honraria de Candeh'ssa: serviço exclusivo para os aventureiros, liberado depois que o grupo conclui uma missão para o estabelecimento (veja \"Aventuras Sem Fim!\"). Cada personagem só se beneficia de uma honraria por vez, e cada estabelecimento só a fornece a um personagem por vez. O efeito dura até o personagem deixar uma masmorra.</em></p><p style=\"text-align:justify\"><strong>Serviço.</strong> Quem dorme na estalagem tem os PV máximos aumentados em +5 por patamar.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -14,9 +14,85 @@
     "ativacao": {
       "execucao": "passive",
       "custo": 0
-    }
+    },
+    "rolls": [
+      {
+        "name": "PV adicionais no descanso",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "@nivel",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "PM adicionais no descanso",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "@nivel",
+            "curapm",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ]
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Estalagem (serviço): +5 PV por patamar",
+      "origin": "Item.TbeszIdodBB0OCoN",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/treasure/medal-ribbon-star-gold-red.webp",
+      "_id": "pLnynnaJKlM1PDNn",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pv.bonus.total",
+          "mode": 2,
+          "value": "5*@patamar",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!TbeszIdodBB0OCoN.pLnynnaJKlM1PDNn"
+    }
+  ],
   "folder": "OCRXqgMUB7MnOXgX",
   "sort": 0,
   "flags": {},

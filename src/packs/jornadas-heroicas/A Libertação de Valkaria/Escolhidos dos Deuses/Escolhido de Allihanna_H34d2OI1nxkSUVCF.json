@@ -3,13 +3,72 @@
   "name": "Escolhido de Allihanna",
   "type": "poder",
   "img": "systems/tormenta20/icons/poderes/destino.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Escolhido de Allihanna: já fala com animais, +2 em Adestramento",
+      "origin": "Item.H34d2OI1nxkSUVCF",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Adestramento",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/destino.webp",
+      "_id": "l4E8q8PfCnUlxf4C",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!H34d2OI1nxkSUVCF.l4E8q8PfCnUlxf4C"
+    }
+  ],
   "folder": "0IsLch9VQeQ2wZLi",
   "sort": 0,
   "flags": {},
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Você possui uma característica física de um animal, como orelhas de lobo, cauda de raposa ou um bico no lugar do nariz. Você pode falar com animais (como a magia Voz Divina; se já faz isso, recebe +2 em Adestramento) e, se estiver em terreno natural, pode gastar uma ação completa e 2 PM para invocar um animal à sua escolha. O animal invocado surge em 1d4 minutos e atua como um parceiro iniciante de um tipo a sua escolha até ser dispensado ou até o fim do dia. O mestre tem a palavra final sobre quais animais e tipos de parceiros estão disponíveis em uma determinada área.</p><p style=\"text-align:justify\"><em>Uma das opções do poder Escolhido dos Deuses. Você recebe os traços de aparência e o benefício listado para o deus que o escolheu (veja os itens desta pasta, um por divindade). Pré-requisito: origem Criação dos Deuses ou ter prestado um serviço de grande importância que tenha atraído a atenção do deus escolhido.</em></p>",
+      "value": "<p style=\"text-align:justify\">Você possui uma característica física de um animal, como orelhas de lobo, cauda de raposa ou um bico no lugar do nariz. Você pode falar com animais (como a magia @UUID[Compendium.tormenta20.magias.Item.ahIU6trHt6MuMTS7]{Voz Divina}; se já faz isso, recebe +2 em Adestramento) e, se estiver em terreno natural, pode gastar uma ação completa e 2 PM para invocar um animal à sua escolha. O animal invocado surge em 1d4 minutos e atua como um parceiro iniciante de um tipo a sua escolha até ser dispensado ou até o fim do dia. O mestre tem a palavra final sobre quais animais e tipos de parceiros estão disponíveis em uma determinada área.</p><p style=\"text-align:justify\"><em>Uma das opções do poder Escolhido dos Deuses. Você recebe os traços de aparência e o benefício listado para o deus que o escolheu (veja os itens desta pasta, um por divindade). Pré-requisito: origem Criação dos Deuses ou ter prestado um serviço de grande importância que tenha atraído a atenção do deus escolhido.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -48,17 +107,33 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Minutos até o animal surgir",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Destino",
     "chatFlavor": "",
     "origin": "",
     "tags": [],
-    "chatGif": ""
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
   "ownership": {
     "default": 0

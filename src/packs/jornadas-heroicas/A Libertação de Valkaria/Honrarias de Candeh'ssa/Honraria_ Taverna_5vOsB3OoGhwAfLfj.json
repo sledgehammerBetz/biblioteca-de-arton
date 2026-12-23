@@ -4,7 +4,7 @@
   "img": "icons/commodities/treasure/medal-ribbon-star-gold-red.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\"><strong>Honraria.</strong> Você recebe +2 em testes de perícias baseadas em Carisma e, uma vez por aventura, pode fazer um teste de Diplomacia para mudar atitude como ação completa sem sofrer a penalidade padrão de -10.</p><p style=\"text-align:justify\"><em>Honraria de Candeh'ssa: serviço exclusivo para os aventureiros, liberado depois que o grupo conclui uma missão para o estabelecimento (veja \"Aventuras Sem Fim!\"). Cada personagem só se beneficia de uma honraria por vez, e cada estabelecimento só a fornece a um personagem por vez. O efeito dura até o personagem deixar uma masmorra.</em></p>",
+      "value": "<p style=\"text-align:justify\"><strong>Honraria.</strong> Você recebe +2 em testes de perícias baseadas em Carisma e, uma vez por aventura, pode fazer um teste de Diplomacia para mudar atitude como ação completa sem sofrer a penalidade padrão de –10.</p><p style=\"text-align:justify\"><em>Honraria de Candeh'ssa: serviço exclusivo para os aventureiros, liberado depois que o grupo conclui uma missão para o estabelecimento (veja \"Aventuras Sem Fim!\"). Cada personagem só se beneficia de uma honraria por vez, e cada estabelecimento só a fornece a um personagem por vez. O efeito dura até o personagem deixar uma masmorra.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -13,10 +13,99 @@
     "subtipo": "Honraria",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Honraria: Taverna: +2 em perícias de Carisma",
+      "origin": "Item.5vOsB3OoGhwAfLfj",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/commodities/treasure/medal-ribbon-star-gold-red.webp",
+      "_id": "KOS3MPsvAuvLvMiL",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!5vOsB3OoGhwAfLfj.KOS3MPsvAuvLvMiL"
+    }
+  ],
   "folder": "OCRXqgMUB7MnOXgX",
   "sort": 0,
   "flags": {},

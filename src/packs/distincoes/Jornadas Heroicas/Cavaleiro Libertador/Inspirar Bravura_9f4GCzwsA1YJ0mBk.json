@@ -13,7 +13,7 @@
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "Libertador"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -45,41 +45,46 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Cavaleiro Libertador"
+    "subtipo": "Cavaleiro Libertador",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Inspirar Bravura: +2 dano (e +2 resist. contra mental, medo e movimento)",
+      "name": "Inspirar Bravura: +2 em rolagens de dano",
       "origin": "Item.9f4GCzwsA1YJ0mBk",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
+          "onuse": false,
+          "durationScene": false
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "_id": "J3PYK3DFtMFZgZHx",
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/0PVQvSC.png",
+      "_id": "lMyaPz9KrjqDAddy",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.modificadores.dano.geral",
@@ -91,20 +96,139 @@
       "description": "",
       "transfer": false,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
+      "_key": "!items.effects!9f4GCzwsA1YJ0mBk.lMyaPz9KrjqDAddy"
+    },
+    {
+      "name": "Inspirar Bravura: resistência a mental, medo e movimento +2",
+      "origin": "Item.9f4GCzwsA1YJ0mBk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Fortitude;Reflexos;Vontade",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "modules/biblioteca-de-arton/assets/imgur/0PVQvSC.png",
+      "_id": "LeVps0a4sWFUEJ5T",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!9f4GCzwsA1YJ0mBk.J3PYK3DFtMFZgZHx"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!9f4GCzwsA1YJ0mBk.LeVps0a4sWFUEJ5T"
+    },
+    {
+      "name": "+1 nos bônus para cada +1 PM (limite: um a cada dois outros poderes de cavaleiro libertador)",
+      "origin": "Item.9f4GCzwsA1YJ0mBk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/0PVQvSC.png",
+      "_id": "zjM46oD1XfG9YZF0",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.dano.geral",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!9f4GCzwsA1YJ0mBk.zjM46oD1XfG9YZF0"
     }
   ],
   "sort": 0,

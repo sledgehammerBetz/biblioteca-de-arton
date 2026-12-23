@@ -4,7 +4,7 @@
   "img": "modules/biblioteca-de-arton/assets/imgur/0PVQvSC.png",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Mesmo onde o conceito de terreno não existe, você é capaz de encontrar seu caminho. Você recebe +5 em testes de resistência contra efeitos da Tormenta, suas criaturas e devotos de Aharadak. Além disso, sempre que perde PM por um efeito (como Insanidade da Tormenta), essa perda é reduzida em -1 PM; para cada dois outros poderes de andarilho do horizonte que possuir, a perda é reduzida em -1 adicional. Este poder conta como Domínio de Terreno (área de Tormenta). Pré-requisitos: Ter sobrevivido a uma incursão em uma área de Tormenta, quatro outros poderes de Andarilho do Horizonte.</p>",
+      "value": "<p style=\"text-align:justify\">Mesmo onde o conceito de terreno não existe, você é capaz de encontrar seu caminho. Você recebe +5 em testes de resistência contra efeitos da Tormenta, suas criaturas e devotos de Aharadak. Além disso, sempre que perde PM por um efeito (como Insanidade da Tormenta), essa perda é reduzida em –1 PM; para cada dois outros poderes de andarilho do horizonte que possuir, a perda é reduzida em –1 adicional. Este poder conta como Domínio de Terreno (área de Tormenta). Pré-requisitos: Ter sobrevivido a uma incursão em uma área de Tormenta, quatro outros poderes de Andarilho do Horizonte.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -13,10 +13,126 @@
     "subtipo": "Andarilho do Horizonte",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [
+      {
+        "name": "Redução na perda de PM",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1 + @Andarilho2",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [
+      "Andarilho"
+    ],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Lá Onde Não Há Horizonte: +5 contra efeitos da Tormenta, suas criaturas e devotos de Aharadak",
+      "origin": "Item.9fAkV5EZIdyeB4O2",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Fortitude;Reflexos;Vontade",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "modules/biblioteca-de-arton/assets/imgur/0PVQvSC.png",
+      "_id": "3DZzHX0yitmHBJFp",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!9fAkV5EZIdyeB4O2.3DZzHX0yitmHBJFp"
+    }
+  ],
   "folder": "hUBZal0IQ3LqCnxb",
   "sort": 0,
   "flags": {},
