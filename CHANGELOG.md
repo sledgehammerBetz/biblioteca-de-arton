@@ -4,6 +4,10 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Livro Básico, categoria 1, Origens (23/12)**: conferidas as 35 origens de `livro-basico` com o Jogo do Ano; itens, perícias e poderes estão certos.
+  - **Treinamento**: cada perícia da origem virou um efeito desligado. Arraste a origem para a ficha e ligue só as perícias que escolheu entre os dois benefícios. Os Ofícios livres continuam por conta do jogador.
+  - **Fazendeiro**: a perícia é Ofício (fazendeiro).
+
 - **Guia de Deuses Menores, poderes concedidos (23/12)**: revisados os 60 poderes de `guia-de-deuses-menores`, um para cada deus do livro. Não falta nenhum.
   - **Estava errado**: Jogada Decisiva (somava +1 por patamar em vez de +2 e cobrava PM em dobro), Investida Tempestade (PM em dobro), Ego e Inspiração Concedida (o bônus não entrava no teste), Selvageria Marcial (chave inexistente), Sono Reparador (opção não aparecia), Irmão da Coragem (+2 em Vontade ligado para todos; faltava a imunidade a medo), Igual ao Lar (+1 em perícias sempre ligado), Chamado da Colmeia (o teste é Reflexos, não Fortitude), Alcançar os Céus (os +3m por PM não somavam).
   - **Bônus com condição**: Arsenal do Oceano só aparece com tridente; Espadachim Divino, Ginete Altivo e Um Contra Um deixaram de vir marcados em todo ataque.
