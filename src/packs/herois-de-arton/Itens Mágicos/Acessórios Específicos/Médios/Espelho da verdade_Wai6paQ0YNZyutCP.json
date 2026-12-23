@@ -6,7 +6,7 @@
   "img": "icons/magic/light/circle-window-clock-blue.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Este grande espelho é emoldurado em ferro e adornado com figuras de celestiais combatendo abissais. A imagem de qualquer criatura ou objeto refletida no espelho revela sua forma verdadeira, como a magia <em>Visão da Verdade</em> — sendo assim um item muitas vezes encontrado em locais de alta segurança. O espelho também pode ser utilizado por um conjurador como a superfície reflexiva para lançar <em>Vidência</em>, aumentando a CD dessa magia em +5 e estendendo seu efeito de Visão da Verdade ao alvo observado.</p>",
+      "value": "<p style=\"text-align:justify\">Este grande espelho é emoldurado em ferro e adornado com figuras de celestiais combatendo abissais. A imagem de qualquer criatura ou objeto refletida no espelho revela sua forma verdadeira, como a magia <em>@UUID[Compendium.tormenta20.magias.Item.h98JyQAldmgexmzR]{Visão da Verdade}</em> — sendo assim um item muitas vezes encontrado em locais de alta segurança. O espelho também pode ser utilizado por um conjurador como a superfície reflexiva para lançar <em>@UUID[Compendium.tormenta20.magias.Item.y0AkIvcwBstmPcpX]{Vidência}</em>, aumentando a CD dessa magia em +5 e estendendo seu efeito de Visão da Verdade ao alvo observado.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 266)",
@@ -57,7 +57,66 @@
     },
     "tipo": "acessorio"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Espelho da Verdade: +5 na CD",
+      "origin": "Item.Wai6paQ0YNZyutCP",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Vidência",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/light/circle-window-clock-blue.webp",
+      "_id": "r4H5LgrFpwY7uTN3",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Wai6paQ0YNZyutCP.r4H5LgrFpwY7uTN3"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

@@ -6,7 +6,7 @@
   "img": "icons/equipment/head/crown-gold-blue.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Esta coroa de prata escura é adornada com pedras de obsidiana. Usada por alguns monarcas, permite exercer uma aura de autoridade inquestionável. Você recebe +1 de Carisma (somente após um dia de uso) e pode lançar <em>Comando</em> (CD Car) como uma ação de movimento e com um bônus de +2 na CD. Contudo, aqueles que passam em seu teste de resistência uma única vez não podem mais ser afetados — talvez explicando algumas prisões ou banimentos sem motivo aparente...</p>",
+      "value": "<p style=\"text-align:justify\">Esta coroa de prata escura é adornada com pedras de obsidiana. Usada por alguns monarcas, permite exercer uma aura de autoridade inquestionável. Você recebe +1 de Carisma (somente após um dia de uso) e pode lançar <em>@UUID[Compendium.tormenta20.magias.Item.rjB5WyNkH0eInOGW]{Comando}</em> (CD Car) como uma ação de movimento e com um bônus de +2 na CD. Contudo, aqueles que passam em seu teste de resistência uma única vez não podem mais ser afetados — talvez explicando algumas prisões ou banimentos sem motivo aparente...</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 266)",
@@ -57,7 +57,119 @@
     },
     "tipo": "acessorio"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Coroa da Majestade Distorcida: +1 em Carisma (após 1 dia de uso)",
+      "origin": "Item.N5vvEi8UnOw1gOow",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/equipment/head/crown-gold-blue.webp",
+      "_id": "aHkVa449cUdxec1r",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.atributos.car.bonus",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!N5vvEi8UnOw1gOow.aHkVa449cUdxec1r"
+    },
+    {
+      "name": "Coroa da Majestade Distorcida: Comando como ação de movimento e +2 na CD",
+      "origin": "Item.N5vvEi8UnOw1gOow",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Comando",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/head/crown-gold-blue.webp",
+      "_id": "LRDdp2fglzY8virh",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "execucao",
+          "mode": 5,
+          "value": "movimento",
+          "priority": null
+        },
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!N5vvEi8UnOw1gOow.LRDdp2fglzY8virh"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

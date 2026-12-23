@@ -4,14 +4,184 @@
   "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\"><strong>Encanto para armaduras e escudos.</strong> Você pode lançar Luz e usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um clérigo de seu nível (CD Car). Caso já conheça essa magia, o custo para lançá-la diminui em -1 PM. Além disso, quando você lança essa magia, além de seus efeitos normais, criaturas com sensibilidade a luz devem passar em um teste de Vontade ou ficam cegas por 1 rodada (apenas uma vez por cena).</p><p style=\"text-align:justify\"><em>Novo encanto. Aplica-se a um item mágico como os encantos do livro básico (conta como um encanto no preço do item).</em></p>",
+      "value": "<p style=\"text-align:justify\"><strong>Encanto para armaduras e escudos.</strong> Você pode lançar @UUID[Compendium.tormenta20.magias.Item.eJcIYwz9CthoWZs4]{Luz} e usar seus aprimoramentos como se tivesse acesso aos mesmos círculos de magia que um clérigo de seu nível (CD Car). Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM. Além disso, quando você lança essa magia, além de seus efeitos normais, criaturas com sensibilidade a luz devem passar em um teste de Vontade ou ficam cegas por 1 rodada (apenas uma vez por cena).</p><p style=\"text-align:justify\"><em>Novo encanto. Aplica-se a um item mágico como os encantos do livro básico (conta como um encanto no preço do item).</em></p><p style=\"text-align:justify\"><em>A quantidade 100 serve só para o botão de usar não acabar.</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 259)",
-    "tipo": "material"
+    "equipado": false,
+    "equipado2": {
+      "slot": 0,
+      "type": ""
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 100,
+    "preco": 0,
+    "pv": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "rd": 0,
+    "ativacao": {
+      "execucao": "",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "car",
+      "bonus": 0,
+      "txt": "Vontade evita"
+    },
+    "rolls": [],
+    "tipo": "material",
+    "uses": {
+      "autoDestroy": false
+    },
+    "origin": "",
+    "chatFlavor": "",
+    "subtipo": "",
+    "tags": [],
+    "chatGif": "",
+    "upgrades": {
+      "melhoria1": "",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": "",
+      "encanto1": "",
+      "encanto2": "",
+      "encanto3": ""
+    },
+    "melhorias": {},
+    "encantos": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Já conhece a magia: –1 PM em Luz",
+      "origin": "Item.uQBuRhmHYNjAMXNB",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Luz",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
+      "_id": "AZP8lu7ZQD6milEO",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!uQBuRhmHYNjAMXNB.AZP8lu7ZQD6milEO"
+    },
+    {
+      "name": "Cego",
+      "origin": "Item.uQBuRhmHYNjAMXNB",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
+      "_id": "qIHYFcLD8vTfH0gO",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "cego"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!uQBuRhmHYNjAMXNB.qIHYFcLD8vTfH0gO"
+    }
+  ],
   "folder": "EbxGbtVKtj95SC5c",
   "sort": 0,
   "flags": {},

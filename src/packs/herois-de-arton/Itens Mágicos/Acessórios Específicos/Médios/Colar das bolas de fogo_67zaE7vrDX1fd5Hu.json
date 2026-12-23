@@ -6,7 +6,7 @@
   "img": "icons/equipment/neck/amulet-geometric-gold-red.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Este colar de ouro possui cinco pequenos rubis incrustados (ou 1d4+1 rubis, se for encontrado num tesouro). Você recebe redução de fogo 10 e pode lançar <em>Bola de Fogo</em> (CD Int ou Car; se já puder lançar essa magia, você recebe 2 PM para gastar em aprimoramentos dela). Quando lança <em>Bola de Fogo</em>, você pode gastar uma ação de movimento para arrancar e quebrar um dos rubis. Se fizer isso, aumenta a CD para resistir a magia em +2 e todos os dados de dano dela em um passo (ambos os efeitos são cumulativos com bônus de outros itens). Se quebrar todos os rubis, o colar perde seus poderes.</p>",
+      "value": "<p style=\"text-align:justify\">Este colar de ouro possui cinco pequenos rubis incrustados (ou 1d4+1 rubis, se for encontrado num tesouro). Você recebe redução de fogo 10 e pode lançar <em>@UUID[Compendium.tormenta20.magias.Item.gcjCsjzpk2OtClSt]{Bola de Fogo}</em> (CD Int ou Car; se já puder lançar essa magia, você recebe 2 PM para gastar em aprimoramentos dela). Quando lança <em>Bola de Fogo</em>, você pode gastar uma ação de movimento para arrancar e quebrar um dos rubis. Se fizer isso, aumenta a CD para resistir a magia em +2 e todos os dados de dano dela em um passo (ambos os efeitos são cumulativos com bônus de outros itens). Se quebrar todos os rubis, o colar perde seus poderes.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 266)",
@@ -59,7 +59,7 @@
   },
   "effects": [
     {
-      "name": "Colar das bolas de fogo",
+      "name": "Colar das Bolas de Fogo: redução de fogo 10",
       "img": "icons/equipment/neck/amulet-geometric-gold-red.webp",
       "origin": "Item.67zaE7vrDX1fd5Hu",
       "tint": "#ffffff",
@@ -111,8 +111,7 @@
       "_key": "!items.effects!67zaE7vrDX1fd5Hu.mwJapgf3i18rbTCA"
     },
     {
-      "name": "Colar das bolas de fogo: 2 PM para gastar em aprimoramentos na Bola de Fogo",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Já conhece Bola de Fogo: 2 PM a mais para aprimoramentos",
       "origin": "Item.67zaE7vrDX1fd5Hu",
       "tint": "#ffffff",
       "flags": {
@@ -127,25 +126,26 @@
           "equipment": false,
           "spell": true,
           "consumable": false,
-          "items": "",
+          "items": "Bola de Fogo",
           "aumenta": false,
-          "custo": ""
+          "custo": "-2"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
-      "_id": "jrLbco3JbPWzSRG3",
+      "img": "icons/equipment/neck/amulet-geometric-gold-red.webp",
+      "_id": "npJgZJ6BxWt2LHOS",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -154,16 +154,15 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!67zaE7vrDX1fd5Hu.jrLbco3JbPWzSRG3"
+      "_key": "!items.effects!67zaE7vrDX1fd5Hu.npJgZJ6BxWt2LHOS"
     },
     {
-      "name": "Colar das bolas de fogo: +2 de CD por rubi quebrado",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Quebra um rubi (ação de movimento): +2 na CD e +1 passo nos dados de dano",
       "origin": "Item.67zaE7vrDX1fd5Hu",
       "tint": "#ffffff",
       "flags": {
@@ -178,80 +177,32 @@
           "equipment": false,
           "spell": true,
           "consumable": false,
-          "items": "",
+          "items": "Bola de Fogo",
           "aumenta": false,
           "custo": ""
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/equipment/neck/amulet-geometric-gold-red.webp",
+      "_id": "pSqYDkeG70HJVqjD",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "cd",
           "mode": 2,
           "value": "2",
           "priority": null
-        }
-      ],
-      "_id": "T2Fn4SMi0fLI3h4B",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.348",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!67zaE7vrDX1fd5Hu.T2Fn4SMi0fLI3h4B"
-    },
-    {
-      "name": "Colar das bolas de fogo: +1 em passos de dano",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.67zaE7vrDX1fd5Hu",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
+        },
         {
           "key": "passos",
           "mode": 0,
@@ -259,9 +210,6 @@
           "priority": null
         }
       ],
-      "_id": "TPmleuXX4ZaFKLiu",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -270,12 +218,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!67zaE7vrDX1fd5Hu.TPmleuXX4ZaFKLiu"
+      "_key": "!items.effects!67zaE7vrDX1fd5Hu.pSqYDkeG70HJVqjD"
     }
   ],
   "sort": 0,

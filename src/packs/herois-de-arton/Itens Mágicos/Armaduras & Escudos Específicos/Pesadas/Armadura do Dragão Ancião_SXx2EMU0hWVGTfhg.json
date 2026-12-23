@@ -6,7 +6,7 @@
   "img": "icons/equipment/chest/breastplate-layered-steel-blue-gold.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Esta <em>armadura completa guardiã invulnerável</em> feita de escamas douradas iridescentes é incrivelmente resistente. Você recebe redução de eletricidade, fogo e frio 10. Além disso, enquanto estiver com menos da metade dos seus pontos de vida, você pode emitir um rugido dracônico idêntico ao efeito de um item <em>assustador</em> (Tormenta20, p. 338).</p>",
+      "value": "<p style=\"text-align:justify\">Esta <em>armadura completa guardiã invulnerável</em> feita de escamas douradas iridescentes é incrivelmente resistente. Você recebe redução de eletricidade, fogo e frio 10. Além disso, enquanto estiver com menos da metade dos seus pontos de vida, você pode emitir um rugido dracônico idêntico ao efeito de um item <em>assustador</em> (inimigos em alcance curto ficam abalados até o fim da cena, Vontade CD Car evita; Tormenta20, p. 338).</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 259)",
@@ -20,16 +20,16 @@
     "espacos": 5,
     "peso": 0,
     "qtd": 1,
-    "preco": 10000,
+    "preco": 100000,
     "pv": {
       "value": 0,
       "max": 0
     },
     "rd": 0,
     "ativacao": {
-      "custo": 0,
+      "custo": 2,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "move",
       "qtd": "",
       "special": ""
     },
@@ -59,7 +59,7 @@
   },
   "effects": [
     {
-      "name": "Armadura do Dragão Ancião",
+      "name": "Invulnerável: RD 5",
       "img": "icons/equipment/chest/breastplate-layered-steel-blue-gold.webp",
       "origin": "Compendium.world.herois-de-arton.Item.SXx2EMU0hWVGTfhg",
       "tint": "#ffffff",
@@ -161,6 +161,49 @@
       "statuses": [],
       "sort": 0,
       "_key": "!items.effects!SXx2EMU0hWVGTfhg.MxeuJKPrEdDYBnyn"
+    },
+    {
+      "name": "Abalado",
+      "origin": "Item.SXx2EMU0hWVGTfhg",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/equipment/chest/breastplate-layered-steel-blue-gold.webp",
+      "_id": "SPPOh3cqcdpQxu0q",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "abalado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!SXx2EMU0hWVGTfhg.SPPOh3cqcdpQxu0q"
     }
   ],
   "sort": 600000,

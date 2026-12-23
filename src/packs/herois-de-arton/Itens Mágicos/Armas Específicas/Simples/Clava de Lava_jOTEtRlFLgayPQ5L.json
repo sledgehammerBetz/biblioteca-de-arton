@@ -27,9 +27,9 @@
     },
     "rd": 0,
     "ativacao": {
-      "custo": null,
+      "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -163,16 +163,15 @@
       "_key": "!items.effects!jOTEtRlFLgayPQ5L.6A5S1adSTooJKmk7"
     },
     {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.jOTEtRlFLgayPQ5L",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.jOTEtRlFLgayPQ5L",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -185,15 +184,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/weapons/clubs/club-spiked-glowing.webp",
+      "_id": "TqOIaf6jdVc3lSsT",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -208,37 +211,31 @@
           "priority": null
         }
       ],
-      "_id": "HVOA0oJNZl2V2oBz",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759431528517,
-        "modifiedTime": 1759431669534,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!jOTEtRlFLgayPQ5L.HVOA0oJNZl2V2oBz"
+      "_key": "!items.effects!jOTEtRlFLgayPQ5L.TqOIaf6jdVc3lSsT"
     },
     {
-      "name": "Flamejante",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.jOTEtRlFLgayPQ5L",
+      "name": "Flamejante: +1d6 de dano de fogo",
+      "origin": "Item.jOTEtRlFLgayPQ5L",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -251,54 +248,116 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/weapons/clubs/club-spiked-glowing.webp",
+      "_id": "hVmWQpddebRDWz4E",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "1d6",
+          "value": "1d6[fogo]",
           "priority": null
         }
       ],
-      "_id": "2FC3rYsHg1KfIJxr",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759431736996,
-        "modifiedTime": 1759431785234,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!jOTEtRlFLgayPQ5L.2FC3rYsHg1KfIJxr"
+      "_key": "!items.effects!jOTEtRlFLgayPQ5L.hVmWQpddebRDWz4E"
     },
     {
-      "name": "Flamenjante + Clava de Lava",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.jOTEtRlFLgayPQ5L",
+      "name": "Flamejante: bola de fogo no lugar do ataque, 6d6 em alcance médio (Reflexos CD For ou Des reduz à metade) (desmarque os outros bônus)",
+      "origin": "Item.jOTEtRlFLgayPQ5L",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/clubs/club-spiked-glowing.webp",
+      "_id": "IPuowEdBUi9adhln",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "-",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "6d6[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!jOTEtRlFLgayPQ5L.IPuowEdBUi9adhln"
+    },
+    {
+      "name": "Clava de Lava: dano de fogo aumenta para +3d6 (some com o +1d6 de Flamejante)",
+      "origin": "Item.jOTEtRlFLgayPQ5L",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -311,42 +370,41 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/weapons/clubs/club-spiked-glowing.webp",
+      "_id": "E16TssxEYN0wmwrP",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "3d6",
+          "value": "2d6[fogo]",
           "priority": null
         }
       ],
-      "_id": "1eRKtyQNOicGxjRE",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759431806805,
-        "modifiedTime": 1759431816394,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!jOTEtRlFLgayPQ5L.1eRKtyQNOicGxjRE"
+      "_key": "!items.effects!jOTEtRlFLgayPQ5L.E16TssxEYN0wmwrP"
     }
   ],
   "sort": 0,

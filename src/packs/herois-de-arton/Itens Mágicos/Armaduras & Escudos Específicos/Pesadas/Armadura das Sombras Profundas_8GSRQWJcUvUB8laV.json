@@ -6,7 +6,7 @@
   "img": "icons/equipment/chest/breastplate-banded-leather-purple.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Esta <em>cota de malha sob medida defensora sombria</em> negra e translúcida parece feita de pura escuridão. Você recebe redução de luz 10 e pode lançar Invisibilidade. Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM.</p>",
+      "value": "<p style=\"text-align:justify\">Esta <em>cota de malha sob medida defensora sombria</em> negra e translúcida parece feita de pura escuridão. Você recebe redução de luz 10 e pode lançar @UUID[Compendium.tormenta20.magias.Item.A3RFvVgOvODWHtvc]{Invisibilidade}. Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 259)",
@@ -59,7 +59,7 @@
   },
   "effects": [
     {
-      "name": "Armadura das Sombras Profundas",
+      "name": "Sombria: +5 em Furtividade",
       "img": "icons/equipment/chest/breastplate-banded-leather-purple.webp",
       "origin": "Compendium.world.herois-de-arton.Item.8GSRQWJcUvUB8laV",
       "tint": "#ffffff",
@@ -111,6 +111,104 @@
         "lastModifiedBy": "G5EaYf87n6aQWlD8"
       },
       "_key": "!items.effects!8GSRQWJcUvUB8laV.TKnNYUeScxnBnKKj"
+    },
+    {
+      "name": "Armadura das Sombras Profundas: redução de luz 10",
+      "origin": "Item.8GSRQWJcUvUB8laV",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/equipment/chest/breastplate-banded-leather-purple.webp",
+      "_id": "7j1vGpYFPsQxXPwZ",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.luz.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!8GSRQWJcUvUB8laV.7j1vGpYFPsQxXPwZ"
+    },
+    {
+      "name": "Já conhece a magia: –1 PM em Invisibilidade",
+      "origin": "Item.8GSRQWJcUvUB8laV",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Invisibilidade",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/chest/breastplate-banded-leather-purple.webp",
+      "_id": "E8zvcVXrIKQ1Tn1n",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!8GSRQWJcUvUB8laV.E8zvcVXrIKQ1Tn1n"
     }
   ],
   "sort": 100000,

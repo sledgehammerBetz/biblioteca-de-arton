@@ -6,7 +6,7 @@
   "img": "icons/equipment/neck/amulet-simple-carved-stone-spiral.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Este item cruel é fabricado por abissais e usado por escravagistas. Cada colar tem conexão planar com uma ou mais coleiras (tipicamente 1d8) destinadas a prisioneiros escravizados. Uma vez por rodada, o usuário do colar do tirano pode causar 2d8+2 pontos de dano de eletricidade a um escravo encoleirado. Tentativas mundanas de remover a coleira causam o mesmo dano — apenas efeitos como <em>Dissipar Magia</em> permitem destrancá-las. Além disso, qualquer dano ou efeito nocivo causado ao usuário do colar também afeta todos os escravos encoleirados.</p>",
+      "value": "<p style=\"text-align:justify\">Este item cruel é fabricado por abissais e usado por escravagistas. Cada colar tem conexão planar com uma ou mais coleiras (tipicamente 1d8) destinadas a prisioneiros escravizados. Uma vez por rodada, o usuário do colar do tirano pode causar 2d8+2 pontos de dano de eletricidade a um escravo encoleirado. Tentativas mundanas de remover a coleira causam o mesmo dano — apenas efeitos como <em>@UUID[Compendium.tormenta20.magias.Item.rfTGYwrXLjcIAIP5]{Dissipar Magia}</em> permitem destrancá-las. Além disso, qualquer dano ou efeito nocivo causado ao usuário do colar também afeta todos os escravos encoleirados.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 266)",
@@ -44,7 +44,21 @@
       "encanto3": ""
     },
     "enableAutoUpgrades": true,
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Dano (1 vez por rodada)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "2d8+2",
+            "eletricidade",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "equipado": false,
     "equipado2": {
       "slot": 0,

@@ -4,14 +4,195 @@
   "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\"><strong>Encanto para acessórios.</strong> O vestuário está sempre limpo e perfumado. Mesmo após emergir de um pântano ou esgoto, toda a imundície desaparece em 1 rodada. Fornece +2 em Diplomacia (cumulativo com outros bônus do item) e aumenta a CD de Aparência Inofensiva, Presença Aristocrática e efeitos similares em +2.</p><p style=\"text-align:justify\"><em>Novo encanto. Aplica-se a um item mágico como os encantos do livro básico (conta como um encanto no preço do item).</em></p>",
+      "value": "<p style=\"text-align:justify\"><strong>Encanto para acessórios.</strong> O vestuário está sempre limpo e perfumado. Mesmo após emergir de um pântano ou esgoto, toda a imundície desaparece em 1 rodada. Fornece +2 em Diplomacia (cumulativo com outros bônus do item) e aumenta a CD de @UUID[Compendium.tormenta20.poderes.Item.8lUie2yAnlqjfZdc]{Aparência Inofensiva}, @UUID[Compendium.tormenta20.poderes.Item.OuuBxkiipKEs4ycx]{Presença Aristocrática} e efeitos similares em +2.</p><p style=\"text-align:justify\"><em>Novo encanto. Aplica-se a um item mágico como os encantos do livro básico (conta como um encanto no preço do item).</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 262)",
-    "tipo": "material"
+    "equipado": false,
+    "equipado2": {
+      "slot": 0,
+      "type": ""
+    },
+    "carregado": true,
+    "peso": 0,
+    "espacos": 0,
+    "qtd": 1,
+    "preco": 0,
+    "pv": {
+      "value": 0,
+      "min": 0,
+      "max": 0
+    },
+    "rd": 0,
+    "ativacao": {
+      "execucao": "",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "material",
+    "uses": {
+      "autoDestroy": false
+    },
+    "origin": "",
+    "chatFlavor": "",
+    "subtipo": "",
+    "tags": [],
+    "chatGif": "",
+    "upgrades": {
+      "melhoria1": "",
+      "melhoria2": "",
+      "melhoria3": "",
+      "melhoria4": "",
+      "material": "",
+      "encanto1": "",
+      "encanto2": "",
+      "encanto3": ""
+    },
+    "melhorias": {},
+    "encantos": {}
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Imaculado: +2 em Diplomacia",
+      "origin": "Item.gbbpuINsRKTRbyjk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
+      "_id": "QYhzXYWzmDDiVxWk",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.dipl.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gbbpuINsRKTRbyjk.QYhzXYWzmDDiVxWk"
+    },
+    {
+      "name": "Imaculado: +2 na CD",
+      "origin": "Item.gbbpuINsRKTRbyjk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Aparência Inofensiva;Presença Aristocrática",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
+      "_id": "aGvqVJCRikDDn5Yx",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!gbbpuINsRKTRbyjk.aGvqVJCRikDDn5Yx"
+    }
+  ],
   "folder": "MjQ6znAwcLjQMz1n",
   "sort": 0,
   "flags": {},

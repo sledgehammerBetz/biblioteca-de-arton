@@ -5,7 +5,7 @@
   "img": "icons/equipment/shield/kite-steel-boss-gold.webp",
   "system": {
     "description": {
-      "value": "<p>Este <em>escudo pesado defensor</em> é forjado no formato de uma asa gigante. Você recebe <strong>redução de dano 10 contra ataques à distância</strong> e pode lançar <em>Sopro das Uivantes</em> (CD Sab). Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM</p><p></p><p><strong>Encantos: </strong><em>Defensor</em></p>",
+      "value": "<p>Este <em>escudo pesado defensor</em> é forjado no formato de uma asa gigante. Você recebe <strong>redução de dano 10 contra ataques à distância</strong> e pode lançar <em>@UUID[Compendium.tormenta20.magias.Item.LFz30FCDJrLJwSrW]{Sopro das Uivantes}</em> (CD Sab). Caso já conheça essa magia, o custo para lançá-la diminui em –1 PM.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 260)",
@@ -38,7 +38,7 @@
       "melhoria3": "",
       "melhoria4": "",
       "material": "",
-      "encanto1": "",
+      "encanto1": "defending",
       "encanto2": "",
       "encanto3": ""
     },
@@ -56,7 +56,106 @@
     },
     "tipo": "escudo"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Escudo do Grifo: RD 10 contra ataques à distância",
+      "origin": "Item.JTBBLKZY3ibPmQHl",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/shield/kite-steel-boss-gold.webp",
+      "_id": "0ik6WPZTgkP2y3G1",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.dano.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!JTBBLKZY3ibPmQHl.0ik6WPZTgkP2y3G1"
+    },
+    {
+      "name": "Já conhece a magia: –1 PM em Sopro das Uivantes",
+      "origin": "Item.JTBBLKZY3ibPmQHl",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Sopro das Uivantes",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/shield/kite-steel-boss-gold.webp",
+      "_id": "1vvr7ckMChBXCJsj",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!JTBBLKZY3ibPmQHl.1vvr7ckMChBXCJsj"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

@@ -6,7 +6,7 @@
   "img": "icons/equipment/head/crown-gold-red.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Esta tiara feita de galhos e folhas sempre verdes tem pequenas flores que se abrem ao toque. Ao vesti-la, você é considerado sob efeito da magia <em>Voz Divina</em> e pode lançar <em>Acalmar Animal</em> e <em>Controlar Plantas</em> (CD Sab; se já puder lançar uma dessas magias, pode lançá-la como uma ação de movimento).</p>",
+      "value": "<p style=\"text-align:justify\">Esta tiara feita de galhos e folhas sempre verdes tem pequenas flores que se abrem ao toque. Ao vesti-la, você é considerado sob efeito da magia <em>@UUID[Compendium.tormenta20.magias.Item.ahIU6trHt6MuMTS7]{Voz Divina}</em> e pode lançar <em>@UUID[Compendium.tormenta20.magias.Item.mQeWRsFwBWENaVeD]{Acalmar Animal}</em> e <em>@UUID[Compendium.tormenta20.magias.Item.sSUOYxFZVrthYvfn]{Controlar Plantas}</em> (CD Sab; se já puder lançar uma dessas magias, pode lançá-la como uma ação de movimento).</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 266)",
@@ -57,7 +57,66 @@
     },
     "tipo": "acessorio"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Já conhece a magia: lança como ação de movimento",
+      "origin": "Item.NLPqBRXs3iiqYj6u",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Acalmar Animal;Controlar Plantas",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/head/crown-gold-red.webp",
+      "_id": "peoWm7fK3sqtqnPI",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "execucao",
+          "mode": 5,
+          "value": "movimento",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!NLPqBRXs3iiqYj6u.peoWm7fK3sqtqnPI"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

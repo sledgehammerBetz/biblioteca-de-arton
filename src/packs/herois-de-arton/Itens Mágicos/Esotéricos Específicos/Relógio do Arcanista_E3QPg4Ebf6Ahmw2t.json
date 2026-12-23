@@ -5,7 +5,7 @@
   "img": "icons/commodities/treasure/gem-framed-spiral-purple.webp",
   "system": {
     "description": {
-      "value": "<p>Este relógio de bolso com corpo de prata possui símbolos arcanos no lugar de números em seu mostrador, e permite manipular o tempo necessário para lançar magias arcanas. Quando lança uma magia arcana com execução de movimento, padrão ou completa, você pode gastar +4 PM para lançá-la como uma ação livre. Se você possuir o poder Magia Acelerada, em vez disso o custo para usá-lo diminui em –2 PM.</p>",
+      "value": "<p>Este relógio de bolso com corpo de prata possui símbolos arcanos no lugar de números em seu mostrador, e permite manipular o tempo necessário para lançar magias arcanas. Quando lança uma magia arcana com execução de movimento, padrão ou completa, você pode gastar +4 PM para lançá-la como uma ação livre. Se você possuir o poder @UUID[Compendium.tormenta20.poderes.Item.IEJy49pSweeiokI8]{Magia Acelerada}, em vez disso o custo para usá-lo diminui em –2 PM.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 262)",
@@ -58,7 +58,7 @@
   },
   "effects": [
     {
-      "name": "Relógio do Arcanista: Acelerar Magia",
+      "name": "Relógio do Arcanista: magia arcana como ação livre",
       "img": "icons/svg/upgrade.svg",
       "origin": "Item.MJf0bMKGI8RlRz55",
       "tint": "#ffffff",
@@ -89,7 +89,14 @@
         "startTurn": null
       },
       "disabled": true,
-      "changes": [],
+      "changes": [
+        {
+          "key": "execucao",
+          "mode": 5,
+          "value": "livre",
+          "priority": null
+        }
+      ],
       "_id": "7wr0hXInMQVSi5Nb",
       "type": "base",
       "system": {},
@@ -107,6 +114,57 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!E3QPg4Ebf6Ahmw2t.7wr0hXInMQVSi5Nb"
+    },
+    {
+      "name": "Relógio do Arcanista: –2 PM em Magia Acelerada (se já tem o poder)",
+      "origin": "Item.E3QPg4Ebf6Ahmw2t",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "-2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/treasure/gem-framed-spiral-purple.webp",
+      "_id": "pwl6a0XeXKgRbSdr",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!E3QPg4Ebf6Ahmw2t.pwl6a0XeXKgRbSdr"
     }
   ],
   "flags": {},

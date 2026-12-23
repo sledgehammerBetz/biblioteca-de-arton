@@ -29,7 +29,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -83,12 +83,8 @@
             "perfuracao"
           ],
           [
-            "padrao",
+            "@for",
             ""
-          ],
-          [
-            "1d6",
-            "fogo"
           ]
         ],
         "adaptavel": "",
@@ -120,16 +116,15 @@
   },
   "effects": [
     {
-      "name": "Magnífica",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.P4O4QBgvW9pwjKrT",
+      "name": "Magnífica: +4 no ataque e no dano",
+      "origin": "Item.P4O4QBgvW9pwjKrT",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -142,15 +137,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
+      "disabled": false,
+      "img": "icons/weapons/polearms/spear-flared-bronze-teal.webp",
+      "_id": "LGgvd6T9dfK9TjlR",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -165,25 +164,206 @@
           "priority": null
         }
       ],
-      "_id": "T5DWj5xc807VWOVY",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759433469606,
-        "modifiedTime": 1759433484625,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!P4O4QBgvW9pwjKrT.T5DWj5xc807VWOVY"
+      "_key": "!items.effects!P4O4QBgvW9pwjKrT.LGgvd6T9dfK9TjlR"
+    },
+    {
+      "name": "Flamejante: +1d6 de dano de fogo",
+      "origin": "Item.P4O4QBgvW9pwjKrT",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/polearms/spear-flared-bronze-teal.webp",
+      "_id": "7hQeAR89RMPtg8KT",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d6[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!P4O4QBgvW9pwjKrT.7hQeAR89RMPtg8KT"
+    },
+    {
+      "name": "Flamejante: bola de fogo no lugar do ataque, 6d6 em alcance médio (Reflexos CD For ou Des reduz à metade) (desmarque os outros bônus)",
+      "origin": "Item.P4O4QBgvW9pwjKrT",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/polearms/spear-flared-bronze-teal.webp",
+      "_id": "bbZ90xCOwg9qSC4B",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "-",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "6d6[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!P4O4QBgvW9pwjKrT.bbZ90xCOwg9qSC4B"
+    },
+    {
+      "name": "Renascer (1 vez por cena, ao chegar a 0 PV): volta com metade dos PV e explode, 10d6 de fogo a até 9m (desmarque os outros bônus)",
+      "origin": "Item.P4O4QBgvW9pwjKrT",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "5"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/polearms/spear-flared-bronze-teal.webp",
+      "_id": "0KwmzT6HJ7GQg9Kn",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "-",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "10d6[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!P4O4QBgvW9pwjKrT.0KwmzT6HJ7GQg9Kn"
     }
   ],
   "sort": 0,

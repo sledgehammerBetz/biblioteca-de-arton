@@ -29,7 +29,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -80,7 +80,7 @@
         "parts": [
           [
             "1d4",
-            "dano"
+            "perfuracao"
           ],
           [
             "@for",
@@ -116,16 +116,15 @@
   },
   "effects": [
     {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.3064QkRdzt2mJS9N",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.3064QkRdzt2mJS9N",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -138,15 +137,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/weapons/daggers/dagger-curved-guard-blue.webp",
+      "_id": "It9kFcN18PaJwrpR",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -161,37 +164,31 @@
           "priority": null
         }
       ],
-      "_id": "tch5IPkFv9H3YOXu",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759435955916,
-        "modifiedTime": 1759435968642,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!3064QkRdzt2mJS9N.tch5IPkFv9H3YOXu"
+      "_key": "!items.effects!3064QkRdzt2mJS9N.It9kFcN18PaJwrpR"
     },
     {
-      "name": "+3d6 pontos de dano de ácido",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.3064QkRdzt2mJS9N",
+      "name": "+3d6 de dano de ácido",
+      "origin": "Item.3064QkRdzt2mJS9N",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -204,42 +201,41 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/weapons/daggers/dagger-curved-guard-blue.webp",
+      "_id": "ffzmPuG8JQM3GSbq",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "3d6",
+          "value": "3d6[acido]",
           "priority": null
         }
       ],
-      "_id": "IsHxP6q6nY0gDm9B",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759436003485,
-        "modifiedTime": 1759436013878,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!3064QkRdzt2mJS9N.IsHxP6q6nY0gDm9B"
+      "_key": "!items.effects!3064QkRdzt2mJS9N.ffzmPuG8JQM3GSbq"
     }
   ],
   "sort": 0,

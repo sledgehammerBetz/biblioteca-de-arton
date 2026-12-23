@@ -6,7 +6,7 @@
   "img": "icons/weapons/axes/axe-battle-green.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Este <em>machado de batalha preciso formidável</em> tem aparência rústica, coberto por musgos e vinhas. Sempre que você faz um acerto crítico com ele, recupera 1d12+1 PV.</p>",
+      "value": "<p style=\"text-align:justify\">Este <em>machado de batalha preciso formidável</em> tem aparência rústica, coberto por musgos e vinhas. Sempre que você faz um acerto crítico com ele, recupera [[/r 1d12+1]] PV.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 258)",
@@ -29,7 +29,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -163,16 +163,15 @@
       "_key": "!items.effects!JsarKy6DGWFtlk3J.MVK4lTYIsdjb3dR3"
     },
     {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.JsarKy6DGWFtlk3J",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.JsarKy6DGWFtlk3J",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -185,15 +184,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/weapons/axes/axe-battle-green.webp",
+      "_id": "ly9ZVwBT90Xu8WeX",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -208,25 +211,20 @@
           "priority": null
         }
       ],
-      "_id": "AYmZuIBeP16k5iCf",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759434128189,
-        "modifiedTime": 1759434139860,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!JsarKy6DGWFtlk3J.AYmZuIBeP16k5iCf"
+      "_key": "!items.effects!JsarKy6DGWFtlk3J.ly9ZVwBT90Xu8WeX"
     }
   ],
   "sort": 0,

@@ -1,5 +1,5 @@
 {
-  "folder": "iGhsT6mLySZ7nItm",
+  "folder": "68PZKqA7dN0RPWSk",
   "name": "Espada do Guardião",
   "type": "arma",
   "_id": "1KePgVQVcl7Kv50s",
@@ -27,9 +27,9 @@
     },
     "rd": 0,
     "ativacao": {
-      "custo": 3,
+      "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -98,7 +98,7 @@
       "type": "hand"
     },
     "tipoUso": "sim",
-    "proficiencia": "simples",
+    "proficiencia": "marcial",
     "proposito": "corpo-a-corpo",
     "empunhadura": "uma",
     "criticoM": 19,
@@ -116,15 +116,14 @@
   },
   "effects": [
     {
-      "name": "Espada do Guardião",
-      "img": "icons/weapons/swords/greatsword-sheathed.webp",
-      "origin": "Compendium.world.herois-de-arton.Item.1KePgVQVcl7Kv50s",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.1KePgVQVcl7Kv50s",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
-          "self": false,
+          "self": true,
           "attack": false,
           "skill": false,
           "ability": false,
@@ -138,54 +137,58 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/weapons/swords/greatsword-sheathed.webp",
+      "_id": "noBKbAuwXvmDZVsk",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "system.attributes.defesa.bonus",
+          "key": "ataque",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "dano",
           "mode": 2,
           "value": "2",
           "priority": null
         }
       ],
-      "_id": "GXelVAn2x8aGj7XR",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759432249436,
-        "modifiedTime": 1759432275682,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!1KePgVQVcl7Kv50s.GXelVAn2x8aGj7XR"
+      "_key": "!items.effects!1KePgVQVcl7Kv50s.noBKbAuwXvmDZVsk"
     },
     {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.1KePgVQVcl7Kv50s",
+      "name": "Barreira: RD 10 para você e aliados a até 6m por 1 rodada (1 vez por rodada; use o botão)",
+      "origin": "Item.1KePgVQVcl7Kv50s",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -194,36 +197,71 @@
           "consumable": false,
           "items": "",
           "aumenta": false,
-          "custo": ""
+          "custo": "3"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/weapons/swords/greatsword-sheathed.webp",
+      "_id": "5dynqIkK6zvIfJSc",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1KePgVQVcl7Kv50s.5dynqIkK6zvIfJSc"
+    },
+    {
+      "name": "Defensora: +2 na Defesa",
+      "origin": "Item.1KePgVQVcl7Kv50s",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/swords/greatsword-sheathed.webp",
+      "_id": "kyX8GV9vqGGTTrAn",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "dano",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "ataque",
+          "key": "system.attributes.defesa.bonus",
           "mode": 2,
           "value": "2",
           "priority": null
         }
       ],
-      "_id": "pK6Q5v0f0w0RNvgF",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -232,14 +270,59 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759432291227,
-        "modifiedTime": 1759432302716,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!1KePgVQVcl7Kv50s.pK6Q5v0f0w0RNvgF"
+      "_key": "!items.effects!1KePgVQVcl7Kv50s.kyX8GV9vqGGTTrAn"
+    },
+    {
+      "name": "Barreira: RD 10 por 1 rodada",
+      "origin": "Item.1KePgVQVcl7Kv50s",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/weapons/swords/greatsword-sheathed.webp",
+      "_id": "Fd0pZqOiDF00F5F6",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.dano.bonus",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1KePgVQVcl7Kv50s.Fd0pZqOiDF00F5F6"
     }
   ],
   "sort": 0,

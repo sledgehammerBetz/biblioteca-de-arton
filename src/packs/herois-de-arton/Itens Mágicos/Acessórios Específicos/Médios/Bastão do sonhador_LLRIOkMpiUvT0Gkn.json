@@ -6,7 +6,7 @@
   "img": "icons/weapons/staves/staff-animal-skull-horned.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Este bastão longo e esquelético possui uma gema cintilante na ponta e permite que você entre nos sonhos de uma pessoa adormecida. Em termos de jogo, você pode lançar <em>Sonho</em>. Se já puder lançar essa magia, uma vez por mês pode entregar um item para a pessoa ou roubar um item de posse dela. No primeiro caso, quando a pessoa acordar, estará com o item na vida real. No segundo, você precisa fazer um teste de Vontade oposto contra a pessoa. Se você vencer, quando sair do sonho estará com o item dela.</p>",
+      "value": "<p style=\"text-align:justify\">Este bastão longo e esquelético possui uma gema cintilante na ponta e permite que você entre nos sonhos de uma pessoa adormecida. Em termos de jogo, você pode lançar <em>@UUID[Compendium.tormenta20.magias.Item.u8Drz7nb84o5LIKG]{Sonho}</em>. Se já puder lançar essa magia, uma vez por mês pode entregar um item para a pessoa ou roubar um item de posse dela. No primeiro caso, quando a pessoa acordar, estará com o item na vida real. No segundo, você precisa fazer um teste de Vontade oposto contra a pessoa. Se você vencer, quando sair do sonho estará com o item dela.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 263)",
@@ -44,7 +44,21 @@
       "encanto3": ""
     },
     "enableAutoUpgrades": true,
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Vontade (oposto, para roubar um item)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.vont.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "equipado": false,
     "equipado2": {
       "slot": 0,

@@ -1,5 +1,5 @@
 {
-  "folder": "iGhsT6mLySZ7nItm",
+  "folder": "68PZKqA7dN0RPWSk",
   "name": "Machado do abismo",
   "type": "arma",
   "_id": "A4si1lrv5jeF1s3h",
@@ -29,7 +29,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "",
       "qtd": "",
       "special": ""
     },
@@ -98,7 +98,7 @@
       "type": "hand"
     },
     "tipoUso": "sim",
-    "proficiencia": "simples",
+    "proficiencia": "marcial",
     "proposito": "corpo-a-corpo",
     "empunhadura": "uma",
     "criticoM": 20,
@@ -169,16 +169,15 @@
       "_key": "!items.effects!A4si1lrv5jeF1s3h.2dVX5cZ5x22kuTgK"
     },
     {
-      "name": "Formidável",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.A4si1lrv5jeF1s3h",
+      "name": "Formidável: +2 no ataque e no dano",
+      "origin": "Item.A4si1lrv5jeF1s3h",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": false,
-          "attack": true,
+          "self": true,
+          "attack": false,
           "skill": false,
           "ability": false,
           "power": false,
@@ -191,15 +190,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
+      "img": "icons/weapons/axes/axe-double-evil.webp",
+      "_id": "BKeWHsxWyKw1FyRU",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -214,59 +217,90 @@
           "priority": null
         }
       ],
-      "_id": "owzwrnGXgKFjqdF1",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759434449862,
-        "modifiedTime": 1759434460111,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!A4si1lrv5jeF1s3h.owzwrnGXgKFjqdF1"
+      "_key": "!items.effects!A4si1lrv5jeF1s3h.BKeWHsxWyKw1FyRU"
     },
     {
-      "name": "Abalado",
-      "img": "systems/tormenta20/icons/conditions/abalado.svg",
-      "origin": null,
+      "name": "Onda abissal (ação de movimento): 4d8 de essência a até 9m, abalados por 1 rodada (Von CD For ou Des reduz e evita) (desmarque os outros bônus)",
+      "origin": "Item.A4si1lrv5jeF1s3h",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
-          "condition": true
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "3"
         }
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "changes": [],
-      "_id": "iacBAsYDbjd8HGPh",
+      "disabled": true,
+      "img": "icons/weapons/axes/axe-double-evil.webp",
+      "_id": "WbjwB1e5S7qraWdy",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 5,
+          "value": "-",
+          "priority": null
+        },
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "4d8[essencia]",
+          "priority": null
+        },
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "abalado",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": false,
-      "statuses": [
-        "abalado"
-      ],
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!A4si1lrv5jeF1s3h.iacBAsYDbjd8HGPh"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!A4si1lrv5jeF1s3h.WbjwB1e5S7qraWdy"
     }
   ],
   "sort": 0,

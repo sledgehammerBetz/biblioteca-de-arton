@@ -6,7 +6,7 @@
   "img": "icons/equipment/finger/ring-band-thin-rounded-gold.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Um anel de ouro com uma pequena chama mágica viva que nunca se apaga. A chama mágica — na verdade um pequeno elemental — atua como um parceiro vigilante veterano e permite que você lance <em>Controlar Fogo</em> (se já puder lançar essa magia, seu custo diminui em –1 PM).</p>",
+      "value": "<p style=\"text-align:justify\">Um anel de ouro com uma pequena chama mágica viva que nunca se apaga. A chama mágica — na verdade um pequeno elemental — atua como um parceiro vigilante veterano e permite que você lance <em>@UUID[Compendium.tormenta20.magias.Item.84SnbqMykNJVofQ6]{Controlar Fogo}</em> (se já puder lançar essa magia, seu custo diminui em –1 PM).</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 263)",
@@ -57,7 +57,59 @@
     },
     "tipo": "acessorio"
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Já conhece a magia: –1 PM em Controlar Fogo",
+      "origin": "Item.30JXwAmiVW1k5hr6",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Controlar Fogo",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/finger/ring-band-thin-rounded-gold.webp",
+      "_id": "Hr73YL4L6NlfOcSJ",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!30JXwAmiVW1k5hr6.Hr73YL4L6NlfOcSJ"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0
