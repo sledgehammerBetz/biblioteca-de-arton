@@ -29,7 +29,21 @@
       "penalidade": 0,
       "maxAtr": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Atuação (CD 20 + PM gastos em Inspiração)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.atua.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "origin": "",
     "tags": [],
     "chatFlavor": "",
@@ -55,7 +69,66 @@
     "automationtags": [],
     "enableAutoUpgrades": true
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Gaita de Foles: +1 no bônus de Inspiração (se passou no teste)",
+      "origin": "Item.Vpz2ph7oVC7RQ8q6",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Inspiração",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/tools/instruments/horn-red-grey.webp",
+      "_id": "grYmX8nHhIfmfAJx",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.geral",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Vpz2ph7oVC7RQ8q6.grYmX8nHhIfmfAJx"
+    }
+  ],
   "flags": {
     "tormenta20": {
       "needCommit": true

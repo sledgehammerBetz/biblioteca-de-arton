@@ -4,10 +4,10 @@
   "img": "icons/equipment/head/cap-steel.webp",
   "system": {
     "description": {
-      "value": "<p>Um capuz de couro ou peles, ou um capacete aberto. Fornece fortificação 25%, mas impõe –2 em Iniciativa e Percepção. Se você tiver proficiência com armaduras pesadas, anula essa penalidade</p>",
+      "value": "<p>Um capuz de couro ou peles, ou um capacete aberto. Fornece fortificação 25%, mas impõe –2 em Iniciativa e Percepção. Se você tiver proficiência com armaduras pesadas, anula essa penalidade.</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 228)",
+    "source": "T20 - Heróis de Arton (pág. 232)",
     "equipado": false,
     "equipado2": {
       "slot": 0,
@@ -52,12 +52,26 @@
       "encanto3": ""
     },
     "enableAutoUpgrades": false,
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Fortificação 25% (25 ou menos ignora o crítico ou ataque furtivo)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d100",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "automationtags": []
   },
   "effects": [
     {
-      "name": "Elmo Leve",
+      "name": "Elmo Leve: –2 em Iniciativa e Percepção (desligue se tem proficiência com armaduras pesadas)",
       "origin": "Item.eqDiSrAquXuDbmqy",
       "tint": "#ffffff",
       "flags": {

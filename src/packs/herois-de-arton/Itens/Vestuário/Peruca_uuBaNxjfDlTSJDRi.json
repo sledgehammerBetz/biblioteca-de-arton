@@ -4,10 +4,10 @@
   "img": "icons/commodities/leather/fur-white.webp",
   "system": {
     "description": {
-      "value": "<p>Muitos aristocratas desejam penteados extravagantes sem todo o trabalho necessário para moldar seus cabelos. Ou simplesmente estão com piolhos, raspam a cabeça e desejam continuar bonitos. De qualquer forma, uma peruca permite que um personagem com Carisma menor que 0 seja considerado como se tivesse Carisma 0 para fins de perícias originalmente baseadas nesse atributo (exceto Adestramento) durante uma cena. Após a cena, a peruca deve ser penteada, limpa e recolocada, um processo que demora 1 hora e gasta T$ 10</p>",
+      "value": "<p>Muitos aristocratas desejam penteados extravagantes sem todo o trabalho necessário para moldar seus cabelos. Ou simplesmente estão com piolhos, raspam a cabeça e desejam continuar bonitos. De qualquer forma, uma peruca permite que um personagem com Carisma menor que 0 seja considerado como se tivesse Carisma 0 para fins de perícias originalmente baseadas nesse atributo (exceto Adestramento) durante uma cena. Após a cena, a peruca deve ser penteada, limpa e recolocada, um processo que demora 1 hora e gasta T$ 10.</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 232)",
+    "source": "T20 - Heróis de Arton (pág. 233)",
     "equipado": false,
     "equipado2": {
       "slot": 0,
@@ -55,7 +55,66 @@
     "rolls": [],
     "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Peruca: Carisma negativo conta como 0 (uma cena)",
+      "origin": "Item.uuBaNxjfDlTSJDRi",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Atuação;Diplomacia;Enganação;Intimidação;Jogatina",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/leather/fur-white.webp",
+      "_id": "O2l8c2TnDyPXIo1c",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "max(0, 0 - @car)",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!uuBaNxjfDlTSJDRi.O2l8c2TnDyPXIo1c"
+    }
+  ],
   "flags": {
     "tormenta20": {
       "needCommit": true

@@ -5,7 +5,7 @@
   "img": "icons/weapons/guns/gun-wood.webp",
   "system": {
     "description": {
-      "value": "<p>Esta pequena arma de fogo, do tamanho de uma mão espalmada, pode ser facilmente escondida em uma manga ou nas dobras de uma veste. Uma garrucha é uma arma <em>discreta</em> e <em>surpreendente</em>; recarregá-la é uma ação padrão.</p>",
+      "value": "<p>Esta pequena arma de fogo, do tamanho de uma mão espalmada, pode ser facilmente escondida em uma manga ou nas dobras de uma veste. Uma garrucha é uma arma <em>@UUID[Compendium.biblioteca-de-arton.herois-de-arton.Item.buPUnXDs7Y7qoY0p]{ocultável}</em> e <em>@UUID[Compendium.biblioteca-de-arton.herois-de-arton.Item.X9HVfaojOGNBsw6T]{surpreendente}</em>; recarregá-la é uma ação padrão.</p>",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 219)",
@@ -116,7 +116,117 @@
     "enableAutoUpgrades": false,
     "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Garrucha (ocultável): +5 para ocultar a arma",
+      "origin": "Item.XOaZOYhU2FjS9hP7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Ladinagem",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/guns/gun-wood.webp",
+      "_id": "48cYZxC5ElhHLlSL",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!XOaZOYhU2FjS9hP7.48cYZxC5ElhHLlSL"
+    },
+    {
+      "name": "Surpreendente: alvo desprevenido contra este ataque (1 vez por cena, sacando como ação livre)",
+      "origin": "Item.XOaZOYhU2FjS9hP7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/guns/gun-wood.webp",
+      "_id": "mPVTExCm7DcImPh5",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!XOaZOYhU2FjS9hP7.mPVTExCm7DcImPh5"
+    }
+  ],
   "flags": {},
   "_stats": {
     "compendiumSource": null,

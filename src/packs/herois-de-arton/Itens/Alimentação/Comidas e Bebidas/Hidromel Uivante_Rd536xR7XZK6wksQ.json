@@ -9,7 +9,7 @@
       "value": "<p style=\"text-align:justify\">Fabricada nas montanhas geladas, esta bebida aquece e incita. Fornece +2 em rolagens de dano corpo a corpo. <em>CD 20.</em></p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 236)",
+    "source": "T20 - Heróis de Arton (pág. 237)",
     "origin": "",
     "tags": [],
     "rolltags": [],
@@ -69,70 +69,183 @@
       "encanto3": ""
     },
     "enableAutoUpgrades": true,
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Fortitude contra embriaguez (CD 20, +5 por dose adicional no dia)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.fort.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "food",
     "subtipo": ""
   },
   "effects": [
     {
-      "name": "Hidromel Uivante: Fornece +2 em rolagens de dano corpo a corpo",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.Rd536xR7XZK6wksQ",
+      "name": "Hidromel Uivante: +2 no dano corpo a corpo",
+      "origin": "Item.Rd536xR7XZK6wksQ",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "onuse": false,
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
+      "disabled": false,
+      "img": "icons/consumables/drinks/pitcher-dripping-white.webp",
+      "_id": "Pad7KM7jgFM614Bi",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "dano",
+          "key": "system.modificadores.dano.cac",
           "mode": 2,
           "value": "2",
           "priority": null
         }
       ],
-      "_id": "V5s5MG9gLI5isH05",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759786799017,
-        "modifiedTime": 1759786806306,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!Rd536xR7XZK6wksQ.V5s5MG9gLI5isH05"
+      "_key": "!items.effects!Rd536xR7XZK6wksQ.Pad7KM7jgFM614Bi"
+    },
+    {
+      "name": "Embriagado: –2 em testes de Destreza e Carisma",
+      "origin": "Item.Rd536xR7XZK6wksQ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/pitcher-dripping-white.webp",
+      "_id": "IWH7r2iPnDa6fxsJ",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.atr.des",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Rd536xR7XZK6wksQ.IWH7r2iPnDa6fxsJ"
+    },
+    {
+      "name": "Bebum: desprevenido, –5 em testes de Destreza e Carisma",
+      "origin": "Item.Rd536xR7XZK6wksQ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/pitcher-dripping-white.webp",
+      "_id": "dSuBzTdFhKMBWlx4",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.des",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Rd536xR7XZK6wksQ.dSuBzTdFhKMBWlx4"
     }
   ],
   "sort": 0,

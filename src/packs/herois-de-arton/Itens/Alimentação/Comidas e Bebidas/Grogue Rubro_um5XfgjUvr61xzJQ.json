@@ -9,7 +9,7 @@
       "value": "<p style=\"text-align:justify\">Uma variação do grogue negro, com especiarias picantes que fazem a bebida adquirir uma coloração avermelhada — e quem a bebe, certa inclinação para a violência. Você pode usar Audácia para testes de ataque. <em>CD 20.</em></p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 236)",
+    "source": "T20 - Heróis de Arton (pág. 237)",
     "origin": "",
     "tags": [],
     "rolltags": [],
@@ -69,11 +69,196 @@
       "encanto3": ""
     },
     "enableAutoUpgrades": true,
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Fortitude contra embriaguez (CD 20, +5 por dose adicional no dia)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.fort.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "food",
     "subtipo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Grogue Rubro: Audácia no teste de ataque (soma o Carisma)",
+      "origin": "Item.um5XfgjUvr61xzJQ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/consumables/drinks/wine-amphora-clay-pink.webp",
+      "_id": "5h8ottq4HF9HXM5l",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ataque",
+          "mode": 2,
+          "value": "@car",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!um5XfgjUvr61xzJQ.5h8ottq4HF9HXM5l"
+    },
+    {
+      "name": "Embriagado: –2 em testes de Destreza e Carisma",
+      "origin": "Item.um5XfgjUvr61xzJQ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/wine-amphora-clay-pink.webp",
+      "_id": "Yj3IQ6wAeV1Qw50v",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.atr.des",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!um5XfgjUvr61xzJQ.Yj3IQ6wAeV1Qw50v"
+    },
+    {
+      "name": "Bebum: desprevenido, –5 em testes de Destreza e Carisma",
+      "origin": "Item.um5XfgjUvr61xzJQ",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/wine-amphora-clay-pink.webp",
+      "_id": "1kMqKH9ZpAD6qQAg",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.des",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!um5XfgjUvr61xzJQ.1kMqKH9ZpAD6qQAg"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

@@ -27,7 +27,7 @@
     "ativacao": {
       "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "move",
       "qtd": "",
       "special": ""
     },
@@ -61,14 +61,74 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Atletismo (saltar, CD 15)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.atle.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "container": false
   },
   "effects": [
     {
+      "name": "Asas do Texugo: voo 12m (+1 rodada para cada 5 acima da CD)",
+      "origin": "Item.KWjwxJgTtjB4SOSS",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/commodities/biological/wing-bird-white.webp",
+      "_id": "G4v6I3agQTRMrylt",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.fly.base",
+          "mode": 4,
+          "value": "12",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!KWjwxJgTtjB4SOSS.G4v6I3agQTRMrylt"
+    },
+    {
       "name": "Vulnerável",
-      "img": "systems/tormenta20/icons/conditions/vulneravel.svg",
-      "origin": null,
+      "origin": "Item.KWjwxJgTtjB4SOSS",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -79,25 +139,35 @@
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "Z9XogmvBKVswxq4u",
+      "img": "icons/commodities/biological/wing-bird-white.webp",
+      "_id": "mdJwU4ElNdCwHx6T",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "vulneravel"
       ],
       "sort": 0,
-      "_key": "!items.effects!KWjwxJgTtjB4SOSS.Z9XogmvBKVswxq4u"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!KWjwxJgTtjB4SOSS.mdJwU4ElNdCwHx6T"
     }
   ],
   "folder": "0FNlTjLq5iouseOO",

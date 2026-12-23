@@ -69,65 +69,183 @@
       "encanto3": ""
     },
     "enableAutoUpgrades": true,
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Fortitude contra embriaguez (CD 20, +5 por dose adicional no dia)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.fort.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "food",
     "subtipo": ""
   },
   "effects": [
     {
-      "name": "Barba queimada",
-      "img": "icons/consumables/drinks/clay-jar-glowing-orange-blue.webp",
-      "origin": "Compendium.world.herois-de-arton.Item.IZUkqhwGGoxG69O5",
+      "name": "Barba Queimada: RD 2",
+      "origin": "Item.IZUkqhwGGoxG69O5",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
-        "rounds": 1,
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": false,
+      "img": "icons/consumables/drinks/clay-jar-glowing-orange-blue.webp",
+      "_id": "cpN7yDewrb2XRqCn",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.tracos.resistencias.dano.bonus",
           "mode": 2,
-          "value": "2"
+          "value": "2",
+          "priority": null
         }
       ],
-      "_id": "09x72Q8vIOpdtudF",
-      "type": "base",
-      "system": {},
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "createdTime": 1759786568221,
-        "modifiedTime": 1759786568221,
-        "lastModifiedBy": "G5EaYf87n6aQWlD8"
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
-      "_key": "!items.effects!IZUkqhwGGoxG69O5.09x72Q8vIOpdtudF"
+      "_key": "!items.effects!IZUkqhwGGoxG69O5.cpN7yDewrb2XRqCn"
+    },
+    {
+      "name": "Embriagado: –2 em testes de Destreza e Carisma",
+      "origin": "Item.IZUkqhwGGoxG69O5",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/clay-jar-glowing-orange-blue.webp",
+      "_id": "sG4Brd2Chh0fui5T",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.atr.des",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!IZUkqhwGGoxG69O5.sG4Brd2Chh0fui5T"
+    },
+    {
+      "name": "Bebum: desprevenido, –5 em testes de Destreza e Carisma",
+      "origin": "Item.IZUkqhwGGoxG69O5",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/clay-jar-glowing-orange-blue.webp",
+      "_id": "NtQjkLzLrVrwGgkd",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.des",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.pericias.atr.car",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!IZUkqhwGGoxG69O5.NtQjkLzLrVrwGgkd"
     }
   ],
   "sort": 0,
