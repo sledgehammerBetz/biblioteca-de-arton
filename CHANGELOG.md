@@ -4,6 +4,13 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Ameaças de Arton, categoria 1, Raças e habilidades de raça (23/12)**: revisadas as 42 raças e suas habilidades no livro (págs. 31 a 354).
+  - **Erros corrigidos:** Feroz (Orc) e Táticas de Matilha (Moreau lobo) somavam no ataque, agora somam no dano; Espreitador (Moreau coruja) dava +2 em Sobrevivência, agora em Vontade; Garras do Voracis somava os atributos da raça outra vez; Reservatório Alquímico tinha o efeito de Auxílio de Mira; Atributos do Kaijin tinha Carisma –1 (é –2); Sopro de Dragão aumentava 1d6 (é 1d12); Regeneração Vegetal curava PV temporários; Cria das Águas dava os bônus de dentro d'água o tempo todo.
+  - **Raças:** Gnoll agora traz Faro e o Trog Anão, Mordida; Moreau da Raposa ganhou Inteligência +1; Mashin virou o que o livro diz, um chassi de golem (Força +1, Carisma –1, Chassi, Criatura Artificial e Propósito de Criação); Golem, Mashin, Kallyanach e Kobolds listam com link os chassis, fontes de energia, tamanhos, maravilhas, bênçãos e talentos para arrastar.
+  - **Golem:** "Gelo" virou "Gelo Eterno", com Constituição +2; Carne, Gelo Eterno, Pedra e Sucata não perdem deslocamento por armadura ou carga; Carne é imune a dano de trevas; a armadura acoplada não ocupa o limite de itens vestidos.
+  - **Armas naturais:** Garras (coruja e gato), Mordida Poderosa, Cauda e Pés Rapinantes (Pteros) somam Força no dano; Armamento Kallyanach ganhou o teste de ataque.
+  - **Automação:** voo e pairar, natação igual ao deslocamento, sopros, gritos e rugidos com CD e botões, opções ao usar para bônus que só valem em certos casos, e efeitos com "???" para as escolhas (perícia, atributo ou tipo de dano). "Resistência a corte" do Velocis virou "redução de corte".
+
 - **Heróis de Arton, categoria Bases e domínios (23/12)**: décima segunda e última categoria da revisão PDF por PDF deste livro. Os 153 itens de herois-de-arton › Bases e › Domínios foram lidos contra as págs. 244 a 251 e 314 a 322:
   - **Cômodos (41) e mobílias (25)** eram do tipo “tesouro”, que a ficha de Base do sistema não aceita. Agora são dos tipos “cômodo” e “mobília” e podem ser arrastados para ela. Os cômodos perderam o “(cômodo)” do nome, porque o T20 Toolkit os reconhece pelo nome do livro.
   - **Bônus**: 30 cômodos, 16 mobílias e 5 tipos de base ganharam os efeitos do livro. Sem o T20 Toolkit, o botão “Adicionar Efeitos aos Residentes” da ficha de Base passa os bônus aos personagens. Com o Toolkit, não use esse botão, porque ele já soma os mesmos bônus.

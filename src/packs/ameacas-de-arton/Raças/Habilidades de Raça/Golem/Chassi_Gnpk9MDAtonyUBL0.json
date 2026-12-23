@@ -6,7 +6,7 @@
   "img": "icons/environment/creatures/golem-stone-purple.webp",
   "system": {
     "description": {
-      "value": "<p>Você leva um dia para vestir ou remover uma armadura (pois precisa acoplar as peças dela a seu chassi). Entretanto, por ser acoplada, sua armadura não conta no limite de itens que você pode usar (mas você só pode usar uma armadura). Além disso, escolha um material para seu chassi entre os abaixo</p>",
+      "value": "<p>Você leva um dia para vestir ou remover uma armadura (pois precisa acoplar as peças dela a seu chassi). Entretanto, por ser acoplada, sua armadura não conta no limite de itens que você pode usar (mas você só pode usar uma armadura). Além disso, escolha um material para seu chassi entre os abaixo: @UUID[Compendium.biblioteca-de-arton.ameacas-de-arton.Item.u1T4SajbM6BEGXMD]{Barro}, @UUID[Compendium.biblioteca-de-arton.ameacas-de-arton.Item.lPhrrs40gViNiQOT]{Bronze}, @UUID[Compendium.biblioteca-de-arton.ameacas-de-arton.Item.O9O5PZTW7KcyWYnH]{Carne}, @UUID[Compendium.biblioteca-de-arton.ameacas-de-arton.Item.2ghxMKjCiUDiTNjq]{Espelhos}, @UUID[Compendium.biblioteca-de-arton.ameacas-de-arton.Item.I2kQw0yWATUDkveo]{Ferro}, @UUID[Compendium.biblioteca-de-arton.ameacas-de-arton.Item.aCudlZenYYvAKRlQ]{Gelo Eterno}, @UUID[Compendium.biblioteca-de-arton.ameacas-de-arton.Item.u4D1KBXjWEybe7j6]{Pedra}, @UUID[Compendium.biblioteca-de-arton.ameacas-de-arton.Item.xEehXpDZeiMOZvVz]{Sucata}.</p>",
       "chat": "",
       "unidentified": ""
     },
@@ -58,7 +58,55 @@
     "chatFlavor": "",
     "chatGif": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Chassi: a armadura não conta no limite de itens vestidos",
+      "origin": "Item.Gnpk9MDAtonyUBL0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/environment/creatures/golem-stone-purple.webp",
+      "_id": "L0ZQCoNIxSksWBQu",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.equipamentos.limiteVestido",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Gnpk9MDAtonyUBL0.L0ZQCoNIxSksWBQu"
+    }
+  ],
   "sort": 50000,
   "ownership": {
     "default": 0

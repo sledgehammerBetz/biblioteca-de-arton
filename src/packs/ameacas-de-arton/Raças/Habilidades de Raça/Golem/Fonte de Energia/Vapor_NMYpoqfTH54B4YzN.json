@@ -42,12 +42,12 @@
     "efeito": "",
     "alcance": "none",
     "alvo": "",
-    "area": "cone 4,5m",
+    "area": "cone de 4,5m",
     "resistencia": {
       "pericia": "",
-      "atributo": "",
+      "atributo": "con",
       "bonus": 0,
-      "txt": ""
+      "txt": "Reflexos reduz à metade"
     },
     "rolls": [
       {
@@ -74,7 +74,7 @@
   },
   "effects": [
     {
-      "name": "Sopro (aumentar dano)",
+      "name": "+1d6 de dano por +1 PM",
       "origin": "Item.NMYpoqfTH54B4YzN",
       "tint": "#ffffff",
       "flags": {
@@ -228,6 +228,96 @@
       ],
       "sort": 0,
       "_key": "!items.effects!NMYpoqfTH54B4YzN.Ej81Caxu0H37aJZ7"
+    },
+    {
+      "name": "Sofreria dano de fogo: +4,5m de deslocamento por 1 rodada",
+      "origin": "Item.NMYpoqfTH54B4YzN",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/environment/creatures/golem-stone-purple.webp",
+      "_id": "Q7Oieoi4PHFHWi2Y",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk.bonus",
+          "mode": 2,
+          "value": "4.5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!NMYpoqfTH54B4YzN.Q7Oieoi4PHFHWi2Y"
+    },
+    {
+      "name": "Lento",
+      "origin": "Item.NMYpoqfTH54B4YzN",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/environment/creatures/golem-stone-purple.webp",
+      "_id": "4PIobWZUydC8A0GT",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "lento"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!NMYpoqfTH54B4YzN.4PIobWZUydC8A0GT"
     }
   ],
   "sort": 0,

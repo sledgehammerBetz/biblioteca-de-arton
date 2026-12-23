@@ -6,13 +6,13 @@
   "img": "icons/creatures/reptiles/serpent-horned-green.webp",
   "system": {
     "description": {
-      "value": "<p>Você recebe +2 em Enganação e pode gastar 2 PM para substituir um teste de perícia originalmente baseada em Inteligência, Sabedoria ou Carisma por Enganação</p>",
+      "value": "<p>Você recebe +2 em Enganação e pode gastar 2 PM para substituir um teste de perícia originalmente baseada em Inteligência, Sabedoria ou Carisma por Enganação.</p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "T20 - Ameaças de Arton (pág. 333)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 2,
       "qtd": "",
       "condicao": "",
@@ -49,7 +49,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Enganação (no lugar do teste de Int, Sab ou Car)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.enga.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "racial",
     "subtipo": "Nagah",
     "origin": "",
@@ -60,7 +74,7 @@
   },
   "effects": [
     {
-      "name": "Inocência Dissimulada",
+      "name": "Inocência Dissimulada: +2 em Enganação",
       "origin": "Item.iqIw8n3Elekp0tjt",
       "tint": "#ffffff",
       "flags": {
