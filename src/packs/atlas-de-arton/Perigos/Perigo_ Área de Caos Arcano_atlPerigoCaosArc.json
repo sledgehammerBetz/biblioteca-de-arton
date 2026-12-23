@@ -1,0 +1,168 @@
+{
+  "name": "Perigo: Área de Caos Arcano",
+  "type": "poder",
+  "img": "icons/magic/air/wind-tornado-cyclone-white.webp",
+  "effects": [
+    {
+      "name": "Resultado 6: +4d6 por círculo acima do 1º",
+      "origin": "Item.atlPerigoCaosArc",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/air/wind-tornado-cyclone-white.webp",
+      "_id": "G4hPXFCXYm5SkoNM",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "4d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!atlPerigoCaosArc.G4hPXFCXYm5SkoNM"
+    }
+  ],
+  "folder": "atlPastaPerigos1",
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Lançar qualquer magia arcana na área exige um teste de Misticismo (CD 25 + custo em PM da magia). Se falhar, a magia sofre um efeito colateral: role 1d8 (se não for aplicável, role de novo).</p><ol><li>A magia falha, e os PM são gastos.</li><li>A magia funciona, mas gasta o dobro de PM.</li><li>A magia afeta alvos diferentes, ao acaso; se for de área, o tipo da área muda ao acaso.</li><li>A magia tem o efeito oposto (cura em vez de dano, por exemplo).</li><li>Outra magia aleatória do mesmo círculo é lançada, mesmo que você não a conheça.</li><li>A magia falha e explode: 4d6 de dano de essência por círculo da magia em você e em todas as criaturas adjacentes.</li><li>A magia recebe um aprimoramento aleatório, sem custo extra.</li><li>A magia funciona sem gastar PM, nem de aprimoramentos.</li></ol>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "T20 - Atlas de Arton (pág. 114)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [
+      {
+        "name": "Misticismo (CD 25 + custo em PM)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.mist.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Efeito colateral",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d8",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Resultado 6: explosão (por círculo da magia)",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "4d6",
+            "essencia",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "ability",
+    "subtipo": "Perigo",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_id": "atlPerigoCaosArc",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!atlPerigoCaosArc"
+}

@@ -4,6 +4,15 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Atlas de Arton, categoria 2, Itens regionais e alimentação (23/12)**: 11 itens revisados.
+  - Assado Deheoni, Buquê de Thantalla e Macarrão de Caravana ganharam botão no chat: quem come recebe a opção do prato na janela de uso. O +2 do Macarrão não entrava no teste.
+  - Ferramenta agrícola custava T$ 100 (esse valor é o dinheiro que a origem dá); agora T$ 2, como a lança, com texto próprio. Treckod ocupava 10 espaços; agora ocupa ½, como as outras refeições.
+  - Tatuagem Mística: o +1 na Defesa não funcionava; agora é um efeito para ligar. Lupa e Títulos de terras: textos e opções acertados. Todos os itens dizem de qual origem vêm.
+- **Atlas de Arton, categoria 3, o que faltava (23/12)**: 11 itens novos.
+  - Poder geral **Presente de Wynlla** (magia, p. 111) na pasta nova Poderes Gerais, com o desconto nos aprimoramentos.
+  - **Perigo: Área de Caos Arcano** (p. 114) na pasta nova Perigos, com a rolagem de 1d8, o teste de Misticismo e o dano da explosão.
+  - Em Itens Regionais: Fardo de madeira Tollon (p. 278) e os itens de origem com regra ou preço: Fragmento de estandarte, Vara de pesca, Peixes raros salgados, Réplica de peça artística élfica, Mercadorias sortidas, Mercadorias raras e variadas, Peças sobressalentes e Aparato mágico. As origens têm link para eles.
+
 - **Atlas de Arton, categoria 1, Origens regionais (23/12)**: as 66 origens e o parceiro Alikunhá revisados com o texto do livro.
   - Todas ganharam a linha **Itens** do livro (só Desertor da Supremacia tinha), com link para os itens do sistema e da Biblioteca, e a página certa (470 a 479; antes quase todas diziam 472).
   - Barão Arruinado é de Trebuck (estava Khalifor). Querido Filho: faltava o verbo "recebe" no benefício.
