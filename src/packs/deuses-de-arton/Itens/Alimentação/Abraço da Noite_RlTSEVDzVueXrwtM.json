@@ -6,7 +6,7 @@
   "img": "icons/commodities/gems/pearl-purple-dark.webp",
   "system": {
     "description": {
-      "value": "<p>Dizem que este doce gelado e aveludado como a noite foi criado por clérigos anões para homenagear sua mãe Ayrelynn (Tenebra). Até o fim do dia, você pode usar o poder Carícia Sombria uma vez. Se já o possui, pode usá-lo uma vez causando 4d6 pontos de dano de trevas (em vez de 2d6). Pela graça da Mãe Noite, mortos-vivos podem receber o benefício deste prato especial. <em>Tenebra.</em></p>",
+      "value": "<p>Dizem que este doce gelado e aveludado como a noite foi criado por clérigos anões para homenagear sua mãe Ayrelynn (Tenebra). Até o fim do dia, você pode usar o poder @UUID[Compendium.tormenta20.poderes.Item.OfBZl1NhiMQ4oYN3]{Carícia Sombria} uma vez. Se já o possui, pode usá-lo uma vez causando 4d6 pontos de dano de trevas (em vez de 2d6). Pela graça da Mãe Noite, mortos-vivos podem receber o benefício deste prato especial. <em>Tenebra.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -65,7 +65,34 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Carícia Sombria",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "2d6",
+            "trevas",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Carícia Sombria (já tinha o poder)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "4d6",
+            "trevas",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "food",
     "uses": {
       "autoDestroy": false

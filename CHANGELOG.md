@@ -4,6 +4,11 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Deuses de Arton, categoria 6, Equipamentos e alquímicos (23/12)**: revisados os 75 itens das p. 48 a 54.
+  - Itens novos: Casamento, Cerimônia Religiosa e Sacramento (nova pasta Itens › Serviços, pág. 54).
+  - Corrigido: preço de Bolinho de Jade (T$ 4), Frasco Purificador (T$ 100) e Trombeta do Cruzado (T$ 100, 1 espaço); Ouro de Dragão dava dano em vez de ataque; Sandálias dava +2 em vez de –2; Canônico não mudava a CD; os catalisadores e pratos com opção não a mostravam a quem usa; texto do Emblema Religioso.
+  - Automação nova: efeitos, rolagens ou botões na maioria dos pratos, catalisadores, preparados e vestuários que não tinham nenhum.
+
 - **Deuses de Arton, categoria 5, Magias (23/12)**: revisadas as 29 magias.
   - Corrigido: a página de 25 magias (61 a 65); Poder de Kallyadranoch não mudava a CD e o aprimoramento não cobrava PM; Fúria dos Antepassados não aumentava o dano; Instante Estoico não subia para RD 20; Infortúnio de Sszzaas não aumentava a penalidade; Escapatória de Hyninn somava +10 com o aprimoramento de cena; Toque de Megalokk anulava o próprio bônus em Intimidação; Execução de Thwor, Toque de Megalokk, Couraça de Allihanna, Escapatória e Frescor de Lena tinham opções que não chegavam a aparecer.
   - Automação nova: condições dos aprimoramentos, imunidade a medo de Euforia de Valkaria, dois dados em Sorriso da Fortuna, PM temporário de Magia Dadivosa, luz e cone em Siroco de Azgher, dano por círculo em Traição Mágica.
