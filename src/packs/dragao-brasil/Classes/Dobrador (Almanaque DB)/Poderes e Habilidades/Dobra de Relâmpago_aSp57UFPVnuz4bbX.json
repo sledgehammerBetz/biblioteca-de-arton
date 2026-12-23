@@ -2,7 +2,66 @@
   "name": "Dobra de Relâmpago",
   "type": "poder",
   "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Dobra de Relâmpago: dano de eletricidade",
+      "origin": "Item.aSp57UFPVnuz4bbX",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Ataque Desarmado;Desarmado",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
+      "_id": "FDGmGofT7zbsMmGi",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "tipoDano",
+          "mode": 5,
+          "value": "eletricidade",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!aSp57UFPVnuz4bbX.FDGmGofT7zbsMmGi"
+    }
+  ],
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">Seu Dano Elemental pode causar dano de eletricidade. Uma vez por rodada, se sofrer dano de eletricidade que permita teste de resistência, pode trocar esse teste por um teste de Dobra; se passar, evita todo o dano. Você aprende e pode lançar <em>Relâmpago</em> e <em>Toque Chocante</em>. <em>Pré-requisito:</em> dobra de fogo, 6º nível de dobrador.</p>",
@@ -48,7 +107,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Dobra (no lugar da resistência a eletricidade)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.mist.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Dobrador",
     "origin": "",

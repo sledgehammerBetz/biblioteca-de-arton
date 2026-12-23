@@ -12,14 +12,73 @@
     "tipo": "classe",
     "subtipo": "Lutador",
     "ativacao": {
-      "execucao": "special",
-      "custo": 1,
+      "execucao": "passive",
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
     }
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Sangue Humano: soma Constituição",
+      "origin": "Item.al2rAiQyihlqa0DK",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Fortitude;Reflexos;Vontade",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/classes/lutador.webp",
+      "_id": "rWQOghQorg76W5pU",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "@con",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!al2rAiQyihlqa0DK.rWQOghQorg76W5pU"
+    }
+  ],
   "folder": "sHS7NakBobSz8e8s",
   "sort": 0,
   "flags": {},

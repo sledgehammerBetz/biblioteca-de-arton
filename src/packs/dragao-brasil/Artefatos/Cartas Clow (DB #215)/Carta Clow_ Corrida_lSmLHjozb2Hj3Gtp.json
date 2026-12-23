@@ -2,7 +2,55 @@
   "name": "Carta Clow: Corrida",
   "type": "equipamento",
   "img": "icons/sundries/gaming/playing-cards.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Corrida: deslocamento dobrado",
+      "origin": "Item.lSmLHjozb2Hj3Gtp",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/sundries/gaming/playing-cards.webp",
+      "_id": "n4HtmRhMU5vl28rZ",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk.bonus",
+          "mode": 2,
+          "value": "@attributes.movement.walk.base",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!lSmLHjozb2Hj3Gtp.n4HtmRhMU5vl28rZ"
+    }
+  ],
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\"><strong>Elemento:</strong> Vento.</p><p style=\"text-align:justify\">Como ação livre, você pode gastar 1 PM para se movimentar o dobro do deslocamento em uma rodada.</p><p style=\"text-align:justify\"><strong>Captura:</strong> Vontade CD 16 (depois de derrotada ou de se submeter, como reação, empunhando o item de controle).</p><p style=\"text-align:justify\"><em>Carta Clow (adaptação de Sakura Card Captor). Artefato. Só pode pertencer a um personagem com pelo menos um nível numa classe que lance magias arcanas e que tenha um item de controle. Para usar, a carta precisa estar com você; a ação é a da magia que ela fornece. Bônus além da magia exigem empunhar o item de controle. Com acesso ao 1º círculo arcano, uma carta ativa por vez; 3º círculo, duas; 5º círculo, três. Magias da carta usam o atributo-chave da sua principal classe conjuradora.</em></p>",
@@ -26,9 +74,9 @@
     },
     "rd": 0,
     "ativacao": {
-      "custo": 0,
+      "custo": 1,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "free",
       "qtd": "",
       "special": ""
     },

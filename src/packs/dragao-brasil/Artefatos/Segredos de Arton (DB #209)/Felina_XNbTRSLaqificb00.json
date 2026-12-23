@@ -4,8 +4,8 @@
   "img": "icons/tools/instruments/harp-gold-glowing.webp",
   "effects": [
     {
-      "name": "Felina: +2 CD de magias e músicas",
-      "origin": "Compendium.biblioteca-de-arton.dragao-brasil.Item.XNbTRSLaqificb00",
+      "name": "Felina: +2 na CD da magia",
+      "origin": "Item.XNbTRSLaqificb00",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -15,7 +15,7 @@
           "attack": false,
           "skill": false,
           "ability": false,
-          "power": true,
+          "power": false,
           "equipment": false,
           "spell": true,
           "consumable": false,
@@ -33,9 +33,9 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "nGS9ECazXQgqXao6",
+      "disabled": true,
+      "img": "icons/tools/instruments/harp-gold-glowing.webp",
+      "_id": "abVqNrDdZWgWiW9Q",
       "type": "base",
       "system": {},
       "changes": [
@@ -54,34 +54,32 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!XNbTRSLaqificb00.nGS9ECazXQgqXao6"
+      "_key": "!items.effects!XNbTRSLaqificb00.abVqNrDdZWgWiW9Q"
     },
     {
-      "name": "Felina (forma de gata): +2 Furtividade",
-      "origin": "Compendium.biblioteca-de-arton.dragao-brasil.Item.XNbTRSLaqificb00",
+      "name": "Felina: música de bardo, +2 na CD e –1 PM",
+      "origin": "Item.XNbTRSLaqificb00",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
           "self": false,
           "attack": false,
           "skill": false,
           "ability": false,
-          "power": false,
+          "power": true,
           "equipment": false,
           "spell": false,
           "consumable": false,
           "items": "",
           "aumenta": false,
-          "custo": ""
+          "custo": "-1"
         }
       },
       "duration": {
@@ -94,13 +92,13 @@
         "startTurn": null
       },
       "disabled": true,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "t8RahOr6o6Ft1Mhq",
+      "img": "icons/tools/instruments/harp-gold-glowing.webp",
+      "_id": "4BuBQF9aWu9RKy5P",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.pericias.furt.bonus",
+          "key": "cd",
           "mode": 2,
           "value": "2",
           "priority": null
@@ -114,14 +112,65 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!XNbTRSLaqificb00.t8RahOr6o6Ft1Mhq"
+      "_key": "!items.effects!XNbTRSLaqificb00.4BuBQF9aWu9RKy5P"
+    },
+    {
+      "name": "Felina (forma de gata): +2 em Furtividade, visão no escuro",
+      "origin": "Item.XNbTRSLaqificb00",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/tools/instruments/harp-gold-glowing.webp",
+      "_id": "6f3cQeTOV7qEY47b",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.furt.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.sentidos.value",
+          "mode": 2,
+          "value": "escuro",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!XNbTRSLaqificb00.6f3cQeTOV7qEY47b"
     }
   ],
   "system": {
