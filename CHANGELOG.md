@@ -4,6 +4,12 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Livro Básico, categoria 2, Armadilhas, perigos e doenças (23/12)**: conferidas as 16 armadilhas, os 3 perigos complexos e as 8 doenças de `livro-basico`, e criados 18 itens que faltavam.
+  - **Armadilhas mágicas (7 novas)**: Runa de Proteção (com o tipo de dano à escolha), Símbolo do Medo, do Sono, da Dor, do Atordoamento, da Insanidade e da Morte.
+  - **Perigo Complexo: Avalanche** (novo), com os danos de cada zona e o +5 de Procurar Caminho.
+  - **Pasta nova Perigos (10 itens)**: Ácido, Calor e Frio, Falta de Sono, Fogo, Fome e Sede, Fumaça, Lava, Queda (+1d6 por 1,5m), Sufocamento e Área de Tormenta. Areia Movediça já está em Ameaças de Arton.
+  - **Ajustes**: Gás Venenoso rola a duração; Tempestade em Alto Mar rola a duração e a CD da rodada; Jornada pelos Ermos tem o botão das três falhas.
+
 - **Livro Básico, categoria 1, Origens (23/12)**: conferidas as 35 origens de `livro-basico` com o Jogo do Ano; itens, perícias e poderes estão certos.
   - **Treinamento**: cada perícia da origem virou um efeito desligado. Arraste a origem para a ficha e ligue só as perícias que escolheu entre os dois benefícios. Os Ofícios livres continuam por conta do jogador.
   - **Fazendeiro**: a perícia é Ofício (fazendeiro).
