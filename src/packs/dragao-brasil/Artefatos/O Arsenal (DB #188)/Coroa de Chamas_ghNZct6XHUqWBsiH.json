@@ -163,8 +163,8 @@
       "_key": "!items.effects!ghNZct6XHUqWBsiH.zpjTrfmEXaNG5OfN"
     },
     {
-      "name": "Magnífica",
-      "origin": "Compendium.biblioteca-de-arton.dragao-brasil.Item.ghNZct6XHUqWBsiH",
+      "name": "Magnífica: +4 no ataque e no dano",
+      "origin": "Item.ghNZct6XHUqWBsiH",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -193,8 +193,8 @@
         "startTurn": null
       },
       "disabled": false,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "WhXUDju8iNLkPm3L",
+      "img": "icons/weapons/axes/axe-double-engraved-blue.webp",
+      "_id": "WvyknjQTsADZ1m9b",
       "type": "base",
       "system": {},
       "changes": [
@@ -212,25 +212,23 @@
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!ghNZct6XHUqWBsiH.WhXUDju8iNLkPm3L"
+      "_key": "!items.effects!ghNZct6XHUqWBsiH.WvyknjQTsADZ1m9b"
     },
     {
-      "name": "Flamejante",
-      "origin": "Compendium.biblioteca-de-arton.dragao-brasil.Item.ghNZct6XHUqWBsiH",
+      "name": "Flamejante: +1d6 de fogo",
+      "origin": "Item.ghNZct6XHUqWBsiH",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -259,38 +257,87 @@
         "startTurn": null
       },
       "disabled": false,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "uQECNMiqenmEsHOc",
+      "img": "icons/weapons/axes/axe-double-engraved-blue.webp",
+      "_id": "94v1YlpvwdIhM6z5",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "1d6",
+          "value": "1d6[fogo]",
           "priority": null
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!ghNZct6XHUqWBsiH.uQECNMiqenmEsHOc"
+      "_key": "!items.effects!ghNZct6XHUqWBsiH.94v1YlpvwdIhM6z5"
     },
     {
-      "name": "Coroa de Chamas: Tornado de Dor –1 PM",
-      "origin": "Compendium.biblioteca-de-arton.dragao-brasil.Item.ghNZct6XHUqWBsiH",
+      "name": "Flamejante: bola de fogo no lugar do ataque (6d6, Ref reduz à metade; 1 vez por rodada)",
+      "origin": "Item.ghNZct6XHUqWBsiH",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/weapons/axes/axe-double-engraved-blue.webp",
+      "_id": "GwturXl2gRsZdVWt",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ghNZct6XHUqWBsiH.GwturXl2gRsZdVWt"
+    },
+    {
+      "name": "Coroa de Chamas: já tem Tornado de Dor, –1 PM",
+      "origin": "Item.ghNZct6XHUqWBsiH",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -304,9 +351,9 @@
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "",
+          "items": "Tornado de Dor",
           "aumenta": false,
-          "custo": ""
+          "custo": "-1"
         }
       },
       "duration": {
@@ -318,19 +365,12 @@
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "img": "icons/svg/upgrade.svg",
-      "_id": "LbL7m4rD81RM6xry",
+      "disabled": true,
+      "img": "icons/weapons/axes/axe-double-engraved-blue.webp",
+      "_id": "LdUDKtSEDR6MJ3cV",
       "type": "base",
       "system": {},
-      "changes": [
-        {
-          "key": "custo",
-          "mode": 2,
-          "value": "-1",
-          "priority": null
-        }
-      ],
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -339,14 +379,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!ghNZct6XHUqWBsiH.LbL7m4rD81RM6xry"
+      "_key": "!items.effects!ghNZct6XHUqWBsiH.LdUDKtSEDR6MJ3cV"
     }
   ],
   "system": {

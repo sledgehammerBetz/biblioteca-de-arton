@@ -4,6 +4,15 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Dragão Brasil #183 a #190 (23/12)**: 180 itens conferidos com as revistas, 140 corrigidos ou automatizados.
+  - O Arsenal (DB #188): os encantos ameaçadora, energia oposta e ignorar redução de dano valiam para todas as armas do personagem; agora só para a própria. Entraram os encantos que faltavam (anticriatura, sanguinária, veloz, energética, tumular, drenante, trovejante), o tipo do dano elemental e os três escudos completos. Picareta de Marmaduk: ameaçadora dá +1 na margem, não +2 (a margem 20 duplica para 19).
+  - Raças: Goron tinha Destreza –1 na ficha, mas não no texto. Jotunn (os três) agora são Grandes e têm o espaço extra e a redução do seu elemento. Imunidade a fogo, vulnerabilidade, visões e voo de Goron, Korok e Rito agora entram na ficha.
+  - Runas dos Nove Reinos (24): dano, custo em PM, condições e bônus por runa adicional nos botões e na janela de ataque.
+  - Espadas das edições #183 e #184, Master Sword, materiais e melhorias: opções prontas na janela de ataque.
+  - Origens, poderes de ladino e de lutador e poderes dos Perpétuos: bônus em perícia que não mudavam o teste (Aparência Adaptável, Súplica aos Aesir) corrigidos; margem e crítico da Terceira Mão automatizados.
+  - Bomba Improvisada: o custo é 1 PM (a revista diz "1 PE").
+  - Colete à Prova de Balas: redução 10 contra perfuração.
+
 - **Dragão Brasil: distinções e defeitos conhecidos (23/12)**:
   - As 14 distinções da revista (pasta Dragão Brasil do pack `distincoes`) foram conferidas poder por poder e automatizadas: opções na janela de ataque, magia ou perícia, rolagens, botões no chat e custo em PM.
   - Defeitos: Fúria Fria (Mestre da Fúria Fria) e Arsenal de Coral (Presa de Coral) diminuíam a margem de ameaça em vez de aumentar.
