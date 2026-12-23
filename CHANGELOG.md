@@ -4,6 +4,13 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Ameaças de Arton, categoria 9, Familiares e parceiros (23/12)**: revisados os 10 familiares e os 22 parceiros.
+  - Novos: os familiares Tentacute (pág. 195) e Papagaio Zumbi (pág. 253), que faltavam.
+  - Familiares: todos diziam pág. 88; agora cada um tem a página certa. Stagh trazia o nome "Pakk" no texto. Terrier dava redução contra qualquer dano (agora só impacto), Estirge dava 1 PV temporário fixo (agora no botão), Aquin’ne não dava a natação sozinho e a CD do Dragão Filhote não funcionava.
+  - Parceiros: Ko-kabuto somava +3 na Defesa (Iniciante e Mestre ligados juntos); Gambá dava o bônus em Investigação em vez de Iniciativa; a CD da Cocatriz e as opções do Verilêmur não funcionavam; o dano do Cão de Kally sai como fogo e o veneno do Elemental, como perda de vida.
+  - Bônus fixos (perícias, Defesa, RD, carga) já entram ligados no nível Iniciante; os de Veterano e Mestre ficam desligados, para ligar no lugar.
+  - Homúnculo, Malafex, Bogum e Tentacute ganharam a automação que faltava; Kill’bone, também o dano dobrado contra trolls. Magias e poderes citados viraram links.
+
 - **Ameaças de Arton, categoria 8, Perigos, perigos complexos e fenômenos rubros (23/12)**: revisados os 7 perigos, os 11 perigos complexos e os fenômenos rubros de Armadilhas e Perigos (págs. 358 a 367). Nenhum tinha automação.
   - Todos com teste ganharam a resistência com a CD no cartão, as rolagens de dano, duração e sorteio, e botões com as condições.
   - Dano metade de um tipo e metade de outro (Labaredas Infernais, Temperaturas Implacáveis, Tempestade Elétrica) sai numa rolagem só, com os dois tipos.

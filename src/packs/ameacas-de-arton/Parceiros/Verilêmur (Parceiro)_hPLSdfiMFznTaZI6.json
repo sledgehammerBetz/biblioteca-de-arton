@@ -4,59 +4,7 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "effects": [
     {
-      "name": "Verilêmur Iniciante: se já sabe Círculo da Justiça, seu custo diminui em -1 PM",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.hPLSdfiMFznTaZI6",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "-1"
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [],
-      "_id": "3cO24hupYeuQ5S0B",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!hPLSdfiMFznTaZI6.3cO24hupYeuQ5S0B"
-    },
-    {
-      "name": "Verilêmur Mestre: a CD para resistir à sua magia Círculo da Justiça aumenta em +5.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Verilêmur: já conhece Círculo da Justiça, –1 PM",
       "origin": "Item.hPLSdfiMFznTaZI6",
       "tint": "#ffffff",
       "flags": {
@@ -71,32 +19,26 @@
           "equipment": false,
           "spell": true,
           "consumable": false,
-          "items": "",
+          "items": "Círculo da Justiça",
           "aumenta": false,
-          "custo": ""
+          "custo": "-1"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "cd",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        }
-      ],
-      "_id": "3TFpJUkhBRTplQGG",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "w1ZnFQia380CtGtw",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -105,12 +47,121 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!hPLSdfiMFznTaZI6.3TFpJUkhBRTplQGG"
+      "_key": "!items.effects!hPLSdfiMFznTaZI6.w1ZnFQia380CtGtw"
+    },
+    {
+      "name": "Verilêmur Mestre: +5 na CD de Círculo da Justiça",
+      "origin": "Item.hPLSdfiMFznTaZI6",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Círculo da Justiça",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "soAvKISwk05s005a",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!hPLSdfiMFznTaZI6.soAvKISwk05s005a"
+    },
+    {
+      "name": "Verilêmur Veterano: repetir teste de resistência contra magia (1 vez por teste)",
+      "origin": "Item.hPLSdfiMFznTaZI6",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Fortitude;Reflexos;Vontade",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "kP09j5Yvc3Ci8Tsg",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!hPLSdfiMFznTaZI6.kP09j5Yvc3Ci8Tsg"
     }
   ],
   "flags": {
@@ -122,13 +173,13 @@
   },
   "system": {
     "description": {
-      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena (para fazer isso com um animal, você precisa ser treinado em Adestramento).</p><p><em><strong>Apenas devotos de Khalmyr.</strong></em></p><p>O verilêmur é um parceiro especial (vigilante) que fornece os benefícios a seguir.</p><p><strong>Iniciante</strong>: você pode lançar a magia Círculo da Justiça (atributo-chave Sabedoria); se aprender essa magia, seu custo diminui em –1 PM.</p><p><strong>Veterano</strong>: quando falha em um teste de resistência contra uma magia, você pode gastar 2 PM para rolar novamente esse teste (apenas uma vez por teste).</p><p><strong>Mestre</strong>: a CD para resistir à sua magia Círculo da Justiça aumenta em +5.</p>",
+      "value": "<p>Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena (para fazer isso com um animal, você precisa ser treinado em Adestramento).</p><p><em><strong>Apenas devotos de Khalmyr.</strong></em></p><p>O verilêmur é um parceiro especial (vigilante) que fornece os benefícios a seguir.</p><p><strong>Iniciante</strong>: você pode lançar a magia @UUID[Compendium.tormenta20.magias.Item.Rf5JM994mdEuYBMS]{Círculo da Justiça} (atributo-chave Sabedoria); se aprender essa magia, seu custo diminui em –1 PM.</p><p><strong>Veterano</strong>: quando falha em um teste de resistência contra uma magia, você pode gastar 2 PM para rolar novamente esse teste (apenas uma vez por teste).</p><p><strong>Mestre</strong>: a CD para resistir à sua magia Círculo da Justiça aumenta em +5.</p>",
       "unidentified": ""
     },
     "source": "T20 - Ameaças de Arton (pág. 197)",
     "ativacao": {
-      "execucao": "move",
-      "custo": 2,
+      "execucao": "passive",
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -159,7 +210,20 @@
     "tags": [],
     "chatGif": "",
     "rolltags": [],
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "_stats": {
     "duplicateSource": null,

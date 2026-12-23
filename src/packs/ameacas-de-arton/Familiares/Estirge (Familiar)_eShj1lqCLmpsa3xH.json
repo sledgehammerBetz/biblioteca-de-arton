@@ -2,75 +2,16 @@
   "name": "Estirge (Familiar)",
   "type": "poder",
   "img": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
-  "effects": [
-    {
-      "name": "Estirge (Familiar)",
-      "img": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
-      "origin": "Item.eShj1lqCLmpsa3xH",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "_id": "890IWftCoDmRddit",
-      "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.pv.temp",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        }
-      ],
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!eShj1lqCLmpsa3xH.890IWftCoDmRddit"
-    }
-  ],
+  "effects": [],
   "flags": {},
   "system": {
     "description": {
-      "value": "<p>Um familiar é uma criatura mágica. Em termos de jogo, é um parceiro especial com o qual você pode se comunicar telepaticamente em alcance longo. Ele obedece a suas ordens, mas ainda está limitado ao que uma criatura de sua espécie pode fazer. Se ele morrer, você fica atordoado por uma rodada. Você pode invocar um novo familiar com um ritual que exige um dia e T$ 100 em ingredientes.</p><ul><li><p>Estirge. Um estirge pode ser invocado como familiar, mas isso requer uma ova de estirge. Um estirge familiar permite que você receba 1 PV temporário cumulativo (até o limite de seu nível) sempre que causa dano a uma criatura viva com uma magia.</p></li></ul>",
+      "value": "<p>Um familiar é uma criatura mágica. Em termos de jogo, é um parceiro especial com o qual você pode se comunicar telepaticamente em alcance longo. Ele obedece a suas ordens, mas ainda está limitado ao que uma criatura de sua espécie pode fazer. Se ele morrer, você fica atordoado por uma rodada. Você pode invocar um novo familiar com um ritual que exige um dia e T$ 100 em ingredientes.</p><p>Estirge. Um estirge pode ser invocado como familiar, mas isso requer uma ova de estirge. Um estirge familiar permite que você receba 1 PV temporário cumulativo (até o limite de seu nível) sempre que causa dano a uma criatura viva com uma magia.</p>",
       "unidentified": ""
     },
-    "source": "T20 - Ameaças de Arton (pág. 88)",
+    "source": "T20 - Ameaças de Arton (pág. 108)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -90,11 +31,25 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "PV temporário (cumulativo, até seu nível)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1",
+            "curatpv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Arcanista",
     "origin": "",

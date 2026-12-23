@@ -4,8 +4,7 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "effects": [
     {
-      "name": "Cão de Kally: +1d6 pontos de dano de fogo.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Cão de Kally Iniciante: +1d6 de fogo no dano corpo a corpo (1 vez por rodada)",
       "origin": "Item.LbkjJ9Gs1ISdIwpD",
       "tint": "#ffffff",
       "flags": {
@@ -26,26 +25,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "XIZ2y3rDdwR8E2gp",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "1d6",
+          "value": "1d6[fogo]",
           "priority": null
         }
       ],
-      "_id": "hBtATjLFuPdMUR1P",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -54,16 +54,15 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!LbkjJ9Gs1ISdIwpD.hBtATjLFuPdMUR1P"
+      "_key": "!items.effects!LbkjJ9Gs1ISdIwpD.XIZ2y3rDdwR8E2gp"
     },
     {
-      "name": "Cão de Kally: +2d6 pontos de dano de fogo.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Cão de Kally Veterano: +2d6 de fogo no dano corpo a corpo (1 vez por rodada)",
       "origin": "Item.LbkjJ9Gs1ISdIwpD",
       "tint": "#ffffff",
       "flags": {
@@ -84,26 +83,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "MWDjqpMO74NkztwI",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "2d6",
+          "value": "2d6[fogo]",
           "priority": null
         }
       ],
-      "_id": "MmuGf2m4eTR7r483",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -112,12 +112,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!LbkjJ9Gs1ISdIwpD.MmuGf2m4eTR7r483"
+      "_key": "!items.effects!LbkjJ9Gs1ISdIwpD.MWDjqpMO74NkztwI"
     }
   ],
   "flags": {
@@ -134,7 +134,7 @@
     },
     "source": "T20 - Ameaças de Arton (pág. 179)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 2,
       "qtd": "",
       "condicao": "",
@@ -160,7 +160,7 @@
     },
     "rolls": [
       {
-        "name": "Dano",
+        "name": "Mestre: dano (cone de 6m, 1 vez por rodada)",
         "key": "dano0",
         "type": "dano",
         "parts": [
@@ -170,7 +170,6 @@
             ""
           ]
         ],
-        "adaptavel": "",
         "versatil": ""
       }
     ],
@@ -181,7 +180,20 @@
     "tags": [],
     "chatGif": "",
     "rolltags": [],
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "_stats": {
     "duplicateSource": null,

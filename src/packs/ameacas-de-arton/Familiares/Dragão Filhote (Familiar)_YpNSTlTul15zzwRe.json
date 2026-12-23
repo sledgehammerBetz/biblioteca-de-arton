@@ -4,15 +4,14 @@
   "img": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
   "effects": [
     {
-      "name": "Dragão Filhote: suas magias que causam dano do mesmo tipo que o sopro do dragão têm a CD aumentada em +2 e custam –1 PM",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Dragão filhote: +2 na CD e –1 PM (magia que causa dano do tipo do sopro)",
       "origin": "Item.YpNSTlTul15zzwRe",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": true,
+          "self": false,
           "attack": false,
           "skill": false,
           "ability": false,
@@ -26,26 +25,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
+      "_id": "a1O9D9DhoA7x2WuW",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "system.attributes.cd",
+          "key": "cd",
           "mode": 2,
           "value": "2",
           "priority": null
         }
       ],
-      "_id": "WXzGNe7gw5N8b57V",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -54,21 +54,21 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!YpNSTlTul15zzwRe.WXzGNe7gw5N8b57V"
+      "_key": "!items.effects!YpNSTlTul15zzwRe.a1O9D9DhoA7x2WuW"
     }
   ],
   "flags": {},
   "system": {
     "description": {
-      "value": "<p>Um familiar é uma criatura mágica. Em termos de jogo, é um parceiro especial com o qual você pode se comunicar telepaticamente em alcance longo. Ele obedece a suas ordens, mas ainda está limitado ao que uma criatura de sua espécie pode fazer. Se ele morrer, você fica atordoado por uma rodada. Você pode invocar um novo familiar com um ritual que exige um dia e T$ 100 em ingredientes.</p><ul><li><p>Dragão Filhote. Dragões filhotes de qualquer tipo podem ser invocados como familiares. Entretanto, isso exige obter um ovo de dragão. (Dragões filhotes são muito bestiais, e transformar um filhote já chocado em familiar é quase impossível). Se tiver um dragão filhote como familiar, suas magias que causam dano do mesmo tipo que o sopro do dragão têm a CD aumentada em +2 e custam –1 PM (cumulativo com outras reduções).</p></li></ul>",
+      "value": "<p>Um familiar é uma criatura mágica. Em termos de jogo, é um parceiro especial com o qual você pode se comunicar telepaticamente em alcance longo. Ele obedece a suas ordens, mas ainda está limitado ao que uma criatura de sua espécie pode fazer. Se ele morrer, você fica atordoado por uma rodada. Você pode invocar um novo familiar com um ritual que exige um dia e T$ 100 em ingredientes.</p><p>Dragão Filhote. Dragões filhotes de qualquer tipo podem ser invocados como familiares. Entretanto, isso exige obter um ovo de dragão. (Dragões filhotes são muito bestiais, e transformar um filhote já chocado em familiar é quase impossível). Se tiver um dragão filhote como familiar, suas magias que causam dano do mesmo tipo que o sopro do dragão têm a CD aumentada em +2 e custam –1 PM (cumulativo com outras reduções).</p>",
       "unidentified": ""
     },
-    "source": "T20 - Ameaças de Arton (pág. 88)",
+    "source": "T20 - Ameaças de Arton (pág. 66)",
     "ativacao": {
       "execucao": "passive",
       "custo": 0,
@@ -90,7 +90,7 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },

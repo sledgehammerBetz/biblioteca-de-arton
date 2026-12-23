@@ -4,16 +4,15 @@
   "img": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
   "effects": [
     {
-      "name": "Asa-assassina: Dano de Sangramento",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Asa-assassina: deixar sangrando a criatura que sofreu dano de corte ou perfuração (ataque)",
       "origin": "Item.tlVlSJEL4e6e0YVN",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": true,
           "durationScene": false,
-          "self": true,
-          "attack": false,
+          "self": false,
+          "attack": true,
           "skill": false,
           "ability": false,
           "power": false,
@@ -22,23 +21,31 @@
           "consumable": false,
           "items": "",
           "aumenta": false,
-          "custo": ""
+          "custo": "1"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "K7ZWhgIVv96Fsmwf",
+      "img": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
+      "_id": "mRZPb3vesBXgC27Y",
       "type": "base",
       "system": {},
-      "changes": [],
+      "changes": [
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "sangrando",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -47,21 +54,79 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!tlVlSJEL4e6e0YVN.K7ZWhgIVv96Fsmwf"
+      "_key": "!items.effects!tlVlSJEL4e6e0YVN.mRZPb3vesBXgC27Y"
+    },
+    {
+      "name": "Asa-assassina: deixar sangrando a criatura que sofreu dano de corte ou perfuração (magia)",
+      "origin": "Item.tlVlSJEL4e6e0YVN",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
+      "_id": "x1NhojSkwYQhGZwh",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "sangrando",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!tlVlSJEL4e6e0YVN.x1NhojSkwYQhGZwh"
     }
   ],
   "flags": {},
   "system": {
     "description": {
-      "value": "<p>Um familiar é uma criatura mágica. Em termos de jogo, é um parceiro especial com o qual você pode se comunicar telepaticamente em alcance longo. Ele obedece a suas ordens, mas ainda está limitado ao que uma criatura de sua espécie pode fazer. Se ele morrer, você fica atordoado por uma rodada. Você pode invocar um novo familiar com um ritual que exige um dia e T$ 100 em ingredientes.</p><ul><li><p>Asa-assassina. Uma asa-assassina permite que você gaste 1 PM quando causa dano de corte ou perfuração a uma criatura para deixá-la sangrando.</p></li></ul>",
+      "value": "<p>Um familiar é uma criatura mágica. Em termos de jogo, é um parceiro especial com o qual você pode se comunicar telepaticamente em alcance longo. Ele obedece a suas ordens, mas ainda está limitado ao que uma criatura de sua espécie pode fazer. Se ele morrer, você fica atordoado por uma rodada. Você pode invocar um novo familiar com um ritual que exige um dia e T$ 100 em ingredientes.</p><p>Asa-assassina. Uma asa-assassina permite que você gaste 1 PM quando causa dano de corte ou perfuração a uma criatura para deixá-la sangrando.</p>",
       "unidentified": ""
     },
-    "source": "T20 - Ameaças de Arton (pág. 88)",
+    "source": "T20 - Ameaças de Arton (pág. 198)",
     "ativacao": {
       "execucao": "passive",
       "custo": 1,
@@ -83,7 +148,7 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },

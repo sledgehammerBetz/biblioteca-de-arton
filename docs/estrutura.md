@@ -46,7 +46,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Simples (1)
 - Origens (35)
 
-## Ameaças de Arton (`ameacas-de-arton`, 450 itens)
+## Ameaças de Arton (`ameacas-de-arton`, 452 itens)
 
 - Armadilhas e Perigos (48)
   - Armadilhas (19)
@@ -56,7 +56,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
   - Perigos Complexos (10)
 - Artefatos (2)
 - Doenças (12)
-- Familiares (10)
+- Familiares (12)
 - Itens (60)
   - Alimentação (7)
   - Alquímicos (18)

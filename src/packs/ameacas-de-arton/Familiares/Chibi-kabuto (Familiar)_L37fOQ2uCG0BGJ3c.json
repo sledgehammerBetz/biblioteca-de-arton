@@ -4,42 +4,37 @@
   "img": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
   "effects": [
     {
-      "name": "Chibi-kabuto: +1 na Defesa concedido por magias.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Chibi-kabuto: +1 na Defesa (ligar enquanto uma magia sua lhe der bônus na Defesa)",
       "origin": "Item.L37fOQ2uCG0BGJ3c",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "onuse": false,
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
+      "img": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
+      "_id": "8cE7dVI9M6cpuB88",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.attributes.defesa.bonus",
           "mode": 2,
-          "value": "1"
+          "value": "1",
+          "priority": null
         }
       ],
-      "_id": "mJHkW6frATXUjDeh",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -48,21 +43,21 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!L37fOQ2uCG0BGJ3c.mJHkW6frATXUjDeh"
+      "_key": "!items.effects!L37fOQ2uCG0BGJ3c.8cE7dVI9M6cpuB88"
     }
   ],
   "flags": {},
   "system": {
     "description": {
-      "value": "<p>Um familiar é uma criatura mágica. Em termos de jogo, é um parceiro especial com o qual você pode se comunicar telepaticamente em alcance longo. Ele obedece a suas ordens, mas ainda está limitado ao que uma criatura de sua espécie pode fazer. Se ele morrer, você fica atordoado por uma rodada. Você pode invocar um novo familiar com um ritual que exige um dia e T$ 100 em ingredientes.</p><ul><li><p>Chibi-kabuto. Um chibi-kabuto familiar aumenta em +1 o bônus na Defesa que você recebe por suas magias.</p></li></ul>",
+      "value": "<p>Um familiar é uma criatura mágica. Em termos de jogo, é um parceiro especial com o qual você pode se comunicar telepaticamente em alcance longo. Ele obedece a suas ordens, mas ainda está limitado ao que uma criatura de sua espécie pode fazer. Se ele morrer, você fica atordoado por uma rodada. Você pode invocar um novo familiar com um ritual que exige um dia e T$ 100 em ingredientes.</p><p>Chibi-kabuto. Um chibi-kabuto familiar aumenta em +1 o bônus na Defesa que você recebe por suas magias.</p>",
       "unidentified": ""
     },
-    "source": "T20 - Ameaças de Arton (pág. 88)",
+    "source": "T20 - Ameaças de Arton (pág. 154)",
     "ativacao": {
       "execucao": "passive",
       "custo": 0,
@@ -84,7 +79,7 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
