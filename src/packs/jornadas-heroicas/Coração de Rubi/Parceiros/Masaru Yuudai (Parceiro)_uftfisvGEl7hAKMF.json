@@ -11,7 +11,7 @@
     },
     "source": "Coração de Rubi (pág. 67)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 0,
       "qtd": "",
       "condicao": "",
@@ -31,11 +31,51 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "",
+      "atributo": "sab",
       "bonus": 0,
-      "txt": ""
+      "txt": "Fortitude evita (Toque Paralisante, CD Sab)"
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Mestre: Integridade Corporal",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "6d8",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Mestre: rodadas de Forma Espiritual",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "1d6",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Mestre: rodadas de Toque Paralisante",
+        "key": "formula2",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Parceiros",
     "chatFlavor": "",
@@ -43,13 +83,25 @@
     "tags": [],
     "chatGif": "",
     "rolltags": [],
-    "automationtags": []
+    "automationtags": [],
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Masaru (iniciante): +2 ataque corpo a corpo",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Masaru: +2 em ataques corpo a corpo (Luta)",
+      "origin": "Item.uftfisvGEl7hAKMF",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -58,21 +110,22 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "_id": "YFNLAChXmwVpUD4M",
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "1AK7vUIwThS5XszO",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.modificadores.ataque.cac",
+          "key": "system.pericias.luta.bonus",
           "mode": 2,
           "value": "2",
           "priority": null
@@ -86,19 +139,16 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!uftfisvGEl7hAKMF.YFNLAChXmwVpUD4M"
+      "_key": "!items.effects!uftfisvGEl7hAKMF.1AK7vUIwThS5XszO"
     },
     {
-      "name": "Masaru (veterano): +3d6 de dano elemental",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Masaru (veterano): +3d6 de eletricidade, corpo a corpo (uma vez por rodada)",
+      "origin": "Item.uftfisvGEl7hAKMF",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -118,23 +168,24 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "7MKQukXKmvHFfRcs",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "3KCk384G2tJFIbGx",
       "type": "base",
       "system": {},
       "changes": [
         {
           "key": "dano",
           "mode": 2,
-          "value": "3d6",
+          "value": "3d6[eletricidade]",
           "priority": null
         }
       ],
@@ -146,42 +197,156 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!uftfisvGEl7hAKMF.7MKQukXKmvHFfRcs"
+      "_key": "!items.effects!uftfisvGEl7hAKMF.3KCk384G2tJFIbGx"
     },
     {
-      "name": "Masaru (mestre): Mente Ausente (+2 ataque e Vontade, cena)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
+      "name": "Masaru (veterano): +3d6 de fogo, corpo a corpo (uma vez por rodada)",
+      "origin": "Item.uftfisvGEl7hAKMF",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
-          "durationScene": false
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "VM07uC5bOKQTd2lI",
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "RGb0FEFTocrVH9rZ",
       "type": "base",
       "system": {},
       "changes": [
         {
-          "key": "system.modificadores.ataque.geral",
+          "key": "dano",
+          "mode": 2,
+          "value": "3d6[fogo]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!uftfisvGEl7hAKMF.RGb0FEFTocrVH9rZ"
+    },
+    {
+      "name": "Masaru (veterano): +3d6 de frio, corpo a corpo (uma vez por rodada)",
+      "origin": "Item.uftfisvGEl7hAKMF",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "liA4VO2aUCNqU1pL",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "3d6[frio]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!uftfisvGEl7hAKMF.liA4VO2aUCNqU1pL"
+    },
+    {
+      "name": "Mestre: Mente Ausente (+2 em ataque e Vontade, imune a confusão)",
+      "origin": "Item.uftfisvGEl7hAKMF",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "ELHWB8dqN0WrqPGh",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.ataque",
           "mode": 2,
           "value": "2",
           "priority": null
@@ -194,26 +359,23 @@
         }
       ],
       "description": "",
-      "transfer": true,
+      "transfer": false,
       "statuses": [],
       "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "createdTime": 1796342400000,
-        "modifiedTime": 1796342400000,
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!uftfisvGEl7hAKMF.VM07uC5bOKQTd2lI"
+      "_key": "!items.effects!uftfisvGEl7hAKMF.ELHWB8dqN0WrqPGh"
     },
     {
       "name": "Paralisado",
-      "img": "systems/tormenta20/icons/conditions/paralisado.svg",
-      "origin": null,
+      "origin": "Item.uftfisvGEl7hAKMF",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -224,25 +386,35 @@
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "96q1zUAA1vRW6oqS",
+      "img": "systems/tormenta20/icons/conditions/paralisado.svg",
+      "_id": "VH5Q1U6TCI7zokfv",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "paralisado"
       ],
       "sort": 0,
-      "_key": "!items.effects!uftfisvGEl7hAKMF.96q1zUAA1vRW6oqS"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!uftfisvGEl7hAKMF.VH5Q1U6TCI7zokfv"
     }
   ],
   "folder": "LrmwNEPgxQPwsSam",
