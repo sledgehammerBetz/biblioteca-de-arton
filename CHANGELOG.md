@@ -4,6 +4,12 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Heróis de Arton, categoria Parceiros e montarias (23/12)**: décima primeira categoria da revisão PDF por PDF. Os 23 itens de herois-de-arton › Parceiros e › Montarias foram lidos contra as págs. 89, 238, 240 e 241 do livro:
+  - **Mercenários** (16): o texto agora diz o preço por cena e o benefício do parceiro, em vez de só o tipo e o nível. Bônus em perícia, dano e custo de magia viraram opções na janela de rolagem; Alquimista de Batalha e Herbalista rolam pelo cartão; Batedor e Guarda-Costas têm botão com o bônus até o fim da cena; os três que são capangas rolam o dano de cada um.
+  - **Capangas** (6): rolagem do dano de cada capanga no cartão, com opção para o dano do nível mestre.
+  - **Javali Doherita**: opção de investida do nível mestre (+2d6 de dano e ignora 10 de RD).
+  - **Texto das regras de montaria**: “treinado em avalgar” virou “treinado em Cavalgar” nas 45 montarias de ameacas-de-arton, deuses-de-arton, guia-de-npcs e herois-de-arton que tinham o erro.
+
 - **Heróis de Arton, categoria Itens mágicos (23/12)**: décima categoria da revisão PDF por PDF. Os 202 itens de herois-de-arton › Itens Mágicos foram lidos contra as págs. 254 a 277 do livro:
   - **Preços e páginas**: Armadura do Dragão Ancião custa T$ 100.000 (estava 10.000) e Cálice das marés T$ 15.000; a página de sete acessórios foi corrigida para 268.
   - **Pastas**: Ocarina da melodia distante foi para Acessórios Específicos › Menores; Escudo da Natureza Viva (agora do tipo escudo) para Armaduras & Escudos Específicos › Escudos; Arco do crepúsculo, Espada do Guardião, Florete do Vendaval, Machado do abismo e Machado do vulcão para Armas Específicas › Marciais.

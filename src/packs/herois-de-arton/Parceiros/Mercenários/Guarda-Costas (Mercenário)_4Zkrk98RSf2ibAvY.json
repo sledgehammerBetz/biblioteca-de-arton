@@ -4,19 +4,75 @@
   "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Um mercenário especializado em proteger seu contratante e enfrentar seus inimigos. Guardião iniciante.</p><p style=\"text-align:justify\"><em>Mercenário: contratado como parceiro por uma cena (o preço está na tabela do livro); conta no seu limite de parceiros e só fornece o benefício depois que você pede ajuda, até o fim da cena. Pelo triplo do preço, pode acompanhar uma aventura inteira (a critério do mestre).</em></p>",
+      "value": "<p style=\"text-align:justify\">Um mercenário especializado em proteger seu contratante e enfrentar seus inimigos. Guardião iniciante. Você recebe +2 na Defesa.</p><p style=\"text-align:justify\"><em>Mercenário: contratado como parceiro por uma cena por T$ 30; conta no seu limite de parceiros e só fornece o benefício depois que você pede ajuda, até o fim da cena. Pelo triplo do preço, pode acompanhar uma aventura inteira (a critério do mestre).</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "T20 - Heróis de Arton (pág. 238)",
     "tipo": "geral",
-    "subtipo": "",
+    "subtipo": "Parceiros",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "free",
       "custo": 0
-    }
+    },
+    "alcance": "",
+    "resistencia": {
+      "atributo": "",
+      "bonus": 0,
+      "pericia": "",
+      "txt": ""
+    },
+    "rolls": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Guardião: +2 na Defesa",
+      "origin": "Item.4Zkrk98RSf2ibAvY",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "24RkyRqsnoPl1HlY",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4Zkrk98RSf2ibAvY.24RkyRqsnoPl1HlY"
+    }
+  ],
   "folder": "0VZfvNDpOayyrg4a",
   "sort": 0,
   "flags": {},
