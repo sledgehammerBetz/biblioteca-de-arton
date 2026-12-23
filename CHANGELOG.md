@@ -4,6 +4,14 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Só Aventuras, revisão completa (23/12)**: décimo PDF da revisão, com Torre dos Pesadelos, que fica no mesmo pack. Os 14 itens de so-aventuras foram lidos contra os textos:
+  - **Armadilhas**: as oito ganharam rolagem de dano, teste de resistência no cartão e botões de condição (Agarrado e Fraco).
+  - **Itens**: Bálsamo da Drogadora com rolagem de cura; Fígado de Lagarto-Trovão com o efeito de +1 em Força (vem desligado) e sem ocupar espaço; Vitarium com a opção de +1 PV por dado em magias de cura.
+  - **Parceiros**: Lislah com rolagem de cura; Judara com os benefícios de médica veterana, que faltavam no texto, e as rolagens.
+  - **Tomo do Pesadelo**: teste de Vontade e o +1 em Inteligência, Sabedoria ou Carisma.
+  - **Novos (16)**: parceiros Glong, Eltras, Capitã Joldan, Kalyadrix, Lana e Glop do Laboratório; artefatos Cálice dos Contos e A Mesa dos Santos Solares; itens mágicos Espada de Sir Gorboduc e Amuleto de Astos; Balista (navio), Corda de Teia de Aranha, Peçonha Arcana, Casulo de Seda, Couro de Dragão e Centelha Onírica Menor.
+  - **Fora de propósito**: os itens das caçadoras que Ameaças de Arton republicou (Garra Feroz, Óleo de Besouro, Pó Azul, Presa de Serpente, Veste de Teia de Aranha e Gládio) não foram repetidos.
+
 - **Guia de NPCs, revisão completa (23/12)**: os 32 itens do pack `guia-de-npcs` foram conferidos com o livro.
   - Parceiros: um efeito completo por nível no Brucutu (com os espaços de carga) e no Molosso Deheoni; Rainha Euphana rola a cura; Falcão tem o teste, os botões de +1 a +4 e a cegueira (o bônus de ataque não funcionava); Go Blinn tem o efeito de Meu Cantinho.
   - Armas: opções próprias no Machado de Lenha, Presuntador (energético), Avir (tumular, cajado arcano), Báculo da Fé (fogo ou frio) e Kum’shrak; antes, alguns desses bônus apareciam em todas as armas do personagem.
