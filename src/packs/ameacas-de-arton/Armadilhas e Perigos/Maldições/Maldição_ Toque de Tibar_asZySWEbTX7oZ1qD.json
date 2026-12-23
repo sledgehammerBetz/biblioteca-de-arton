@@ -4,7 +4,7 @@
   "img": "icons/magic/unholy/hand-claw-fire-blue.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Esta maldição pode recair sobre aqueles que cometem crimes contra os dogmas de Tibar, tal como tentar descobrir o segredo da Cunhagem Sagrada ou falsificar moedas. Todos os objetos que a criatura amaldiçoada veste ou empunha se transformam em pirita enquanto estiverem em sua posse; armas impõem uma penalidade de -2 em testes de ataque e rolagens de dano, armaduras e escudos têm seu bônus de Defesa reduzido em -2 e itens gerais impõem uma penalidade de -2 em quaisquer testes em que sejam empregados. Remover esta maldição exige que a vítima repare o crime cometido. Isso pode significar esquecer qualquer informação secreta obtida (por meio de algum efeito como Alterar Memória) ou devolver quaisquer lucros obtidos.</p><p style=\"text-align:justify\"><em>Maldição: é ativada pelo que ela protege ou pune (o mestre define). Investigação ou Misticismo (CD da maldição) percebe uma maldição prestes a ativar. Cada vítima faz Vontade para evitar (CD das habilidades da criatura, ou conforme o encontro). Além da remoção própria, Desejo e Intervenção Divina (com sacrifício de 2 PM) costumam removê-la.</em></p>",
+      "value": "<p style=\"text-align:justify\">Esta maldição pode recair sobre aqueles que cometem crimes contra os dogmas de Tibar, tal como tentar descobrir o segredo da Cunhagem Sagrada ou falsificar moedas. Todos os objetos que a criatura amaldiçoada veste ou empunha se transformam em pirita enquanto estiverem em sua posse; armas impõem uma penalidade de –2 em testes de ataque e rolagens de dano, armaduras e escudos têm seu bônus de Defesa reduzido em –2 e itens gerais impõem uma penalidade de –2 em quaisquer testes em que sejam empregados. Remover esta maldição exige que a vítima repare o crime cometido. Isso pode significar esquecer qualquer informação secreta obtida (por meio de algum efeito como Alterar Memória) ou devolver quaisquer lucros obtidos.</p><p style=\"text-align:justify\"><em>Maldição: é ativada pelo que ela protege ou pune (o mestre define). Investigação ou Misticismo (CD da maldição) percebe uma maldição prestes a ativar. Cada vítima faz Vontade para evitar (CD das habilidades da criatura, ou conforme o encontro). Além da remoção própria, Desejo e Intervenção Divina (com sacrifício de 2 PM) costumam removê-la.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -13,10 +13,246 @@
     "subtipo": "Maldição",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "vont",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Vontade (CD da fonte da maldição) evita"
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Toque de Tibar: arma de pirita (–2 no ataque e no dano)",
+      "origin": "Item.asZySWEbTX7oZ1qD",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/unholy/hand-claw-fire-blue.webp",
+      "_id": "0GvDek1H7TwmOHJz",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.ataque",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.dano.geral",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!asZySWEbTX7oZ1qD.0GvDek1H7TwmOHJz"
+    },
+    {
+      "name": "Toque de Tibar: armadura de pirita (–2 na Defesa)",
+      "origin": "Item.asZySWEbTX7oZ1qD",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/unholy/hand-claw-fire-blue.webp",
+      "_id": "2DUX0r0MVuD17iJ3",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!asZySWEbTX7oZ1qD.2DUX0r0MVuD17iJ3"
+    },
+    {
+      "name": "Toque de Tibar: escudo de pirita (–2 na Defesa)",
+      "origin": "Item.asZySWEbTX7oZ1qD",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/unholy/hand-claw-fire-blue.webp",
+      "_id": "CEg6mols2rCDDgOA",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!asZySWEbTX7oZ1qD.CEg6mols2rCDDgOA"
+    },
+    {
+      "name": "Toque de Tibar: item geral de pirita (–2 no teste com ele)",
+      "origin": "Item.asZySWEbTX7oZ1qD",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/unholy/hand-claw-fire-blue.webp",
+      "_id": "Q9tPzjUcdQPB4QD8",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.geral",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!asZySWEbTX7oZ1qD.Q9tPzjUcdQPB4QD8"
+    }
+  ],
   "folder": "OxN8VdFk6mCUAdQ3",
   "sort": 0,
   "flags": {},

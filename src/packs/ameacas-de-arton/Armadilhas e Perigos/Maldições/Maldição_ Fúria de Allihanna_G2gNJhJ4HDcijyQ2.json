@@ -4,7 +4,7 @@
   "img": "icons/magic/unholy/hand-claw-fire-blue.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Esta maldição é uma punição contra aqueles que cometem crimes hediondos contra o mundo natural, tais como matar um unicórnio. Ela é encontrada em templos e recantos sagrados de Allihanna, mas também pode se manifestar espontaneamente quando uma ofensa grave é cometida contra os filhos da Deusa da Natureza. O personagem amaldiçoado passa a atrair o ódio do mundo selvagem: animais, devotos de Allihanna e outras criaturas que, a critério do mestre, são ligadas ao mundo natural recebem +5 em testes e rolagens de dano contra ele e são considerados hostis. Além disso, a natureza conspira contra o personagem: ele considera ambientes naturais como terreno difícil e sofre -5 em testes de Acrobacia e Atletismo nesses lugares. Por fim, suas condições de descanso em ambientes naturais sempre são dois níveis abaixo do normal. Remover esta maldição exige o perdão de um clérigo ou druida de Allihanna capaz de lançar magias de 4º círculo. Esse perdão geralmente depende de um serviço ou favor que de alguma forma repare o crime que desencadeou a maldição.</p><p style=\"text-align:justify\"><em>Maldição: é ativada pelo que ela protege ou pune (o mestre define). Investigação ou Misticismo (CD da maldição) percebe uma maldição prestes a ativar. Cada vítima faz Vontade para evitar (CD das habilidades da criatura, ou conforme o encontro). Além da remoção própria, Desejo e Intervenção Divina (com sacrifício de 2 PM) costumam removê-la.</em></p>",
+      "value": "<p style=\"text-align:justify\">Esta maldição é uma punição contra aqueles que cometem crimes hediondos contra o mundo natural, tais como matar um unicórnio. Ela é encontrada em templos e recantos sagrados de Allihanna, mas também pode se manifestar espontaneamente quando uma ofensa grave é cometida contra os filhos da Deusa da Natureza. O personagem amaldiçoado passa a atrair o ódio do mundo selvagem: animais, devotos de Allihanna e outras criaturas que, a critério do mestre, são ligadas ao mundo natural recebem +5 em testes e rolagens de dano contra ele e são considerados hostis. Além disso, a natureza conspira contra o personagem: ele considera ambientes naturais como terreno difícil e sofre –5 em testes de Acrobacia e Atletismo nesses lugares. Por fim, suas condições de descanso em ambientes naturais sempre são dois níveis abaixo do normal. Remover esta maldição exige o perdão de um clérigo ou druida de Allihanna capaz de lançar magias de 4º círculo. Esse perdão geralmente depende de um serviço ou favor que de alguma forma repare o crime que desencadeou a maldição.</p><p style=\"text-align:justify\"><em>Maldição: é ativada pelo que ela protege ou pune (o mestre define). Investigação ou Misticismo (CD da maldição) percebe uma maldição prestes a ativar. Cada vítima faz Vontade para evitar (CD das habilidades da criatura, ou conforme o encontro). Além da remoção própria, Desejo e Intervenção Divina (com sacrifício de 2 PM) costumam removê-la.</em></p>",
       "chat": "",
       "unidentified": ""
     },
@@ -13,10 +13,158 @@
     "subtipo": "Maldição",
     "ativacao": {
       "execucao": "passive",
-      "custo": 0
-    }
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "vont",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Vontade (CD da fonte da maldição) evita"
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Fúria de Allihanna: –5 em Acrobacia e Atletismo (em ambientes naturais)",
+      "origin": "Item.G2gNJhJ4HDcijyQ2",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/unholy/hand-claw-fire-blue.webp",
+      "_id": "SDNQ0CnQzrp0jyhs",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.acro.bonus",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.atle.bonus",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!G2gNJhJ4HDcijyQ2.SDNQ0CnQzrp0jyhs"
+    },
+    {
+      "name": "Fúria de Allihanna: +5 em testes e no dano contra o amaldiçoado (criaturas da natureza)",
+      "origin": "Item.G2gNJhJ4HDcijyQ2",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/unholy/hand-claw-fire-blue.webp",
+      "_id": "cWEJ8zqJKSCq1dTe",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.geral",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        },
+        {
+          "key": "system.modificadores.dano.geral",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!G2gNJhJ4HDcijyQ2.cWEJ8zqJKSCq1dTe"
+    }
+  ],
   "folder": "OxN8VdFk6mCUAdQ3",
   "sort": 0,
   "flags": {},

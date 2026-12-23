@@ -4,6 +4,10 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Ameaças de Arton, categoria 6, Doenças e maldições (23/12)**: revisadas as 12 doenças (págs. 359 e 360) e as 5 maldições (págs. 361 e 362). Os textos estavam certos; faltava toda a automação.
+  - **Doenças** (ameacas-de-arton › Doenças): resistência com a CD, botões com as condições de cada passo (como nas doenças do livro básico), botão de perda de atributo e rolagens de PV e PM perdidos. Alergia Elemental tem um botão de vulnerabilidade para cada tipo de dano.
+  - **Maldições** (Armadilhas e Perigos › Maldições): botões para as penalidades de Fúria de Allihanna, Maldição do Bardo, Mortuária e Toque de Tibar; Conhecimento Proibido sorteia o atributo perdido no dia.
+
 - **Ameaças de Arton, categoria 5, Itens mágicos, simbiontes e artefatos (23/12)**: revisados os 13 itens de ameacas-de-arton › Itens Mágicos e Artefatos (págs. 61, 402 e 403).
   - **Item novo:** Espada de Coral (pág. 400), em Itens › Armas › Marciais: cimitarra de lanajuste que deixa a vítima sangrando em um crítico, T$ 1.815.
   - **Erros corrigidos:** os 5 simbiontes tiravam 1 de Carisma sempre, mas só tira quem falha no teste do implante (agora vem desligado); Uyzrrak Da’ukthra não tinha o +2d8 contra não duyshidakk e seus encantos por elemento estavam sem efeito ou com valor errado; os bônus das três armas mágicas valiam para qualquer outra arma da ficha; o Amuleto do Abutre não dava os +50 PM; a penalidade da Armadura do Devorador é –3 (sob medida).
