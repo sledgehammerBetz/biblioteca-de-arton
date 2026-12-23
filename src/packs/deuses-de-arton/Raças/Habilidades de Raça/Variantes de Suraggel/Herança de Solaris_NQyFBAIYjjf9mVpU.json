@@ -4,7 +4,7 @@
   "img": "systems/tormenta20/icons/racas/suraggel.webp",
   "effects": [
     {
-      "name": "Herança de Solaris",
+      "name": "Herança de Solaris: +1 em perícias (ligar durante o dia)",
       "origin": "Item.NQyFBAIYjjf9mVpU",
       "tint": "#ffffff",
       "flags": {
@@ -14,16 +14,19 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "_id": "NFU3gRCYi1BkPCJi",
+      "disabled": true,
+      "img": "systems/tormenta20/icons/racas/suraggel.webp",
+      "_id": "07ePAnxmoefrW9KF",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.modificadores.pericias.geral",
@@ -35,22 +38,64 @@
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "exportSource": null,
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "exportSource": null
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
       },
+      "_key": "!items.effects!NQyFBAIYjjf9mVpU.07ePAnxmoefrW9KF"
+    },
+    {
+      "name": "Herança de Solaris: +2 em perícias (sob a luz direta do sol; ligar no lugar do +1)",
+      "origin": "Item.NQyFBAIYjjf9mVpU",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
       "img": "systems/tormenta20/icons/racas/suraggel.webp",
+      "_id": "i3Uz8InpLyHKow7g",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.geral",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!NQyFBAIYjjf9mVpU.NFU3gRCYi1BkPCJi"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!NQyFBAIYjjf9mVpU.i3Uz8InpLyHKow7g"
     }
   ],
   "folder": "m3Cha1WQ3zC1hYvs",
@@ -63,7 +108,7 @@
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Deuses de Arton (pág. 36)",
+    "source": "T20 - Deuses de Arton (pág. 37)",
     "ativacao": {
       "execucao": "passive",
       "custo": 0,
@@ -98,7 +143,7 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "sab",
+      "atributo": "",
       "bonus": 0,
       "txt": ""
     },
@@ -109,7 +154,8 @@
     "tags": [],
     "chatFlavor": "",
     "chatGif": "",
-    "rolltags": []
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.poderes.Item.WEQnmmUNI1guD5HV",
