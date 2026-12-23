@@ -1,0 +1,127 @@
+{
+  "name": "Perigo: Fogo",
+  "type": "poder",
+  "img": "icons/magic/air/wind-tornado-cyclone-white.webp",
+  "effects": [
+    {
+      "name": "Em Chamas",
+      "origin": "Item.lbPerigoFogo0001",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/em-chamas.svg",
+      "_id": "Z2KyVAYrbZkaFXXT",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "emchamas"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!lbPerigoFogo0001.Z2KyVAYrbZkaFXXT"
+    }
+  ],
+  "folder": "lbPastaPerigos01",
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Quem é exposto a fogo faz um teste de Reflexos (CD 15). Se falhar, fica em chamas: 1d6 de dano de fogo no início de cada turno, até gastar uma ação padrão para apagar com as mãos ou entrar na água. Efeitos instantâneos, como Bola de Fogo, não incendeiam ninguém.</p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "T20 - Livro Básico (pág. 319)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "refl",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Reflexos CD 15 evita"
+    },
+    "rolls": [
+      {
+        "name": "Em chamas (início do turno)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "fogo",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "ability",
+    "subtipo": "Perigo",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_id": "lbPerigoFogo0001",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!lbPerigoFogo0001"
+}

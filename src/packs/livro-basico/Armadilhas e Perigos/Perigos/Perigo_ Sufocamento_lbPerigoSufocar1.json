@@ -1,0 +1,140 @@
+{
+  "name": "Perigo: Sufocamento",
+  "type": "poder",
+  "img": "icons/magic/air/wind-tornado-cyclone-white.webp",
+  "effects": [
+    {
+      "name": "Inconsciente",
+      "origin": "Item.lbPerigoSufocar1",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/inconsciente.svg",
+      "_id": "qmJj6r19vQJscsNe",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "inconsciente"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!lbPerigoSufocar1.qmJj6r19vQJscsNe"
+    }
+  ],
+  "folder": "lbPastaPerigos01",
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Você prende a respiração por 1 + Constituição rodadas. Depois disso, faça um teste de Fortitude por rodada (CD 15, +1 por teste anterior). Se falhar, cai inconsciente e perde 1d6 PV por rodada até respirar de novo ou morrer. <em>Metabolismo.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "T20 - Livro Básico (pág. 319)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "fort",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Fortitude CD 15 (+1 por teste anterior) evita"
+    },
+    "rolls": [
+      {
+        "name": "Rodadas prendendo a respiração",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1 + @con",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Perda de vida por rodada",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "ability",
+    "subtipo": "Perigo",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_id": "lbPerigoSufocar1",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!lbPerigoSufocar1"
+}

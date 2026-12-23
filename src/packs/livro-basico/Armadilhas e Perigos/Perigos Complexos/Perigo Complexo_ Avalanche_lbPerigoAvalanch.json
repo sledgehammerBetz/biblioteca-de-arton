@@ -1,0 +1,212 @@
+{
+  "name": "Perigo Complexo: Avalanche",
+  "type": "poder",
+  "img": "icons/magic/air/wind-tornado-cyclone-white.webp",
+  "effects": [
+    {
+      "name": "Imóvel",
+      "origin": "Item.lbPerigoAvalanch",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/imovel.svg",
+      "_id": "d80XTbBa7aniVGH3",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "imovel"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!lbPerigoAvalanch.d80XTbBa7aniVGH3"
+    },
+    {
+      "name": "Procurar Caminho: +5 em Atletismo, Cavalgar e Pilotagem para fugir",
+      "origin": "Item.lbPerigoAvalanch",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": true
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/air/wind-tornado-cyclone-white.webp",
+      "_id": "b3jPMa9JJnkz1HHk",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.atle.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.cava.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.pilo.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!lbPerigoAvalanch.b3jPMa9JJnkz1HHk"
+    }
+  ],
+  "folder": "U7NMceUMGEc11jgw",
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\"><strong>ND 4. Objetivo.</strong> Escapar da avalanche.</p><p style=\"text-align:justify\"><strong>Efeito.</strong> O grupo tem cinco rodadas para se afastar. No fim da quinta, conte os sucessos de cada personagem em correr ou carregar outro: até dois, sofre 16d6 de dano de impacto e fica soterrado; três ou quatro, sofre 8d6 de dano de impacto; cinco ou mais, escapa ileso. Sobrevivência CD 20 percebe a avalanche começando e dá uma ação adicional na primeira rodada.</p><p style=\"text-align:justify\"><strong>Soterrado.</strong> Fica imóvel e sofre 1d6 de dano de impacto no início de cada turno. Soltar-se, ou soltar um aliado, exige Força CD 25 (outros podem ajudar).</p><ul><li><strong>Correr</strong> (Atletismo CD 20): cada sucesso afasta dos escombros; passar por 10 ou mais, ou 20 natural, conta como dois. Usa os modificadores da ação corrida; montado ou em veículo, pode usar Cavalgar ou Pilotagem.</li><li><strong>Carregar Outro</strong> (Atletismo CD 25): como correr, mas o sucesso vale para você e para um aliado próximo (diferença de até um sucesso).</li><li><strong>Procurar Caminho</strong> (Percepção CD 20): se passar, +5 nos testes para correr e carregar outro durante o perigo.</li></ul><p style=\"text-align:justify\"><em>Perigos complexos são uma cena por si só, parecida com um combate, resolvida com testes estendidos. Os jogadores podem propor outras ações; use o objetivo e as ações abaixo como base.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "T20 - Livro Básico (pág. 320)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [
+      {
+        "name": "Zona de soterramento (até 2 sucessos)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "16d6",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Zona de deslizamento (3 ou 4 sucessos)",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "8d6",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Soterrado (início do turno)",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "ability",
+    "subtipo": "Perigo Complexo",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_id": "lbPerigoAvalanch",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!lbPerigoAvalanch"
+}
