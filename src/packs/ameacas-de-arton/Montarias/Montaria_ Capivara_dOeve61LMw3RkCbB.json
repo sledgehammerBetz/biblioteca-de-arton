@@ -4,47 +4,43 @@
   "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
   "effects": [
     {
-      "name": "Montaria: Capivara Iniciante",
-      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "name": "Capivara: ligar ao montar (qualquer nível)",
       "origin": "Item.dOeve61LMw3RkCbB",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "kcG3gmyTZafml01F",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.attributes.movement.walk.base",
           "mode": 5,
-          "value": "9"
+          "value": "9",
+          "priority": null
         },
         {
           "key": "system.attributes.movement.swim.base",
           "mode": 5,
-          "value": "12"
+          "value": "12",
+          "priority": null
         }
       ],
-      "_id": "cAEQq1dTiRdDmD87",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -53,16 +49,73 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!dOeve61LMw3RkCbB.cAEQq1dTiRdDmD87"
+      "_key": "!items.effects!dOeve61LMw3RkCbB.kcG3gmyTZafml01F"
     },
     {
-      "name": "Capivara Mestre: +1d6 em uma rolagem de dano corpo a corpo",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Capivara Veterano: já tem Aparência Inofensiva, +2 na CD",
+      "origin": "Item.dOeve61LMw3RkCbB",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Aparência Inofensiva",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "LzFDbCd73jTMkIy4",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!dOeve61LMw3RkCbB.LzFDbCd73jTMkIy4"
+    },
+    {
+      "name": "Capivara Mestre: +1d6 de dano corpo a corpo (1 vez por rodada)",
       "origin": "Item.dOeve61LMw3RkCbB",
       "tint": "#ffffff",
       "flags": {
@@ -83,15 +136,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "JNSh1jMch1sTcyFC",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
@@ -100,9 +157,6 @@
           "priority": null
         }
       ],
-      "_id": "auDAsFtleQrOp6vH",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -111,12 +165,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!dOeve61LMw3RkCbB.auDAsFtleQrOp6vH"
+      "_key": "!items.effects!dOeve61LMw3RkCbB.JNSh1jMch1sTcyFC"
     }
   ],
   "flags": {
@@ -128,7 +182,7 @@
   },
   "system": {
     "description": {
-      "value": "<p>A capivara é um parceiro montaria (Médio) que fornece os benefícios a seguir.</p><p><strong>Iniciante:</strong> seu deslocamento muda para 9m (natação 12m) e você recebe uma ação de movimento extra por turno (apenas para se deslocar).</p><p><strong>Veterano:</strong> você pode usar Aparência Inofensiva (se já possuir esse poder, a CD para resistir a ele aumenta em +2).</p><p><strong>Mestre:</strong> uma vez por rodada, você recebe +1d6 em uma rolagem de dano corpo a corpo.</p><h3><strong>Regras de Montarias</strong></h3><p>• Para usar um parceiro montaria você precisa montar nele. Para passá-lo para outro aliado, precisa desmontar antes. Ambas são ações de movimento.</p><p>• Uma vez montado, você precisa gastar uma ação de movimento e fazer um teste de Cavalgar (CD 10) por turno para guiar a montaria. Se passar, recebe os benefícios dela. Se falhar, perde a ação de movimento. Se falhar por 5 ou mais, cai da montaria e sofre 1d6 pontos de dano. Se for treinado em Cavalgar, você recebe os bônus da montaria automaticamente, sem precisar gastar a ação ou fazer o teste.</p><p>• Se você sofrer dano, deve fazer um teste de Cavalgar (CD igual ao dano). Se falhar, cai da montaria e sofre 1d6 pontos de dano. Se possuir o poder Ginete, você não precisa fazer esse teste.</p><p>• Cada parceiro montaria possui uma categoria de tamanho (indicada ao lado do nome do parceiro). Um personagem só pode montar uma montaria maior do que ele mesmo, e enquanto estiver montado usa o tamanho da montaria para efeitos do espaço que ocupa e para modificador de Furtividade.</p><p>• O balanço da montaria em movimento torna mais difícil atacar à distância (–2 em testes de ataque) e conta como condição ruim para lançar magias. Se possuir o poder Ginete, você não sofre nenhuma dessas penalidades.</p><p>Montarias podem ser compradas ou recebidas por habilidades. No primeiro caso, são sempre parceiros iniciantes. No segundo, seu poder é definido pela habilidade em questão. </p>",
+      "value": "<p>A capivara é um parceiro montaria (Médio) que fornece os benefícios a seguir.</p><p><strong>Iniciante:</strong> seu deslocamento muda para 9m (natação 12m) e você recebe uma ação de movimento extra por turno (apenas para se deslocar).</p><p><strong>Veterano:</strong> você pode usar @UUID[Compendium.tormenta20.poderes.Item.8lUie2yAnlqjfZdc]{Aparência Inofensiva} (se já possuir esse poder, a CD para resistir a ele aumenta em +2).</p><p><strong>Mestre:</strong> uma vez por rodada, você recebe +1d6 em uma rolagem de dano corpo a corpo.</p><h3><strong>Regras de Montarias</strong></h3><p>• Para usar um parceiro montaria você precisa montar nele. Para passá-lo para outro aliado, precisa desmontar antes. Ambas são ações de movimento.</p><p>• Uma vez montado, você precisa gastar uma ação de movimento e fazer um teste de Cavalgar (CD 10) por turno para guiar a montaria. Se passar, recebe os benefícios dela. Se falhar, perde a ação de movimento. Se falhar por 5 ou mais, cai da montaria e sofre 1d6 pontos de dano. Se for treinado em Cavalgar, você recebe os bônus da montaria automaticamente, sem precisar gastar a ação ou fazer o teste.</p><p>• Se você sofrer dano, deve fazer um teste de Cavalgar (CD igual ao dano). Se falhar, cai da montaria e sofre 1d6 pontos de dano. Se possuir o poder Ginete, você não precisa fazer esse teste.</p><p>• Cada parceiro montaria possui uma categoria de tamanho (indicada ao lado do nome do parceiro). Um personagem só pode montar uma montaria maior do que ele mesmo, e enquanto estiver montado usa o tamanho da montaria para efeitos do espaço que ocupa e para modificador de Furtividade.</p><p>• O balanço da montaria em movimento torna mais difícil atacar à distância (–2 em testes de ataque) e conta como condição ruim para lançar magias. Se possuir o poder Ginete, você não sofre nenhuma dessas penalidades.</p><p>Montarias podem ser compradas ou recebidas por habilidades. No primeiro caso, são sempre parceiros iniciantes. No segundo, seu poder é definido pela habilidade em questão. </p>",
       "unidentified": ""
     },
     "source": "T20 - Ameaças de Arton (pág. 211)",

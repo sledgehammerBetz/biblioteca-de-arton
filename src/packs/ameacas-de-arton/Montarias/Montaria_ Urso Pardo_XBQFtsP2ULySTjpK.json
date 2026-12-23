@@ -4,42 +4,37 @@
   "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
   "effects": [
     {
-      "name": "Montaria: Urso Pardo Iniciante",
-      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "name": "Urso Pardo: ligar ao montar (qualquer nível)",
       "origin": "Item.XBQFtsP2ULySTjpK",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "O4S076nY5O04yvXU",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.attributes.movement.walk.base",
           "mode": 5,
-          "value": "12"
+          "value": "12",
+          "priority": null
         }
       ],
-      "_id": "itgdM3gzeLxfg1Xw",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -48,16 +43,15 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!XBQFtsP2ULySTjpK.itgdM3gzeLxfg1Xw"
+      "_key": "!items.effects!XBQFtsP2ULySTjpK.O4S076nY5O04yvXU"
     },
     {
-      "name": "Urso Pardo Iniciante: recebe +1d6 em uma rolagem de dano corpo a corpo.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Urso Pardo Iniciante ou Veterano: +1d6 de dano corpo a corpo (1 vez por rodada)",
       "origin": "Item.XBQFtsP2ULySTjpK",
       "tint": "#ffffff",
       "flags": {
@@ -78,15 +72,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "UVrYKCDQ0e7d0Esg",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
@@ -95,9 +93,6 @@
           "priority": null
         }
       ],
-      "_id": "tHt9yS7demCz01ho",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -106,16 +101,15 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!XBQFtsP2ULySTjpK.tHt9yS7demCz01ho"
+      "_key": "!items.effects!XBQFtsP2ULySTjpK.UVrYKCDQ0e7d0Esg"
     },
     {
-      "name": "Urso Pardo Mestre: recebe +1d10 em uma rolagem de dano corpo a corpo.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Urso Pardo Mestre: +1d10 de dano corpo a corpo (1 vez por rodada)",
       "origin": "Item.XBQFtsP2ULySTjpK",
       "tint": "#ffffff",
       "flags": {
@@ -136,15 +130,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "uJj8C2txz2DFFHgU",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
@@ -153,9 +151,6 @@
           "priority": null
         }
       ],
-      "_id": "E22jX0eue6yy89sK",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -164,46 +159,70 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!XBQFtsP2ULySTjpK.E22jX0eue6yy89sK"
+      "_key": "!items.effects!XBQFtsP2ULySTjpK.uJj8C2txz2DFFHgU"
     },
     {
-      "name": "Agarrado",
-      "img": "systems/tormenta20/icons/conditions/agarrado.svg",
-      "origin": null,
+      "name": "Urso Pardo Veterano: agarrou o alvo (manobra livre, 1 vez por rodada)",
+      "origin": "Item.XBQFtsP2ULySTjpK",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": false,
+          "onuse": true,
           "durationScene": false,
-          "condition": true
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
         }
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": false,
-      "changes": [],
-      "_id": "EcYfCITaWv5JKzmW",
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "AyAr9KLGKRgsQR41",
       "type": "base",
       "system": {},
-      "description": "",
-      "transfer": false,
-      "statuses": [
-        "agarrado"
+      "changes": [
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "agarrado",
+          "priority": null
+        }
       ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!XBQFtsP2ULySTjpK.EcYfCITaWv5JKzmW"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!XBQFtsP2ULySTjpK.AyAr9KLGKRgsQR41"
     }
   ],
   "flags": {

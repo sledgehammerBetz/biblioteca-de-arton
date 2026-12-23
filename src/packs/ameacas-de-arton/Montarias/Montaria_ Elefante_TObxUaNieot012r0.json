@@ -4,42 +4,37 @@
   "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
   "effects": [
     {
-      "name": "Montaria: Elefante Iniciante",
-      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "name": "Elefante: ligar ao montar (qualquer nível)",
       "origin": "Item.TObxUaNieot012r0",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "1PRzsKjni5tifJwE",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.attributes.movement.walk.base",
           "mode": 5,
-          "value": "12"
+          "value": "12",
+          "priority": null
         }
       ],
-      "_id": "yZ5mYnDDdocEaVcl",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -48,16 +43,15 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!TObxUaNieot012r0.yZ5mYnDDdocEaVcl"
+      "_key": "!items.effects!TObxUaNieot012r0.1PRzsKjni5tifJwE"
     },
     {
-      "name": "Elefante Mestre: Você recebe +5 em testes de manobra para atropelar.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Elefante Mestre: +5 para atropelar",
       "origin": "Item.TObxUaNieot012r0",
       "tint": "#ffffff",
       "flags": {
@@ -78,15 +72,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "ry2LLNIj7S5HDBhb",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "roll",
@@ -95,9 +93,6 @@
           "priority": null
         }
       ],
-      "_id": "HWWW4G55Izp7qYct",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -106,12 +101,63 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!TObxUaNieot012r0.HWWW4G55Izp7qYct"
+      "_key": "!items.effects!TObxUaNieot012r0.ry2LLNIj7S5HDBhb"
+    },
+    {
+      "name": "Elefante Mestre: ataque extra contra a criatura atropelada (1 vez por rodada)",
+      "origin": "Item.TObxUaNieot012r0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "YQi7gXH89j2yeLfx",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!TObxUaNieot012r0.YQi7gXH89j2yeLfx"
     }
   ],
   "flags": {
@@ -129,7 +175,7 @@
     "source": "T20 - Ameaças de Arton (pág. 216)",
     "ativacao": {
       "execucao": "passive",
-      "custo": 1,
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""

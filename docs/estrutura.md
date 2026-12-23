@@ -46,7 +46,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Simples (1)
 - Origens (35)
 
-## Ameaças de Arton (`ameacas-de-arton`, 452 itens)
+## Ameaças de Arton (`ameacas-de-arton`, 453 itens)
 
 - Armadilhas e Perigos (48)
   - Armadilhas (19)
@@ -85,7 +85,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
   - Arcanas (5)
   - Divinas (1)
   - Universais (2)
-- Montarias (44)
+- Montarias (45)
   - Poderes de Montaria (4)
 - Parceiros (21)
 - Raças (234)

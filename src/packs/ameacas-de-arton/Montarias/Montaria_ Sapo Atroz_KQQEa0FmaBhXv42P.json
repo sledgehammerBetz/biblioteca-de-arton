@@ -4,47 +4,43 @@
   "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
   "effects": [
     {
-      "name": "Montaria: Sapo Atroz Iniciante",
-      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "name": "Sapo Atroz: ligar ao montar (qualquer nível)",
       "origin": "Item.KQQEa0FmaBhXv42P",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "Noni15be3XVnZTHi",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.attributes.movement.walk.base",
           "mode": 5,
-          "value": "9"
+          "value": "9",
+          "priority": null
         },
         {
           "key": "system.attributes.movement.swim.base",
           "mode": 5,
-          "value": "9"
+          "value": "9",
+          "priority": null
         }
       ],
-      "_id": "BbthZIyaID5qWDdF",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -53,16 +49,15 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!KQQEa0FmaBhXv42P.BbthZIyaID5qWDdF"
+      "_key": "!items.effects!KQQEa0FmaBhXv42P.Noni15be3XVnZTHi"
     },
     {
-      "name": "Sapo Atroz Iniciante: +5 em testes de Atletismo para saltar.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Sapo Atroz Iniciante ou Veterano: +5 em Atletismo para saltar",
       "origin": "Item.KQQEa0FmaBhXv42P",
       "tint": "#ffffff",
       "flags": {
@@ -83,15 +78,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "yToq8smrZtmX3RYY",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "roll",
@@ -100,9 +99,6 @@
           "priority": null
         }
       ],
-      "_id": "LmGkaKNMfeHzF4tF",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -111,16 +107,73 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!KQQEa0FmaBhXv42P.LmGkaKNMfeHzF4tF"
+      "_key": "!items.effects!KQQEa0FmaBhXv42P.yToq8smrZtmX3RYY"
     },
     {
-      "name": "Sapo Atroz Veterano: você recebe +2 em testes para derrubar e desarmar.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Sapo Atroz Mestre: +10 em Atletismo para saltar",
+      "origin": "Item.KQQEa0FmaBhXv42P",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": true,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Atletismo",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "dMpRayY9tfxWK4II",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "roll",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!KQQEa0FmaBhXv42P.dMpRayY9tfxWK4II"
+    },
+    {
+      "name": "Sapo Atroz Veterano: +2 para derrubar e desarmar",
       "origin": "Item.KQQEa0FmaBhXv42P",
       "tint": "#ffffff",
       "flags": {
@@ -141,15 +194,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "eMdOBx9ca6yOdmIy",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "roll",
@@ -158,9 +215,6 @@
           "priority": null
         }
       ],
-      "_id": "7Af8EpbDpdZnEefy",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -169,16 +223,15 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!KQQEa0FmaBhXv42P.7Af8EpbDpdZnEefy"
+      "_key": "!items.effects!KQQEa0FmaBhXv42P.eMdOBx9ca6yOdmIy"
     },
     {
-      "name": "Sapo Atroz Mestre: muda o bônus de Atletismo para +10.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Sapo Atroz Mestre: desarmar ou derrubar um alvo a até 3m (1 vez por rodada)",
       "origin": "Item.KQQEa0FmaBhXv42P",
       "tint": "#ffffff",
       "flags": {
@@ -193,32 +246,26 @@
           "equipment": false,
           "spell": false,
           "consumable": false,
-          "items": "Atletismo",
+          "items": "Luta",
           "aumenta": false,
-          "custo": ""
+          "custo": "1"
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "10",
-          "priority": null
-        }
-      ],
-      "_id": "BZOkTJTGl8x39Yir",
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "aVjSfw3uR8Hal8Dm",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -227,12 +274,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!KQQEa0FmaBhXv42P.BZOkTJTGl8x39Yir"
+      "_key": "!items.effects!KQQEa0FmaBhXv42P.aVjSfw3uR8Hal8Dm"
     }
   ],
   "flags": {
@@ -250,7 +297,7 @@
     "source": "T20 - Ameaças de Arton (pág. 36)",
     "ativacao": {
       "execucao": "passive",
-      "custo": 1,
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""

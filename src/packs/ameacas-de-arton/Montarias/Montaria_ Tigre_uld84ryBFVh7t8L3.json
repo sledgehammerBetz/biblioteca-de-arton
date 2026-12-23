@@ -4,100 +4,43 @@
   "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
   "effects": [
     {
-      "name": "Montaria: Tigre Iniciante",
-      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "name": "Tigre Iniciante ou Veterano (ligar ao montar)",
       "origin": "Item.uld84ryBFVh7t8L3",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
-        "startTime": null,
-        "combat": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "system.attributes.movement.walk.base",
-          "mode": 5,
-          "value": "12"
-        }
-      ],
-      "_id": "eoezCYwsDTcAqV12",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!uld84ryBFVh7t8L3.eoezCYwsDTcAqV12"
-    },
-    {
-      "name": "Tigre Iniciante: +5 em Iniciativa",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.uld84ryBFVh7t8L3",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Iniciativa",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "QrvZDLfW1Mxl9pq9",
+      "type": "base",
+      "system": {},
       "changes": [
         {
-          "key": "roll",
+          "key": "system.attributes.movement.walk.base",
+          "mode": 5,
+          "value": "12",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.inic.bonus",
           "mode": 2,
           "value": "5",
           "priority": null
         }
       ],
-      "_id": "kMn6Bh0JlS0Sc5GB",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -106,16 +49,68 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!uld84ryBFVh7t8L3.kMn6Bh0JlS0Sc5GB"
+      "_key": "!items.effects!uld84ryBFVh7t8L3.QrvZDLfW1Mxl9pq9"
     },
     {
-      "name": "Tigre Veterano: na primeira rodada de combate, você recebe +5 em testes de ataque e rolagens de dano com armas.",
-      "img": "icons/svg/upgrade.svg",
+      "name": "Tigre Mestre (ligar ao montar)",
+      "origin": "Item.uld84ryBFVh7t8L3",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "Z75GvfN3FHsd2dVL",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk.base",
+          "mode": 5,
+          "value": "15",
+          "priority": null
+        },
+        {
+          "key": "system.pericias.inic.bonus",
+          "mode": 2,
+          "value": "5",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!uld84ryBFVh7t8L3.Z75GvfN3FHsd2dVL"
+    },
+    {
+      "name": "Tigre Veterano: +5 no ataque e no dano (primeira rodada de combate)",
       "origin": "Item.uld84ryBFVh7t8L3",
       "tint": "#ffffff",
       "flags": {
@@ -136,15 +131,19 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
-        "rounds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "G985EqBSE5vTHnr4",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -159,9 +158,6 @@
           "priority": null
         }
       ],
-      "_id": "ew7kVCC0aOMjPMIm",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -170,64 +166,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!uld84ryBFVh7t8L3.ew7kVCC0aOMjPMIm"
-    },
-    {
-      "name": "Montaria: Tigre Mestre",
-      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
-      "origin": "Item.uld84ryBFVh7t8L3",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "system.attributes.movement.walk.base",
-          "mode": 5,
-          "value": "15"
-        }
-      ],
-      "_id": "gK7pmEOqKcWnC56Z",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "sort": 0,
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!uld84ryBFVh7t8L3.gK7pmEOqKcWnC56Z"
+      "_key": "!items.effects!uld84ryBFVh7t8L3.G985EqBSE5vTHnr4"
     }
   ],
   "flags": {

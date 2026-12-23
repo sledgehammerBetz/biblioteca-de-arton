@@ -4,42 +4,37 @@
   "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
   "effects": [
     {
-      "name": "Montaria: Cocatriz Real Iniciante",
-      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "name": "Cocatriz Real Iniciante ou Veterano (ligar ao montar)",
       "origin": "Item.4QoEUTBXhsL4oEAt",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "durationScene": false
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "qYNfZ6SvKs7UR0js",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.attributes.movement.walk.base",
           "mode": 5,
-          "value": "12"
+          "value": "12",
+          "priority": null
         }
       ],
-      "_id": "Eiloya92uFLQuUR6",
-      "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -48,24 +43,76 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!4QoEUTBXhsL4oEAt.Eiloya92uFLQuUR6"
+      "_key": "!items.effects!4QoEUTBXhsL4oEAt.qYNfZ6SvKs7UR0js"
     },
     {
-      "name": "Montaria: Cocatriz Real Mestre",
-      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "name": "Cocatriz Real Mestre (ligar ao montar)",
       "origin": "Item.4QoEUTBXhsL4oEAt",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
           "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "EVvU1KW8UXz3z49z",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.walk.base",
+          "mode": 5,
+          "value": "12",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.fly.base",
+          "mode": 5,
+          "value": "12",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4QoEUTBXhsL4oEAt.EVvU1KW8UXz3z49z"
+    },
+    {
+      "name": "Cocatriz Real Veterano: vítima fica lenta (Fort CD For evita; corpo a corpo, 1 vez por rodada)",
+      "origin": "Item.4QoEUTBXhsL4oEAt",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
           "durationScene": false,
           "self": false,
-          "attack": false,
+          "attack": true,
           "skill": false,
           "ability": false,
           "power": false,
@@ -78,20 +125,27 @@
         }
       },
       "duration": {
+        "rounds": null,
+        "seconds": null,
         "startTime": null,
-        "combat": null
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "system.attributes.movement.fly.base",
-          "mode": 5,
-          "value": "12"
-        }
-      ],
-      "_id": "hQQ7CPq9K9lbrVxQ",
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "OFWcRhrevULMhVEL",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "condicao",
+          "mode": 0,
+          "value": "lento",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": true,
       "statuses": [],
@@ -100,12 +154,12 @@
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!4QoEUTBXhsL4oEAt.hQQ7CPq9K9lbrVxQ"
+      "_key": "!items.effects!4QoEUTBXhsL4oEAt.OFWcRhrevULMhVEL"
     }
   ],
   "flags": {

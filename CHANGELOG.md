@@ -4,7 +4,16 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
-- **Ameaças de Arton, categoria 9, Familiares e parceiros (23/12)**: revisados os 10 familiares e os 22 parceiros.
+- **Ameaças de Arton, categoria 10, Montarias (23/12)**: revisadas as 37 montarias e os 4 poderes de montaria. Com isso termina a revisão do Ameaças de Arton.
+  - Nova: Montaria: Mamute (pág. 351), que faltava.
+  - Cada nível (Iniciante, Veterano, Mestre) virou um efeito completo: basta ligar o do seu nível ao montar. Antes alguns somavam entre si (Cavalo Glacial dava redução de frio 15 em vez de 10) e outros exigiam ligar dois ou três.
+  - Corrigido: Urso das Cavernas Mestre (RD 5, dava 3 sozinho), Warg (+2 em Furtividade, dava em Acrobacia; faltava o Ataque Furtivo), Tumarkhân (a carga não funcionava), Tuntram (+2 para atropelar não funcionava), Platan (o golpe de 2d6 é do Veterano), Corcel de Kally Mestre (faltavam os 18m em terra), Dai-Kabuto e Platan (erros de digitação).
+  - Danos próprios da montaria (Baleote, Corcel do Deserto, Dragão Jovem, Dromedário, Platan) saem do próprio item; antes somavam no seu ataque. Dragão Jovem tem a escolha da energia; Galhada (Fêmea), as três curas.
+  - Magias e poderes citados viraram links, e a redução de custo só aparece no poder certo.
+  - Páginas corrigidas: Leão (218), Rinoceronte Lanoso (219), Urso Panda (223) e Hippossauro (298).
+  - Dois Como Um e Resistência Montada ganharam automação.
+
+- **Ameaças de Arton, categoria 9, Familiares e parceiros (23/12)**: revisados os 10 familiares e os 21 parceiros.
   - Novos: os familiares Tentacute (pág. 195) e Papagaio Zumbi (pág. 253), que faltavam.
   - Familiares: todos diziam pág. 88; agora cada um tem a página certa. Stagh trazia o nome "Pakk" no texto. Terrier dava redução contra qualquer dano (agora só impacto), Estirge dava 1 PV temporário fixo (agora no botão), Aquin’ne não dava a natação sozinho e a CD do Dragão Filhote não funcionava.
   - Parceiros: Ko-kabuto somava +3 na Defesa (Iniciante e Mestre ligados juntos); Gambá dava o bônus em Investigação em vez de Iniciativa; a CD da Cocatriz e as opções do Verilêmur não funcionavam; o dano do Cão de Kally sai como fogo e o veneno do Elemental, como perda de vida.
