@@ -4,13 +4,106 @@
   "img": "icons/commodities/metal/ingot-hammered-silver.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\"><strong>Ativo de negócio.</strong> Marah é a Deusa do Amor - e é justamente isso que os lugares que levam seu nome oferecem (ou pelo menos o simulacro que pode ser comprado). Uma visita a um desses salões deixa qualquer aventureiro mais disposto para aventuras. Seu total de PM aumenta em +1 por patamar.</p><p style=\"text-align:justify\"><em>Ativo de negócio: veja as regras de negócios (Fim dos Tempos Arco 2, Apêndices).</em></p>",
+      "value": "<p style=\"text-align:justify\"><strong>Ativo de negócio.</strong> Marah é a Deusa do Amor — e é justamente isso que os lugares que levam seu nome oferecem (ou pelo menos o simulacro que pode ser comprado). Uma visita a um desses salões deixa qualquer aventureiro mais disposto para aventuras. Seu total de PM aumenta em +1 por patamar.</p><p style=\"text-align:justify\"><em>Ativo de negócio: veja as regras de negócios (Fim dos Tempos Arco 2, Apêndices).</em></p><p style=\"text-align:justify\"><em>Efeitos desligados: ligue na ficha de quem participa do negócio. Com o módulo T20 Toolkit, que tem negócios próprios, deixe desligados para não somar em dobro.</em></p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "Fim dos Tempos Arco 2 (pág. 312)"
+    "source": "Fim dos Tempos Arco 2 (pág. 312)",
+    "ativacao": {
+      "execucao": "",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Salão de Marah: +1 PM por patamar",
+      "origin": "Item.edABqOmcrg68ugyF",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/metal/ingot-hammered-silver.webp",
+      "_id": "mK3spZrMw22OcJBr",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pm.bonus.total",
+          "mode": 2,
+          "value": "@patamar",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!edABqOmcrg68ugyF.mK3spZrMw22OcJBr"
+    }
+  ],
   "folder": "fOzG7HFmIGzeSAg9",
   "sort": 0,
   "flags": {},

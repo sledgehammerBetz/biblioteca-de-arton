@@ -1,0 +1,131 @@
+{
+  "name": "Moira (Parceira)",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Cada parceiro pode ajudar apenas um personagem por vez. No início do seu turno, você pode gastar uma ação de movimento para passar um parceiro para outro personagem em alcance curto até o fim da cena.</p><p style=\"text-align:justify\">Soldada do Forte Cabeça-de-Martelo, a caminho de se tornar paladina de Khalmyr.</p><p style=\"text-align:justify\"><strong>Guardiã iniciante.</strong> Você recebe +2 na Defesa.</p><p style=\"text-align:justify\"><strong>Especial.</strong> Uma vez durante o combate, num momento de crise, Moira cura 1d8+1 PV seus, sem deixar de fornecer o bônus na Defesa. <em>O livro sugere que o mestre não conte isso ao jogador.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Fim dos Tempos Arco 1 (pág. 153)",
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "ativacao": {
+      "execucao": "free",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [
+      {
+        "name": "Cura (uma vez por combate)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d8+1",
+            "curapv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "effects": [
+    {
+      "name": "Moira: +2 na Defesa",
+      "origin": "Item.ftParcMoira00000",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/parceiros.webp",
+      "_id": "Hw7JTB5DveqQb9er",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ftParcMoira00000.Hw7JTB5DveqQb9er"
+    }
+  ],
+  "folder": "BBi1Y6OBznsSAhKT",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ftParcMoira00000",
+  "_key": "!items!ftParcMoira00000"
+}

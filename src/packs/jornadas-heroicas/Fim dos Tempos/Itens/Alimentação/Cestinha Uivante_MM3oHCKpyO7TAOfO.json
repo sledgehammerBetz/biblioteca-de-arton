@@ -4,16 +4,123 @@
   "img": "icons/consumables/grains/bread-loaf-boule-tan.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Outra criação do Castelo do Sabor: um creme gelado muito doce, servido em uma cesta comestível. Não pergunte como o restaurante mantém a substância gelada, você não quer saber. Muitos valkarianos que já provaram a Cestinha Uivante dizem que é a melhor coisa que já experimentaram. Concede 2 PM temporários que duram por um dia.</p><p style=\"text-align:justify\"><em>Prato do Castelo do Sabor. Quem come lá mais de três vezes fica viciado: −2 PM por dia sem comer no Castelo (veja a aventura).</em></p>",
+      "value": "<p style=\"text-align:justify\">Outra criação do Castelo do Sabor: um creme gelado muito doce, servido em uma cesta comestível. Não pergunte como o restaurante mantém a substância gelada, você não quer saber. Muitos valkarianos que já provaram a Cestinha Uivante dizem que é a melhor coisa que já experimentaram. Concede 2 PM temporários que duram por um dia.</p><p style=\"text-align:justify\"><em>Prato do Castelo do Sabor. Quem come lá mais de três vezes fica viciado: –2 PM por dia sem comer no Castelo (veja a aventura).</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Fim dos Tempos Arco 2 (pág. 43)",
     "tipo": "food",
     "preco": 0,
-    "espacos": 0.5
+    "espacos": 0.5,
+    "ativacao": {
+      "execucao": "action",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [
+      {
+        "name": "PM temporários (um dia)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "2",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Viciado: –2 PM (por dia sem comer no Castelo)",
+      "origin": "Item.MM3oHCKpyO7TAOfO",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/grains/bread-loaf-boule-tan.webp",
+      "_id": "a94orZ0TIA8NmciG",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pm.bonus.total",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!MM3oHCKpyO7TAOfO.a94orZ0TIA8NmciG"
+    }
+  ],
   "folder": "jeatn5L7xtQgwq8x",
   "sort": 0,
   "flags": {},

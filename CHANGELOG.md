@@ -4,6 +4,21 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Fim dos Tempos (Arcos 1 e 2), todas as categorias (23/12)**: revisão das 150 fichas da pasta `Fim dos Tempos` (pack `jornadas-heroicas`), dos 8 poderes do Cavaleiro da Redenção (pack `distincoes`) e 57 itens novos.
+  - Atividades em Valkaria: 56 das 66 agora aplicam sozinhas os bônus em perícias, atributos, deslocamento e CD, com rolagem dos PV e PM temporários. O efeito vale enquanto a atividade estiver na ficha; apague-a no fim da aventura. As outras 10 dão magias, poderes ou imunidades e ficam só no texto. Página da Corrida corrigida (76).
+  - Atividades em Vectora: rolagem de atributo (Cirurgia e Turismo Planar), recuperação da estadia luxuosa e opção do Passeio de Balão.
+  - Bebidas anãs e pratos do Castelo do Sabor: botão no chat para cada benefício, teste contra embriaguez e o –2 PM de quem está viciado.
+  - Metal Arco-Íris: o +5 contra a Tormenta valia sempre, contra tudo; agora é opção ao usar. Rolagem do elemento e +6 contra corrompidos.
+  - Ativos de negócio: 24 dos 45 com efeito ou opção. Os efeitos vêm desligados: com o módulo T20 Toolkit, que tem negócios próprios, deixe-os assim para não somar em dobro. Saíram textos do rodapé e das regras gerais que tinham entrado na Creche e na Torre Arcana.
+  - Parceiros: Carregador com a carga de cada nível, Paollus com o Ataque Furtivo +2d6, Vyrda com o +1d8, Batatino ligado à magia Controlar Plantas.
+  - Cavaleiro da Redenção: rolagem de Provocação Flamejante com o aumento por PM, usos por rodada de Conceder Segunda Chance, botões de Compartilhar Defesa. Os poderes usavam uma etiqueta comum a outras distinções; agora têm a própria, para a contagem sair certa.
+  - Novos, itens: Copo de Ar, Truque na Mágica, Ensopado de Rabo de Lagarto e Olho de Sapo, Bebida do Mungo Joe e os 19 chapéus dos anões rivais (pasta nova `Itens/Chapéus`).
+  - Novos, veículos e montaria: Carroça de Lagarto Interno, Foguete Goblin, Ornitóptero Goblin, Montaria: Serpe Mal Domada.
+  - Novos, poderes concedidos: Palavra de Drelene, Procrastinação Criativa. Bênçãos: Capela de Marah, Noite no Cemitério Errante.
+  - Novos, armadilhas: Teto Esmagador, Fosso Triplo, Sala Alagada, Símbolo da Cegueira e Surdez, Tesouro Infinito. Perigos complexos: Briga de Taverna (Calliko), Bombardeio ao Forte, Horda de Zumbis da Tormenta.
+  - Novos, parceiros: Annabel, Arlo, Bartram, Belinda, Cletus, Dona Erneshia, Edwina, Elmer, Fermond, Grena, Gronko, Lena, Lorelei, Mabel, Moira, Morgan, Nada Mais que a Verdade, Quimby.
+  - Ficaram de fora os NPCs que o livro só chama de "parceiro" de um tipo do livro básico (Abner, Astelle, Doran, Gaspar, Haran, Isabrine, Jansel, Jonid, Mortimer, Nadine, Nathanael, Raguria, Ritanna, Salisha, Tarik, Vadrinne, Zagar e outros), as passagens de catapulta e teletransporte, e o que já está em outros packs (Ignis, Kiki, Rexthor, Vigilante Mascarado).
+
 - **Guerra Artoniana, todas as categorias (23/12)**: revisão das 44 fichas da pasta `Guerra Artoniana` (pack `jornadas-heroicas`) e 17 itens novos.
   - Armas (Artefato de Cross, Carthalkan, Zakharin, Doutrinadora, Lâmina de Sangue, Violência, Ódio, Arco Élfico): bônus que valiam para todas as armas do personagem agora são da própria arma. Dano, margem e multiplicador já contam adamante, mitral e maciça; encantos com custo estão nas opções ao usar. O bônus de Carthalkan contra a margem estava invertido e a Zakharin causava +2d8 em vez de +4d8 contra finntroll.
   - Muralha com Defesa +11, penalidade –4, RD 5 e +1 em resistência. Armadura do Cavaleiro Morto era um "tesouro" e virou armadura de verdade (Defesa +13, penalidade –6).

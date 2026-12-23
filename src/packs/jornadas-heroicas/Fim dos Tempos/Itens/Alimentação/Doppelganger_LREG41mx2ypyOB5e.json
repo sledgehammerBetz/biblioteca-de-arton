@@ -4,16 +4,156 @@
   "img": "icons/consumables/grains/bread-loaf-boule-tan.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Um sanduíche com dois pedaços de carne de procedência duvidosa, além de cebola, pepino em conserva, alface e o Molho do Castelo. Recebe o nome porque é um sanduíche \"duplo\". A sensação de estar empanturrado concede RD 1 por um dia.</p><p style=\"text-align:justify\"><em>Prato do Castelo do Sabor. Quem come lá mais de três vezes fica viciado: −2 PM por dia sem comer no Castelo (veja a aventura).</em></p>",
+      "value": "<p style=\"text-align:justify\">Um sanduíche com dois pedaços de carne de procedência duvidosa, além de cebola, pepino em conserva, alface e o Molho do Castelo. Recebe o nome porque é um sanduíche \"duplo\". A sensação de estar empanturrado concede RD 1 por um dia.</p><p style=\"text-align:justify\"><em>Prato do Castelo do Sabor. Quem come lá mais de três vezes fica viciado: –2 PM por dia sem comer no Castelo (veja a aventura).</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Fim dos Tempos Arco 2 (pág. 43)",
     "tipo": "food",
     "preco": 0,
-    "espacos": 0.5
+    "espacos": 0.5,
+    "ativacao": {
+      "execucao": "action",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Doppelganger: redução de dano 1 (um dia)",
+      "origin": "Item.LREG41mx2ypyOB5e",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/grains/bread-loaf-boule-tan.webp",
+      "_id": "yK9flXk1zOMfz1H0",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.dano.bonus",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LREG41mx2ypyOB5e.yK9flXk1zOMfz1H0"
+    },
+    {
+      "name": "Viciado: –2 PM (por dia sem comer no Castelo)",
+      "origin": "Item.LREG41mx2ypyOB5e",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/grains/bread-loaf-boule-tan.webp",
+      "_id": "wymlRBycKZfOM52g",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.pm.bonus.total",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LREG41mx2ypyOB5e.wymlRBycKZfOM52g"
+    }
+  ],
   "folder": "jeatn5L7xtQgwq8x",
   "sort": 0,
   "flags": {},

@@ -4,16 +4,115 @@
   "img": "icons/consumables/drinks/wine-amphora-clay-gray.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Apesar do nome simples, esta é uma bebida muito prestigiosa em Doherimm, e raramente é encontrada na superfície. Fornece +1 em Força, mas reduz o deslocamento em -3m. <em>CD 20.</em></p><p style=\"text-align:justify\"><em>Bebida anã (regras de bebidas do Heróis de Arton): benefício dura 1 dia; ao beber, teste de Fortitude contra a CD indicada para não ficar embriagado.</em></p>",
+      "value": "<p style=\"text-align:justify\">Apesar do nome simples, esta é uma bebida muito prestigiosa em Doherimm, e raramente é encontrada na superfície. Fornece +1 em Força, mas reduz o deslocamento em 3m. <em>CD 20.</em></p><p style=\"text-align:justify\"><em>Bebida anã (regras de bebidas do Heróis de Arton): benefício dura 1 dia; ao beber, teste de Fortitude contra a CD indicada para não ficar embriagado.</em></p>",
       "chat": "",
       "unidentified": ""
     },
     "source": "Fim dos Tempos Arco 2 (pág. 169)",
     "tipo": "food",
     "preco": 60,
-    "espacos": 0.5
+    "espacos": 0.5,
+    "ativacao": {
+      "execucao": "action",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "Fortitude CD 20 evita ficar embriagado",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "rolls": [],
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Cerveja do Escavador: +1 em Força, deslocamento –3m (um dia)",
+      "origin": "Item.bbDSk7Iz9lOX9f3W",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/consumables/drinks/wine-amphora-clay-gray.webp",
+      "_id": "m4cFMrPwtlXMzqkI",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.atributos.for.bonus",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        },
+        {
+          "key": "system.attributes.movement.walk.bonus",
+          "mode": 2,
+          "value": "-3",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!bbDSk7Iz9lOX9f3W.m4cFMrPwtlXMzqkI"
+    }
+  ],
   "folder": "jeatn5L7xtQgwq8x",
   "sort": 0,
   "flags": {},

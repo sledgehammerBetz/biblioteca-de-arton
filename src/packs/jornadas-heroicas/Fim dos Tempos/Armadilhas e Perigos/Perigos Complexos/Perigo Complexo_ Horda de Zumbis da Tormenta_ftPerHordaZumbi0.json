@@ -1,0 +1,213 @@
+{
+  "name": "Perigo Complexo: Horda de Zumbis da Tormenta",
+  "type": "poder",
+  "img": "icons/magic/death/hand-dirt-undead-zombie.webp",
+  "effects": [
+    {
+      "name": "Insanidade da Tormenta: –2 em testes (1 rodada)",
+      "origin": "Item.ftPerHordaZumbi0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/death/hand-dirt-undead-zombie.webp",
+      "_id": "zUazTVaXM3v1VFXg",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.modificadores.pericias.geral",
+          "mode": 2,
+          "value": "-2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ftPerHordaZumbi0.zUazTVaXM3v1VFXg"
+    },
+    {
+      "name": "Agarrado",
+      "origin": "Item.ftPerHordaZumbi0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/agarrado.svg",
+      "_id": "P0jHebnWHYZTTH7Y",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "agarrado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ftPerHordaZumbi0.P0jHebnWHYZTTH7Y"
+    }
+  ],
+  "folder": "ftPastaPerigosCo",
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\"><strong>O livro não informa o ND.</strong> Uma massa de zumbis lefeu avança sobre os defensores.</p><p style=\"text-align:justify\"><strong>Objetivo.</strong> Causar 400 pontos de dano à horda.</p><p style=\"text-align:justify\"><strong>Efeito.</strong> No início de seu turno, cada personagem faz um teste de Fortitude ou Vontade (CD 25). Se falhar, perde 2 PM ou, à sua escolha, um parceiro aleatório é ferido, sai da cena e tem 50% de chance de morrer. Sem PM, perde o parceiro automaticamente. Em cada ação em que falha, o personagem sofre 2d8+4 pontos de dano de corte ou perfuração.</p><p style=\"text-align:justify\"><strong>Ação da horda (1d4 por rodada).</strong> 1, <em>Insanidade da Tormenta</em>: todos sofrem –2 em testes na rodada (Vontade CD 25 evita). 2, <em>Enxame de Braços</em>: um defensor aleatório sofre 2d8+4 de impacto e fica agarrado (Fortitude ou Luta CD 25 reduz à metade e evita a condição; repete o teste gastando a ação). 3, <em>Catapulta de Vísceras</em>: todos fazem um teste de Guerra ou Reflexos (CD 25), com os efeitos do teste do início do turno. 4, <em>Perseguir Parceiro</em>: um personagem aleatório faz um teste de Luta, Pontaria ou Reflexos (CD 25) para evitar que um parceiro seja ferido; se falhar por 5 ou mais, o parceiro é arrastado e morre no fim da rodada, a menos que alguém gaste a ação para salvá-lo. Se morrer, cada personagem perde 1 PM.</p><p style=\"text-align:justify\">A horda é imune a acertos críticos, ácido, cansaço, eletricidade, fogo, frio, luz, metabolismo, metamorfose, paralisia, trevas e veneno.</p><ul><li><strong>Ativar Defesa</strong> (Guerra ou Ofício [engenhoqueiro] CD 20): causa o dano da defesa. Contornar uma imunidade com uma boa ideia muda a CD para 25.</li><li><strong>Atacar</strong> (CD 25): uma ação agredir normal, com todos os seus ataques. Só sofre o dano por falha uma vez por rodada.</li><li><strong>Coordenar Defensores</strong> (Diplomacia, Guerra ou Vontade CD 10): conta como ajuda nos testes de Fortitude ou Vontade de todos na próxima rodada.</li><li><strong>Esconder-se</strong> (sem teste): falha automaticamente no teste do início da rodada; um parceiro é ferido, mas você não perde PM.</li><li><strong>Usar Habilidade ou Item</strong> (variável, CD 25): usa algo que cause dano. A horda tem +10 em testes de resistência; dano em área aumenta em 50%.</li></ul><p style=\"text-align:justify\"><em>Perigos complexos são uma cena por si só: cada personagem escolhe uma ação por rodada e faz o teste indicado, acumulando sucessos até cumprir o objetivo (ou sofrer as consequências).</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Fim dos Tempos Arco 1 (pág. 162)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "pericia": "vont",
+      "atributo": "",
+      "bonus": 0,
+      "txt": "Fortitude ou Vontade CD 25 evita"
+    },
+    "rolls": [
+      {
+        "name": "Ação da horda",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Falhou em uma ação",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "2d8+4",
+            "corte",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Enxame de Braços",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "2d8+4",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Parceiro ferido (50 ou menos: morre)",
+        "key": "formula3",
+        "type": "formula",
+        "parts": [
+          [
+            "1d100",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "tipo": "ability",
+    "subtipo": "Perigo Complexo",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_id": "ftPerHordaZumbi0",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!ftPerHordaZumbi0"
+}

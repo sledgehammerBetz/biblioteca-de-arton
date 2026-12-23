@@ -1,0 +1,131 @@
+{
+  "name": "Montaria: Serpe Mal Domada",
+  "type": "poder",
+  "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Parceiro montaria veterano. Fornece deslocamento de voo 18m e permite transportar uma criatura Média ou menor adicional.</p><p style=\"text-align:justify\">A serpe não foi bem domada: quando monta nela, você deve passar em um teste de Adestramento (CD 20). Se falhar, perde 1 rodada controlando a criatura.</p><p style=\"text-align:justify\"><em>Preço: T$ 2.500.</em></p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Fim dos Tempos Arco 2 (pág. 133)",
+    "tipo": "geral",
+    "subtipo": "Montaria",
+    "ativacao": {
+      "execucao": "free",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "rolls": [
+      {
+        "name": "Adestramento (CD 20) para montar",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.ades.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
+    "duracao": {
+      "value": 0,
+      "units": "",
+      "special": ""
+    },
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "none",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    },
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "effects": [
+    {
+      "name": "Serpe Mal Domada: voo 18m",
+      "origin": "Item.ftMontSerpeMal00",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/sela.webp",
+      "_id": "9LrrFIgMHxmtsxCX",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.fly.base",
+          "mode": 5,
+          "value": "18",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!ftMontSerpeMal00.9LrrFIgMHxmtsxCX"
+    }
+  ],
+  "folder": "ftPastaMontarias",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "ftMontSerpeMal00",
+  "_key": "!items!ftMontSerpeMal00"
+}
