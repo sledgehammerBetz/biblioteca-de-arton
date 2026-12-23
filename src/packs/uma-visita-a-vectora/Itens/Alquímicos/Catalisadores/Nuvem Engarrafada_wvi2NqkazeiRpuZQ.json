@@ -4,37 +4,29 @@
   "img": "systems/tormenta20/icons/itens/gerais/baga-de-fogo.webp",
   "effects": [
     {
-      "name": "Nuvem Engarrafada: voo 12m (1d4 rodadas)",
+      "name": "Nuvem Engarrafada: voo 12m (apague ao fim das rodadas)",
       "origin": "Item.wvi2NqkazeiRpuZQ",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": true,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
+          "onuse": false,
+          "durationScene": false
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
-      "disabled": true,
-      "_id": "GrFRUimGzdZih5cF",
+      "disabled": false,
+      "img": "systems/tormenta20/icons/itens/gerais/baga-de-fogo.webp",
+      "_id": "j0PKMlKaHKUY4dHn",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.attributes.movement.fly.base",
@@ -46,20 +38,17 @@
       "description": "",
       "transfer": false,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!wvi2NqkazeiRpuZQ.GrFRUimGzdZih5cF"
+      "_key": "!items.effects!wvi2NqkazeiRpuZQ.j0PKMlKaHKUY4dHn"
     }
   ],
   "flags": {},
@@ -124,7 +113,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Rodadas de voo",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "alchemy",
     "uses": {
       "autoDestroy": false
@@ -145,7 +148,9 @@
       "encanto3": ""
     },
     "melhorias": {},
-    "encantos": {}
+    "encantos": {},
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": null,

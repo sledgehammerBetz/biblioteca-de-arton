@@ -1,0 +1,83 @@
+{
+  "name": "Teletransporte (transporte)",
+  "type": "tesouro",
+  "img": "systems/tormenta20/icons/itens/gerais/veleiro.webp",
+  "system": {
+    "description": {
+      "value": "<p style=\"text-align:justify\">Leva você até Vectora de forma instantânea e segura. Se não for treinado em Misticismo, faça um teste de Fortitude (CD 20). Se falhar, você fica fatigado por um dia.</p><p style=\"text-align:justify\">Serviço, T$ 300 por pessoa.</p>",
+      "chat": "",
+      "unidentified": ""
+    },
+    "source": "Uma Visita a Vectora (pág. 7)",
+    "preco": 300,
+    "espacos": 0,
+    "rolls": [
+      {
+        "name": "Fortitude (CD 20)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.fort.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ]
+  },
+  "effects": [
+    {
+      "name": "Fatigado",
+      "origin": "Item.vecTeletranspor1",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/fatigado.svg",
+      "_id": "W2RihZ6jDpXdTeCw",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "fatigado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vecTeletranspor1.W2RihZ6jDpXdTeCw"
+    }
+  ],
+  "folder": "bWnYek6bA2ZT0Cva",
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_id": "vecTeletranspor1",
+  "_key": "!items!vecTeletranspor1"
+}

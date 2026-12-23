@@ -2,7 +2,59 @@
   "name": "Cabelo de Fada",
   "type": "consumivel",
   "img": "systems/tormenta20/icons/itens/gerais/baga-de-fogo.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Cabelo de Fada: –1 PM (role 1d4 no item e aumente até o resultado)",
+      "origin": "Item.CtVjhfRpQyFPPRWz",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": true,
+          "items": "",
+          "aumenta": true,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/itens/gerais/baga-de-fogo.webp",
+      "_id": "MnYjy29pTowOV06u",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!CtVjhfRpQyFPPRWz.MnYjy29pTowOV06u"
+    }
+  ],
   "flags": {},
   "system": {
     "description": {
@@ -65,7 +117,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Redução do custo em PM",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d4",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "alchemy",
     "uses": {
       "autoDestroy": false
@@ -86,7 +152,9 @@
       "encanto3": ""
     },
     "melhorias": {},
-    "encantos": {}
+    "encantos": {},
+    "rolltags": [],
+    "automationtags": []
   },
   "_stats": {
     "compendiumSource": null,

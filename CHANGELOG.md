@@ -4,6 +4,15 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Uma Visita a Vectora, revisão completa (23/12)**: os 55 itens do pack `uma-visita-a-vectora` foram conferidos com o livro.
+  - Parceiros: um efeito por nível no Glop de Guarda e no Mecanosservo Guardião, opções no teste para a Coruja Conselheira e o Mecanosservo Ajudante.
+  - Alquímicos e catalisadores: CD, ação, alcance e rolagens; Pó de Estrela Cadente e Mapa Planar agora aumentam +1 por dado de verdade; Cabelo de Fada e Fragmento de Mana Condensada reduzem os PM da magia.
+  - Melhorias: Bênção da Guerra e Eletrificada têm a opção de bônus no ataque e no dano.
+  - Serviços: rolagens (Noite de Wyrt, Clarividência, Rito da Troca Vital, Guia Urbano, Consulta na Biblioteca das Respostas e outros) e opções no teste; Noite de Wyrt tinha texto de outros dois lugares do livro no fim; Tratamento Monstruoso tem um efeito para cada benefício.
+  - Páginas corrigidas em 10 itens.
+  - Itens novos: Leitura na Ampulheta, Poção Batizada, Goblins Aeronautas (transporte), Carona Alada (transporte) e Teletransporte (transporte).
+- **Deuses de Arton, correção (23/12)**: 36 poderes (Dádivas, Autoridades Eclesiásticas, Mensagem de Paz e Herança de Drash) mostravam por engano "Fortitude CD 20 evita a contaminação", e 3 tesouros estavam marcados como doença. Erro da revisão de hoje, corrigido.
+
 - **Bestiário de Arton, itens e materiais (23/12)**: os 8 itens do pack `bestiario-de-arton` foram conferidos com o livro.
   - Corrigidos: redução de dano da Carapaça de Ankthyr e do Amuleto de Neruíte (não funcionava); Mel de Abelha-Grifo aumentava o total de PM, mas o livro aumenta o limite de PM por uso (agora é um lembrete no botão do chat).
   - Língua Amaldiçoada ganhou a opção de –2 PM em Rogar Maldição; Veneno Ósseo rola a perda de PV; Cera de Abelha-Grifo tem efeito para ignorar a penalidade de armadura em Furtividade; Penas de Fênix têm link para Dom da Ressurreição.
