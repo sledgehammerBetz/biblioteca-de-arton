@@ -9,7 +9,7 @@
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 252)",
+    "source": "T20 - Heróis de Arton (pág. 255)",
     "ativacao": {
       "execucao": "action",
       "custo": 3,
@@ -46,9 +46,23 @@
       "pericia": "",
       "atributo": "",
       "bonus": 0,
-      "txt": ""
+      "txt": "Reflexos evita"
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Dano (poção de 1º círculo)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "2d6",
+            "essencia",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "arc",
     "circulo": "2",
     "preparada": false,
@@ -65,7 +79,7 @@
   },
   "effects": [
     {
-      "name": "você pode determinar uma palavra-chave que, pronunciada por\nqualquer pessoa em alcance curto, faz a poção explodir. Requer 3° círculo.",
+      "name": "você pode determinar uma palavra-chave que, pronunciada por qualquer pessoa em alcance curto, faz a poção explodir. Requer 3° círculo.",
       "origin": "Item.QPWmB7v5x3jmRiTk",
       "tint": "#ffffff",
       "flags": {
@@ -161,7 +175,7 @@
         },
         {
           "key": "alvo",
-          "mode": 2,
+          "mode": 5,
           "value": "área (esfera com 9m de raio)",
           "priority": 0
         }
@@ -182,6 +196,64 @@
         "exportSource": null
       },
       "_key": "!items.effects!QPWmB7v5x3jmRiTk.pzFiUzWhTVDC17F1"
+    },
+    {
+      "name": "+2d6 de dano (clique 1 vez por círculo da magia da poção acima do 1º)",
+      "origin": "Item.QPWmB7v5x3jmRiTk",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/acid/projectile-smoke-glowing.webp",
+      "_id": "gvgQYnrCMmXG5ibx",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "2d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!QPWmB7v5x3jmRiTk.gvgQYnrCMmXG5ibx"
     }
   ],
   "sort": 900000,

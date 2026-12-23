@@ -9,7 +9,7 @@
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 252)",
+    "source": "T20 - Heróis de Arton (pág. 253)",
     "ativacao": {
       "execucao": "move",
       "custo": 1,
@@ -50,22 +50,12 @@
     },
     "rolls": [
       {
-        "name": "Identificar Criatura",
-        "key": "ataque0",
-        "type": "ataque",
+        "name": "Misticismo (identificar criatura)",
+        "key": "formula0",
+        "type": "formula",
         "parts": [
           [
-            "1d20",
-            "",
-            ""
-          ],
-          [
-            "mist",
-            "",
-            ""
-          ],
-          [
-            "10",
+            "1d20 + @pericias.mist.value + 10",
             "",
             ""
           ]
@@ -183,7 +173,14 @@
       "_id": "P06TDeBZvxepdier",
       "type": "base",
       "system": {},
-      "changes": [],
+      "changes": [
+        {
+          "key": "efeito",
+          "mode": 0,
+          "value": "Descobrir Fraqueza: ignora 10 de RD",
+          "priority": null
+        }
+      ],
       "description": "",
       "transfer": false,
       "statuses": [],
@@ -238,10 +235,10 @@
       "system": {},
       "changes": [
         {
-          "key": "system.modificadores.pericias.resistencia",
+          "key": "system.modificadores.pericias.geral",
           "mode": 2,
           "value": "2",
-          "priority": 0
+          "priority": null
         }
       ],
       "description": "",
@@ -287,7 +284,7 @@
       "system": {},
       "changes": [
         {
-          "key": "system.modificadores.pericias.resistencia",
+          "key": "system.modificadores.pericias.geral",
           "mode": 2,
           "value": "0",
           "priority": null
@@ -309,6 +306,64 @@
         "exportSource": null
       },
       "_key": "!items.effects!oCLi1ksAvXk7Dvae.zOwbp7J4xcLNLaWf"
+    },
+    {
+      "name": "Descobrir Fraqueza: ignora 10 de RD",
+      "origin": "Item.oCLi1ksAvXk7Dvae",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": true,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/symbols/question-stone-yellow.webp",
+      "_id": "zSRtiPMaPOhQ47bU",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "ignoraRD",
+          "mode": 2,
+          "value": "10",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!oCLi1ksAvXk7Dvae.zSRtiPMaPOhQ47bU"
     }
   ],
   "sort": 700000,

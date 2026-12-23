@@ -5,11 +5,11 @@
   "img": "icons/skills/melee/maneuver-sword-katana-yellow.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align: justify;\">Esta magia energiza a fonte de energia de um golem ou outro construto, sobrecarregando-a temporariamente. O alvo recebe +5 em Atletismo e Luta, mas perde 1d4 pontos de vida no fim de cada turno em que execu- tar uma ação padrão.</p>",
+      "value": "<p style=\"text-align: justify;\">Esta magia energiza a fonte de energia de um golem ou outro construto, sobrecarregando-a temporariamente. O alvo recebe +5 em Atletismo e Luta, mas perde 1d4 pontos de vida no fim de cada turno em que executar uma ação padrão.</p>",
       "chat": "",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 252)",
+    "source": "T20 - Heróis de Arton (pág. 254)",
     "ativacao": {
       "execucao": "action",
       "custo": 3,
@@ -48,7 +48,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Perda de vida (fim do turno com ação padrão)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d4",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "arc",
     "circulo": "2",
     "preparada": false,
@@ -120,7 +134,7 @@
       "_key": "!items.effects!WDMuOVSsZdLwWazI.QIrLsJ1eBAn8hOSk"
     },
     {
-      "name": "além do normal, os ataques corpo a corpo do alvo causam +1d6\npontos de dano.",
+      "name": "além do normal, os ataques corpo a corpo do alvo causam +1d6 pontos de dano.",
       "origin": "Item.WDMuOVSsZdLwWazI",
       "tint": "#ffffff",
       "flags": {

@@ -5,10 +5,10 @@
   "img": "icons/magic/perception/eye-tendrils-web-purple.webp",
   "system": {
     "description": {
-      "value": "<p style=\"text-align:justify\">Esta magia torna a aparência do alvo desinteressante, como se ele fosse parte da paisagem, algo perdido na bagunça ou mais um na multidão. O alvo não se torna invisível, ainda é percebido como uma criatura ou objeto; o encantamento apenas desvia a atenção dos observadores para outras pessoas ou elementos ao redor. Testes de Investigação e Percepção contra o alvo sofrem uma penalidade de –10.</p><p style=\"text-align:justify\">Em combate, enquanto Discrição estiver ativa, todos os inimigos que iniciarem seus turnos a até 9m do alvo devem fazer um teste de Vontade. Se falharem, qualquer ação hostil que realizarem ignora a criatura. Esta magia se dissipa se você causar dano a qualquer criatura.</p><p><em>Nota: Apesar do alcance está como pessoal, o alcance dessa magia pode ser \"pessoal ou toque\", mas como não temo como por deste jeito, deixamos avisado.</em></p>",
+      "value": "<p style=\"text-align:justify\">Esta magia torna a aparência do alvo desinteressante, como se ele fosse parte da paisagem, algo perdido na bagunça ou mais um na multidão. O alvo não se torna invisível, ainda é percebido como uma criatura ou objeto; o encantamento apenas desvia a atenção dos observadores para outras pessoas ou elementos ao redor. Testes de Investigação e Percepção contra o alvo sofrem uma penalidade de –10.</p><p style=\"text-align:justify\">Em combate, enquanto Discrição estiver ativa, todos os inimigos que iniciarem seus turnos a até 9m do alvo devem fazer um teste de Vontade. Se falharem, qualquer ação hostil que realizarem ignora a criatura. Esta magia se dissipa se você causar dano a qualquer criatura.</p>",
       "unidentified": ""
     },
-    "source": "T20 - Heróis de Arton (pág. 252)",
+    "source": "T20 - Heróis de Arton (pág. 253)",
     "ativacao": {
       "execucao": "action",
       "custo": 1,
@@ -64,7 +64,7 @@
   },
   "effects": [
     {
-      "name": "Discrição",
+      "name": "Discrição (observadores): penalidade para achar o alvo",
       "origin": "Item.CSY9xkgnWlwjm32K",
       "tint": "#ffffff",
       "flags": {
@@ -211,10 +211,16 @@
       "system": {},
       "changes": [
         {
-          "key": "roll",
+          "key": "system.pericias.inve.bonus",
           "mode": 2,
           "value": "-5",
-          "priority": 0
+          "priority": null
+        },
+        {
+          "key": "system.pericias.perc.bonus",
+          "mode": 2,
+          "value": "-5",
+          "priority": null
         }
       ],
       "description": "",
@@ -282,6 +288,70 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!AP7yU6T9QmpE6gSd.hGeoJY1O4MgWvt8E"
+    },
+    {
+      "name": "alcance toque, alvo 1 objeto",
+      "origin": "Item.AP7yU6T9QmpE6gSd",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/perception/eye-tendrils-web-purple.webp",
+      "_id": "Whdo9ZUrhQqoBgfc",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "alcance",
+          "mode": 5,
+          "value": "toque",
+          "priority": null
+        },
+        {
+          "key": "alvo",
+          "mode": 5,
+          "value": "1 objeto",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!AP7yU6T9QmpE6gSd.Whdo9ZUrhQqoBgfc"
     }
   ],
   "flags": {},
