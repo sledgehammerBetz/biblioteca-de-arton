@@ -122,11 +122,13 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Voracis (4)
     - Yidishan (4)
 
-## Atlas de Arton (`atlas-de-arton`, 78 itens)
+## Atlas de Arton (`atlas-de-arton`, 89 itens)
 
-- Itens Regionais (11)
+- Itens Regionais (20)
   - Alimentação (4)
 - Origens Regionais (67)
+- Perigos (1)
+- Poderes Gerais (1)
 
 ## Bestiário de Arton (`bestiario-de-arton`, 81 itens)
 
