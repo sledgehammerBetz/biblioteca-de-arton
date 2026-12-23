@@ -10,8 +10,8 @@
     },
     "source": "Dragão Brasil #233 (pág. 31)",
     "ativacao": {
-      "execucao": "reaction",
-      "custo": 1,
+      "execucao": "move",
+      "custo": 0,
       "qtd": "",
       "condicao": "",
       "special": ""
@@ -30,11 +30,38 @@
     "area": "",
     "resistencia": {
       "pericia": "",
-      "atributo": "",
+      "atributo": "sab",
       "bonus": 0,
-      "txt": ""
+      "txt": "Fortitude reduz à metade e evita caído"
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Jato Hidráulico (1 PM)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "3d6",
+            "impacto",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Raio da bolha (m)",
+        "key": "formula1",
+        "type": "formula",
+        "parts": [
+          [
+            "3*@sab",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "classe",
     "subtipo": "Místico",
     "origin": "",
@@ -46,9 +73,164 @@
   },
   "effects": [
     {
+      "name": "Jato Hidráulico",
+      "origin": "Item.LhLEk0TjFeGBkxIE",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "_id": "2CXuZQGit3ugK2xC",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LhLEk0TjFeGBkxIE.2CXuZQGit3ugK2xC"
+    },
+    {
+      "name": "Jato Hidráulico: +1d6 por patamar acima de iniciante",
+      "origin": "Item.LhLEk0TjFeGBkxIE",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "_id": "KydT33un0TaTHsIm",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d6",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LhLEk0TjFeGBkxIE.KydT33un0TaTHsIm"
+    },
+    {
+      "name": "+2 na Defesa até o seu próximo turno",
+      "origin": "Item.LhLEk0TjFeGBkxIE",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": 1,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "_id": "AfbIHCRQN1UaXRXc",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.defesa.bonus",
+          "mode": 2,
+          "value": "2",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LhLEk0TjFeGBkxIE.AfbIHCRQN1UaXRXc"
+    },
+    {
       "name": "Caído",
-      "img": "systems/tormenta20/icons/conditions/caido.svg",
-      "origin": null,
+      "origin": "Item.LhLEk0TjFeGBkxIE",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -59,25 +241,35 @@
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "qXDA2IzSLt8jKHQM",
+      "img": "systems/tormenta20/icons/conditions/caido.svg",
+      "_id": "rh89XeD8gZWV8uje",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "caido"
       ],
       "sort": 0,
-      "_key": "!items.effects!LhLEk0TjFeGBkxIE.qXDA2IzSLt8jKHQM"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!LhLEk0TjFeGBkxIE.rh89XeD8gZWV8uje"
     }
   ],
   "flags": {

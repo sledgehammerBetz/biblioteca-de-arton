@@ -2,7 +2,106 @@
   "name": "Mestre do Deserto",
   "type": "poder",
   "img": "icons/magic/earth/barrier-stone-explosion-debris.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Mestre do Deserto: RD 20 contra este dano",
+      "origin": "Item.4TOYI09X7NlPt9GL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/earth/barrier-stone-explosion-debris.webp",
+      "_id": "jjsGY8yTHNzGE1Pd",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.dano.bonus",
+          "mode": 2,
+          "value": "20",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4TOYI09X7NlPt9GL.jjsGY8yTHNzGE1Pd"
+    },
+    {
+      "name": "Mestre do Deserto: um ataque adicional (ação agredir, durante a dança)",
+      "origin": "Item.4TOYI09X7NlPt9GL",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "2"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/earth/barrier-stone-explosion-debris.webp",
+      "_id": "PEqblD0KvWqzU65K",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4TOYI09X7NlPt9GL.PEqblD0KvWqzU65K"
+    }
+  ],
   "system": {
     "description": {
       "value": "<p style=\"text-align:justify\">No 20º nível, enquanto estiver usando Dança da Areia, quando sofre dano você pode gastar 2 PM para receber RD 20 contra esse dano. Além disso, quando usa a ação agredir durante a dança, pode gastar 2 PM para fazer um ataque adicional.</p>",
@@ -11,7 +110,7 @@
     },
     "source": "Dragão Brasil #231 (pág. 14)",
     "ativacao": {
-      "execucao": "passive",
+      "execucao": "reaction",
       "custo": 2,
       "qtd": "",
       "condicao": "",

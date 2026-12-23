@@ -36,13 +36,13 @@
     },
     "rolls": [
       {
-        "name": "Dano",
+        "name": "Dano extra",
         "key": "dano0",
         "type": "dano",
         "parts": [
           [
-            "1d8",
-            "dano",
+            "(ceil(@nvl.capanga/2))d8",
+            "",
             ""
           ]
         ],
@@ -60,7 +60,7 @@
   },
   "effects": [
     {
-      "name": "Ataque Furtivo Brutal",
+      "name": "Ataque Furtivo Brutal: +1d8 (clique um a cada dois níveis: 2 no 3º, 3 no 5º...)",
       "origin": "Item.ZOiAMyooMkcJJ71a",
       "tint": "#ffffff",
       "flags": {
@@ -76,79 +76,24 @@
           "spell": false,
           "consumable": false,
           "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "_id": "Pn4jcX0AN5IMR9Nr",
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "roll",
-          "priority": null
-        }
-      ],
-      "description": "",
-      "transfer": true,
-      "statuses": [],
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.348",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
-        "lastModifiedBy": null
-      },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!ZOiAMyooMkcJJ71a.Pn4jcX0AN5IMR9Nr"
-    },
-    {
-      "name": "aumenta o dano em +1d8 (a cada dois níveis)",
-      "origin": "Item.ZOiAMyooMkcJJ71a",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
           "aumenta": true,
           "custo": ""
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "KJsVl89kEBIy0Smu",
+      "img": "icons/skills/melee/unarmed-punch-fist.webp",
+      "_id": "2i5CoiBHSooYrLVV",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
@@ -158,22 +103,19 @@
         }
       ],
       "description": "",
-      "transfer": false,
+      "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!ZOiAMyooMkcJJ71a.KJsVl89kEBIy0Smu"
+      "_key": "!items.effects!ZOiAMyooMkcJJ71a.2i5CoiBHSooYrLVV"
     }
   ],
   "flags": {},

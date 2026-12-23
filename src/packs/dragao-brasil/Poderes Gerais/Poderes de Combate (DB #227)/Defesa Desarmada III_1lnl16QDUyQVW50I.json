@@ -3,7 +3,59 @@
   "name": "Defesa Desarmada III",
   "type": "poder",
   "img": "systems/tormenta20/icons/poderes/combate.webp",
-  "effects": [],
+  "effects": [
+    {
+      "name": "Contra-ataque: um ataque desarmado no atacante corpo a corpo",
+      "origin": "Item.1lnl16QDUyQVW50I",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "systems/tormenta20/icons/poderes/combate.webp",
+      "_id": "LJa4vUUtWleYBd9e",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!1lnl16QDUyQVW50I.LJa4vUUtWleYBd9e"
+    }
+  ],
   "folder": "tZ4Ixg0AHZihuFMK",
   "sort": 0,
   "flags": {},
@@ -52,7 +104,21 @@
       "bonus": 0,
       "txt": ""
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Luta (oposto ao ataque)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.luta.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "geral",
     "subtipo": "Combate",
     "chatFlavor": "",
