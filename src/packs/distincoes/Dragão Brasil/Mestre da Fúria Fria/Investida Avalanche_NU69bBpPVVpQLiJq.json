@@ -6,14 +6,14 @@
   "img": "icons/magic/water/barrier-ice-shield.webp",
   "system": {
     "description": {
-      "value": "<p><em>Quando um mestre da fúria fria faz uma investida, a neve abafa seus passos e seu cabelo branco o camufla na paisagem estéril do gelo. É fácil perdê-lo de vista – um erro que só costuma ser cometido uma vez.</em></p><p style=\"text-align:justify\">Quando usa o poder Investida Imprudente, você pode gastar 2 PM para não sofrer penalidades na Defesa e executar o movimento em qualquer direção, em vez de apenas em linha reta. Além disso, você ignora terreno difícil durante a investida e pode fazer um teste de Furtividade como parte dela, sem redutores, oposta à Percepção do seu alvo. Caso tenha sucesso, o alvo fica desprevenido contra o ataque. Pré-requisitos: treinado em Furtividade, Fúria Fria, Investida Imprudente.</p>",
+      "value": "<p><em>Quando um mestre da fúria fria faz uma investida, a neve abafa seus passos e seu cabelo branco o camufla na paisagem estéril do gelo. É fácil perdê-lo de vista – um erro que só costuma ser cometido uma vez.</em></p><p style=\"text-align:justify\">Quando usa o poder @UUID[Compendium.tormenta20.poderes.Item.F1NR4OMUI5MO4Pq4]{Investida Imprudente}, você pode gastar 2 PM para não sofrer penalidades na Defesa e executar o movimento em qualquer direção, em vez de apenas em linha reta. Além disso, você ignora terreno difícil durante a investida e pode fazer um teste de Furtividade como parte dela, sem redutores, oposta à Percepção do seu alvo. Caso tenha sucesso, o alvo fica desprevenido contra o ataque. Pré-requisitos: treinado em Furtividade, Fúria Fria, Investida Imprudente.</p>",
       "unidentified": ""
     },
     "source": "Dragão Brasil #188 (pág. 52)",
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "FuriaFria"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -21,7 +21,7 @@
     "ativacao": {
       "custo": 2,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "free",
       "qtd": "",
       "special": ""
     },
@@ -43,15 +43,41 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Furtividade (oposta à Percepção)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.furt.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Mestre da Fúria Fria"
+    "subtipo": "Mestre da Fúria Fria",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
       "name": "Desprevenido",
-      "img": "systems/tormenta20/icons/conditions/desprevenido.svg",
-      "origin": null,
+      "origin": "Item.NU69bBpPVVpQLiJq",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -62,25 +88,35 @@
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "QpfPffBR1iotDRmz",
+      "img": "systems/tormenta20/icons/conditions/desprevenido.svg",
+      "_id": "66agaDE8KxcSgOnW",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "desprevenido"
       ],
       "sort": 0,
-      "_key": "!items.effects!NU69bBpPVVpQLiJq.QpfPffBR1iotDRmz"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!NU69bBpPVVpQLiJq.66agaDE8KxcSgOnW"
     }
   ],
   "sort": 0,

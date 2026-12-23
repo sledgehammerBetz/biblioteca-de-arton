@@ -6,14 +6,14 @@
   "img": "icons/magic/water/barrier-ice-shield.webp",
   "system": {
     "description": {
-      "value": "<p><em>O gelo eterno das Uivantes é mais resistente que o bronze.</em></p><p style=\"text-align:justify\">Quando usa Alma de Bronze, você recebe 5 PV temporários adicionais para cada poder de mestre da fúria fria. Além disso, enquanto tiver os PV temporários concedidos por Alma de Bronze, você é imune a frio. Pré-requisitos: Alma de Bronze, Fúria Fria.</p>",
+      "value": "<p><em>O gelo eterno das Uivantes é mais resistente que o bronze.</em></p><p style=\"text-align:justify\">Quando usa @UUID[Compendium.tormenta20.poderes.Item.UlUz0416mmGuizJw]{Alma de Bronze}, você recebe 5 PV temporários adicionais para cada poder de mestre da fúria fria. Além disso, enquanto tiver os PV temporários concedidos por Alma de Bronze, você é imune a frio. Pré-requisitos: Alma de Bronze, Fúria Fria.</p>",
       "unidentified": ""
     },
     "source": "Dragão Brasil #188 (pág. 52)",
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "FuriaFria"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -43,11 +43,86 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "PV temporários a mais",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "5 * @FuriaFria",
+            "curatpv",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Mestre da Fúria Fria"
+    "subtipo": "Mestre da Fúria Fria",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Alma de Gelo Eterno: imune a frio (com os PV temporários)",
+      "origin": "Item.HuBsyT5GJ6nvF1lg",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/water/barrier-ice-shield.webp",
+      "_id": "ZXUNKsiwR5Q9xSOb",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.tracos.resistencias.frio.imunidade",
+          "mode": 5,
+          "value": "true",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!HuBsyT5GJ6nvF1lg.ZXUNKsiwR5Q9xSOb"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

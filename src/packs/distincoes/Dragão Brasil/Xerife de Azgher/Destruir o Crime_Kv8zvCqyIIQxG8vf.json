@@ -6,14 +6,14 @@
   "img": "icons/commodities/currency/coin-engraved-sun-smile-copper.webp",
   "system": {
     "description": {
-      "value": "<p><em>O poder sagrado de Azgher flui por suas armas.</em></p><p style=\"text-align:justify\">Quando faz um ataque corpo a corpo, ou à distância com uma arma de fogo, você pode gastar 2 PM para fortalecer esse ataque com o poder de Azgher. Você soma seu Carisma no teste de ataque e +1d8 na rolagem de dano. Se possuir a habilidade Golpe Divino, em vez disso ela causa 1 dado extra de dano e pode ser usada com armas de fogo. Pré-requisitos: treinado em Intuição, proficiência em armas de fogo, devoto de Azgher.</p>",
+      "value": "<p><em>O poder sagrado de Azgher flui por suas armas.</em></p><p style=\"text-align:justify\">Quando faz um ataque corpo a corpo, ou à distância com uma arma de fogo, você pode gastar 2 PM para fortalecer esse ataque com o poder de Azgher. Você soma seu Carisma no teste de ataque e +1d8 na rolagem de dano. Se possuir a habilidade @UUID[Compendium.tormenta20.poderes.Item.FXGduQkI6D6rGEA9]{Golpe Divino}, em vez disso ela causa 1 dado extra de dano e pode ser usada com armas de fogo. Pré-requisitos: treinado em Intuição, proficiência em armas de fogo, devoto de Azgher.</p>",
       "unidentified": ""
     },
     "source": "Dragão Brasil #205 (pág. 59)",
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "XerifeAzgher"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -45,7 +45,20 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Xerife de Azgher"
+    "subtipo": "Xerife de Azgher",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
@@ -70,16 +83,19 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "uuO8SpFyItlqFUTO",
+      "img": "icons/commodities/currency/coin-engraved-sun-smile-copper.webp",
+      "_id": "8Bbfq34YWR9ZxbrN",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "ataque",
@@ -97,20 +113,75 @@
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
+      "_key": "!items.effects!Kv8zvCqyIIQxG8vf.8Bbfq34YWR9ZxbrN"
+    },
+    {
+      "name": "Destruir o Crime: Golpe Divino, +1 dado de dano",
+      "origin": "Item.Kv8zvCqyIIQxG8vf",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/commodities/currency/coin-engraved-sun-smile-copper.webp",
+      "_id": "gGfDNNWjBzqP6lUo",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d8",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!Kv8zvCqyIIQxG8vf.uuO8SpFyItlqFUTO"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!Kv8zvCqyIIQxG8vf.gGfDNNWjBzqP6lUo"
     }
   ],
   "sort": 0,

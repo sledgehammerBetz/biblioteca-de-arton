@@ -6,14 +6,14 @@
   "img": "icons/magic/nature/leaf-armor-scale-green.webp",
   "system": {
     "description": {
-      "value": "<p><em>É muito difícil acompanhar os movimentos de um cavaleiro silvestre quando ele está em seu território.</em></p><p style=\"text-align:justify\">Você soma sua Inteligência em Furtividade. Além disso, quando está em uma floresta ou em outro tipo de terreno escolhido para seu poder Explorador, você pode gastar uma ação de movimento para usar o poder Camuflagem sem gastar PMs. Pré-requisitos: Camuflagem, Explorador (floresta), treinado em Furtividade.</p>",
+      "value": "<p><em>É muito difícil acompanhar os movimentos de um cavaleiro silvestre quando ele está em seu território.</em></p><p style=\"text-align:justify\">Você soma sua Inteligência em Furtividade. Além disso, quando está em uma floresta ou em outro tipo de terreno escolhido para seu poder Explorador, você pode gastar uma ação de movimento para usar o poder @UUID[Compendium.tormenta20.poderes.Item.fhovFktP3UcW4OJJ]{Camuflagem} sem gastar PMs. Pré-requisitos: Camuflagem, Explorador (floresta), treinado em Furtividade.</p>",
       "unidentified": ""
     },
     "source": "Dragão Brasil #186 (pág. 50)",
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "CavaleiroSilvestre"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -45,9 +45,128 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Cavaleiro Silvestre"
+    "subtipo": "Cavaleiro Silvestre",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Naturalmente Furtivo: Inteligência em Furtividade",
+      "origin": "Item.iRoQIEGegbGFpAoB",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/magic/nature/leaf-armor-scale-green.webp",
+      "_id": "JHDhbeCTchNhmZNt",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.pericias.furt.bonus",
+          "mode": 2,
+          "value": "@int",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!iRoQIEGegbGFpAoB.JHDhbeCTchNhmZNt"
+    },
+    {
+      "name": "Naturalmente Furtivo: Camuflagem sem gastar PM (ação de movimento)",
+      "origin": "Item.iRoQIEGegbGFpAoB",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Camuflagem",
+          "aumenta": false,
+          "custo": "Truque"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/nature/leaf-armor-scale-green.webp",
+      "_id": "vU0nI3H1loADg2ls",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "execucao",
+          "mode": 5,
+          "value": "movimento",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!iRoQIEGegbGFpAoB.vU0nI3H1loADg2ls"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

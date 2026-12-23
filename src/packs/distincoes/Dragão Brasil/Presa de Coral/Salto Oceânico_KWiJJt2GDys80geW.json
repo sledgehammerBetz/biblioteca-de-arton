@@ -6,14 +6,14 @@
   "img": "icons/skills/melee/strikes-sword-scimitar.webp",
   "system": {
     "description": {
-      "value": "<p><em>Os Presas de Coral são tão integrados ao oceano que podem nadar até mesmo em terra firme.</em></p><p style=\"text-align:justify\">Você recebe deslocamento de natação igual ao seu deslocamento (se já tiver deslocamento de natação, em vez disso ele aumenta em 3 metros). Além disso, você aprende e pode lançar a magia Salto Dimensional (apenas em você). Caso esteja sob a chuva ou com pelo menos metade do corpo imerso em água, você pode lançar esta magia como uma ação de movimento. Pré-requisito: Arsenal de Coral.</p>",
+      "value": "<p><em>Os Presas de Coral são tão integrados ao oceano que podem nadar até mesmo em terra firme.</em></p><p style=\"text-align:justify\">Você recebe deslocamento de natação igual ao seu deslocamento (se já tiver deslocamento de natação, em vez disso ele aumenta em 3 metros). Além disso, você aprende e pode lançar a magia @UUID[Compendium.tormenta20.magias.Item.FxAlmaFR7sYRJD5z]{Salto Dimensional} (apenas em você). Caso esteja sob a chuva ou com pelo menos metade do corpo imerso em água, você pode lançar esta magia como uma ação de movimento. Pré-requisito: Arsenal de Coral.</p>",
       "unidentified": ""
     },
     "source": "Dragão Brasil #206 (pág. 52)",
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "PresaCoral"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -45,9 +45,175 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Presa de Coral"
+    "subtipo": "Presa de Coral",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Salto Oceânico: natação igual ao seu deslocamento",
+      "origin": "Item.KWiJJt2GDys80geW",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "icons/skills/melee/strikes-sword-scimitar.webp",
+      "_id": "WvqquTyBLf14QzbF",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.swim.bonus",
+          "mode": 2,
+          "value": "@attributes.movement.walk.base",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!KWiJJt2GDys80geW.WvqquTyBLf14QzbF"
+    },
+    {
+      "name": "Salto Oceânico: já tem natação, +3m (desligue o outro)",
+      "origin": "Item.KWiJJt2GDys80geW",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/melee/strikes-sword-scimitar.webp",
+      "_id": "o6MNHCnxr2r3yDps",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "system.attributes.movement.swim.bonus",
+          "mode": 2,
+          "value": "3",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!KWiJJt2GDys80geW.o6MNHCnxr2r3yDps"
+    },
+    {
+      "name": "Salto Oceânico: ação de movimento (na chuva ou na água)",
+      "origin": "Item.KWiJJt2GDys80geW",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "Salto Dimensional",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/melee/strikes-sword-scimitar.webp",
+      "_id": "EqqjQcxFn4vUvJ0M",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "execucao",
+          "mode": 5,
+          "value": "movimento",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!KWiJJt2GDys80geW.EqqjQcxFn4vUvJ0M"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

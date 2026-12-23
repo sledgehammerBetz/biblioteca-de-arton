@@ -12,16 +12,14 @@
     "source": "Dragão Brasil #206 (pág. 51)",
     "origin": "",
     "tags": [],
-    "rolltags": [
-      "Dragao"
-    ],
+    "rolltags": [],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
     "ativacao": {
-      "custo": 0,
+      "custo": 2,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "move",
       "qtd": "",
       "special": ""
     },
@@ -43,13 +41,53 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Iniciação: Fortitude (CD 20, 3 sucessos)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.fort.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Iniciação: PV perdidos por falha",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "2d12",
+            "perda",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Presa de Coral"
+    "subtipo": "Presa de Coral",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Sangue do Dragão-Rei: +1d4 de ácido",
+      "name": "Sangue do Dragão-Rei: +1d4 de ácido (até o fim da cena)",
       "origin": "Item.3p9fl4JQJlPKIXTH",
       "tint": "#ffffff",
       "flags": {
@@ -66,20 +104,23 @@
           "consumable": false,
           "items": "",
           "aumenta": false,
-          "custo": "2"
+          "custo": ""
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "SfQISCovMkXvLbch",
+      "img": "icons/skills/melee/strikes-sword-scimitar.webp",
+      "_id": "MzubgXqpO3xyPlod",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
@@ -91,20 +132,17 @@
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!3p9fl4JQJlPKIXTH.SfQISCovMkXvLbch"
+      "_key": "!items.effects!3p9fl4JQJlPKIXTH.MzubgXqpO3xyPlod"
     }
   ],
   "sort": 0,

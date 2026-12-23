@@ -13,15 +13,15 @@
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "MenestrelMaldito"
     ],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
     "ativacao": {
-      "custo": 0,
+      "custo": 1,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "action",
       "qtd": "",
       "special": ""
     },
@@ -34,24 +34,50 @@
       "units": "",
       "value": 0
     },
-    "alcance": "none",
+    "alcance": "short",
     "area": "",
     "efeito": "",
     "resistencia": {
-      "txt": "",
+      "txt": "Vontade (teste oposto)",
       "pericia": "",
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Atuação (oposta à Vontade)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.atua.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Menestrel Maldito"
+    "subtipo": "Menestrel Maldito",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
       "name": "Atordoado",
-      "img": "systems/tormenta20/icons/conditions/atordoado.svg",
-      "origin": null,
+      "origin": "Item.UgsMCwDK2rFxVNlr",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -61,31 +87,40 @@
         }
       },
       "duration": {
-        "rounds": null,
+        "rounds": 1,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "0U4bCiksoo0iP9kZ",
+      "img": "systems/tormenta20/icons/conditions/atordoado.svg",
+      "_id": "VcsLwUGmmls24ZyI",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "atordoado"
       ],
       "sort": 0,
-      "_key": "!items.effects!UgsMCwDK2rFxVNlr.0U4bCiksoo0iP9kZ"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!UgsMCwDK2rFxVNlr.VcsLwUGmmls24ZyI"
     },
     {
       "name": "Frustrado",
-      "img": "systems/tormenta20/icons/conditions/frustrado.svg",
-      "origin": null,
+      "origin": "Item.UgsMCwDK2rFxVNlr",
       "tint": "#ffffff",
       "flags": {
         "tormenta20": {
@@ -96,25 +131,35 @@
       },
       "duration": {
         "rounds": null,
+        "seconds": null,
         "startTime": null,
         "combat": null,
-        "seconds": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": false,
-      "changes": [],
-      "_id": "lGn7pxFNtcC02ZpZ",
+      "img": "systems/tormenta20/icons/conditions/frustrado.svg",
+      "_id": "7spIx5r5CAVfCpv3",
       "type": "base",
       "system": {},
+      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "frustrado"
       ],
       "sort": 0,
-      "_key": "!items.effects!UgsMCwDK2rFxVNlr.lGn7pxFNtcC02ZpZ"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!UgsMCwDK2rFxVNlr.7spIx5r5CAVfCpv3"
     }
   ],
   "sort": 0,

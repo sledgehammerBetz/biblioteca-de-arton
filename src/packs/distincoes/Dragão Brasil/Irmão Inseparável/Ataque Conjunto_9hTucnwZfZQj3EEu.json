@@ -13,7 +13,7 @@
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "IrmaoInseparavel"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -21,7 +21,7 @@
     "ativacao": {
       "custo": 1,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "free",
       "qtd": "",
       "special": ""
     },
@@ -43,9 +43,88 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Ataque do companheiro",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @pericias.luta.value",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+          [
+            "1d6 + @for",
+            "corte",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Dano (dois outros poderes)",
+        "key": "dano2",
+        "type": "dano",
+        "parts": [
+          [
+            "1d8 + @for",
+            "corte",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Dano (quatro outros poderes)",
+        "key": "dano3",
+        "type": "dano",
+        "parts": [
+          [
+            "1d10 + @for",
+            "corte",
+            ""
+          ]
+        ],
+        "versatil": ""
+      },
+      {
+        "name": "Dano (seis outros poderes)",
+        "key": "dano4",
+        "type": "dano",
+        "parts": [
+          [
+            "1d12 + @for",
+            "corte",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Irmão Inseparável"
+    "subtipo": "Irmão Inseparável",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [],
   "sort": 0,

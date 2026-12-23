@@ -5,14 +5,14 @@
   "img": "icons/creatures/mammals/wolf-howl-moon-gray.webp",
   "system": {
     "description": {
-      "value": "<p><em>Quando um andarilho do ocaso começa sua caçada, nada pode detê-lo.</em></p><p>Você recebe o poder Marca da Presa (Tormenta20, p. 50) como um caçador de nível igual ao seu total de poderes da distinção x4. Se já tiver esse poder, seu custo diminui em –1 PM (essa diminuição não afeta suas habilidades baseadas no total de PM gastos em Marca da Presa). Pré-requisito: Licantropo Verdadeiro.</p>",
+      "value": "<p><em>Quando um andarilho do ocaso começa sua caçada, nada pode detê-lo.</em></p><p>Você recebe o poder @UUID[Compendium.tormenta20.poderes.Item.KCcnANguX0TehmNR]{Marca da Presa} (Tormenta20, p. 50) como um caçador de nível igual ao seu total de poderes da distinção x4. Se já tiver esse poder, seu custo diminui em –1 PM (essa diminuição não afeta suas habilidades baseadas no total de PM gastos em Marca da Presa). Pré-requisito: Licantropo Verdadeiro.</p>",
       "unidentified": ""
     },
     "source": "Dragão Brasil #232 (pág. 33)",
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "AndarilhoOcaso"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -42,11 +42,90 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Nível de caçador em Marca da Presa",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "4 * @AndarilhoOcaso",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Andarilho do Ocaso"
+    "subtipo": "Andarilho do Ocaso",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Caçador Noturno: já tem Marca da Presa, –1 PM",
+      "origin": "Item.vjtKTngtwEU6Yhnu",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Marca da Presa",
+          "aumenta": false,
+          "custo": "-1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/creatures/mammals/wolf-howl-moon-gray.webp",
+      "_id": "y2OsFkvZmG1uJkYw",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!vjtKTngtwEU6Yhnu.y2OsFkvZmG1uJkYw"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

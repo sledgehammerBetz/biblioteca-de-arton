@@ -6,14 +6,14 @@
   "img": "icons/equipment/shield/Scutum-steel-worn.webp",
   "system": {
     "description": {
-      "value": "<p><em>Quando lidera, as ordens de um centurião tiram o melhor daqueles que as seguem.</em></p><p style=\"text-align:justify\">Quando usa o poder Comandar, seu bônus aumenta em +1, e +1 para cada dois outros poderes de centurião. Além disso, o bônus fornecido pelo poder se aplica também a rolagens de dano. Pré-requisitos: Comandar, treinado em Luta.</p>",
+      "value": "<p><em>Quando lidera, as ordens de um centurião tiram o melhor daqueles que as seguem.</em></p><p style=\"text-align:justify\">Quando usa o poder @UUID[Compendium.tormenta20.poderes.Item.u9TgbL6zCLQADGZg]{Comandar}, seu bônus aumenta em +1, e +1 para cada dois outros poderes de centurião. Além disso, o bônus fornecido pelo poder se aplica também a rolagens de dano. Pré-requisitos: Comandar, treinado em Luta.</p>",
       "unidentified": ""
     },
     "source": "Dragão Brasil #215 (pág. 84)",
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "Centuriao"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -43,11 +43,90 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Bônus a mais em Comandar",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1 + @Centuriao2",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Centurião"
+    "subtipo": "Centurião",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Comandos Tapistanos: some +1, e +1 a cada dois outros poderes, ao bônus (vale também no dano)",
+      "origin": "Item.En3K4pJrfKDNbvPo",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "Comandar",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/equipment/shield/Scutum-steel-worn.webp",
+      "_id": "CjHtA5Vk3yTJUMkI",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!En3K4pJrfKDNbvPo.CjHtA5Vk3yTJUMkI"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

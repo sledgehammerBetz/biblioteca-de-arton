@@ -12,15 +12,15 @@
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "GemeoTrovao"
     ],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
     "ativacao": {
-      "custo": 1,
+      "custo": 0,
       "condicao": "",
-      "execucao": "passive",
+      "execucao": "action",
       "qtd": "",
       "special": ""
     },
@@ -37,16 +37,196 @@
     "area": "",
     "efeito": "",
     "resistencia": {
-      "txt": "",
+      "txt": "Reflexos reduz o raio à metade; Fortitude evita atordoado (crítico)",
       "pericia": "",
-      "atributo": "",
+      "atributo": "con",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Raio (por carga)",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+          [
+            "1d12",
+            "eletricidade",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Gêmeo do Trovão"
+    "subtipo": "Gêmeo do Trovão",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Raio: +1d12 por carga adicional",
+      "origin": "Item.2Nw0OTOusoSWr4O7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": true,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
+      "_id": "CVLr4ODF4f6GvB2X",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 0,
+          "value": "1d12",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2Nw0OTOusoSWr4O7.CVLr4ODF4f6GvB2X"
+    },
+    {
+      "name": "Super Choque: ignora redução de eletricidade",
+      "origin": "Item.2Nw0OTOusoSWr4O7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": true,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": "1"
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
+      "_id": "CNBthTuC3w8OTrSo",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2Nw0OTOusoSWr4O7.CNBthTuC3w8OTrSo"
+    },
+    {
+      "name": "Atordoado",
+      "origin": "Item.2Nw0OTOusoSWr4O7",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": false,
+          "durationScene": false,
+          "condition": true
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": false,
+      "img": "systems/tormenta20/icons/conditions/atordoado.svg",
+      "_id": "xzhfupi60gW0cFgo",
+      "type": "base",
+      "system": {},
+      "changes": [],
+      "description": "",
+      "transfer": false,
+      "statuses": [
+        "atordoado"
+      ],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!2Nw0OTOusoSWr4O7.xzhfupi60gW0cFgo"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0

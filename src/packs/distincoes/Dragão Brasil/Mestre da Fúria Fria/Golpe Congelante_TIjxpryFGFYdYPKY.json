@@ -6,14 +6,14 @@
   "img": "icons/magic/water/barrier-ice-shield.webp",
   "system": {
     "description": {
-      "value": "<p><em>Quando desfere um ataque com todas as suas forças, você invoca o frio das Uivantes.</em></p><p style=\"text-align:justify\">Quando usa o poder Golpe Poderoso, seu ataque causa +1d6 pontos de dano de frio. Esse dado de dano aumenta em um passo para cada dois outros poderes de mestre da fúria fria que você possuir. Pré-requisitos: Fúria Fria, Golpe Poderoso.</p>",
+      "value": "<p><em>Quando desfere um ataque com todas as suas forças, você invoca o frio das Uivantes.</em></p><p style=\"text-align:justify\">Quando usa o poder @UUID[Compendium.tormenta20.poderes.Item.SekagDeEfmmyIKM1]{Golpe Poderoso}, seu ataque causa +1d6 pontos de dano de frio. Esse dado de dano aumenta em um passo para cada dois outros poderes de mestre da fúria fria que você possuir. Pré-requisitos: Fúria Fria, Golpe Poderoso.</p>",
       "unidentified": ""
     },
     "source": "Dragão Brasil #188 (pág. 52)",
     "origin": "",
     "tags": [],
     "rolltags": [
-      "Dragao"
+      "FuriaFria"
     ],
     "automationtags": [],
     "chatFlavor": "",
@@ -45,11 +45,24 @@
     },
     "rolls": [],
     "tipo": "distincao",
-    "subtipo": "Mestre da Fúria Fria"
+    "subtipo": "Mestre da Fúria Fria",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
-      "name": "Golpe Congelante: +1d6 de frio (com Golpe Poderoso)",
+      "name": "Golpe Congelante, com Golpe Poderoso: +1d6",
       "origin": "Item.TIjxpryFGFYdYPKY",
       "tint": "#ffffff",
       "flags": {
@@ -70,16 +83,19 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "3EsDXi0VErZuutI8",
+      "img": "icons/magic/water/barrier-ice-shield.webp",
+      "_id": "LJa4vUUtWleYBd9e",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "dano",
@@ -91,20 +107,191 @@
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
+      "_key": "!items.effects!TIjxpryFGFYdYPKY.LJa4vUUtWleYBd9e"
+    },
+    {
+      "name": "Golpe Congelante, com Golpe Poderoso: +1d8 (dois outros poderes)",
+      "origin": "Item.TIjxpryFGFYdYPKY",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/water/barrier-ice-shield.webp",
+      "_id": "RHWDPjYSAleBKS29",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d8[frio]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!TIjxpryFGFYdYPKY.3EsDXi0VErZuutI8"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!TIjxpryFGFYdYPKY.RHWDPjYSAleBKS29"
+    },
+    {
+      "name": "Golpe Congelante, com Golpe Poderoso: +1d10 (quatro outros poderes)",
+      "origin": "Item.TIjxpryFGFYdYPKY",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/water/barrier-ice-shield.webp",
+      "_id": "lPn6VZEnayjNmlmo",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d10[frio]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!TIjxpryFGFYdYPKY.lPn6VZEnayjNmlmo"
+    },
+    {
+      "name": "Golpe Congelante, com Golpe Poderoso: +1d12 (seis outros poderes)",
+      "origin": "Item.TIjxpryFGFYdYPKY",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": true,
+          "skill": false,
+          "ability": false,
+          "power": false,
+          "equipment": false,
+          "spell": false,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/magic/water/barrier-ice-shield.webp",
+      "_id": "FcyBAGT9BmYFahJB",
+      "type": "base",
+      "system": {},
+      "changes": [
+        {
+          "key": "dano",
+          "mode": 2,
+          "value": "1d12[frio]",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!TIjxpryFGFYdYPKY.FcyBAGT9BmYFahJB"
     }
   ],
   "sort": 0,

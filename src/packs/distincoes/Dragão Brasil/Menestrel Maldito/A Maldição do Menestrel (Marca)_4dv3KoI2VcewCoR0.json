@@ -12,9 +12,7 @@
     "source": "Dragão Brasil #206 (pág. 47)",
     "origin": "",
     "tags": [],
-    "rolltags": [
-      "Dragao"
-    ],
+    "rolltags": [],
     "automationtags": [],
     "chatFlavor": "",
     "chatGif": "",
@@ -43,9 +41,36 @@
       "atributo": "",
       "bonus": 0
     },
-    "rolls": [],
+    "rolls": [
+      {
+        "name": "Teste de Sabedoria (CD 15)",
+        "key": "formula0",
+        "type": "formula",
+        "parts": [
+          [
+            "1d20 + @sab",
+            "",
+            ""
+          ]
+        ],
+        "versatil": ""
+      }
+    ],
     "tipo": "distincao",
-    "subtipo": "Menestrel Maldito"
+    "subtipo": "Menestrel Maldito",
+    "target": {
+      "value": null,
+      "width": null,
+      "units": "",
+      "type": ""
+    },
+    "consume": {
+      "type": "",
+      "target": "",
+      "amount": null,
+      "mpMultiplier": false
+    },
+    "alvo": ""
   },
   "effects": [
     {
@@ -59,16 +84,19 @@
         }
       },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
         "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
         "turns": null,
         "startRound": null,
         "startTurn": null
       },
       "disabled": true,
-      "_id": "lfNYlJxao1UngGww",
+      "img": "icons/skills/trades/music-singing-voice-blue.webp",
+      "_id": "aykeEDxQKF5tEGSz",
+      "type": "base",
+      "system": {},
       "changes": [
         {
           "key": "system.pericias.atua.bonus",
@@ -80,20 +108,75 @@
       "description": "",
       "transfer": true,
       "statuses": [],
+      "sort": 0,
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "13.345",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.5.002",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
+      "_key": "!items.effects!4dv3KoI2VcewCoR0.aykeEDxQKF5tEGSz"
+    },
+    {
+      "name": "Maldição do Menestrel: +1 na CD (habilidade de bardo)",
+      "origin": "Item.4dv3KoI2VcewCoR0",
+      "tint": "#ffffff",
+      "flags": {
+        "tormenta20": {
+          "onuse": true,
+          "durationScene": false,
+          "self": false,
+          "attack": false,
+          "skill": false,
+          "ability": false,
+          "power": true,
+          "equipment": false,
+          "spell": true,
+          "consumable": false,
+          "items": "",
+          "aumenta": false,
+          "custo": ""
+        }
+      },
+      "duration": {
+        "rounds": null,
+        "seconds": null,
+        "startTime": null,
+        "combat": null,
+        "turns": null,
+        "startRound": null,
+        "startTurn": null
+      },
+      "disabled": true,
+      "img": "icons/skills/trades/music-singing-voice-blue.webp",
+      "_id": "bCBDyRJojWOivwCb",
       "type": "base",
       "system": {},
+      "changes": [
+        {
+          "key": "cd",
+          "mode": 2,
+          "value": "1",
+          "priority": null
+        }
+      ],
+      "description": "",
+      "transfer": true,
+      "statuses": [],
       "sort": 0,
-      "_key": "!items.effects!4dv3KoI2VcewCoR0.lfNYlJxao1UngGww"
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.345",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.002",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!4dv3KoI2VcewCoR0.bCBDyRJojWOivwCb"
     }
   ],
   "sort": 0,
