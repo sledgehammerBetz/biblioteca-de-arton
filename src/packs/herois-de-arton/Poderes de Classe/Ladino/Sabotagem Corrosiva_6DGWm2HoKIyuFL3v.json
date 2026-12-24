@@ -4,130 +4,148 @@
   "img": "systems/tormenta20/icons/classes/ladino.webp",
   "effects": [
     {
-      "name": "Sabotagem Corrosiva: quando faz um teste para abrir fechaduras ou sabotar, você pode gastar um ácido para receber +5 nesse teste.",
-      "origin": "Item.6DGWm2HoKIyuFL3v",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Ladinagem",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "6c5Ur9wy6TPFpKgZ",
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "5",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "type": "base",
+      "name": "Sabotagem Corrosiva",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Quando faz um teste para abrir fechaduras ou sabotar, você pode gastar um ácido para receber +5 nesse teste.</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.6DGWm2HoKIyuFL3v",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "roll",
+            "type": "add",
+            "value": 5,
+            "phase": "initial",
+            "priority": 0
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Ladinagem"
+          ],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.346",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.008",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": "c5DTTjrpSx4Ha65W",
         "modifiedTime": 1752098905900
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!6DGWm2HoKIyuFL3v.6c5Ur9wy6TPFpKgZ"
     },
     {
-      "name": "Sabotagem Corrosiva",
-      "img": "icons/skills/toxins/cauldron-bubbles-overflow-green.webp",
-      "origin": "Compendium.world.herois-de-arton.Item.6DGWm2HoKIyuFL3v",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.modificadores.ataque.geral",
-          "mode": 2,
-          "value": "-5",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.refl.condi",
-          "mode": 3,
-          "value": "-5",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.defesa.condi",
-          "mode": 3,
-          "value": "-5",
-          "priority": null
-        }
-      ],
       "_id": "exWSnrMZd55NZKGM",
       "type": "base",
-      "system": {},
+      "name": "Sabotagem Corrosiva",
+      "img": "icons/skills/toxins/cauldron-bubbles-overflow-green.webp",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.herois-de-arton.Item.6DGWm2HoKIyuFL3v",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.ataque.geral",
+            "type": "add",
+            "value": -5,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.refl.condi",
+            "type": "downgrade",
+            "value": -5,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.defesa.condi",
+            "type": "downgrade",
+            "value": -5,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.346",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.008",
+        "systemVersion": "1.6.7",
         "createdTime": 1752099525008,
         "modifiedTime": 1752100320413,
         "lastModifiedBy": "c5DTTjrpSx4Ha65W"
@@ -135,52 +153,61 @@
       "_key": "!items.effects!6DGWm2HoKIyuFL3v.exWSnrMZd55NZKGM"
     },
     {
-      "name": "Sabotagem Corrosiva: gaste um ácido e uma ação de movimento para fazer um teste oposto ao reflexos de uma criatura em alcance curto, se vencer, ela fica desprevenida e sofre -5 em testes de ataque por 1 rodada.",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.6DGWm2HoKIyuFL3v",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Ladinagem",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [],
       "_id": "AOmkenTb6elpl42F",
       "type": "base",
-      "system": {},
-      "description": "",
+      "name": "Sabotagem Corrosiva",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Gaste um ácido e uma ação de movimento para fazer um teste oposto ao reflexos de uma criatura em alcance curto, se vencer, ela fica desprevenida e sofre -5 em testes de ataque por 1 rodada.</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.herois-de-arton.Item.6DGWm2HoKIyuFL3v",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Ladinagem"
+          ],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.346",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.008",
+        "systemVersion": "1.6.7",
         "createdTime": 1752099743075,
         "modifiedTime": 1752100033983,
         "lastModifiedBy": "c5DTTjrpSx4Ha65W"
@@ -188,37 +215,75 @@
       "_key": "!items.effects!6DGWm2HoKIyuFL3v.AOmkenTb6elpl42F"
     },
     {
-      "name": "Desprevenido",
-      "img": "systems/tormenta20/icons/conditions/desprevenido.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [],
       "_id": "QtiYLW8DblGe8lKv",
       "type": "base",
-      "system": {},
+      "name": "Desprevenido",
+      "img": "systems/tormenta20/icons/conditions/desprevenido.svg",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [
         "desprevenido"
       ],
+      "start": null,
+      "showIcon": 1,
+      "origin": null,
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.refl.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.defesa.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": {
+          "category": "",
+          "ignoreImunity": false,
+          "upgrade": "",
+          "childEffect": []
+        },
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
       "_key": "!items.effects!6DGWm2HoKIyuFL3v.QtiYLW8DblGe8lKv"
     }
   ],

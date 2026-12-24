@@ -49,59 +49,81 @@
   },
   "effects": [
     {
-      "name": "Armadilha Furtiva: +5 na CD (some também o dano do Ataque Furtivo)",
-      "origin": "Item.bQGdlg3HSO5HtDmI",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Armadilha: Atordoante;Armadilha: Barril de Óleo;Armadilha: Buraco Portátil;Armadilha: Constrangedora;Armadilha: Fumaça;Armadilha: Luz;Armadilha: Mina;Armadilha: Mola;Armadilha: Substância Enervante;Armadilha: Arataca;Armadilha: Espinhos;Armadilha: Laço;Armadilha: Rede",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "modules/biblioteca-de-arton/assets/imgur/RHdL3GE.png",
       "_id": "Si7o300nFBUpaSTq",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "cd",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Armadilha Furtiva",
+      "img": "modules/biblioteca-de-arton/assets/imgur/RHdL3GE.png",
+      "description": "<p>+5 na CD (some também o dano do Ataque Furtivo)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.bQGdlg3HSO5HtDmI",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "cd",
+            "type": "add",
+            "value": 5,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Armadilha: Atordoante",
+            "Armadilha: Barril de Óleo",
+            "Armadilha: Buraco Portátil",
+            "Armadilha: Constrangedora",
+            "Armadilha: Fumaça",
+            "Armadilha: Luz",
+            "Armadilha: Mina",
+            "Armadilha: Mola",
+            "Armadilha: Substância Enervante",
+            "Armadilha: Arataca",
+            "Armadilha: Espinhos",
+            "Armadilha: Laço",
+            "Armadilha: Rede"
+          ],
+          "types": [
+            "power"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!bQGdlg3HSO5HtDmI.Si7o300nFBUpaSTq"

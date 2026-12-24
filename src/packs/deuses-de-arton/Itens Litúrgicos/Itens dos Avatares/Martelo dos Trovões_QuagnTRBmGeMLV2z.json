@@ -39,14 +39,26 @@
     },
     "alcance": "short",
     "upgrades": {
-      "melhoria1": "cruel",
-      "melhoria2": "pungent",
+      "melhoria1": "",
+      "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
+      "material": [],
       "encanto1": "magnificent",
       "encanto2": "shock",
-      "encanto3": "throwable"
+      "encanto3": "throwable",
+      "materialEspecial1": "",
+      "itemType": [
+        "weapon"
+      ],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.VpOgZTojJuRsJWzj",
+        "Compendium.world.item-upgrades.ActiveEffect.eVBLxzCuFJW3GTis",
+        "Compendium.world.item-upgrades.ActiveEffect.41EpzQQRSPKKhcEj"
+      ],
+      "enchantment": [],
+      "curse": [],
+      "innovation": []
     },
     "enableAutoUpgrades": true,
     "rolls": [
@@ -129,322 +141,468 @@
   },
   "effects": [
     {
-      "name": "Cruel",
-      "description": "Rebarbas, espinhos e até mesmo lâminas adicionais compõem uma arma cruel. Ela fornece +1 nas rolagens de dano.",
-      "tint": "#ff0000",
-      "changes": [
-        {
-          "key": "dano",
-          "value": "1",
-          "mode": 2,
-          "priority": 0
-        }
-      ],
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "upgrade": "cruel",
-          "self": true,
-          "items": ""
-        }
-      },
-      "disabled": false,
-      "transfer": false,
-      "origin": "Item.QuagnTRBmGeMLV2z",
-      "img": "icons/svg/sword.svg",
       "_id": "ODWncYSM9blNhT89",
       "type": "base",
-      "system": {},
-      "duration": {
-        "startTime": null,
-        "combat": null
-      },
+      "name": "Cruel",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">Rebarbas, espinhos e até mesmo lâminas adicionais compõem uma arma cruel. Ela fornece +1 nas rolagens de dano.</p>",
+      "disabled": false,
+      "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.QuagnTRBmGeMLV2z",
+      "tint": "#ff0000",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "cruel",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.VpOgZTojJuRsJWzj",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!QuagnTRBmGeMLV2z.ODWncYSM9blNhT89"
     },
     {
-      "name": "Pungente",
-      "description": "Temperada diversas vezes para adquirir o fio ou o equilíbrio perfeito, a arma fornece +2 nos testes de ataque. Pré-requisito: Certeira.",
-      "tint": "#ffffff",
-      "changes": [
-        {
-          "key": "ataque",
-          "value": "2",
-          "mode": 2,
-          "priority": 0
-        }
-      ],
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "upgrade": "pungent",
-          "self": true,
-          "items": ""
-        }
-      },
+      "_id": "8ufuSNhKPmnOHL2m",
+      "type": "base",
+      "name": "Certeira",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">Fabricada para ser mais precisa e balanceada, a arma fornece +1 nos testes de ataque.</p>",
       "disabled": false,
       "transfer": false,
-      "origin": "Item.QuagnTRBmGeMLV2z",
-      "img": "icons/svg/sword.svg",
-      "_id": "5TCjlUZ8BWFD4CT9",
-      "type": "base",
-      "system": {},
-      "duration": {
-        "startTime": null,
-        "combat": null
-      },
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.QuagnTRBmGeMLV2z",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "accurate",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.eVBLxzCuFJW3GTis",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
+        "lastModifiedBy": null
+      },
+      "_key": "!items.effects!QuagnTRBmGeMLV2z.8ufuSNhKPmnOHL2m"
+    },
+    {
+      "_id": "5TCjlUZ8BWFD4CT9",
+      "type": "base",
+      "name": "Pungente",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p>Temperada diversas vezes para adquirir o fio ou o equilíbrio perfeito, a arma fornece +2 nos testes de ataque. Pré-requisito: Certeira.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.QuagnTRBmGeMLV2z",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "pungent",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.41EpzQQRSPKKhcEj",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!QuagnTRBmGeMLV2z.5TCjlUZ8BWFD4CT9"
     },
     {
-      "name": "Magnífica: +4 no ataque e no dano",
-      "origin": "Item.QuagnTRBmGeMLV2z",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "modules/biblioteca-de-arton/assets/imgur/PkD1yGc.png",
       "_id": "cPqwJRmMhSBgmPkm",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "4",
-          "priority": null
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "4",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Martelo dos Trovões",
+      "img": "modules/biblioteca-de-arton/assets/imgur/PkD1yGc.png",
+      "description": "<p>Magnífica: +4 no ataque e no dano</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.QuagnTRBmGeMLV2z",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 4,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 4,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!QuagnTRBmGeMLV2z.cPqwJRmMhSBgmPkm"
     },
     {
-      "name": "Elétrico: +1d6 de eletricidade",
-      "origin": "Item.QuagnTRBmGeMLV2z",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "modules/biblioteca-de-arton/assets/imgur/PkD1yGc.png",
       "_id": "b4GWmkS0BP891qTt",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d6[eletricidade]",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Martelo dos Trovões",
+      "img": "modules/biblioteca-de-arton/assets/imgur/PkD1yGc.png",
+      "description": "<p>Elétrico: +1d6 de eletricidade</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.QuagnTRBmGeMLV2z",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": "1d6[eletricidade]",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!QuagnTRBmGeMLV2z.b4GWmkS0BP891qTt"
     },
     {
-      "name": "Raio em outra criatura em alcance curto: 3d8 de eletricidade (some só a ela; 1 vez por rodada)",
-      "origin": "Item.QuagnTRBmGeMLV2z",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "modules/biblioteca-de-arton/assets/imgur/PkD1yGc.png",
       "_id": "1v1Anbv5eKtivmAB",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "3d8[eletricidade]",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Martelo dos Trovões",
+      "img": "modules/biblioteca-de-arton/assets/imgur/PkD1yGc.png",
+      "description": "<p>Raio em outra criatura em alcance curto: 3d8 de eletricidade (some só a ela; 1 vez por rodada)</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.QuagnTRBmGeMLV2z",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": "3d8[eletricidade]",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!QuagnTRBmGeMLV2z.1v1Anbv5eKtivmAB"
     },
     {
-      "name": "Arremesso: empurra o alvo 4,5m",
-      "origin": "Item.QuagnTRBmGeMLV2z",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "modules/biblioteca-de-arton/assets/imgur/PkD1yGc.png",
       "_id": "dQoPeH6e0h6UF2EP",
       "type": "base",
-      "system": {},
-      "changes": [],
-      "description": "",
+      "name": "Martelo dos Trovões",
+      "img": "modules/biblioteca-de-arton/assets/imgur/PkD1yGc.png",
+      "description": "<p>Arremesso: empurra o alvo 4,5m</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.QuagnTRBmGeMLV2z",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!QuagnTRBmGeMLV2z.dQoPeH6e0h6UF2EP"

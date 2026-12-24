@@ -49,59 +49,69 @@
   },
   "effects": [
     {
-      "name": "Empunhadura de Segurança: +5 contra desarmar e quebrar",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.GW7RaOOR3DlJj9eF",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Luta",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        }
-      ],
       "_id": "X3MRqbjjCYCweaqj",
       "type": "base",
-      "system": {},
-      "description": "",
+      "name": "Inovação: Empunhadura de Segurança (Arma)",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Empunhadura de Segurança: +5 contra desarmar e quebrar</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.distincoes.distincoes.Item.GW7RaOOR3DlJj9eF",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "roll",
+            "type": "add",
+            "value": 5,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Luta"
+          ],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "createdTime": 1762635071388,
         "modifiedTime": 1762635079894,
         "lastModifiedBy": "G5EaYf87n6aQWlD8"

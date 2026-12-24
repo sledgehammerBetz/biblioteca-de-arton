@@ -49,59 +49,81 @@
   },
   "effects": [
     {
-      "name": "Armadilha Distante: prepara em alcance curto",
-      "origin": "Item.nF7EEOUCWV61GEvV",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Armadilha: Atordoante;Armadilha: Barril de Óleo;Armadilha: Buraco Portátil;Armadilha: Constrangedora;Armadilha: Fumaça;Armadilha: Luz;Armadilha: Mina;Armadilha: Mola;Armadilha: Substância Enervante;Armadilha: Arataca;Armadilha: Espinhos;Armadilha: Laço;Armadilha: Rede",
-          "aumenta": false,
-          "custo": "1"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "modules/biblioteca-de-arton/assets/imgur/RHdL3GE.png",
       "_id": "0JXBGQBTYQPRiNgO",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "alcance",
-          "mode": 5,
-          "value": "curto",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Armadilha Distante",
+      "img": "modules/biblioteca-de-arton/assets/imgur/RHdL3GE.png",
+      "description": "<p>Prepara em alcance curto</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.nF7EEOUCWV61GEvV",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "alcance",
+            "type": "override",
+            "value": "curto",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 1,
+          "names": [
+            "Armadilha: Atordoante",
+            "Armadilha: Barril de Óleo",
+            "Armadilha: Buraco Portátil",
+            "Armadilha: Constrangedora",
+            "Armadilha: Fumaça",
+            "Armadilha: Luz",
+            "Armadilha: Mina",
+            "Armadilha: Mola",
+            "Armadilha: Substância Enervante",
+            "Armadilha: Arataca",
+            "Armadilha: Espinhos",
+            "Armadilha: Laço",
+            "Armadilha: Rede"
+          ],
+          "types": [
+            "power"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!nF7EEOUCWV61GEvV.0JXBGQBTYQPRiNgO"

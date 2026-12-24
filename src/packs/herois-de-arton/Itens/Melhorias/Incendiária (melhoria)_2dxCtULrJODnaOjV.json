@@ -16,102 +16,137 @@
   },
   "effects": [
     {
-      "name": "Incendiária: +1 de dano de fogo",
-      "origin": "Item.2dxCtULrJODnaOjV",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "systems/tormenta20/icons/itens/equipamentos/flechas.webp",
       "_id": "YmW60obHPgSJM70D",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1[fogo]",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Incendiária (melhoria)",
+      "img": "systems/tormenta20/icons/itens/equipamentos/flechas.webp",
+      "description": "<p>Incendiária: +1 de dano de fogo</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.2dxCtULrJODnaOjV",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": "1[fogo]",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!2dxCtULrJODnaOjV.YmW60obHPgSJM70D"
     },
     {
-      "name": "Em Chamas",
-      "origin": "Item.2dxCtULrJODnaOjV",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "systems/tormenta20/icons/itens/equipamentos/flechas.webp",
       "_id": "itxixJzqNHASAT1Q",
       "type": "base",
-      "system": {},
-      "changes": [],
+      "name": "Em Chamas",
+      "img": "systems/tormenta20/icons/itens/equipamentos/flechas.webp",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [
         "emchamas"
       ],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.2dxCtULrJODnaOjV",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d6[fogo]",
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": {
+          "category": "",
+          "ignoreImunity": false,
+          "upgrade": "",
+          "childEffect": []
+        },
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!2dxCtULrJODnaOjV.itxixJzqNHASAT1Q"

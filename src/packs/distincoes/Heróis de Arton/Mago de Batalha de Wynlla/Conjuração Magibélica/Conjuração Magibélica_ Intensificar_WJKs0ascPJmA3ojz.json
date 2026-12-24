@@ -47,59 +47,67 @@
   },
   "effects": [
     {
-      "name": "Intensificar: ignora 5 de RD (clique 1 vez, +1 para cada dois outros poderes da distinção)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.distincoes.Item.WJKs0ascPJmA3ojz",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "ignoraRD",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        }
-      ],
       "_id": "cgmj7sZOplIXqbYw",
       "type": "base",
-      "system": {},
-      "description": "",
+      "name": "Conjuração Magibélica: Intensificar",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Intensificar: ignora 5 de RD (clique 1 vez, +1 para cada dois outros poderes da distinção)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.distincoes.Item.WJKs0ascPJmA3ojz",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ignoraRD",
+            "type": "add",
+            "value": 5,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": null,
+          "names": [],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": "c5DTTjrpSx4Ha65W",
         "modifiedTime": 1762787093803
       },

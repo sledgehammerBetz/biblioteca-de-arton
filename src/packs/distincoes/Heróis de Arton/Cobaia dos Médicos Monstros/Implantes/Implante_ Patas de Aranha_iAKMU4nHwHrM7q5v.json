@@ -49,54 +49,72 @@
   },
   "effects": [
     {
-      "name": "Implante: Patas de Aranha (escalada igual ao deslocamento base)",
-      "origin": "Item.iAKMU4nHwHrM7q5v",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "modules/biblioteca-de-arton/assets/imgur/IoqcTVp.png",
       "_id": "C2bD7kLZBpDqu0Fb",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.movement.climb.base",
-          "mode": 4,
-          "value": "1",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.movement.climb.bonus",
-          "mode": 2,
-          "value": "@attributes.movement.walk.base-1",
-          "priority": null
-        }
-      ],
+      "name": "Implante: Patas de Aranha (escalada igual ao deslocamento base)",
+      "img": "modules/biblioteca-de-arton/assets/imgur/IoqcTVp.png",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.iAKMU4nHwHrM7q5v",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.climb.base",
+            "type": "upgrade",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.movement.climb.bonus",
+            "type": "add",
+            "value": "@attributes.movement.walk.base-1",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!iAKMU4nHwHrM7q5v.C2bD7kLZBpDqu0Fb"

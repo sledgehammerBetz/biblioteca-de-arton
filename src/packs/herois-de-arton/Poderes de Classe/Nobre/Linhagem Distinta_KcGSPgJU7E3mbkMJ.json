@@ -4,180 +4,208 @@
   "img": "systems/tormenta20/icons/classes/nobre.webp",
   "effects": [
     {
-      "name": "Linhagem Distinta: Orgulho custa -1 PM.",
-      "origin": "Item.KcGSPgJU7E3mbkMJ",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "-1"
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "AGgiTz01Trpkuv3I",
-      "changes": [],
-      "description": "",
+      "type": "base",
+      "name": "Linhagem Distinta",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Orgulho custa -1 PM.</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.KcGSPgJU7E3mbkMJ",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": -1,
+          "names": [],
+          "types": [
+            "attack",
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!KcGSPgJU7E3mbkMJ.AGgiTz01Trpkuv3I"
     },
     {
-      "name": "Linhagem Distinta: uma vez por cena, dobra o bônus de Orgulho e rola dois dados e usa o melhor resultado.",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.KcGSPgJU7E3mbkMJ",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "5"
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "1iCdtP4uH7fXbqBa",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "@Orgulho#roll",
-          "mode": 1,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "roll",
-          "mode": 0,
-          "value": "kh",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Linhagem Distinta",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Uma vez por cena, dobra o bônus de Orgulho e rola dois dados e usa o melhor resultado.</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.KcGSPgJU7E3mbkMJ",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "@Orgulho#roll",
+            "type": "multiply",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "roll",
+            "type": "custom",
+            "value": "kh",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 5,
+          "names": [],
+          "types": [
+            "attack",
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!KcGSPgJU7E3mbkMJ.1iCdtP4uH7fXbqBa"
     },
     {
-      "name": "Linhagem Distinta: Orgulho Dobrado",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.KcGSPgJU7E3mbkMJ",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "1"
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "WhcKqzN5asvw9o08",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "4",
-          "priority": null
-        },
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "4",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Linhagem Distinta",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Orgulho Dobrado</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.KcGSPgJU7E3mbkMJ",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "roll",
+            "type": "add",
+            "value": 4,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 4,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "attack",
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!KcGSPgJU7E3mbkMJ.WhcKqzN5asvw9o08"

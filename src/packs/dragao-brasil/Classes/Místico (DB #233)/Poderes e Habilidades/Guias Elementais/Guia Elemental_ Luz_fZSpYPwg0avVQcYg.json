@@ -60,138 +60,262 @@
   },
   "effects": [
     {
-      "name": "Curar",
-      "origin": "Item.fZSpYPwg0avVQcYg",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/magic/control/silhouette-aura-energy.webp",
       "_id": "h4Xtf6O2lF9HINBD",
       "type": "base",
-      "system": {},
-      "changes": [],
-      "description": "",
+      "name": "Guia Elemental: Luz",
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "description": "<p>Curar</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.fZSpYPwg0avVQcYg",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!fZSpYPwg0avVQcYg.h4Xtf6O2lF9HINBD"
     },
     {
-      "name": "Ofuscado",
-      "origin": "Item.fZSpYPwg0avVQcYg",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "systems/tormenta20/icons/conditions/ofuscado.svg",
       "_id": "Guylu1g8fTBvrLVx",
       "type": "base",
-      "system": {},
-      "changes": [],
+      "name": "Ofuscado",
+      "img": "systems/tormenta20/icons/conditions/ofuscado.svg",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [
         "ofuscado"
       ],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.fZSpYPwg0avVQcYg",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.perc.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.luta.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.pont.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": {
+          "category": "sentidos",
+          "ignoreImunity": false,
+          "upgrade": "",
+          "childEffect": []
+        },
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!fZSpYPwg0avVQcYg.Guylu1g8fTBvrLVx"
     },
     {
-      "name": "Cego",
-      "origin": "Item.fZSpYPwg0avVQcYg",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "systems/tormenta20/icons/conditions/cego.svg",
       "_id": "JJGJa5SKE1nwYOOe",
       "type": "base",
-      "system": {},
-      "changes": [],
+      "name": "Cego",
+      "img": "systems/tormenta20/icons/conditions/cego.svg",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [
         "cego"
       ],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.fZSpYPwg0avVQcYg",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.acro.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.atle.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.cava.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.furt.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.inic.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.luta.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.pilo.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.pont.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.refl.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": {
+          "category": "sentidos",
+          "childEffect": [
+            "desprevenido",
+            "lento"
+          ],
+          "ignoreImunity": false,
+          "upgrade": ""
+        },
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!fZSpYPwg0avVQcYg.JJGJa5SKE1nwYOOe"

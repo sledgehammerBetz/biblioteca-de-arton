@@ -4,105 +4,134 @@
   "img": "icons/equipment/chest/breastplate-layered-leather-studded-black.webp",
   "effects": [
     {
-      "name": "Armadura Furiosa: imune a medo e condições mentais",
-      "origin": "Item.tnkwbQcjAlrSr6fi",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/equipment/chest/breastplate-layered-leather-studded-black.webp",
       "_id": "UUsIikSivRxFSg4Z",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.tracos.ic.value",
-          "mode": 2,
-          "value": "medo",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.ic.value",
-          "mode": 2,
-          "value": "mental",
-          "priority": null
-        }
-      ],
+      "name": "Armadura Furiosa: imune a medo e condições mentais",
+      "img": "icons/equipment/chest/breastplate-layered-leather-studded-black.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.tnkwbQcjAlrSr6fi",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.ic.value",
+            "type": "add",
+            "value": "medo",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "type": "add",
+            "value": "mental",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!tnkwbQcjAlrSr6fi.UUsIikSivRxFSg4Z"
     },
     {
-      "name": "Armadura Furiosa: rolar de novo o teste em que falhou",
-      "origin": "Item.tnkwbQcjAlrSr6fi",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Fortitude;Reflexos;Vontade",
-          "aumenta": false,
-          "custo": "3"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/equipment/chest/breastplate-layered-leather-studded-black.webp",
       "_id": "CwCV00pDQJx3QoHg",
       "type": "base",
-      "system": {},
-      "changes": [],
-      "description": "",
+      "name": "Armadura Furiosa",
+      "img": "icons/equipment/chest/breastplate-layered-leather-studded-black.webp",
+      "description": "<p>Rolar de novo o teste em que falhou</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.tnkwbQcjAlrSr6fi",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 3,
+          "names": [
+            "Fortitude",
+            "Reflexos",
+            "Vontade"
+          ],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!tnkwbQcjAlrSr6fi.CwCV00pDQJx3QoHg"
@@ -168,10 +197,18 @@
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
+      "material": [],
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": "",
+      "itemType": [
+        "armor"
+      ],
+      "improvement": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": []
     },
     "melhorias": {},
     "encantos": {}

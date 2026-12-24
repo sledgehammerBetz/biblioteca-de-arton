@@ -46,59 +46,69 @@
   },
   "effects": [
     {
-      "name": "Estabilidade Terrena: defender-se de manobra",
-      "origin": "Item.jOZx3RMbCMj6DWvt",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Luta",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/magic/control/silhouette-aura-energy.webp",
       "_id": "fLFakaIfUW9retmf",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "@circulo",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Estabilidade Terrena",
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "description": "<p>Defender-se de manobra</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.jOZx3RMbCMj6DWvt",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "roll",
+            "type": "add",
+            "value": "@circulo",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Luta"
+          ],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!jOZx3RMbCMj6DWvt.fLFakaIfUW9retmf"

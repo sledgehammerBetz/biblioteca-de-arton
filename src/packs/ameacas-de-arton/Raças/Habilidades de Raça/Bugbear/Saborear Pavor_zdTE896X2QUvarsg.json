@@ -4,47 +4,64 @@
   "img": "icons/creatures/abilities/paw-print-yellow.webp",
   "effects": [
     {
-      "name": "Saborear Pavor: Força em Intimidação",
-      "origin": "Compendium.world.ameacas-de-arton.Item.zdTE896X2QUvarsg",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/creatures/abilities/paw-print-yellow.webp",
       "_id": "59q0IM1QaMWpWtDT",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.pericias.inti.atributo",
-          "mode": 5,
-          "value": "for",
-          "priority": null
-        }
-      ],
+      "name": "Saborear Pavor: Força em Intimidação",
+      "img": "icons/creatures/abilities/paw-print-yellow.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.ameacas-de-arton.Item.zdTE896X2QUvarsg",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.inti.atributo",
+            "type": "override",
+            "value": "for",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": 1747664299857,
         "modifiedTime": 1747664332642,
         "lastModifiedBy": "GQP2vhN0Okb2vXTH",
@@ -53,117 +70,133 @@
       "_key": "!items.effects!zdTE896X2QUvarsg.59q0IM1QaMWpWtDT"
     },
     {
-      "name": "Saborear Pavor: +2 no ataque (criatura abalada em alcance curto)",
-      "origin": "Item.zdTE896X2QUvarsg",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/creatures/abilities/paw-print-yellow.webp",
       "_id": "igSSk4ravxTvu31h",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Saborear Pavor",
+      "img": "icons/creatures/abilities/paw-print-yellow.webp",
+      "description": "<p>+2 no ataque (criatura abalada em alcance curto)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.zdTE896X2QUvarsg",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!zdTE896X2QUvarsg.igSSk4ravxTvu31h"
     },
     {
-      "name": "Saborear Pavor: +5 no ataque (criatura apavorada em alcance curto)",
-      "origin": "Item.zdTE896X2QUvarsg",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/creatures/abilities/paw-print-yellow.webp",
       "_id": "KCiijZsx6OpXutwd",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Saborear Pavor",
+      "img": "icons/creatures/abilities/paw-print-yellow.webp",
+      "description": "<p>+5 no ataque (criatura apavorada em alcance curto)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.zdTE896X2QUvarsg",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 5,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!zdTE896X2QUvarsg.KCiijZsx6OpXutwd"

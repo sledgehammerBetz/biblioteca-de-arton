@@ -75,44 +75,83 @@
   },
   "effects": [
     {
-      "name": "Ofuscado",
-      "origin": "Item.7huYygWKMR9ZbPHb",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "systems/tormenta20/icons/conditions/ofuscado.svg",
       "_id": "iVXrcMKpRQcOULj9",
       "type": "base",
-      "system": {},
-      "changes": [],
+      "name": "Ofuscado",
+      "img": "systems/tormenta20/icons/conditions/ofuscado.svg",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [
         "ofuscado"
       ],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.7huYygWKMR9ZbPHb",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.perc.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.luta.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.pont.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": {
+          "category": "sentidos",
+          "ignoreImunity": false,
+          "upgrade": "",
+          "childEffect": []
+        },
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!7huYygWKMR9ZbPHb.iVXrcMKpRQcOULj9"

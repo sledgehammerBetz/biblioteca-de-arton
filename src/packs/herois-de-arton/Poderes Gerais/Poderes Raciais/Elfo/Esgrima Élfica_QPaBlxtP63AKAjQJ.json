@@ -4,61 +4,69 @@
   "img": "systems/tormenta20/icons/racas/elfo.webp",
   "effects": [
     {
-      "name": "Esgrima Élfica: +1 em testes de ataque com espadas",
-      "origin": "Item.M1QTB17GaQ1OR116",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "iBLMZaKVu6OM8kYF",
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "1",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "type": "base",
+      "name": "Esgrima Élfica",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>+1 em testes de ataque com espadas</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.M1QTB17GaQ1OR116",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": 0
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.346",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.008",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!QPaBlxtP63AKAjQJ.iBLMZaKVu6OM8kYF"
     }
   ],

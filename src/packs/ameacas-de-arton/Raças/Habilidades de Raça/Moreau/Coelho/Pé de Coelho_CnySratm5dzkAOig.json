@@ -60,82 +60,74 @@
   },
   "effects": [
     {
-      "name": "Pé de Coelho: rola dois dados e usa o melhor (perícias de Destreza)",
-      "origin": "Item.CnySratm5dzkAOig",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Acrobacia;Cavalgar;Furtividade;Iniciativa;Ladinagem;Pilotagem;Reflexos",
-          "aumenta": false,
-          "custo": "1"
-        },
-        "statuscounter": {
-          "value": 1,
-          "config": {
-            "type": "default"
-          },
-          "visible": false
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
       "_id": "oAJUTxVSrPbbcEU9",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 0,
-          "value": "kh",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "name": "Pé de Coelho",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Rola dois dados e usa o melhor (perícias de Destreza)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.CnySratm5dzkAOig",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "roll",
+            "type": "custom",
+            "value": "kh",
+            "phase": "initial",
+            "priority": 0
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 1,
+          "names": [
+            "Acrobacia",
+            "Cavalgar",
+            "Furtividade",
+            "Iniciativa",
+            "Ladinagem",
+            "Pilotagem",
+            "Reflexos"
+          ],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,

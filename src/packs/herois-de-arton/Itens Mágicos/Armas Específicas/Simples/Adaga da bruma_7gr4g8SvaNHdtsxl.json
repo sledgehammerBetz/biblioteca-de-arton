@@ -45,10 +45,18 @@
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
+      "material": [],
       "encanto1": "formidable",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": "",
+      "itemType": [
+        "weapon"
+      ],
+      "improvement": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": []
     },
     "enableAutoUpgrades": true,
     "rolls": [
@@ -116,123 +124,140 @@
   },
   "effects": [
     {
-      "name": "Formidável: +2 no ataque e no dano",
-      "origin": "Item.7gr4g8SvaNHdtsxl",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/weapons/daggers/dagger-blue.webp",
       "_id": "ThbQqSZ7sfLBRipj",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Adaga da bruma",
+      "img": "icons/weapons/daggers/dagger-blue.webp",
+      "description": "<p>Formidável: +2 no ataque e no dano</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.7gr4g8SvaNHdtsxl",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!7gr4g8SvaNHdtsxl.ThbQqSZ7sfLBRipj"
     },
     {
-      "name": "Se acertar: você fica invisível por 1 rodada",
-      "origin": "Item.7gr4g8SvaNHdtsxl",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/weapons/daggers/dagger-blue.webp",
       "_id": "BsTEfxVr7iOpeEEI",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "condicao",
-          "mode": 0,
-          "value": "invisivel",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Adaga da bruma",
+      "img": "icons/weapons/daggers/dagger-blue.webp",
+      "description": "<p>Se acertar: você fica invisível por 1 rodada</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.7gr4g8SvaNHdtsxl",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "condicao",
+            "type": "custom",
+            "value": "invisivel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!7gr4g8SvaNHdtsxl.BsTEfxVr7iOpeEEI"

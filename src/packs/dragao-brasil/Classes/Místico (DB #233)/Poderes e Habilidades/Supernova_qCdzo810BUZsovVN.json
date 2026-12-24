@@ -60,59 +60,67 @@
   },
   "effects": [
     {
-      "name": "Supernova: +1d12 de fogo a cada 5 PV perdidos (até o seu círculo máximo)",
-      "origin": "Item.qCdzo810BUZsovVN",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/magic/control/silhouette-aura-energy.webp",
       "_id": "kZiyqx5JIdnc02fv",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d12[fogo]",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Supernova",
+      "img": "icons/magic/control/silhouette-aura-energy.webp",
+      "description": "<p>+1d12 de fogo a cada 5 PV perdidos (até o seu círculo máximo)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.qCdzo810BUZsovVN",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": "1d12[fogo]",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": null,
+          "names": [],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!qCdzo810BUZsovVN.kZiyqx5JIdnc02fv"

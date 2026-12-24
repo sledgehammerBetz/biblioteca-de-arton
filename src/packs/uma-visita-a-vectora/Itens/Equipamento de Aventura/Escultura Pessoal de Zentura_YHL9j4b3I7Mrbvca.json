@@ -71,50 +71,67 @@
   },
   "effects": [
     {
-      "name": "Escultura Pessoal de Zentura: +5 PM (estátua em seu lar)",
-      "origin": "Item.YHL9j4b3I7Mrbvca",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "wHHKp2hC98KtfSuV",
-      "changes": [
-        {
-          "key": "system.attributes.pm.bonus.total",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        }
-      ],
+      "type": "base",
+      "name": "Escultura Pessoal de Zentura: +5 PM (estátua em seu lar)",
+      "img": "icons/svg/upgrade.svg",
       "description": "",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.YHL9j4b3I7Mrbvca",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.pm.bonus.total",
+            "type": "add",
+            "value": 5,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!YHL9j4b3I7Mrbvca.wHHKp2hC98KtfSuV"
     }
   ],

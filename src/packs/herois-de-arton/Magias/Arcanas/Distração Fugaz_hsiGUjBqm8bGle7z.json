@@ -65,64 +65,73 @@
   },
   "effects": [
     {
-      "name": "além do normal, se falhar no teste de Vontade o alvo também sofre –5 em testes de Diplomacia e Intimidação até o fim da cena.",
-      "origin": "Item.hsiGUjBqm8bGle7z",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "1"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
       "_id": "2nXGteWJIdH1y8PN",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.pericias.inti.bonus",
-          "mode": 2,
-          "value": "-5",
-          "priority": 0
-        },
-        {
-          "key": "system.pericias.dipl.bonus",
-          "mode": 2,
-          "value": "-5",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "name": "Distração Fugaz",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Além do normal, se falhar no teste de Vontade o alvo também sofre –5 em testes de Diplomacia e Intimidação até o fim da cena.</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.hsiGUjBqm8bGle7z",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.inti.bonus",
+            "type": "add",
+            "value": -5,
+            "phase": "initial",
+            "priority": 0
+          },
+          {
+            "key": "system.pericias.dipl.bonus",
+            "type": "add",
+            "value": -5,
+            "phase": "initial",
+            "priority": 0
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
@@ -131,53 +140,71 @@
       "_key": "!items.effects!hsiGUjBqm8bGle7z.2nXGteWJIdH1y8PN"
     },
     {
-      "name": "Distração Fugaz: Diplomacia e Intimidação",
-      "origin": "Item.hsiGUjBqm8bGle7z",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": true
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
       "_id": "yQKd2gyhrwLiK4rD",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.pericias.dipl.bonus",
-          "mode": 2,
-          "value": "0",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.inti.bonus",
-          "mode": 2,
-          "value": "0",
-          "priority": null
-        }
-      ],
+      "name": "Distração Fugaz: Diplomacia e Intimidação",
+      "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.hsiGUjBqm8bGle7z",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.dipl.bonus",
+            "type": "add",
+            "value": 0,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.inti.bonus",
+            "type": "add",
+            "value": 0,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
@@ -186,58 +213,66 @@
       "_key": "!items.effects!hsiGUjBqm8bGle7z.yQKd2gyhrwLiK4rD"
     },
     {
-      "name": "muda o alvo para 1 criatura. Requer 2º círculo.",
-      "origin": "Item.hsiGUjBqm8bGle7z",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "1"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
       "_id": "Ed4IzV0gSUkKWjAm",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "alvo",
-          "mode": 5,
-          "value": "1 criatura",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "name": "Distração Fugaz",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Muda o alvo para 1 criatura. Requer 2º círculo.</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.hsiGUjBqm8bGle7z",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "alvo",
+            "type": "override",
+            "value": "1 criatura",
+            "phase": "initial",
+            "priority": 0
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
@@ -246,51 +281,58 @@
       "_key": "!items.effects!hsiGUjBqm8bGle7z.Ed4IzV0gSUkKWjAm"
     },
     {
-      "name": "em vez de desprevenido, o alvo fica atordoado (apenas uma vez por cena).",
-      "origin": "Item.hsiGUjBqm8bGle7z",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
       "_id": "XkBh0t1ezjEXmj7F",
       "type": "base",
-      "system": {},
-      "changes": [],
-      "description": "",
+      "name": "Distração Fugaz",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Em vez de desprevenido, o alvo fica atordoado (apenas uma vez por cena).</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.hsiGUjBqm8bGle7z",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
@@ -299,51 +341,58 @@
       "_key": "!items.effects!hsiGUjBqm8bGle7z.XkBh0t1ezjEXmj7F"
     },
     {
-      "name": "afeta todos os alvos válidos a sua escolha dentro do alcance. Requer 2º círculo.",
-      "origin": "Item.hsiGUjBqm8bGle7z",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
       "_id": "BaP7JLHCwIFZtQeH",
       "type": "base",
-      "system": {},
-      "changes": [],
-      "description": "",
+      "name": "Distração Fugaz",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Afeta todos os alvos válidos a sua escolha dentro do alcance. Requer 2º círculo.</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.hsiGUjBqm8bGle7z",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
@@ -352,78 +401,138 @@
       "_key": "!items.effects!hsiGUjBqm8bGle7z.BaP7JLHCwIFZtQeH"
     },
     {
-      "name": "Desprevenido",
-      "img": "systems/tormenta20/icons/conditions/desprevenido.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [],
       "_id": "ICXDzn9CyvE5xoEp",
       "type": "base",
-      "system": {},
+      "name": "Desprevenido",
+      "img": "systems/tormenta20/icons/conditions/desprevenido.svg",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [
         "desprevenido"
       ],
+      "start": null,
+      "showIcon": 1,
+      "origin": null,
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.refl.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.defesa.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": {
+          "category": "",
+          "ignoreImunity": false,
+          "upgrade": "",
+          "childEffect": []
+        },
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
       "_key": "!items.effects!hsiGUjBqm8bGle7z.ICXDzn9CyvE5xoEp"
     },
     {
-      "name": "Atordoado",
-      "origin": "Item.hsiGUjBqm8bGle7z",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
       "_id": "EvSyMpsCleJG317g",
       "type": "base",
-      "system": {},
-      "changes": [],
+      "name": "Atordoado",
+      "img": "icons/magic/perception/orb-crystal-ball-scrying-blue.webp",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [
         "atordoado"
       ],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.hsiGUjBqm8bGle7z",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": {
+          "category": "mental",
+          "childEffect": [
+            "desprevenido"
+          ],
+          "ignoreImunity": false,
+          "upgrade": ""
+        },
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!hsiGUjBqm8bGle7z.EvSyMpsCleJG317g"

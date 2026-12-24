@@ -62,48 +62,65 @@
   },
   "effects": [
     {
-      "name": "Medicina Preventiva: +1 em resistência por poder da distinção (1 dia)",
-      "origin": "Item.PAFFg3azqcZFJfXA",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": true
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "modules/biblioteca-de-arton/assets/imgur/gVl5Pv2.png",
       "_id": "pvRdJpJMrXajdKA9",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.modificadores.pericias.resistencia",
-          "mode": 2,
-          "value": "@Medsaulis",
-          "priority": null
-        }
-      ],
+      "name": "Medicina Preventiva: +1 em resistência por poder da distinção (1 dia)",
+      "img": "modules/biblioteca-de-arton/assets/imgur/gVl5Pv2.png",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.PAFFg3azqcZFJfXA",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.pericias.resistencia",
+            "type": "add",
+            "value": "@Medsaulis",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!PAFFg3azqcZFJfXA.pvRdJpJMrXajdKA9"

@@ -50,10 +50,18 @@
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
+      "material": [],
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": "",
+      "itemType": [
+        "esoteric"
+      ],
+      "improvement": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": []
     },
     "melhorias": {},
     "encantos": {},
@@ -61,48 +69,65 @@
   },
   "effects": [
     {
-      "name": "Pentalépide: +2 Defesa",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
       "_id": "L7KNNXUW1RXTK68T",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        }
-      ],
+      "name": "Pentalépide: +2 Defesa",
+      "img": "icons/svg/upgrade.svg",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": null,
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.defesa.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.6.7",
         "createdTime": 1796342400000,
         "modifiedTime": 1796342400000,
         "lastModifiedBy": null
@@ -110,59 +135,67 @@
       "_key": "!items.effects!Ppqh1YAhtMNexmCA.L7KNNXUW1RXTK68T"
     },
     {
-      "name": "Pentalépide: +2 CD de magias arcanas",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "FElUSqr73rzBDhQ4",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "cd",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Pentalépide de Kryzzaorin",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Pentalépide: +2 CD de magias arcanas</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": null,
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "cd",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.6.7",
         "createdTime": 1796342400000,
         "modifiedTime": 1796342400000,
         "lastModifiedBy": null
@@ -170,48 +203,65 @@
       "_key": "!items.effects!Ppqh1YAhtMNexmCA.FElUSqr73rzBDhQ4"
     },
     {
-      "name": "Pentalépide (sangue de dragão): +3 Defesa adicional (total +5)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "aKheHgp60ZtV3USN",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "3",
-          "priority": null
-        }
-      ],
+      "name": "Pentalépide (sangue de dragão): +3 Defesa adicional (total +5)",
+      "img": "icons/svg/upgrade.svg",
       "description": "",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": null,
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.defesa.bonus",
+            "type": "add",
+            "value": 3,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.6.7",
         "createdTime": 1796342400000,
         "modifiedTime": 1796342400000,
         "lastModifiedBy": null
@@ -219,59 +269,67 @@
       "_key": "!items.effects!Ppqh1YAhtMNexmCA.aKheHgp60ZtV3USN"
     },
     {
-      "name": "Pentalépide (sangue de dragão): +3 CD adicional (total +5)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "jOA57ffz5SYGj7C0",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "cd",
-          "mode": 2,
-          "value": "3",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Pentalépide de Kryzzaorin",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Pentalépide (sangue de dragão): +3 CD adicional (total +5)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": null,
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "cd",
+            "type": "add",
+            "value": 3,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.6.7",
         "createdTime": 1796342400000,
         "modifiedTime": 1796342400000,
         "lastModifiedBy": null
@@ -279,117 +337,141 @@
       "_key": "!items.effects!Ppqh1YAhtMNexmCA.jOA57ffz5SYGj7C0"
     },
     {
-      "name": "Pentalépide: resistência a dragões +2",
-      "origin": "Item.Ppqh1YAhtMNexmCA",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Fortitude;Reflexos;Vontade",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/commodities/treasure/figurine-dragon-gold.webp",
       "_id": "8GUrb7rtQqDohmLB",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Pentalépide de Kryzzaorin",
+      "img": "icons/commodities/treasure/figurine-dragon-gold.webp",
+      "description": "<p>Pentalépide: resistência a dragões +2</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.Ppqh1YAhtMNexmCA",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "roll",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Fortitude",
+            "Reflexos",
+            "Vontade"
+          ],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!Ppqh1YAhtMNexmCA.8GUrb7rtQqDohmLB"
     },
     {
-      "name": "Pentalépide (sangue de dragão): resistência a dragões +3 adicional (total +5)",
-      "origin": "Item.Ppqh1YAhtMNexmCA",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Fortitude;Reflexos;Vontade",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/commodities/treasure/figurine-dragon-gold.webp",
       "_id": "RR7APBpdFIfbIKTs",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "3",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Pentalépide de Kryzzaorin",
+      "img": "icons/commodities/treasure/figurine-dragon-gold.webp",
+      "description": "<p>Pentalépide (sangue de dragão): resistência a dragões +3 adicional (total +5)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.Ppqh1YAhtMNexmCA",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "roll",
+            "type": "add",
+            "value": 3,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Fortitude",
+            "Reflexos",
+            "Vontade"
+          ],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!Ppqh1YAhtMNexmCA.RR7APBpdFIfbIKTs"

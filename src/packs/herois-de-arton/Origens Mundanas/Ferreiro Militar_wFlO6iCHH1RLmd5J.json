@@ -4,108 +4,133 @@
   "img": "icons/skills/trades/construction-mason-stonecutter-sculpture.webp",
   "effects": [
     {
-      "name": "Ferreiro Militar: recebe +2 em rolagens de dano com martelos e marretas de qualquer tipo.",
-      "origin": "Item.wFlO6iCHH1RLmd5J",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "11HNjjTpLBlBo94D",
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "type": "base",
+      "name": "Ferreiro Militar",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Recebe +2 em rolagens de dano com martelos e marretas de qualquer tipo.</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.wFlO6iCHH1RLmd5J",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": 0
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!wFlO6iCHH1RLmd5J.11HNjjTpLBlBo94D"
     },
     {
-      "name": "Ferreiro Militar - Perícias Treinadas",
-      "origin": "Item.wFlO6iCHH1RLmd5J",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/skills/trades/construction-mason-stonecutter-sculpture.webp",
       "_id": "SYlAZqOUsvmMJbJB",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.pericias.arme.treinado",
-          "mode": 5,
-          "value": "true",
-          "priority": null
-        }
-      ],
+      "name": "Ferreiro Militar - Perícias Treinadas",
+      "img": "icons/skills/trades/construction-mason-stonecutter-sculpture.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.wFlO6iCHH1RLmd5J",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.arme.treinado",
+            "type": "override",
+            "value": true,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!wFlO6iCHH1RLmd5J.SYlAZqOUsvmMJbJB"

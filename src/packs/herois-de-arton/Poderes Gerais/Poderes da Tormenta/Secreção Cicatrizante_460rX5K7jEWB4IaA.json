@@ -4,64 +4,73 @@
   "img": "systems/tormenta20/icons/poderes/tormenta.webp",
   "effects": [
     {
-      "name": "+1d6+1 na cura e +1 na CD (clique 1 vez para cada dois outros poderes da Tormenta)",
-      "origin": "Compendium.world.herois-de-arton.Item.460rX5K7jEWB4IaA",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
       "_id": "hxDoU9JE8I0JXZxg",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 0,
-          "value": "1d6+1",
-          "priority": null
-        },
-        {
-          "key": "cd",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Secreção Cicatrizante",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>+1d6+1 na cura e +1 na CD (clique 1 vez para cada dois outros poderes da Tormenta)</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.herois-de-arton.Item.460rX5K7jEWB4IaA",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "custom",
+            "value": "1d6+1",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "cd",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": 1747860178405,
         "modifiedTime": 1747860200309,
         "lastModifiedBy": "GQP2vhN0Okb2vXTH",
@@ -70,37 +79,62 @@
       "_key": "!items.effects!460rX5K7jEWB4IaA.hxDoU9JE8I0JXZxg"
     },
     {
-      "name": "Enjoado",
-      "img": "systems/tormenta20/icons/conditions/enjoado.svg",
-      "origin": null,
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [],
       "_id": "C0ASwxx8NqMw8vyH",
       "type": "base",
-      "system": {},
+      "name": "Enjoado",
+      "img": "systems/tormenta20/icons/conditions/enjoado.svg",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [
         "enjoado"
       ],
+      "start": null,
+      "showIcon": 1,
+      "origin": null,
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": {
+          "category": "metabolismo",
+          "ignoreImunity": false,
+          "upgrade": "",
+          "childEffect": []
+        },
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
       "_key": "!items.effects!460rX5K7jEWB4IaA.C0ASwxx8NqMw8vyH"
     }
   ],

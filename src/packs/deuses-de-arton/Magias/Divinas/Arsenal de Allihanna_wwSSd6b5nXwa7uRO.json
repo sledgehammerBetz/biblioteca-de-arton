@@ -4,268 +4,305 @@
   "img": "icons/magic/nature/plant-poison-spit-green.webp",
   "effects": [
     {
-      "name": "aumenta o bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).",
-      "origin": "Item.wwSSd6b5nXwa7uRO",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": "2"
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "I3WBpWvUu4oyLLqd",
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        },
-        {
-          "key": "dano&magico",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "type": "base",
+      "name": "Arsenal de Allihanna",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Aumenta o bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.wwSSd6b5nXwa7uRO",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "dano&magico",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": 1747860244830,
         "lastModifiedBy": "G5EaYf87n6aQWlD8",
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!wwSSd6b5nXwa7uRO.I3WBpWvUu4oyLLqd"
     },
     {
-      "name": "a arma, ou sua munição, é recoberta de espinhos. Ela causa +1d6 pontos de dano e o alvo do ataque fica sangrando.",
-      "origin": "Item.wwSSd6b5nXwa7uRO",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "THZZTOJHusnt69rP",
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d6",
-          "priority": null
-        },
-        {
-          "key": "condicao",
-          "mode": 0,
-          "value": "sangrando",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "type": "base",
+      "name": "Arsenal de Allihanna",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>A arma, ou sua munição, é recoberta de espinhos. Ela causa +1d6 pontos de dano e o alvo do ataque fica sangrando.</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.wwSSd6b5nXwa7uRO",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": "1d6",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "condicao",
+            "type": "custom",
+            "value": "sangrando",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": 1747860249800,
         "lastModifiedBy": "G5EaYf87n6aQWlD8",
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!wwSSd6b5nXwa7uRO.THZZTOJHusnt69rP"
     },
     {
-      "name": "(Apenas Devotos de Allihanna ou Dahllan): muda o alvo para uma planta e o alcance para toque. A planta manifesta uma arma corpo a corpo simples de madeira Tollon e uma armadura de couro batido reforçada. Se você tiver o suplemento Ameaças de Arton, ela pode manifestar uma espada espinhenta ou um fruto da espada-mãe (p. 245). Se estiver apto, você empunha/veste os itens como ação livre e eles desaparecem quando a magia acaba. Requer 2º círculo.",
-      "origin": "Item.wwSSd6b5nXwa7uRO",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "3"
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "WmcmAZ8zHTb1AOUP",
-      "changes": [
-        {
-          "key": "alvo",
-          "mode": 5,
-          "value": "planta",
-          "priority": 0
-        },
-        {
-          "key": "alcance",
-          "mode": 5,
-          "value": "toque",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "type": "base",
+      "name": "Arsenal de Allihanna",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>(Apenas Devotos de Allihanna ou Dahllan): muda o alvo para uma planta e o alcance para toque. A planta manifesta uma arma corpo a corpo simples de madeira Tollon e uma armadura de couro batido reforçada. Se você tiver o suplemento Ameaças de Arton, ela pode manifestar uma espada espinhenta ou um fruto da espada-mãe (p. 245). Se estiver apto, você empunha/veste os itens como ação livre e eles desaparecem quando a magia acaba. Requer 2º círculo.</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.wwSSd6b5nXwa7uRO",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "alvo",
+            "type": "override",
+            "value": "planta",
+            "phase": "initial",
+            "priority": 0
+          },
+          {
+            "key": "alcance",
+            "type": "override",
+            "value": "toque",
+            "phase": "initial",
+            "priority": 0
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 3,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": 1747859993252,
         "lastModifiedBy": "G5EaYf87n6aQWlD8",
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!wwSSd6b5nXwa7uRO.WmcmAZ8zHTb1AOUP"
     },
     {
-      "name": "Arsenal de Allihanna",
-      "origin": "Compendium.world.deuses-de-arton.Item.wwSSd6b5nXwa7uRO",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "0"
-        }
-      },
-      "duration": {
-        "rounds": 99,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/svg/upgrade.svg",
       "_id": "Nzy7u3mwO4s6q01W",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "1",
-          "priority": 0
-        },
-        {
-          "key": "dano&magico",
-          "mode": 2,
-          "value": "1",
-          "priority": 0
-        },
-        {
-          "key": "?.items.arma",
-          "mode": 0,
-          "value": "items.name",
-          "priority": 0
-        }
-      ],
+      "name": "Arsenal de Allihanna",
+      "img": "icons/svg/upgrade.svg",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.deuses-de-arton.Item.wwSSd6b5nXwa7uRO",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": 0
+          },
+          {
+            "key": "dano&magico",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": 0
+          },
+          {
+            "key": "?.items.arma",
+            "type": "custom",
+            "value": "items.name",
+            "phase": "initial",
+            "priority": 0
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": 1747859892915,
         "modifiedTime": 1747860252071,
         "lastModifiedBy": "G5EaYf87n6aQWlD8",

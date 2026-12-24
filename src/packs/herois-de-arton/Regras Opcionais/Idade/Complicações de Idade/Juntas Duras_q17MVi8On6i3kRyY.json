@@ -46,58 +46,70 @@
   },
   "effects": [
     {
-      "name": "Juntas Duras: –5 em Acrobacia e Reflexos",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.q17MVi8On6i3kRyY",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.pericias.acro.bonus",
-          "mode": 2,
-          "value": "-5",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.refl.bonus",
-          "mode": 2,
-          "value": "-5",
-          "priority": null
-        }
-      ],
       "_id": "d0ZU8PobkVRjPwmv",
       "type": "base",
-      "system": {},
+      "name": "Juntas Duras: –5 em Acrobacia e Reflexos",
+      "img": "icons/svg/upgrade.svg",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.q17MVi8On6i3kRyY",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.acro.bonus",
+            "type": "add",
+            "value": -5,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.refl.bonus",
+            "type": "add",
+            "value": -5,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
       "_key": "!items.effects!q17MVi8On6i3kRyY.d0ZU8PobkVRjPwmv"
     }
   ],

@@ -47,59 +47,65 @@
   },
   "effects": [
     {
-      "name": "Veloz: +6m de voo (vale para o ornitóptero; ligue só na ficha ou ficha de veículo dele)",
-      "img": "modules/biblioteca-de-arton/assets/imgur/uvSIJv9.png",
-      "origin": "Compendium.world.distincoes.Item.VyUlWlW6itfLUD1i",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "system.attributes.movement.fly.bonus",
-          "mode": 2,
-          "value": "6",
-          "priority": null
-        }
-      ],
       "_id": "vZarpr9dvqrT6Bz8",
       "type": "base",
-      "system": {},
+      "name": "Veloz: +6m de voo (vale para o ornitóptero; ligue só na ficha ou ficha de veículo dele)",
+      "img": "modules/biblioteca-de-arton/assets/imgur/uvSIJv9.png",
       "description": "",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.distincoes.Item.VyUlWlW6itfLUD1i",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.fly.bonus",
+            "type": "add",
+            "value": 6,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!VyUlWlW6itfLUD1i.vZarpr9dvqrT6Bz8"

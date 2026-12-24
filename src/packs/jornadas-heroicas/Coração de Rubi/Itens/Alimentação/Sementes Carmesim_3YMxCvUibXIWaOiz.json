@@ -72,44 +72,143 @@
   },
   "effects": [
     {
-      "name": "Debilitado",
-      "origin": "Item.3YMxCvUibXIWaOiz",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "systems/tormenta20/icons/conditions/debilitado.svg",
       "_id": "AVFqJXk9snaWWsLL",
       "type": "base",
-      "system": {},
-      "changes": [],
+      "name": "Debilitado",
+      "img": "systems/tormenta20/icons/conditions/debilitado.svg",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [
         "debilitado"
       ],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.3YMxCvUibXIWaOiz",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.atributos.for",
+            "value": -5,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.modificadores.atributos.des",
+            "value": -5,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.modificadores.atributos.con",
+            "value": -5,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.acro.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.atle.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.cava.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.fort.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.furt.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.inic.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.luta.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.pilo.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.pont.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.refl.condi",
+            "value": -5,
+            "type": "downgrade",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": {
+          "category": "",
+          "ignoreImunity": false,
+          "upgrade": "",
+          "childEffect": []
+        },
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!3YMxCvUibXIWaOiz.AVFqJXk9snaWWsLL"

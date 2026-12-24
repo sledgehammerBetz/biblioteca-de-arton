@@ -4,59 +4,67 @@
   "img": "systems/tormenta20/icons/poderes/magia.webp",
   "effects": [
     {
-      "name": "Raios e Trovões: quem falhar na resistência fica caído",
-      "origin": "Item.BBiorrUcN6Gok1FT",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "1"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "systems/tormenta20/icons/poderes/magia.webp",
       "_id": "8Bbfq34YWR9ZxbrN",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "condicao",
-          "mode": 0,
-          "value": "caido",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Raios e Trovões",
+      "img": "systems/tormenta20/icons/poderes/magia.webp",
+      "description": "<p>Quem falhar na resistência fica caído</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.BBiorrUcN6Gok1FT",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "condicao",
+            "type": "custom",
+            "value": "caido",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!BBiorrUcN6Gok1FT.8Bbfq34YWR9ZxbrN"

@@ -3,7 +3,7 @@
 // ERROS (o check falha, o PR fica vermelho):
 //   JSON inválido, _id/_key, _id repetido (no pack ou entre packs), pasta inexistente,
 //   link @UUID quebrado para item do módulo ou do sistema, pack/pasta que o T20 Toolkit usa,
-//   item repetido sem nenhuma diferença (Regra 3).
+//   item repetido sem nenhuma diferença (Regra 3), efeito no formato antigo (Foundry V13).
 // AVISOS (aparecem, mas não falham; com --estrito viram erro):
 //   nome repetido entre packs, fonte fora do padrão, tipo fora da pasta certa, subtipo vazio,
 //   PM no texto com custo 0, custo sem execução, custo sem PM no texto, links velhos (world.*, distincoes.*),
@@ -18,12 +18,13 @@ import fs from "node:fs";
 import path from "node:path";
 import { ROOT, SRC, MODULE_ID, packNames, listJson, readModule } from "./lib.mjs";
 import { lerLista, itensDoPack, SITUACOES } from "./listas-lib.mjs";
+import { eAntigo } from "./efeitos-v14.mjs";
 
 const args = process.argv.slice(2);
 const TUDO = args.includes("--tudo");
 const ESTRITO = args.includes("--estrito");
 const regras = JSON.parse(fs.readFileSync(path.join(ROOT, "tools", "regras.json"), "utf8"));
-const sistema = JSON.parse(fs.readFileSync(path.join(ROOT, "tools", "dados", "tormenta20-1.5.015.json"), "utf8"));
+const sistema = JSON.parse(fs.readFileSync(path.join(ROOT, "tools", "dados", "tormenta20-1.6.7.json"), "utf8"));
 const icones = new Set(sistema.icones);
 const excecoes = regras.excecoes ?? {};
 
@@ -100,8 +101,8 @@ const ordena = v => Array.isArray(v) ? v.map(ordena) : (v && typeof v === "objec
   ? Object.fromEntries(Object.keys(v).sort().map(k => [k, ordena(v[k])])) : v;
 const assinatura = doc => {
   const { description, source, ...resto } = doc.system ?? {};
-  const efeitos = (doc.effects ?? []).map(e => JSON.stringify([e.name, e.transfer, e.disabled, e.statuses ?? [],
-    (e.changes ?? []).map(c => [c.key, c.mode, String(c.value)])])).sort();
+  const efeitos = (doc.effects ?? []).map(e => JSON.stringify([e.name, semHtml(e.description), e.transfer, e.disabled, e.statuses ?? [],
+    (e.system?.changes ?? []).map(c => [c.key, c.type, String(c.value)])])).sort();
   return JSON.stringify([String(doc.name).trim().toLowerCase(), doc.type, semHtml(description?.value ?? description), ordena(resto), efeitos]);
 };
 const porAssinatura = new Map();
@@ -134,7 +135,8 @@ const reFonte = regras.fonte.padroes.map(p => new RegExp(p));
 const rePM = new RegExp(regras.pm.regex, "i");
 const reMod = new RegExp(`Compendium\\.${MODULE_ID}\\.([a-z0-9-]+)\\.(?:Item\\.)?([A-Za-z0-9]{16})`, "g");
 const reSis = /Compendium\.tormenta20\.([a-z0-9-]+)\.(?:(?:Item|Actor|JournalEntry|RollTable|Macro)\.)?([A-Za-z0-9]{16})/g;
-const reVelho = /Compendium\.(world|distincoes|suplementos-de-arton[a-z-]*)\.[A-Za-z0-9.-]+/g;
+const reMelhoria = /Compendium\.world\.item-upgrades\.ActiveEffect\.([A-Za-z0-9]{16})/g; // o sistema 1.6 cria este pack em cada mundo
+const reVelho = /Compendium\.(world(?!\.item-upgrades\.)|distincoes|suplementos-de-arton[a-z-]*)\.[A-Za-z0-9.-]+/g;
 const texto = v => typeof v === "string" ? v : JSON.stringify(v ?? "");
 
 for (const d of docs) {
@@ -160,6 +162,8 @@ for (const d of docs) {
     if (!sp) erro("Link quebrado (sistema)", `${rel}: pack do sistema inexistente "${p}" (${m[0]})`);
     else if (!(id in sp)) erro("Link quebrado (sistema)", `${rel}: ${m[0]}`);
   }
+  for (const m of tudo.matchAll(reMelhoria))
+    if (!(m[1] in sistema.packs.efeitos)) erro("Melhoria ou encanto que não existe no sistema", `${rel}: ${m[0]}`);
   for (const m of tudo.matchAll(reVelho)) aviso("Link velho (world.*, distincoes.*)", `${rel}: ${m[0]}`);
   if (isFolder) continue;
 
@@ -171,6 +175,10 @@ for (const d of docs) {
   const fonte = String(s.source ?? "").trim();
   if (!fonte) aviso("Fonte vazia", `${rel}`);
   else if (!reFonte.some(r => r.test(fonte))) aviso("Fonte fora do padrão", `${rel}: "${fonte}"`);
+
+  // formato dos efeitos
+  for (const e of (doc.effects ?? []).filter(eAntigo))
+    erro("Efeito no formato do V13 (rode npm run converter-v14)", `${rel}: ${e.name}`);
 
   // descrição
   if (!texto(s.description?.value ?? s.description).replace(/<[^>]*>|""/g, "").trim()) aviso("Descrição vazia", `${rel}`);
@@ -189,7 +197,7 @@ for (const d of docs) {
     const custo = Number(s.ativacao?.custo ?? 0);
     // o PM pode já ser cobrado por um efeito "ao usar" com custo (seção 5, "Opções ao usar"),
     // ou o item pode estar nas exceções aprovadas (regras.json › excecoes.pmTexto)
-    const efeitoCobra = (doc.effects ?? []).some(e => e.flags?.tormenta20?.onuse && !["", "0"].includes(String(e.flags.tormenta20.custo ?? "").trim()));
+    const efeitoCobra = (doc.effects ?? []).some(e => e.system?.onuse && e.system.abilityUse?.custo);
     if (!custo && rePM.test(desc) && !efeitoCobra && !excecoes.pmTexto?.[doc._id]) aviso("PM no texto, custo 0", `${rel}`);
     // execução "" é o padrão do próprio sistema (446 poderes do T20 1.5.015) para PM pago junto com
     // outra ação ("quando faz um ataque, pode gastar 1 PM"); só avisa se o campo nem existe.

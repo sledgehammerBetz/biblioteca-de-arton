@@ -5,101 +5,136 @@
   "img": "systems/tormenta20/icons/itens/itens-magicos/anel.webp",
   "effects": [
     {
-      "name": "Asas do Devorador: –1 em Carisma (ligue se falhou no teste do implante; os outros benefícios deixam de valer)",
-      "origin": "Item.raufAS8uRjCG90cO",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "AaDQ3wFpAIUYNAI7",
-      "changes": [
-        {
-          "key": "system.atributos.car.bonus",
-          "mode": 2,
-          "value": "-1",
-          "priority": null
-        }
-      ],
+      "type": "base",
+      "name": "Asas do Devorador: –1 em Carisma (ligue se falhou no teste do implante; os outros benefícios deixam de valer)",
+      "img": "icons/svg/upgrade.svg",
       "description": "",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.raufAS8uRjCG90cO",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.atributos.car.bonus",
+            "type": "add",
+            "value": -1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!raufAS8uRjCG90cO.AaDQ3wFpAIUYNAI7"
     },
     {
-      "name": "Asas do Devorador: voo igual ao deslocamento em terra (sustentada)",
-      "origin": "Item.raufAS8uRjCG90cO",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "systems/tormenta20/icons/itens/itens-magicos/anel.webp",
       "_id": "QtzUW7NOK2C3KrB3",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.movement.fly.base",
-          "mode": 4,
-          "value": "1",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.movement.fly.bonus",
-          "mode": 2,
-          "value": "@attributes.movement.walk.base - 1",
-          "priority": null
-        }
-      ],
+      "name": "Asas do Devorador: voo igual ao deslocamento em terra (sustentada)",
+      "img": "systems/tormenta20/icons/itens/itens-magicos/anel.webp",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.raufAS8uRjCG90cO",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.fly.base",
+            "type": "upgrade",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.movement.fly.bonus",
+            "type": "add",
+            "value": "@attributes.movement.walk.base - 1",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!raufAS8uRjCG90cO.QtzUW7NOK2C3KrB3"
@@ -175,10 +210,18 @@
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
+      "material": [],
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": "",
+      "itemType": [
+        "accessory"
+      ],
+      "improvement": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": []
     },
     "encantos": {}
   },

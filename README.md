@@ -1,6 +1,6 @@
 # Biblioteca de Arton
 
-![Foundry v13](https://img.shields.io/badge/foundry-v13-green) ![Tormenta20 1.5](https://img.shields.io/badge/tormenta20-1.5.x-orange) ![versão 2.2.0](https://img.shields.io/badge/vers%C3%A3o-2.2.0-blue)
+![Foundry v14](https://img.shields.io/badge/foundry-v14-green) ![Tormenta20 1.6](https://img.shields.io/badge/tormenta20-1.6.x-orange) ![versão 3.0.0-beta.1](https://img.shields.io/badge/vers%C3%A3o-3.0.0--beta.1-blue)
 
 Conteúdo dos suplementos de **Tormenta20** para o [Foundry VTT](https://foundryvtt.com/), no [sistema Tormenta20](https://gitlab.com/vizael/Tormenta20/): raças, classes, poderes, magias, itens, origens, parceiros e distinções, com efeitos automatizados sempre que possível.
 
@@ -29,7 +29,7 @@ Os compêndios ficam nas pastas **Biblioteca de Arton** e **Distinções** da ab
 
 ## O que tem
 
-- Livro Básico (pack próprio, só o que o sistema Tormenta20 1.5 não tem): Adaga da Tormenta, os 5 artefatos, cavalo de guerra e pôneis, as 35 origens como item, doenças, armadilhas e perigos complexos;
+- Livro Básico (pack próprio, só o que o sistema Tormenta20 não tem): Adaga da Tormenta, os 5 artefatos, cavalo de guerra e pôneis, as 35 origens como item, doenças, armadilhas e perigos complexos;
 - Dragão Brasil #143 a #233 e Almanaque do Dobrador (revisão completa): O Arsenal, Os Perpétuos, Runas dos Nove Reinos, Cristais de Invocação, Cartas Clow, raças de God of War e Dragon Age, classe Dobrador, condições da #219, comidas de Dungeon Meshi, Dragões de Westeros e outros parceiros, e o material de antes do Jogo do Ano em pastas próprias;
 - Aventuras: itens, artefatos, parceiros e montarias que faltavam de Jornadas Heroicas, Revista Tormenta20, Só Aventuras e Torre dos Pesadelos, e os navios de Guerra Artoniana;
 - Ameaças de Arton: Familiares, Montarias e Parceiros, junto dos novos poderes de montaria; Raças Novas; Artefatos, Equipamentos e Itens; Novas Magias;
@@ -90,10 +90,11 @@ biblioteca-de-arton/
 ```
 
 - `npm install` uma vez, depois `npm run build` compila todos os packs (ou `npm run build -- herois-de-arton` só um).
-- `npm run check` confere os itens (regras em `tools/regras.json`). **Erros** fazem o check falhar: JSON inválido, `_id` repetido (no pack ou entre packs), pasta inexistente, link `@UUID` quebrado para o módulo ou para o sistema Tormenta20 1.5.015, pack ou pasta que o T20 Toolkit usa. **Avisos** só aparecem: nome repetido entre packs, fonte fora do padrão, tipo fora da pasta certa, subtipo vazio, PM no texto com custo 0, custo sem execução, links velhos (`world.*`), imagem que não existe. `npm run check -- --tudo` lista todos os casos; `--estrito` faz os avisos falharem também.
+- `npm run check` confere os itens (regras em `tools/regras.json`). **Erros** fazem o check falhar: JSON inválido, `_id` repetido (no pack ou entre packs), pasta inexistente, link `@UUID` quebrado para o módulo ou para o sistema Tormenta20 1.6.7, efeito no formato do Foundry V13, pack ou pasta que o T20 Toolkit usa. **Avisos** só aparecem: nome repetido entre packs, fonte fora do padrão, tipo fora da pasta certa, subtipo vazio, PM no texto com custo 0, custo sem execução, links velhos (`world.*`), imagem que não existe. `npm run check -- --tudo` lista todos os casos; `--estrito` faz os avisos falharem também.
 - `npm run changelog` (usado nos PRs) confere se a mudança em `src/packs` entrou no `CHANGELOG.md` e se nenhuma linha de versão já lançada sumiu. O que ainda não saiu vai num título `## Não lançado`, acima da última versão. Para corrigir de propósito uma versão antiga, ponha a etiqueta `changelog-antigo` no PR.
 - `npm run listas` atualiza as listas-mestras `docs/listas/<pack>.csv` (o que cada livro tem, o que falta e o que fica de fora; ver `docs/listas/LEIAME.md`).
 - `npm run novo -- <pack> "<Pasta › Subpasta>" <modelo> "<Nome>" --fonte "..."` cria um item novo com id único, nome de arquivo certo e o modelo do tipo (`templates/`, ver `templates/LEIAME.md`).
+- `npm run converter-v14` passa para o formato do Foundry V14 os itens que vierem da versão V13; os já convertidos não mudam.
 - `npm run ids-sistema` atualiza `tools/dados/tormenta20-<versão>.json` (ids e ícones do sistema) quando o sistema mudar de versão.
 - `npm run zip` gera `dist/biblioteca-de-arton-<versão>.zip` para distribuir.
 - Edite sempre `src/packs` e compile; não edite os packs dentro do Foundry, porque a próxima compilação sobrescreve.

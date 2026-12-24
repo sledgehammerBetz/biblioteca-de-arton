@@ -49,59 +49,67 @@
   },
   "effects": [
     {
-      "name": "Arsenal Arcano: arma como esotérico, +1 de dano (clique o bônus de dano da arma)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.1StP7v0ryiDC36iN",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        }
-      ],
       "_id": "bKiw8mhViHKavIBG",
       "type": "base",
-      "system": {},
-      "description": "",
+      "name": "Arsenal Arcano",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Arma como esotérico, +1 de dano (clique o bônus de dano da arma)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.distincoes.distincoes.Item.1StP7v0ryiDC36iN",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": null,
+          "names": [],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "createdTime": 1762781254054,
         "modifiedTime": 1762781337600,
         "lastModifiedBy": "c5DTTjrpSx4Ha65W"
@@ -109,59 +117,67 @@
       "_key": "!items.effects!1StP7v0ryiDC36iN.bKiw8mhViHKavIBG"
     },
     {
-      "name": "Arsenal Arcano: troca o atributo do dano da arma por seu atributo-chave.",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.distincoes.distincoes.Item.1StP7v0ryiDC36iN",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "atributoDano",
-          "mode": 5,
-          "value": "@atributoChave",
-          "priority": null
-        }
-      ],
       "_id": "lFN6DFZC1LjKn5fG",
       "type": "base",
-      "system": {},
-      "description": "",
+      "name": "Arsenal Arcano",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Troca o atributo do dano da arma por seu atributo-chave.</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.distincoes.distincoes.Item.1StP7v0ryiDC36iN",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "atributoDano",
+            "type": "override",
+            "value": "@atributoChave",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "createdTime": 1762781346927,
         "modifiedTime": 1762781555198,
         "lastModifiedBy": "c5DTTjrpSx4Ha65W"
@@ -169,48 +185,65 @@
       "_key": "!items.effects!1StP7v0ryiDC36iN.lFN6DFZC1LjKn5fG"
     },
     {
-      "name": "Arsenal Arcano: proficiência com armas marciais",
-      "origin": "Item.1StP7v0ryiDC36iN",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "modules/biblioteca-de-arton/assets/imgur/j6CEKbB.jpeg",
       "_id": "fM2B7z4sbEUml0Dq",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.tracos.profArmas.value",
-          "mode": 2,
-          "value": "marcial",
-          "priority": null
-        }
-      ],
+      "name": "Arsenal Arcano: proficiência com armas marciais",
+      "img": "modules/biblioteca-de-arton/assets/imgur/j6CEKbB.jpeg",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.1StP7v0ryiDC36iN",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.profArmas.value",
+            "type": "add",
+            "value": "marcial",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!1StP7v0ryiDC36iN.fM2B7z4sbEUml0Dq"

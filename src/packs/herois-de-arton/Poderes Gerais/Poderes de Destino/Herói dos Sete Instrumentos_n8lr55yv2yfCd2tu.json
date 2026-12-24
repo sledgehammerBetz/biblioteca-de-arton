@@ -4,58 +4,66 @@
   "img": "systems/tormenta20/icons/poderes/destino.webp",
   "effects": [
     {
-      "name": "Herói dos Sete Instrumentos: +1 em perícia não treinada (+2 no 7º nível, +3 no 15º)",
-      "origin": "Compendium.world.herois-de-arton.Item.n8lr55yv2yfCd2tu",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
       "_id": "9zLTYhjoB5dUkiFO",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "ceil((@nivel - (0 - 2)) / 8)",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Herói dos Sete Instrumentos",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>+1 em perícia não treinada (+2 no 7º nível, +3 no 15º)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.herois-de-arton.Item.n8lr55yv2yfCd2tu",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "roll",
+            "type": "add",
+            "value": "ceil((@nivel - (0 - 2)) / 8)",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": 1748136580066,
         "modifiedTime": 1748136602581,
         "lastModifiedBy": "G5EaYf87n6aQWlD8",

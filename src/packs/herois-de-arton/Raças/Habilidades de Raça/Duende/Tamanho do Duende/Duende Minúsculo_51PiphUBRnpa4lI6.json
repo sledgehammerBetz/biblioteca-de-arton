@@ -41,62 +41,81 @@
   },
   "effects": [
     {
-      "name": "Duende Minúsculo",
-      "origin": "Item.51PiphUBRnpa4lI6",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
       "_id": "qjQWWbgNopxeaXAD",
-      "changes": [
-        {
-          "key": "system.tracos.tamanho",
-          "mode": 5,
-          "value": "min",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.movement.walk.base",
-          "mode": 5,
-          "value": "6",
-          "priority": null
-        },
-        {
-          "key": "system.atributos.for.racial",
-          "mode": 2,
-          "value": "-1",
-          "priority": null
-        }
-      ],
+      "type": "base",
+      "name": "Duende Minúsculo",
+      "img": "icons/skills/social/diplomacy-peace-alliance.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.51PiphUBRnpa4lI6",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.tamanho",
+            "type": "override",
+            "value": "min",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.movement.walk.base",
+            "type": "override",
+            "value": 6,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.atributos.for.racial",
+            "type": "add",
+            "value": -1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/skills/social/diplomacy-peace-alliance.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!51PiphUBRnpa4lI6.qjQWWbgNopxeaXAD"
     }
   ],

@@ -2,7 +2,7 @@
 
 Um arquivo por tipo, usado pelo `npm run novo`. Cada modelo traz só o essencial: `type`,
 `system.tipo`, ícone padrão, `system.source`, descrição vazia e, em poderes e magias, a ativação.
-O Foundry preenche o resto com os valores padrão do sistema Tormenta20 1.5 quando abre o item.
+O Foundry preenche o resto com os valores padrão do sistema Tormenta20 1.6 quando abre o item.
 
 | Modelo | Para quê | Pasta (seção 4) |
 |---|---|---|

@@ -47,234 +47,249 @@
   },
   "effects": [
     {
-      "name": "Frustrado",
-      "img": "systems/tormenta20/icons/conditions/frustrado.svg",
-      "origin": "Item.RLyaGEuR3bll3tX8",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": true,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "",
-          "condition": true,
-          "stack": "esmorecido",
-          "category": "mental"
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.modificadores.atributos.int",
-          "value": "-2",
-          "mode": 2,
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.atributos.sab",
-          "value": "-2",
-          "mode": 2,
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.atributos.car",
-          "value": "-2",
-          "mode": 2,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.ades.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.atua.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.conh.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.cura.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.dipl.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.enga.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.guer.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.inti.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.intu.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.inve.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.joga.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.mist.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.nobr.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.perc.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.reli.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.sobr.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.pericias.vont.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        }
-      ],
       "_id": "KkyCnsyuG75olNsG",
       "type": "base",
-      "system": {},
+      "name": "Frustrado",
+      "img": "systems/tormenta20/icons/conditions/frustrado.svg",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [
         "frustrado"
       ],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.RLyaGEuR3bll3tX8",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.atributos.int",
+            "value": -2,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.modificadores.atributos.sab",
+            "value": -2,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.modificadores.atributos.car",
+            "value": -2,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.ades.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.atua.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.conh.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.cura.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.dipl.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.enga.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.guer.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.inti.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.intu.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.inve.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.joga.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.mist.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.nobr.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.perc.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.reli.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.sobr.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.vont.condi",
+            "value": -2,
+            "type": "downgrade",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": {
+          "category": "mental",
+          "ignoreImunity": false,
+          "upgrade": "",
+          "childEffect": []
+        },
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": "GQP2vhN0Okb2vXTH",
         "modifiedTime": 1760754136051
       },
       "_key": "!items.effects!RLyaGEuR3bll3tX8.KkyCnsyuG75olNsG"
     },
     {
-      "name": "Pasmo",
-      "img": "systems/tormenta20/icons/conditions/pasmo.svg",
-      "origin": "Item.RLyaGEuR3bll3tX8",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": true,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "",
-          "condition": true,
-          "category": "mental"
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [],
       "_id": "JO99oO1ewgzkE975",
       "type": "base",
-      "system": {},
+      "name": "Pasmo",
+      "img": "systems/tormenta20/icons/conditions/pasmo.svg",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [
         "pasmo"
       ],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.RLyaGEuR3bll3tX8",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": {
+          "category": "mental",
+          "ignoreImunity": false,
+          "upgrade": "",
+          "childEffect": []
+        },
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!RLyaGEuR3bll3tX8.JO99oO1ewgzkE975"

@@ -46,97 +46,142 @@
   },
   "effects": [
     {
-      "name": "Estrelismo",
-      "origin": "Item.4kG3g4oFksMrOSa9",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
       "_id": "fcrSblecTScKxLrp",
-      "changes": [
-        {
-          "key": "system.pericias.dipl.bonus",
-          "mode": 2,
-          "value": "-5",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.intu.bonus",
-          "mode": 2,
-          "value": "-5",
-          "priority": null
-        }
-      ],
+      "type": "base",
+      "name": "Estrelismo",
+      "img": "icons/magic/control/voodoo-doll-pain-damage-pink.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.4kG3g4oFksMrOSa9",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.dipl.bonus",
+            "type": "add",
+            "value": -5,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.intu.bonus",
+            "type": "add",
+            "value": -5,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/magic/control/voodoo-doll-pain-damage-pink.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!4kG3g4oFksMrOSa9.fcrSblecTScKxLrp"
     },
     {
-      "name": "Alquebrado",
-      "origin": "Item.4kG3g4oFksMrOSa9",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/magic/control/voodoo-doll-pain-damage-pink.webp",
       "_id": "5OFTwOtcMwSjEFmU",
       "type": "base",
-      "system": {},
-      "changes": [],
+      "name": "Alquebrado",
+      "img": "icons/magic/control/voodoo-doll-pain-damage-pink.webp",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [
         "alquebrado"
       ],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.4kG3g4oFksMrOSa9",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.custoPM",
+            "value": 1,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": {
+          "category": "mental",
+          "ignoreImunity": false,
+          "upgrade": "",
+          "childEffect": []
+        },
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!4kG3g4oFksMrOSa9.5OFTwOtcMwSjEFmU"

@@ -4,59 +4,70 @@
   "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
   "effects": [
     {
-      "name": "Rajada Elemental: alcance curto (use Pontaria)",
-      "origin": "Item.pMTSfqgnBHae5ymo",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Ataque Desarmado;Desarmado",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
       "_id": "eTmCeWaeeP3ZbrTn",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "alcance",
-          "mode": 5,
-          "value": "curto",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Rajada Elemental",
+      "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
+      "description": "<p>Alcance curto (use Pontaria)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.pMTSfqgnBHae5ymo",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "alcance",
+            "type": "override",
+            "value": "curto",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Ataque Desarmado",
+            "Desarmado"
+          ],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!pMTSfqgnBHae5ymo.eTmCeWaeeP3ZbrTn"

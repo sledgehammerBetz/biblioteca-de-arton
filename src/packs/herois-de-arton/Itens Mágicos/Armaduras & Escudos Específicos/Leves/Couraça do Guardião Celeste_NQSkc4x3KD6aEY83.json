@@ -34,14 +34,24 @@
       "special": ""
     },
     "upgrades": {
-      "melhoria1": "golden",
+      "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
+      "material": [],
       "encanto1": "defending",
       "encanto2": "protector",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": "",
+      "itemType": [
+        "armor"
+      ],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.BHdrOpMaCMzOn74O"
+      ],
+      "enchantment": [],
+      "curse": [],
+      "innovation": []
     },
     "enableAutoUpgrades": true,
     "rolls": [],
@@ -59,46 +69,73 @@
   },
   "effects": [
     {
-      "name": "Banhado a ouro",
-      "description": "Uma melhoria favorita de nobres pomposos ou de aventureiros que acabaram de enriquecer. Fornece +2 em Diplomacia. O mestre pode mudar o bônus para uma penalidade de –2 contra pessoas que desprezam ostentação. Além disso, pode atrair a cobiça de ladrões.",
-      "tint": "#ffd700",
-      "changes": [
-        {
-          "key": "system.pericias.dipl.bonus",
-          "value": "2",
-          "mode": 2,
-          "priority": 0
-        }
-      ],
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "upgrade": "golden",
-          "self": false,
-          "items": ""
-        }
-      },
-      "disabled": false,
-      "transfer": true,
-      "origin": "Compendium.world.herois-de-arton.Item.NQSkc4x3KD6aEY83",
-      "img": "icons/equipment/chest/breastplate-layered-leather-blue-gold.webp",
       "_id": "VckcJVxsSCDZo2rB",
       "type": "base",
-      "system": {},
-      "duration": {
-        "startTime": null,
-        "combat": null
-      },
+      "name": "Banhado a Ouro",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">Uma melhoria favorita de nobres pomposos ou de aventureiros que acabaram de enriquecer. Fornece +2 em Diplomacia. O mestre pode mudar o bônus para uma penalidade de –2 contra pessoas que desprezam ostentação. Além disso, pode atrair a cobiça de ladrões.</p>",
+      "disabled": false,
+      "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.herois-de-arton.Item.NQSkc4x3KD6aEY83",
+      "tint": "#ffd700",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.dipl.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "golden",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon",
+            "armor",
+            "shield",
+            "esoteric",
+            "tool",
+            "clothing",
+            "accessory"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.BHdrOpMaCMzOn74O",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "createdTime": 1759499477068,
         "modifiedTime": 1759499477068,
         "lastModifiedBy": "G5EaYf87n6aQWlD8"
@@ -106,59 +143,67 @@
       "_key": "!items.effects!NQSkc4x3KD6aEY83.VckcJVxsSCDZo2rB"
     },
     {
-      "name": "Couraça do Guardião Celeste: +1 PV por dado (cura de luz)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.NQSkc4x3KD6aEY83",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 0,
-          "value": "d*1",
-          "priority": null
-        }
-      ],
       "_id": "CJhGqCOJMIpofjId",
       "type": "base",
-      "system": {},
-      "description": "",
+      "name": "Couraça do Guardião Celeste",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>+1 PV por dado (cura de luz)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.herois-de-arton.Item.NQSkc4x3KD6aEY83",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "custom",
+            "value": "d*1",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "createdTime": 1759499620253,
         "modifiedTime": 1759499751570,
         "lastModifiedBy": "G5EaYf87n6aQWlD8"
@@ -166,53 +211,65 @@
       "_key": "!items.effects!NQSkc4x3KD6aEY83.CJhGqCOJMIpofjId"
     },
     {
-      "name": "Defensora: +2 na Defesa",
-      "img": "icons/equipment/chest/breastplate-layered-leather-blue-gold.webp",
-      "origin": "Compendium.world.herois-de-arton.Item.NQSkc4x3KD6aEY83",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null
-      },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "2"
-        }
-      ],
       "_id": "K6OKC21AanUUMo4u",
       "type": "base",
-      "system": {},
+      "name": "Defensora: +2 na Defesa",
+      "img": "icons/equipment/chest/breastplate-layered-leather-blue-gold.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.herois-de-arton.Item.NQSkc4x3KD6aEY83",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.defesa.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "createdTime": 1759499833702,
         "modifiedTime": 1759499833702,
         "lastModifiedBy": "G5EaYf87n6aQWlD8"
@@ -220,95 +277,129 @@
       "_key": "!items.effects!NQSkc4x3KD6aEY83.K6OKC21AanUUMo4u"
     },
     {
-      "name": "Protetora: +2 em testes de resistência",
-      "origin": "Item.NQSkc4x3KD6aEY83",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/equipment/chest/breastplate-layered-leather-blue-gold.webp",
       "_id": "H45UzhuIzXnwPJvb",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.modificadores.pericias.resistencia",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        }
-      ],
+      "name": "Protetora: +2 em testes de resistência",
+      "img": "icons/equipment/chest/breastplate-layered-leather-blue-gold.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.NQSkc4x3KD6aEY83",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.pericias.resistencia",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!NQSkc4x3KD6aEY83.H45UzhuIzXnwPJvb"
     },
     {
-      "name": "Couraça do Guardião Celeste: +1 em Carisma (após 1 dia de uso)",
-      "origin": "Item.NQSkc4x3KD6aEY83",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/equipment/chest/breastplate-layered-leather-blue-gold.webp",
       "_id": "2cRUgeWhJR9s1WS1",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.atributos.car.bonus",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        }
-      ],
+      "name": "Couraça do Guardião Celeste: +1 em Carisma (após 1 dia de uso)",
+      "img": "icons/equipment/chest/breastplate-layered-leather-blue-gold.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.NQSkc4x3KD6aEY83",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.atributos.car.bonus",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!NQSkc4x3KD6aEY83.2cRUgeWhJR9s1WS1"

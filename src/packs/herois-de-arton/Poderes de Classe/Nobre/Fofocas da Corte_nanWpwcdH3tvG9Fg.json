@@ -4,65 +4,74 @@
   "img": "systems/tormenta20/icons/classes/nobre.webp",
   "effects": [
     {
-      "name": "Fofocas da Corte: dado de auxílio em perícias baseadas em Carisma.",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.nanWpwcdH3tvG9Fg",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "0eWtrweMLMVfeP2w",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "1d6",
-          "priority": null
-        },
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "1d6",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Fofocas da Corte",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Dado de auxílio em perícias baseadas em Carisma.</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.nanWpwcdH3tvG9Fg",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "roll",
+            "type": "add",
+            "value": "1d6",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": "1d6",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!nanWpwcdH3tvG9Fg.0eWtrweMLMVfeP2w"

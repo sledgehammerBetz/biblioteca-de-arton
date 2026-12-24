@@ -59,48 +59,65 @@
   },
   "effects": [
     {
-      "name": "Cristal azul: RD 20 contra o dano",
-      "origin": "Item.RRhwJoCb3NRQOwMj",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/magic/defensive/shield-barrier-flaming-pentagon-blue.webp",
       "_id": "7LZy3i8OP6gE3omy",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.tracos.resistencias.dano.bonus",
-          "mode": 2,
-          "value": "20",
-          "priority": null
-        }
-      ],
+      "name": "Cristal azul: RD 20 contra o dano",
+      "img": "icons/magic/defensive/shield-barrier-flaming-pentagon-blue.webp",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.RRhwJoCb3NRQOwMj",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.resistencias.dano.bonus",
+            "type": "add",
+            "value": 20,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!RRhwJoCb3NRQOwMj.7LZy3i8OP6gE3omy"

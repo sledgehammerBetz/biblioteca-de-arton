@@ -38,10 +38,18 @@
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
+      "material": [],
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": "",
+      "itemType": [
+        "tool"
+      ],
+      "improvement": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": []
     },
     "enableAutoUpgrades": true,
     "rolls": [],
@@ -59,59 +67,74 @@
   },
   "effects": [
     {
-      "name": "Ornamento: +1d4 em perícia de Carisma (montado, 1 vez por cena)",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.herois-de-arton.Item.K0TGVnL7Pbg1gAUP",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Adestramento;Atuação;Diplomacia;Enganação;Intimidação;Jogatina",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "1d4",
-          "priority": null
-        }
-      ],
       "_id": "DO8CSSUGYAD5DpBK",
       "type": "base",
-      "system": {},
-      "description": "",
+      "name": "Ornamento",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>+1d4 em perícia de Carisma (montado, 1 vez por cena)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.herois-de-arton.Item.K0TGVnL7Pbg1gAUP",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "roll",
+            "type": "add",
+            "value": "1d4",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Adestramento",
+            "Atuação",
+            "Diplomacia",
+            "Enganação",
+            "Intimidação",
+            "Jogatina"
+          ],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "createdTime": 1759797477363,
         "modifiedTime": 1759797484229,
         "lastModifiedBy": "G5EaYf87n6aQWlD8"

@@ -41,14 +41,24 @@
     },
     "alcance": "",
     "upgrades": {
-      "melhoria1": "massive",
+      "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
+      "material": [],
       "encanto1": "flaming",
       "encanto2": "formidable",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": "",
+      "itemType": [
+        "weapon"
+      ],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.APP7SGLU4dxHDNF1"
+      ],
+      "enchantment": [],
+      "curse": [],
+      "innovation": []
     },
     "enableAutoUpgrades": true,
     "rolls": [
@@ -116,46 +126,69 @@
   },
   "effects": [
     {
-      "name": "Maciça",
-      "description": "A arma é feita com material denso, fazendo com que seus golpes tenham impacto terrível. O multiplicador de crítico da arma aumenta em 1 ponto. Uma arma não pode ser maciça e precisa.",
-      "tint": "#800080",
-      "changes": [
-        {
-          "key": "criticoX",
-          "value": "1",
-          "mode": 2,
-          "priority": 0
-        }
-      ],
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "upgrade": "massive",
-          "self": true,
-          "items": ""
-        }
-      },
-      "disabled": false,
-      "transfer": false,
-      "origin": "Compendium.world.herois-de-arton.Item.Ovd9LCz01z6oBhAm",
-      "img": "icons/weapons/axes/axe-battle-elemental-lava.webp",
       "_id": "sizRBX8gnJAZKStn",
       "type": "base",
-      "system": {},
-      "duration": {
-        "startTime": null,
-        "combat": null
-      },
+      "name": "Maciça",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">A arma é feita com material denso, fazendo com que seus golpes tenham impacto terrível. O multiplicador de crítico da arma aumenta em 1 ponto. Uma arma não pode ser maciça e precisa.</p>",
+      "disabled": false,
+      "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.herois-de-arton.Item.Ovd9LCz01z6oBhAm",
+      "tint": "#800080",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "criticoX",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "massive",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.APP7SGLU4dxHDNF1",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "createdTime": 1759434588571,
         "modifiedTime": 1759434588571,
         "lastModifiedBy": "G5EaYf87n6aQWlD8"
@@ -163,257 +196,293 @@
       "_key": "!items.effects!Ovd9LCz01z6oBhAm.sizRBX8gnJAZKStn"
     },
     {
-      "name": "Formidável: +2 no ataque e no dano",
-      "origin": "Item.Ovd9LCz01z6oBhAm",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/weapons/axes/axe-battle-elemental-lava.webp",
       "_id": "rfzt0rOTksmWJrRO",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Machado do vulcão",
+      "img": "icons/weapons/axes/axe-battle-elemental-lava.webp",
+      "description": "<p>Formidável: +2 no ataque e no dano</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.Ovd9LCz01z6oBhAm",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!Ovd9LCz01z6oBhAm.rfzt0rOTksmWJrRO"
     },
     {
-      "name": "Flamejante: +1d6 de dano de fogo",
-      "origin": "Item.Ovd9LCz01z6oBhAm",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/weapons/axes/axe-battle-elemental-lava.webp",
       "_id": "lQs33rFUJuWAPxC3",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d6[fogo]",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Machado do vulcão",
+      "img": "icons/weapons/axes/axe-battle-elemental-lava.webp",
+      "description": "<p>Flamejante: +1d6 de dano de fogo</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.Ovd9LCz01z6oBhAm",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": "1d6[fogo]",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!Ovd9LCz01z6oBhAm.lQs33rFUJuWAPxC3"
     },
     {
-      "name": "Flamejante: bola de fogo no lugar do ataque, 6d6 em alcance médio (Reflexos CD For ou Des reduz à metade) (desmarque os outros bônus)",
-      "origin": "Item.Ovd9LCz01z6oBhAm",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/weapons/axes/axe-battle-elemental-lava.webp",
       "_id": "81kS37REyaeGXYne",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 5,
-          "value": "-",
-          "priority": null
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "6d6[fogo]",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Machado do vulcão",
+      "img": "icons/weapons/axes/axe-battle-elemental-lava.webp",
+      "description": "<p>Flamejante: bola de fogo no lugar do ataque, 6d6 em alcance médio (Reflexos CD For ou Des reduz à metade) (desmarque os outros bônus)</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.Ovd9LCz01z6oBhAm",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "override",
+            "value": "-",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "dano",
+            "type": "add",
+            "value": "6d6[fogo]",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!Ovd9LCz01z6oBhAm.81kS37REyaeGXYne"
     },
     {
-      "name": "Detonação (ação de movimento): 3d10 de fogo em quadrado de 3m, alcance médio, em chamas (Ref CD For ou Des reduz e evita) (desmarque os outros bônus)",
-      "origin": "Item.Ovd9LCz01z6oBhAm",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "3"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/weapons/axes/axe-battle-elemental-lava.webp",
       "_id": "PIbRJitrCZ4zMY4O",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 5,
-          "value": "-",
-          "priority": null
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "3d10[fogo]",
-          "priority": null
-        },
-        {
-          "key": "condicao",
-          "mode": 0,
-          "value": "emchamas",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Machado do vulcão",
+      "img": "icons/weapons/axes/axe-battle-elemental-lava.webp",
+      "description": "<p>Detonação (ação de movimento): 3d10 de fogo em quadrado de 3m, alcance médio, em chamas (Ref CD For ou Des reduz e evita) (desmarque os outros bônus)</p>",
+      "disabled": true,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.Ovd9LCz01z6oBhAm",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "override",
+            "value": "-",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "dano",
+            "type": "add",
+            "value": "3d10[fogo]",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "condicao",
+            "type": "custom",
+            "value": "emchamas",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 3,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!Ovd9LCz01z6oBhAm.PIbRJitrCZ4zMY4O"

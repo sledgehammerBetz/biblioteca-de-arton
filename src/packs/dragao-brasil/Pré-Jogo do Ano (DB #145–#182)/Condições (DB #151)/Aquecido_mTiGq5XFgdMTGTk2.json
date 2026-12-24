@@ -18,58 +18,70 @@
   },
   "effects": [
     {
-      "name": "Aquecido",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/aura.svg",
       "_id": "SClbGTid6xAkLPw8",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.tracos.resistencias.frio.bonus",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.resistencias.fogo.vulnerabilidade",
-          "mode": 5,
-          "value": "true",
-          "priority": null
-        }
-      ],
+      "name": "Aquecido",
+      "img": "icons/svg/aura.svg",
       "description": "",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
-      "sort": 0,
+      "start": null,
+      "showIcon": 1,
       "origin": "Compendium.biblioteca-de-arton.dragao-brasil.Item.mTiGq5XFgdMTGTk2",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.resistencias.frio.bonus",
+            "type": "add",
+            "value": 5,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.tracos.resistencias.fogo.vulnerabilidade",
+            "type": "override",
+            "value": true,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
       "_key": "!items.effects!mTiGq5XFgdMTGTk2.SClbGTid6xAkLPw8"
     }
   ],

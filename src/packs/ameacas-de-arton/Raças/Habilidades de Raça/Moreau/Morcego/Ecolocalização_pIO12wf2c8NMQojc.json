@@ -60,48 +60,65 @@
   },
   "effects": [
     {
-      "name": "Ecolocalização: percepção às cegas em alcance médio por 1 rodada",
-      "origin": "Item.pIO12wf2c8NMQojc",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/creatures/mammals/bats-movement-flying-black.webp",
       "_id": "IclgHuCwgqsmI1BQ",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.sentidos.value",
-          "mode": 2,
-          "value": "cegas",
-          "priority": null
-        }
-      ],
+      "name": "Ecolocalização: percepção às cegas em alcance médio por 1 rodada",
+      "img": "icons/creatures/mammals/bats-movement-flying-black.webp",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.pIO12wf2c8NMQojc",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.sentidos.value",
+            "type": "add",
+            "value": "cegas",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!pIO12wf2c8NMQojc.IclgHuCwgqsmI1BQ"

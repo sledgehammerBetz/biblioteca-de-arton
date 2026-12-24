@@ -4,58 +4,76 @@
   "img": "systems/tormenta20/icons/poderes/combate.webp",
   "effects": [
     {
-      "name": "Coragem Aguerrida: +2 em perícias e Defesa (metade ou menos dos PV)",
-      "origin": "Item.65WAi2qwljH83B74",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "U4UizuZFqOm0XlcI",
-      "changes": [
-        {
-          "key": "system.modificadores.pericias.geral",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        }
-      ],
+      "type": "base",
+      "name": "Coragem Aguerrida: +2 em perícias e Defesa (metade ou menos dos PV)",
+      "img": "systems/tormenta20/icons/poderes/combate.webp",
       "description": "",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 2,
+      "origin": "Item.65WAi2qwljH83B74",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.pericias.geral",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.defesa.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
         "exportSource": null
       },
-      "img": "systems/tormenta20/icons/poderes/combate.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!65WAi2qwljH83B74.U4UizuZFqOm0XlcI"
     }
   ],

@@ -5,130 +5,148 @@
   "effects": [
     {
       "_id": "VOT7wtG3ahZVHx3x",
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "2",
-          "priority": 0
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2",
-          "priority": 0
-        }
-      ],
+      "type": "base",
+      "name": "Duelo",
+      "img": "systems/tormenta20/icons/classes/cavaleiro.webp",
+      "description": "",
       "disabled": false,
-      "duration": {
-        "rounds": 99,
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "origin": "Compendium.tormenta20.poderes.oEVsmhWuBhpcXALl",
       "transfer": false,
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.tormenta20.poderes.oEVsmhWuBhpcXALl",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": 0
+          },
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": 0
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
           "aumenta": false,
-          "custo": ""
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
         }
       },
-      "tint": "#ffffff",
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "name": "Duelo",
-      "img": "systems/tormenta20/icons/classes/cavaleiro.webp",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "statuses": [],
-      "sort": 0,
       "_key": "!items.effects!VltChCMlpqiQeOXm.VOT7wtG3ahZVHx3x"
     },
     {
+      "_id": "NpvbddEYB1cpi4Hb",
+      "type": "base",
+      "name": "Duelo",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Aumenta o bônus em +1</p>",
+      "disabled": true,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
       "origin": "Item.oEVsmhWuBhpcXALl",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": "1"
-        }
-      },
+      "sort": 0,
+      "folder": null,
+      "flags": {},
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
-      "disabled": true,
-      "_id": "NpvbddEYB1cpi4Hb",
-      "changes": [
-        {
-          "key": "efeito.ataque",
-          "mode": 2,
-          "value": "1",
-          "priority": 0
+      "system": {
+        "changes": [
+          {
+            "key": "efeito.ataque",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": 0
+          },
+          {
+            "key": "efeito.dano",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": 0
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "self"
+          ]
         },
-        {
-          "key": "efeito.dano",
-          "mode": 2,
-          "value": "1",
-          "priority": 0
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
         }
-      ],
-      "transfer": false,
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "name": "Aumenta o bônus em +1",
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "statuses": [],
-      "sort": 0,
       "_key": "!items.effects!VltChCMlpqiQeOXm.NpvbddEYB1cpi4Hb"
     }
   ],

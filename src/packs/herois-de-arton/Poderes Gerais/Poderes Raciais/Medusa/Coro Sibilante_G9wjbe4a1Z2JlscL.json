@@ -47,54 +47,65 @@
   },
   "effects": [
     {
-      "name": "Coro Sibilante",
-      "img": "systems/tormenta20/icons/racas/medusa.webp",
-      "origin": "Compendium.world.herois-de-arton.Item.G9wjbe4a1Z2JlscL",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": true,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "combat": null
-      },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.modificadores.pericias.atr.car",
-          "mode": 2,
-          "value": "2"
-        }
-      ],
       "_id": "nd0sNhAAU8YbY0NH",
       "type": "base",
-      "system": {},
+      "name": "Coro Sibilante",
+      "img": "systems/tormenta20/icons/racas/medusa.webp",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.herois-de-arton.Item.G9wjbe4a1Z2JlscL",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.pericias.atr.car",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "createdTime": 1759368859268,
         "modifiedTime": 1759368859268,
         "lastModifiedBy": "G5EaYf87n6aQWlD8"

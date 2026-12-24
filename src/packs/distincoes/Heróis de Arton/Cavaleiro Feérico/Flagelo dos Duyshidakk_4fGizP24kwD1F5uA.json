@@ -49,59 +49,67 @@
   },
   "effects": [
     {
-      "name": "Flagelo dos Duyshidakk: + total de poderes da distinção no dano contra bandos, enxames e duyshidakk",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Compendium.world.distincoes.Item.4fGizP24kwD1F5uA",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "@Cavfeerico",
-          "priority": null
-        }
-      ],
       "_id": "s4oF3AmDgAdFAFqX",
       "type": "base",
-      "system": {},
-      "description": "",
+      "name": "Flagelo dos Duyshidakk",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>+ total de poderes da distinção no dano contra bandos, enxames e duyshidakk</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.distincoes.Item.4fGizP24kwD1F5uA",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": "@Cavfeerico",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!4fGizP24kwD1F5uA.s4oF3AmDgAdFAFqX"

@@ -46,95 +46,124 @@
   },
   "effects": [
     {
-      "name": "Avalanche Súbita: se acertar, alvo atordoado por 1 rodada (1 vez por cena)",
-      "origin": "Item.EUg78ONmUiqNyY33",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "1"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/weapons/swords/sword-katana-purple.webp",
       "_id": "f0ueVj2QqL5e62CY",
       "type": "base",
-      "system": {},
-      "changes": [],
-      "description": "",
+      "name": "Avalanche Súbita",
+      "img": "icons/weapons/swords/sword-katana-purple.webp",
+      "description": "<p>Se acertar, alvo atordoado por 1 rodada (1 vez por cena)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.EUg78ONmUiqNyY33",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!EUg78ONmUiqNyY33.f0ueVj2QqL5e62CY"
     },
     {
-      "name": "Atordoado",
-      "origin": "Item.EUg78ONmUiqNyY33",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "systems/tormenta20/icons/conditions/atordoado.svg",
       "_id": "er5OtfeI4ViL7rcb",
       "type": "base",
-      "system": {},
-      "changes": [],
+      "name": "Atordoado",
+      "img": "systems/tormenta20/icons/conditions/atordoado.svg",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [
         "atordoado"
       ],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.EUg78ONmUiqNyY33",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": {
+          "category": "mental",
+          "childEffect": [
+            "desprevenido"
+          ],
+          "ignoreImunity": false,
+          "upgrade": ""
+        },
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!EUg78ONmUiqNyY33.er5OtfeI4ViL7rcb"

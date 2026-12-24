@@ -47,53 +47,65 @@
   },
   "effects": [
     {
-      "name": "Canto da Sereia",
-      "img": "systems/tormenta20/icons/racas/sereia.webp",
-      "origin": "Compendium.world.herois-de-arton.Item.w8PWzmEHAjG68R2Q",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null
-      },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.pericias.atua.bonus",
-          "mode": 2,
-          "value": "2"
-        }
-      ],
       "_id": "T7Zh7qz0HSna1jZG",
       "type": "base",
-      "system": {},
+      "name": "Canto da Sereia",
+      "img": "systems/tormenta20/icons/racas/sereia.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.herois-de-arton.Item.w8PWzmEHAjG68R2Q",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.atua.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "createdTime": 1759407834148,
         "modifiedTime": 1759407834148,
         "lastModifiedBy": "G5EaYf87n6aQWlD8"
@@ -101,129 +113,161 @@
       "_key": "!items.effects!w8PWzmEHAjG68R2Q.T7Zh7qz0HSna1jZG"
     },
     {
-      "name": "Canto da Sereia: +2 na CD e alcance curto vira médio",
-      "origin": "Item.w8PWzmEHAjG68R2Q",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "Amedrontar;Comando;Despedaçar;Enfeitiçar;Hipnotismo;Sono",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "systems/tormenta20/icons/racas/sereia.webp",
       "_id": "yMBZn40nHpCpTyLM",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "cd",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "alcance",
-          "mode": 5,
-          "value": "médio",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Canto da Sereia",
+      "img": "systems/tormenta20/icons/racas/sereia.webp",
+      "description": "<p>+2 na CD e alcance curto vira médio</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.w8PWzmEHAjG68R2Q",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "cd",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "alcance",
+            "type": "override",
+            "value": "médio",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Amedrontar",
+            "Comando",
+            "Despedaçar",
+            "Enfeitiçar",
+            "Hipnotismo",
+            "Sono"
+          ],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!w8PWzmEHAjG68R2Q.yMBZn40nHpCpTyLM"
     },
     {
-      "name": "Canto da Sereia: +2 na CD e alcance médio vira longo",
-      "origin": "Item.w8PWzmEHAjG68R2Q",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "Amedrontar;Comando;Despedaçar;Enfeitiçar;Hipnotismo;Sono",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "systems/tormenta20/icons/racas/sereia.webp",
       "_id": "M94vydB8i22yfpZ0",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "cd",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "alcance",
-          "mode": 5,
-          "value": "longo",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Canto da Sereia",
+      "img": "systems/tormenta20/icons/racas/sereia.webp",
+      "description": "<p>+2 na CD e alcance médio vira longo</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.w8PWzmEHAjG68R2Q",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "cd",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "alcance",
+            "type": "override",
+            "value": "longo",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Amedrontar",
+            "Comando",
+            "Despedaçar",
+            "Enfeitiçar",
+            "Hipnotismo",
+            "Sono"
+          ],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!w8PWzmEHAjG68R2Q.M94vydB8i22yfpZ0"

@@ -60,58 +60,70 @@
   },
   "effects": [
     {
-      "name": "Dedos Trêmulos: –2 em Luta e Pontaria",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.JHo2MTjZkWWdH3Y5",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.pericias.luta.bonus",
-          "mode": 2,
-          "value": "-2",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.pont.bonus",
-          "mode": 2,
-          "value": "-2",
-          "priority": null
-        }
-      ],
       "_id": "33PKP8BK1TrCZ42N",
       "type": "base",
-      "system": {},
+      "name": "Dedos Trêmulos: –2 em Luta e Pontaria",
+      "img": "icons/svg/upgrade.svg",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.JHo2MTjZkWWdH3Y5",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.luta.bonus",
+            "type": "add",
+            "value": -2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.pont.bonus",
+            "type": "add",
+            "value": -2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
       "_key": "!items.effects!JHo2MTjZkWWdH3Y5.33PKP8BK1TrCZ42N"
     }
   ],

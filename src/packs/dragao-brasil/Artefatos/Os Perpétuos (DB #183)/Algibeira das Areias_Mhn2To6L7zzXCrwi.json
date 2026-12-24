@@ -4,71 +4,79 @@
   "img": "icons/containers/bags/pack-engraved-leather-leaf-tan.webp",
   "effects": [
     {
-      "name": "Algibeira das Areias (aberta)",
-      "origin": "Compendium.biblioteca-de-arton.dragao-brasil.Item.Mhn2To6L7zzXCrwi",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/upgrade.svg",
       "_id": "LrtklNTOiadnCUo3",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.pv.bonus.total",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.pm.bonus.total",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.pericias.geral",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        }
-      ],
+      "name": "Algibeira das Areias (aberta)",
+      "img": "icons/svg/upgrade.svg",
       "description": "",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.biblioteca-de-arton.dragao-brasil.Item.Mhn2To6L7zzXCrwi",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.pv.bonus.total",
+            "type": "add",
+            "value": 5,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.pm.bonus.total",
+            "type": "add",
+            "value": 5,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.modificadores.pericias.geral",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.6.7",
         "createdTime": 1796342400000,
         "modifiedTime": 1796342400000,
         "lastModifiedBy": null
@@ -76,44 +84,66 @@
       "_key": "!items.effects!Mhn2To6L7zzXCrwi.LrtklNTOiadnCUo3"
     },
     {
-      "name": "Inconsciente",
-      "origin": "Item.Mhn2To6L7zzXCrwi",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "systems/tormenta20/icons/conditions/inconsciente.svg",
       "_id": "A0AOoGERux79uP3l",
       "type": "base",
-      "system": {},
-      "changes": [],
+      "name": "Inconsciente",
+      "img": "systems/tormenta20/icons/conditions/inconsciente.svg",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [
         "inconsciente"
       ],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.Mhn2To6L7zzXCrwi",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": {
+          "childEffect": [
+            "indefeso"
+          ],
+          "category": "",
+          "ignoreImunity": false,
+          "upgrade": ""
+        },
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!Mhn2To6L7zzXCrwi.A0AOoGERux79uP3l"
@@ -153,10 +183,18 @@
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
+      "material": [],
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": "",
+      "itemType": [
+        "accessory"
+      ],
+      "improvement": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": []
     },
     "enableAutoUpgrades": true,
     "rolls": [

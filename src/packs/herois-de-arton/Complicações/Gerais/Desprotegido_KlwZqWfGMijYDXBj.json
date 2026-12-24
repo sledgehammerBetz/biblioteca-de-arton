@@ -46,68 +46,88 @@
   },
   "effects": [
     {
-      "name": "Desprotegido",
-      "origin": "Item.KlwZqWfGMijYDXBj",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
       "_id": "y5xhG9F4SprqFBzc",
-      "changes": [
-        {
-          "key": "system.pericias.fort.bonus",
-          "mode": 2,
-          "value": "-2",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.refl.bonus",
-          "mode": 2,
-          "value": "-2",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.vont.bonus",
-          "mode": 2,
-          "value": "-2",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "-2",
-          "priority": null
-        }
-      ],
+      "type": "base",
+      "name": "Desprotegido",
+      "img": "icons/magic/control/voodoo-doll-pain-damage-purple.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.KlwZqWfGMijYDXBj",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.fort.bonus",
+            "type": "add",
+            "value": -2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.refl.bonus",
+            "type": "add",
+            "value": -2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.vont.bonus",
+            "type": "add",
+            "value": -2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.defesa.bonus",
+            "type": "add",
+            "value": -2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/magic/control/voodoo-doll-pain-damage-purple.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!KlwZqWfGMijYDXBj.y5xhG9F4SprqFBzc"
     }
   ],

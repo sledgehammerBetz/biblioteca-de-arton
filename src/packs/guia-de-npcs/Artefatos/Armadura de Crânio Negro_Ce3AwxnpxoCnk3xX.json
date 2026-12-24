@@ -4,58 +4,80 @@
   "img": "icons/equipment/chest/breastplate-layered-steel.webp",
   "effects": [
     {
-      "name": "Macabro",
-      "description": "Um item macabro é pintado com sangue seco, esculpido na forma de uma caveira ou decorado com pedaços de orelhas, dedos e olhos. Essa aparência assustadora fornece +2 em testes de Intimidação, mas impõe uma penalidade de –2 em testes de Diplomacia.",
-      "tint": "#8b0000",
-      "changes": [
-        {
-          "key": "system.pericias.inti.bonus",
-          "value": "2",
-          "mode": 2,
-          "priority": 0
-        },
-        {
-          "key": "system.pericias.dipl.bonus",
-          "value": "-2",
-          "mode": 2,
-          "priority": 0
-        }
-      ],
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "upgrade": "macabre",
-          "self": false,
-          "items": "",
-          "custo": ""
-        }
-      },
-      "disabled": false,
-      "transfer": true,
-      "origin": "Compendium.world.guia-de-npcs.Item.Ce3AwxnpxoCnk3xX",
-      "img": "icons/equipment/chest/breastplate-layered-steel.webp",
       "_id": "5apMRbCtQBYnejoi",
       "type": "base",
-      "system": {},
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
+      "name": "Macabro",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">O item é pintado com sangue seco, esculpido na forma de uma caveira ou decorado com pedaços de orelhas, dedos e olhos. Essa aparência assustadora fornece +2 em Intimidação, mas impõe uma penalidade de –2 em Diplomacia.</p>",
+      "disabled": false,
+      "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.guia-de-npcs.Item.Ce3AwxnpxoCnk3xX",
+      "tint": "#8b0000",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.inti.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.dipl.bonus",
+            "type": "add",
+            "value": -2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "macabre",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon",
+            "armor",
+            "shield",
+            "esoteric",
+            "tool",
+            "clothing",
+            "accessory"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.RYURUDPY4hEcS8cT",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!Ce3AwxnpxoCnk3xX.5apMRbCtQBYnejoi"
@@ -108,14 +130,24 @@
       "special": ""
     },
     "upgrades": {
-      "melhoria1": "macabre",
+      "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
+      "material": [],
       "encanto1": "ortification",
       "encanto2": "defending",
-      "encanto3": "guardian"
+      "encanto3": "guardian",
+      "materialEspecial1": "",
+      "itemType": [
+        "armor"
+      ],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.RYURUDPY4hEcS8cT"
+      ],
+      "enchantment": [],
+      "curse": [],
+      "innovation": []
     },
     "rolltags": [],
     "enableAutoUpgrades": true,

@@ -33,5 +33,5 @@ Ver "Publicar uma versão" no README.
 - `templates/`: modelos de item (ver `templates/LEIAME.md`).
 - `docs/listas/`: lista-mestra de cada pack (ver `docs/listas/LEIAME.md`).
 - `tools/regras.json`: o que o `npm run check` exige (Toolkit, fonte, tipo × pasta, PM, exceções).
-- `tools/dados/tormenta20-1.5.015.json`: ids e ícones do sistema, para conferir links.
+- `tools/dados/tormenta20-1.6.7.json`: ids e ícones do sistema, para conferir links.
   Quando o sistema mudar de versão: `npm run ids-sistema -- <versão>`.

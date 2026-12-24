@@ -4,56 +4,74 @@
   "img": "systems/tormenta20/icons/classes/barbaro.webp",
   "effects": [
     {
-      "name": "Instinto Feral: bônus de Instinto Selvagem",
-      "origin": "Item.QvvpOC4gkHcT2WMo",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
       "_id": "CJ8k2gSvHn31eoFR",
-      "changes": [
-        {
-          "key": "system.pericias.ades.bonus",
-          "mode": 2,
-          "value": "floor((@nvl.barbaro - 3)/6 + 1)",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.cava.bonus",
-          "mode": 2,
-          "value": "floor((@nvl.barbaro - 3)/6 + 1)",
-          "priority": null
-        }
-      ],
+      "type": "base",
+      "name": "Instinto Feral: bônus de Instinto Selvagem",
+      "img": "icons/svg/upgrade.svg",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.QvvpOC4gkHcT2WMo",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.ades.bonus",
+            "type": "add",
+            "value": "floor((@nvl.barbaro - 3)/6 + 1)",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.cava.bonus",
+            "type": "add",
+            "value": "floor((@nvl.barbaro - 3)/6 + 1)",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!QvvpOC4gkHcT2WMo.CJ8k2gSvHn31eoFR"
     }
   ],

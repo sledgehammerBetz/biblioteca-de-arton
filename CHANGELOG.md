@@ -4,6 +4,14 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Foundry V14 e sistema Tormenta20 1.6 (24/12)**: a Biblioteca passa a exigir o Foundry V14 e o sistema 1.6. Quem está no V13 continua na 2.2.0. Nenhum item mudou de nome, id ou pasta.
+  - **Efeitos**: os 6.660 efeitos foram para o formato novo. Efeitos de uso têm o nome do item, e o texto da opção fica na descrição, como nos itens do sistema.
+  - **Condições**: usam as mesmas penalidades e categorias das condições oficiais do sistema. As condições próprias da Dragão Brasil #219 ficaram como estavam.
+  - **Melhorias**: Certeira, Pungente, Cruel, Atroz, Precisa, Maciça e outras usam os efeitos oficiais e aparecem marcadas na aba de melhorias. Armas com Cruel e Atroz somavam +3 no dano; agora somam +2, como na regra.
+  - **Efeitos que não apareciam em lugar nenhum no V13**: 45 opções (comidas com bônus de 1 dia, Poder do Vínculo, Instante Estoico e outras) agora são aplicadas pelo chat e duram 1 dia ou a cena.
+  - **Efeitos passivos com duração de 1 rodada**: 15 perderam a duração, que no V14 faria o bônus vencer. O ícone continua no token.
+  - **Sangramento com dado maior** (Onda de Sangue e Golpe do Predador): o dano é rolado no turno do alvo.
+
 - **Marca de Arsenal (23/12)**: item novo no pack `revista-tormenta20`, pasta Bênçãos (Revista Tormenta20 #21, campanha Fulgor dos Deuses, pág. 24). Tem opções ao usar de +2 no ataque (primeiro turno do combate) e +2 em testes sociais com devotos ou simpatizantes de Arsenal, e as mesmas opções com +5 para a versão aprimorada da #25.
 
 - **Dragão Brasil, revisão do pré-Jogo do Ano (#145 a #182) (23/12)**: última parte da revisão do pack `dragao-brasil`, com texto conferido, automação e 19 itens novos.

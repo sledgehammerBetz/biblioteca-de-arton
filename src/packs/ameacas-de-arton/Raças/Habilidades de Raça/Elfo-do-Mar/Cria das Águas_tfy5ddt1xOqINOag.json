@@ -60,47 +60,64 @@
   },
   "effects": [
     {
-      "name": "Cria das Águas: visão na penumbra",
-      "origin": "Compendium.world.ameacas-de-arton.Item.tfy5ddt1xOqINOag",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/weapons/polearms/trident-ice-blue.webp",
       "_id": "KORA3FIyGBtEthiB",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.sentidos.value",
-          "mode": 2,
-          "value": "penumbra",
-          "priority": null
-        }
-      ],
+      "name": "Cria das Águas: visão na penumbra",
+      "img": "icons/weapons/polearms/trident-ice-blue.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.ameacas-de-arton.Item.tfy5ddt1xOqINOag",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.sentidos.value",
+            "type": "add",
+            "value": "penumbra",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": 1747667532316,
         "modifiedTime": 1747667688517,
         "lastModifiedBy": "GQP2vhN0Okb2vXTH",
@@ -109,65 +126,85 @@
       "_key": "!items.effects!tfy5ddt1xOqINOag.KORA3FIyGBtEthiB"
     },
     {
-      "name": "Cria das Águas: ligue quando estiver dentro d'água",
-      "origin": "Compendium.world.ameacas-de-arton.Item.tfy5ddt1xOqINOag",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/weapons/polearms/trident-ice-blue.webp",
       "_id": "CuYd4Iz6wA7ABzvW",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.sentidos.value",
-          "mode": 2,
-          "value": "cegas",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.furt.bonus",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.sobr.bonus",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        }
-      ],
+      "name": "Cria das Águas: ligue quando estiver dentro d'água",
+      "img": "icons/weapons/polearms/trident-ice-blue.webp",
       "description": "",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 2,
+      "origin": "Compendium.world.ameacas-de-arton.Item.tfy5ddt1xOqINOag",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.defesa.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.sentidos.value",
+            "type": "add",
+            "value": "cegas",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.furt.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.sobr.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": 1747667695827,
         "modifiedTime": 1747667882711,
         "lastModifiedBy": "GQP2vhN0Okb2vXTH",
@@ -176,54 +213,72 @@
       "_key": "!items.effects!tfy5ddt1xOqINOag.CuYd4Iz6wA7ABzvW"
     },
     {
-      "name": "Cria das Águas: natação igual ao deslocamento em terra",
-      "origin": "Item.tfy5ddt1xOqINOag",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/weapons/polearms/trident-ice-blue.webp",
       "_id": "kyTqEFuLrldBuohP",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.movement.swim.base",
-          "mode": 4,
-          "value": "1",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.movement.swim.bonus",
-          "mode": 2,
-          "value": "@attributes.movement.walk.base - 1",
-          "priority": null
-        }
-      ],
+      "name": "Cria das Águas: natação igual ao deslocamento em terra",
+      "img": "icons/weapons/polearms/trident-ice-blue.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.tfy5ddt1xOqINOag",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.swim.base",
+            "type": "upgrade",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.movement.swim.bonus",
+            "type": "add",
+            "value": "@attributes.movement.walk.base - 1",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!tfy5ddt1xOqINOag.kyTqEFuLrldBuohP"

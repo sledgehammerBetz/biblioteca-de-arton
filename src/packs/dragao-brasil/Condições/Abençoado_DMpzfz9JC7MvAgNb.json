@@ -4,66 +4,86 @@
   "img": "icons/svg/aura.svg",
   "effects": [
     {
-      "name": "Abençoado",
-      "origin": "Item.DMpzfz9JC7MvAgNb",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/aura.svg",
       "_id": "VcsLwUGmmls24ZyI",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.tracos.resistencias.trevas.imunidade",
-          "mode": 5,
-          "value": "true",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.ic.value",
-          "mode": 2,
-          "value": "metabolismo",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.ic.value",
-          "mode": 2,
-          "value": "metamorfose",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.ic.value",
-          "mode": 2,
-          "value": "veneno",
-          "priority": null
-        }
-      ],
+      "name": "Abençoado",
+      "img": "icons/svg/aura.svg",
       "description": "",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.DMpzfz9JC7MvAgNb",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.resistencias.trevas.imunidade",
+            "type": "override",
+            "value": true,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "type": "add",
+            "value": "metabolismo",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "type": "add",
+            "value": "metamorfose",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "type": "add",
+            "value": "veneno",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!DMpzfz9JC7MvAgNb.VcsLwUGmmls24ZyI"

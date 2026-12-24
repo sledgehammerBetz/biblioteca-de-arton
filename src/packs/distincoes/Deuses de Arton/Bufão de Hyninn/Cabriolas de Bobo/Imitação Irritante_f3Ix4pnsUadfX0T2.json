@@ -75,48 +75,65 @@
   },
   "effects": [
     {
-      "name": "Imitação Irritante: –5 em perícias já usadas na cena",
-      "origin": "Item.f3Ix4pnsUadfX0T2",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "modules/biblioteca-de-arton/assets/imgur/xu2u2k1.png",
       "_id": "X0FjVphs1405M0Zy",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.modificadores.pericias.geral",
-          "mode": 2,
-          "value": "-5",
-          "priority": null
-        }
-      ],
+      "name": "Imitação Irritante: –5 em perícias já usadas na cena",
+      "img": "modules/biblioteca-de-arton/assets/imgur/xu2u2k1.png",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.f3Ix4pnsUadfX0T2",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.pericias.geral",
+            "type": "add",
+            "value": -5,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!f3Ix4pnsUadfX0T2.X0FjVphs1405M0Zy"

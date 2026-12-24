@@ -4,65 +4,76 @@
   "img": "systems/tormenta20/icons/classes/bardo.webp",
   "effects": [
     {
-      "name": "Acorde Poderoso: dano em d10 e alcance médio (use o botão Desprevenido, não o Vulnerável)",
-      "origin": "Item.j8l47lBYPI91AwOo",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Acorde Místico",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/svg/upgrade.svg",
       "_id": "T3rSJYELXqeysXOj",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 0,
-          "value": "d10",
-          "priority": 0
-        },
-        {
-          "key": "alcance",
-          "mode": 5,
-          "value": "médio",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Acorde Poderoso",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Dano em d10 e alcance médio (use o botão Desprevenido, não o Vulnerável)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.j8l47lBYPI91AwOo",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "custom",
+            "value": "d10",
+            "phase": "initial",
+            "priority": 0
+          },
+          {
+            "key": "alcance",
+            "type": "override",
+            "value": "médio",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Acorde Místico"
+          ],
+          "types": [
+            "power"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!j8l47lBYPI91AwOo.T3rSJYELXqeysXOj"

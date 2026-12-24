@@ -38,10 +38,18 @@
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "everlasting-ice",
+      "material": [],
       "encanto1": "defending",
       "encanto2": "frost",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": "everlasting-ice",
+      "itemType": [
+        "armor"
+      ],
+      "improvement": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": []
     },
     "enableAutoUpgrades": true,
     "rolls": [],
@@ -59,58 +67,72 @@
   },
   "effects": [
     {
-      "name": "Defensora e Gélida: +2 na Defesa, redução de frio 10",
-      "img": "icons/equipment/chest/breastplate-purple.webp",
-      "origin": "Compendium.world.herois-de-arton.Item.GzQZYCGJRUxyLPE7",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null
-      },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "2"
-        },
-        {
-          "key": "system.tracos.resistencias.frio.bonus",
-          "mode": 2,
-          "value": "10"
-        }
-      ],
       "_id": "R9wAST44N0uT8Wzq",
       "type": "base",
-      "system": {},
+      "name": "Defensora e Gélida: +2 na Defesa, redução de frio 10",
+      "img": "icons/equipment/chest/breastplate-purple.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.herois-de-arton.Item.GzQZYCGJRUxyLPE7",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.defesa.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.tracos.resistencias.frio.bonus",
+            "type": "add",
+            "value": 10,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "createdTime": 1759499099382,
         "modifiedTime": 1759499099382,
         "lastModifiedBy": "G5EaYf87n6aQWlD8"
@@ -118,53 +140,65 @@
       "_key": "!items.effects!GzQZYCGJRUxyLPE7.R9wAST44N0uT8Wzq"
     },
     {
-      "name": "Gelo eterno: redução de fogo 5",
-      "img": "icons/equipment/chest/breastplate-purple.webp",
-      "origin": "Compendium.world.herois-de-arton.Item.GzQZYCGJRUxyLPE7",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null
-      },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.tracos.resistencias.fogo.bonus",
-          "mode": 2,
-          "value": "5"
-        }
-      ],
       "_id": "xY4SR7JlFGk3E9zL",
       "type": "base",
-      "system": {},
+      "name": "Gelo eterno: redução de fogo 5",
+      "img": "icons/equipment/chest/breastplate-purple.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.world.herois-de-arton.Item.GzQZYCGJRUxyLPE7",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.resistencias.fogo.bonus",
+            "type": "add",
+            "value": 5,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "createdTime": 1759499164166,
         "modifiedTime": 1759499164166,
         "lastModifiedBy": "G5EaYf87n6aQWlD8"
@@ -172,157 +206,193 @@
       "_key": "!items.effects!GzQZYCGJRUxyLPE7.xY4SR7JlFGk3E9zL"
     },
     {
-      "name": "Gélida (ação de movimento, 2 PM): 20 PV temporários",
-      "origin": "Item.GzQZYCGJRUxyLPE7",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": true
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/equipment/chest/breastplate-purple.webp",
       "_id": "jXwFhmycksJdhZaq",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.pv.temp",
-          "mode": 2,
-          "value": "20",
-          "priority": null
-        }
-      ],
+      "name": "Gélida (ação de movimento, 2 PM): 20 PV temporários",
+      "img": "icons/equipment/chest/breastplate-purple.webp",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.GzQZYCGJRUxyLPE7",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.pv.temp",
+            "type": "add",
+            "value": 20,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!GzQZYCGJRUxyLPE7.jXwFhmycksJdhZaq"
     },
     {
-      "name": "Área Escorregadia como ação de movimento",
-      "origin": "Item.GzQZYCGJRUxyLPE7",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "Área Escorregadia",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/equipment/chest/breastplate-purple.webp",
       "_id": "KMixsU6uQpIBVCJq",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "execucao",
-          "mode": 5,
-          "value": "movimento",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Armadura do Inverno Perene",
+      "img": "icons/equipment/chest/breastplate-purple.webp",
+      "description": "<p>Área Escorregadia como ação de movimento</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.GzQZYCGJRUxyLPE7",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "execucao",
+            "type": "override",
+            "value": "movimento",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Área Escorregadia"
+          ],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!GzQZYCGJRUxyLPE7.KMixsU6uQpIBVCJq"
     },
     {
-      "name": "Já conhece a magia: –1 PM em Área Escorregadia",
-      "origin": "Item.GzQZYCGJRUxyLPE7",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "Área Escorregadia",
-          "aumenta": false,
-          "custo": "-1"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/equipment/chest/breastplate-purple.webp",
       "_id": "PORfLuOdhQAofELq",
       "type": "base",
-      "system": {},
-      "changes": [],
-      "description": "",
+      "name": "Armadura do Inverno Perene",
+      "img": "icons/equipment/chest/breastplate-purple.webp",
+      "description": "<p>Já conhece a magia: –1 PM em Área Escorregadia</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.GzQZYCGJRUxyLPE7",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": -1,
+          "names": [
+            "Área Escorregadia"
+          ],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!GzQZYCGJRUxyLPE7.PORfLuOdhQAofELq"

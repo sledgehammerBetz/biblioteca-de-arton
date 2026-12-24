@@ -4,62 +4,70 @@
   "img": "systems/tormenta20/icons/classes/ladino.webp",
   "effects": [
     {
-      "name": "Conhecimento Anatômico: Ataque Furtivo com d8 (contra humanoides)",
-      "origin": "Item.5JI9GYgai1e81QUF",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "cU5kP7ot0XXjyTAL",
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "(ceil(max(@nvl.ladino, @nvl.ventanista) / 2))d8",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "type": "base",
+      "name": "Conhecimento Anatômico",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Ataque Furtivo com d8 (contra humanoides)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.5JI9GYgai1e81QUF",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": "(ceil(max(@nvl.ladino, @nvl.ventanista) / 2))d8",
+            "phase": "initial",
+            "priority": 0
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.346",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.008",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": "c5DTTjrpSx4Ha65W",
         "modifiedTime": 1752076088155
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!5JI9GYgai1e81QUF.cU5kP7ot0XXjyTAL"
     }
   ],

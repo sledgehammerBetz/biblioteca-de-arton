@@ -4,65 +4,79 @@
   "img": "systems/tormenta20/icons/classes/barbaro.webp",
   "effects": [
     {
-      "name": "Ampliar Brado: +2 na CD e alcance médio",
-      "origin": "Item.0LPwFO5qBPAZ2Ci9",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Brado Assustador;Brado: Assombroso;Brado: Retardante;Brado: Sísmico",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/svg/upgrade.svg",
       "_id": "OMfDgifMoKXX22BC",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "cd",
-          "mode": 2,
-          "value": "2",
-          "priority": 0
-        },
-        {
-          "key": "alcance",
-          "mode": 5,
-          "value": "médio",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Ampliar Brado",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>+2 na CD e alcance médio</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.0LPwFO5qBPAZ2Ci9",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "cd",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": 0
+          },
+          {
+            "key": "alcance",
+            "type": "override",
+            "value": "médio",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Brado Assustador",
+            "Brado: Assombroso",
+            "Brado: Retardante",
+            "Brado: Sísmico"
+          ],
+          "types": [
+            "power"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!0LPwFO5qBPAZ2Ci9.OMfDgifMoKXX22BC"

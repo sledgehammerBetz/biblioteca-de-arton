@@ -15,6 +15,7 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { ROOT, SRC, packNames, listJson, safeName, fillKeys } from "./lib.mjs";
+import { converteItem } from "./efeitos-v14.mjs";
 
 const MODELOS = path.join(ROOT, "templates");
 const modelos = fs.readdirSync(MODELOS).filter(f => f.endsWith(".json")).map(f => f.slice(0, -5)).sort();
@@ -85,6 +86,7 @@ doc.name = nome;
 doc.folder = paiId;
 if (opc.fonte) doc.system.source = opc.fonte;
 if (opc.subtipo !== undefined) doc.system.subtipo = opc.subtipo;
+converteItem(doc, {}); // preenche o tipo de melhoria de armas e equipamentos
 fillKeys(doc);
 const arquivo = path.join(dir, `${safeName(nome)}_${doc._id}.json`);
 fs.writeFileSync(arquivo, JSON.stringify(doc, null, 2) + "\n");

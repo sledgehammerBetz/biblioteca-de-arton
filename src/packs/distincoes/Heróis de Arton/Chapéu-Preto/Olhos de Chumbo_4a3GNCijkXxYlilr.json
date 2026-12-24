@@ -48,65 +48,72 @@
   },
   "effects": [
     {
-      "name": "Olhos de Chumbo: –2 no dano e na Defesa, –1 para cada dois outros poderes da distinção",
-      "img": "icons/equipment/head/hat-belted-grey.webp",
-      "origin": "Item.0E96w8tLopgRPIsk",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "@Chpreto2 * -1 - 2",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.dano.geral",
-          "mode": 2,
-          "value": "@Chpreto2 * -1 - 2",
-          "priority": null
-        }
-      ],
       "_id": "EpLUtnbnNGthtE8j",
       "type": "base",
-      "system": {},
+      "name": "Olhos de Chumbo: –2 no dano e na Defesa, –1 para cada dois outros poderes da distinção",
+      "img": "icons/equipment/head/hat-belted-grey.webp",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.0E96w8tLopgRPIsk",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.defesa.bonus",
+            "type": "add",
+            "value": "@Chpreto2 * -1 - 2",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.modificadores.dano.geral",
+            "type": "add",
+            "value": "@Chpreto2 * -1 - 2",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": "GQP2vhN0Okb2vXTH",
         "modifiedTime": 1762221728652
       },

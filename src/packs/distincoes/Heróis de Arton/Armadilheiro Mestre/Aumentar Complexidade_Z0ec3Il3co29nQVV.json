@@ -49,123 +49,168 @@
   },
   "effects": [
     {
-      "name": "Aumentar Complexidade: + Inteligência no dano e área de 4,5m de lado",
-      "origin": "Item.Z0ec3Il3co29nQVV",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Armadilha: Atordoante;Armadilha: Barril de Óleo;Armadilha: Buraco Portátil;Armadilha: Constrangedora;Armadilha: Fumaça;Armadilha: Luz;Armadilha: Mina;Armadilha: Mola;Armadilha: Substância Enervante;Armadilha: Arataca;Armadilha: Espinhos;Armadilha: Laço;Armadilha: Rede",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "modules/biblioteca-de-arton/assets/imgur/RHdL3GE.png",
       "_id": "4QuX206yOiRdE1zS",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "@int",
-          "priority": null
-        },
-        {
-          "key": "area",
-          "mode": 5,
-          "value": "Quadrado com 4,5m de lado",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Aumentar Complexidade",
+      "img": "modules/biblioteca-de-arton/assets/imgur/RHdL3GE.png",
+      "description": "<p>+ Inteligência no dano e área de 4,5m de lado</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.Z0ec3Il3co29nQVV",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": "@int",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "area",
+            "type": "override",
+            "value": "Quadrado com 4,5m de lado",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Armadilha: Atordoante",
+            "Armadilha: Barril de Óleo",
+            "Armadilha: Buraco Portátil",
+            "Armadilha: Constrangedora",
+            "Armadilha: Fumaça",
+            "Armadilha: Luz",
+            "Armadilha: Mina",
+            "Armadilha: Mola",
+            "Armadilha: Substância Enervante",
+            "Armadilha: Arataca",
+            "Armadilha: Espinhos",
+            "Armadilha: Laço",
+            "Armadilha: Rede"
+          ],
+          "types": [
+            "power"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!Z0ec3Il3co29nQVV.4QuX206yOiRdE1zS"
     },
     {
-      "name": "Aumentar Complexidade: +1 na CD (clique 1 vez por ponto de Inteligência)",
-      "origin": "Item.Z0ec3Il3co29nQVV",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Armadilha: Atordoante;Armadilha: Barril de Óleo;Armadilha: Buraco Portátil;Armadilha: Constrangedora;Armadilha: Fumaça;Armadilha: Luz;Armadilha: Mina;Armadilha: Mola;Armadilha: Substância Enervante;Armadilha: Arataca;Armadilha: Espinhos;Armadilha: Laço;Armadilha: Rede",
-          "aumenta": true,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "modules/biblioteca-de-arton/assets/imgur/RHdL3GE.png",
       "_id": "WWdAjCYtR4JYbXZN",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "cd",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Aumentar Complexidade",
+      "img": "modules/biblioteca-de-arton/assets/imgur/RHdL3GE.png",
+      "description": "<p>+1 na CD (clique 1 vez por ponto de Inteligência)</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.Z0ec3Il3co29nQVV",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "cd",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": null,
+          "names": [
+            "Armadilha: Atordoante",
+            "Armadilha: Barril de Óleo",
+            "Armadilha: Buraco Portátil",
+            "Armadilha: Constrangedora",
+            "Armadilha: Fumaça",
+            "Armadilha: Luz",
+            "Armadilha: Mina",
+            "Armadilha: Mola",
+            "Armadilha: Substância Enervante",
+            "Armadilha: Arataca",
+            "Armadilha: Espinhos",
+            "Armadilha: Laço",
+            "Armadilha: Rede"
+          ],
+          "types": [
+            "power"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!Z0ec3Il3co29nQVV.WWdAjCYtR4JYbXZN"

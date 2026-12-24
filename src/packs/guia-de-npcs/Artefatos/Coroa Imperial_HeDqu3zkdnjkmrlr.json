@@ -4,68 +4,88 @@
   "img": "icons/equipment/head/crown-gold-blue.webp",
   "effects": [
     {
+      "_id": "kDQPShgcIw357inz",
+      "type": "base",
+      "name": "Coroa Imperial",
+      "img": "icons/equipment/head/crown-gold-blue.webp",
+      "description": "",
+      "disabled": false,
+      "transfer": true,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
       "origin": "Item.Yiw7Y6JtQm81gJt1",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
+      "sort": 0,
+      "folder": null,
+      "flags": {},
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
-      "disabled": false,
-      "_id": "kDQPShgcIw357inz",
-      "changes": [
-        {
-          "key": "system.atributos.car.bonus",
-          "mode": 2,
-          "value": "2",
-          "priority": null
+      "system": {
+        "changes": [
+          {
+            "key": "system.atributos.car.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.atributos.sab.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.defesa.bonus",
+            "type": "add",
+            "value": "@car",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.modificadores.pericias.resistencia",
+            "type": "add",
+            "value": "@car",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
         },
-        {
-          "key": "system.atributos.sab.bonus",
-          "mode": 2,
-          "value": "2",
-          "priority": null
+        "aura": {
+          "isAura": false,
+          "range": 0
         },
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "@car",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.pericias.resistencia",
-          "mode": 2,
-          "value": "@car",
-          "priority": null
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
         }
-      ],
-      "transfer": true,
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "name": "Coroa Imperial",
-      "img": "icons/equipment/head/crown-gold-blue.webp",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "statuses": [],
-      "sort": 0,
       "_key": "!items.effects!HeDqu3zkdnjkmrlr.kDQPShgcIw357inz"
     }
   ],
@@ -117,10 +137,18 @@
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
+      "material": [],
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": "",
+      "itemType": [
+        "accessory"
+      ],
+      "improvement": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": []
     },
     "rolltags": [],
     "enableAutoUpgrades": false,

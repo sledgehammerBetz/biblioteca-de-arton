@@ -61,66 +61,86 @@
   },
   "effects": [
     {
-      "name": "Licantropo Verdadeiro: em forma híbrida ou de fera",
-      "origin": "Item.Ah2IQ30nMK2KqDZQ",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/creatures/mammals/wolf-howl-moon-gray.webp",
       "_id": "AwQs4jxf20X77r3q",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.modificadores.pericias.ataque",
-          "mode": 2,
-          "value": "1 + @AndarilhoOcaso2",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.perc.bonus",
-          "mode": 2,
-          "value": "1 + @AndarilhoOcaso2",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.sobr.bonus",
-          "mode": 2,
-          "value": "1 + @AndarilhoOcaso2",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "1 + @AndarilhoOcaso2",
-          "priority": null
-        }
-      ],
+      "name": "Licantropo Verdadeiro: em forma híbrida ou de fera",
+      "img": "icons/creatures/mammals/wolf-howl-moon-gray.webp",
       "description": "",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.Ah2IQ30nMK2KqDZQ",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.pericias.ataque",
+            "type": "add",
+            "value": "1 + @AndarilhoOcaso2",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.perc.bonus",
+            "type": "add",
+            "value": "1 + @AndarilhoOcaso2",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.sobr.bonus",
+            "type": "add",
+            "value": "1 + @AndarilhoOcaso2",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.defesa.bonus",
+            "type": "add",
+            "value": "1 + @AndarilhoOcaso2",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!Ah2IQ30nMK2KqDZQ.AwQs4jxf20X77r3q"

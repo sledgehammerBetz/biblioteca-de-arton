@@ -46,65 +46,74 @@
   },
   "effects": [
     {
-      "name": "Corte do Vácuo: alcance curto, dano de essência",
-      "origin": "Item.Vb9JlM29aGIz5lob",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "1"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/weapons/swords/sword-katana-purple.webp",
       "_id": "DRvurbqSlFEB0s1C",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "tipoDano",
-          "mode": 5,
-          "value": "essencia",
-          "priority": null
-        },
-        {
-          "key": "alcance",
-          "mode": 5,
-          "value": "curto",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Corte do Vácuo",
+      "img": "icons/weapons/swords/sword-katana-purple.webp",
+      "description": "<p>Alcance curto, dano de essência</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.Vb9JlM29aGIz5lob",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "tipoDano",
+            "type": "override",
+            "value": "essencia",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "alcance",
+            "type": "override",
+            "value": "curto",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!Vb9JlM29aGIz5lob.DRvurbqSlFEB0s1C"

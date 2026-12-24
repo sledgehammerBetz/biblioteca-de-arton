@@ -4,60 +4,79 @@
   "img": "icons/svg/aura.svg",
   "effects": [
     {
-      "name": "Leve",
-      "origin": "Item.0aMv2bKZ2Km8VC62",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/svg/aura.svg",
       "_id": "e6LL7Z7pXFr1JY2d",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.movement.walk.bonus",
-          "mode": 2,
-          "value": "3",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.acro.pda",
-          "mode": 5,
-          "value": "false",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.furt.pda",
-          "mode": 5,
-          "value": "false",
-          "priority": null
-        }
-      ],
+      "name": "Leve",
+      "img": "icons/svg/aura.svg",
       "description": "",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.0aMv2bKZ2Km8VC62",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk.bonus",
+            "type": "add",
+            "value": 3,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.acro.pda",
+            "type": "override",
+            "value": false,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.furt.pda",
+            "type": "override",
+            "value": false,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!0aMv2bKZ2Km8VC62.e6LL7Z7pXFr1JY2d"

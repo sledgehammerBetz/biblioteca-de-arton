@@ -48,71 +48,79 @@
   },
   "effects": [
     {
-      "name": "Saúde Perfeita",
-      "img": "modules/biblioteca-de-arton/assets/imgur/gVl5Pv2.png",
-      "origin": "Compendium.distincoes.distincoes.Item.ZKV0vTWgAoaXS8uu",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.attributes.pm.bonus.total",
-          "mode": 2,
-          "value": "2*(@Medsaulis)",
-          "priority": null
-        },
-        {
-          "key": "system.atributos.con.bonus",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.ic.value",
-          "mode": 2,
-          "value": "veneno",
-          "priority": null
-        }
-      ],
       "_id": "iY3Zt5PdbGCsjAbP",
       "type": "base",
-      "system": {},
+      "name": "Saúde Perfeita",
+      "img": "modules/biblioteca-de-arton/assets/imgur/gVl5Pv2.png",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.distincoes.distincoes.Item.ZKV0vTWgAoaXS8uu",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.pm.bonus.total",
+            "type": "add",
+            "value": "2*(@Medsaulis)",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.atributos.con.bonus",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "type": "add",
+            "value": "veneno",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "createdTime": 1762220132062,
         "modifiedTime": 1762220392241,
         "lastModifiedBy": "GQP2vhN0Okb2vXTH"

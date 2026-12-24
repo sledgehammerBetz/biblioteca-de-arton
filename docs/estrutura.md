@@ -1,6 +1,6 @@
 # Estrutura dos compêndios
 
-Gerado por `npm run estrutura` a partir de `src/packs` (versão 2.2.0). Entre parênteses, quantos itens há na pasta (com subpastas); até 3 níveis. As pastas aparecem em ordem alfabética, como no Foundry.
+Gerado por `npm run estrutura` a partir de `src/packs` (versão 3.0.0-beta.1). Entre parênteses, quantos itens há na pasta (com subpastas); até 3 níveis. As pastas aparecem em ordem alfabética, como no Foundry.
 
 ## Padrões
 

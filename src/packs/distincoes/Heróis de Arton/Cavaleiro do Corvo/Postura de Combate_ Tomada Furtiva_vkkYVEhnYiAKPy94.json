@@ -49,58 +49,70 @@
   },
   "effects": [
     {
-      "name": "Tomada Furtiva: +2 em ataque e dano à distância, +1 para cada dois outros poderes da distinção",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.vkkYVEhnYiAKPy94",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "system.modificadores.ataque.ad",
-          "mode": 2,
-          "value": "2+(@Corvo2)",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.dano.ad",
-          "mode": 2,
-          "value": "2+(@Corvo2)",
-          "priority": null
-        }
-      ],
       "_id": "z6mxh4QnzO8W7lBT",
       "type": "base",
-      "system": {},
+      "name": "Tomada Furtiva: +2 em ataque e dano à distância, +1 para cada dois outros poderes da distinção",
+      "img": "icons/svg/upgrade.svg",
       "description": "",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.vkkYVEhnYiAKPy94",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.ataque.ad",
+            "type": "add",
+            "value": "2+(@Corvo2)",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.modificadores.dano.ad",
+            "type": "add",
+            "value": "2+(@Corvo2)",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
       "_key": "!items.effects!vkkYVEhnYiAKPy94.z6mxh4QnzO8W7lBT"
     }
   ],

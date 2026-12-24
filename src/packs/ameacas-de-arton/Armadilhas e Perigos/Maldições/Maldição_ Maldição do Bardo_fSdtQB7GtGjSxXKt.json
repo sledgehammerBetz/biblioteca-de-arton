@@ -59,78 +59,100 @@
   },
   "effects": [
     {
-      "name": "Maldição do Bardo: atributos contam como 0 em perícias (e na CD de habilidades)",
-      "origin": "Item.fSdtQB7GtGjSxXKt",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/magic/unholy/hand-claw-fire-blue.webp",
       "_id": "hK5ROgslUIuP064g",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.modificadores.pericias.atr.for",
-          "mode": 2,
-          "value": "0 - @for",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.pericias.atr.des",
-          "mode": 2,
-          "value": "0 - @des",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.pericias.atr.con",
-          "mode": 2,
-          "value": "0 - @con",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.pericias.atr.int",
-          "mode": 2,
-          "value": "0 - @int",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.pericias.atr.sab",
-          "mode": 2,
-          "value": "0 - @sab",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.pericias.atr.car",
-          "mode": 2,
-          "value": "0 - @car",
-          "priority": null
-        }
-      ],
+      "name": "Maldição do Bardo: atributos contam como 0 em perícias (e na CD de habilidades)",
+      "img": "icons/magic/unholy/hand-claw-fire-blue.webp",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.fSdtQB7GtGjSxXKt",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.pericias.atr.for",
+            "type": "add",
+            "value": "0 - @for",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.modificadores.pericias.atr.des",
+            "type": "add",
+            "value": "0 - @des",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.modificadores.pericias.atr.con",
+            "type": "add",
+            "value": "0 - @con",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.modificadores.pericias.atr.int",
+            "type": "add",
+            "value": "0 - @int",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.modificadores.pericias.atr.sab",
+            "type": "add",
+            "value": "0 - @sab",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.modificadores.pericias.atr.car",
+            "type": "add",
+            "value": "0 - @car",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!fSdtQB7GtGjSxXKt.hK5ROgslUIuP064g"

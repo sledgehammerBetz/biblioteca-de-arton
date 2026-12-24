@@ -4,51 +4,67 @@
   "img": "icons/magic/defensive/armor-stone-skin.webp",
   "effects": [
     {
+      "_id": "XbsFbC7qjVcrI7pR",
+      "type": "base",
+      "name": "Resiliência Primal",
+      "img": "icons/magic/defensive/armor-stone-skin.webp",
+      "description": "",
+      "disabled": false,
+      "transfer": true,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
       "origin": "Item.CMsmsKiFKpZTgQtB",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "needCommit": true
-        }
-      },
+      "sort": 0,
+      "folder": null,
+      "flags": {},
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
-      "disabled": false,
-      "_id": "XbsFbC7qjVcrI7pR",
-      "changes": [
-        {
-          "key": "system.tracos.resistencias.dano.bonus",
-          "mode": 2,
-          "value": "max(0, min(15, 3*floor((@nvl.machado-de-pedra - 2)/3)))",
-          "priority": null
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.resistencias.dano.bonus",
+            "type": "add",
+            "value": "max(0, min(15, 3*floor((@nvl.machado-de-pedra - 2)/3)))",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
         }
-      ],
-      "transfer": true,
-      "name": "Resiliência Primal",
-      "description": "",
-      "statuses": [],
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/magic/defensive/armor-stone-skin.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!yKsXMcLhZaERDjRc.XbsFbC7qjVcrI7pR"
     }
   ],

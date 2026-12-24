@@ -5,74 +5,78 @@
   "effects": [
     {
       "_id": "01CwQ7Bfbtw1PN7O",
-      "flags": {
-        "t20": {},
-        "ActiveAuras": {
-          "isAura": false,
-          "ignoreSelf": false,
-          "hidden": false,
-          "height": false,
-          "aura": "None",
-          "radius": null
-        },
-        "tormenta20": {
-          "onuse": true,
-          "self": false,
-          "attack": true,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "spell": false,
-          "consumable": false,
-          "aumenta": true,
-          "custo": "1",
-          "durationScene": false,
-          "items": ""
-        }
-      },
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "2",
-          "priority": 0
-        },
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "2",
-          "priority": 0
-        }
-      ],
+      "type": "base",
+      "name": "Orgulho",
+      "img": "icons/svg/aura.svg",
+      "description": "",
       "disabled": true,
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
+      "transfer": true,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
       "origin": "Item.PUEeALlTK0IHDhjz",
       "tint": "#ffffff",
-      "transfer": true,
-      "name": "Orgulho",
-      "description": "",
-      "statuses": [],
+      "sort": 0,
+      "folder": null,
+      "flags": {
+        "t20": {}
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": 0
+          },
+          {
+            "key": "roll",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": 0
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "attack",
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/aura.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!OtCOzEm9xRNNOQvM.01CwQ7Bfbtw1PN7O"
     }
   ],

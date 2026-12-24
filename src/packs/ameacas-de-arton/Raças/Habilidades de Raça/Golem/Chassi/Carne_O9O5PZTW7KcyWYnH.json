@@ -60,101 +60,99 @@
   },
   "effects": [
     {
-      "name": "Carne",
-      "origin": "Item.O9O5PZTW7KcyWYnH",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        },
-        "statuscounter": {
-          "value": 1,
-          "config": {
-            "type": "default"
-          },
-          "visible": false
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/environment/creatures/golem-stone-purple.webp",
       "_id": "fuohrw71vizSvOcL",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.tracos.ic.value",
-          "mode": 2,
-          "value": "metamorfose",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.ic.value",
-          "mode": 2,
-          "value": "trevas",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.movement.walk.base",
-          "mode": 3,
-          "value": "6",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.movement.tags",
-          "mode": 2,
-          "value": "ignora-armadura",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.movement.tags",
-          "mode": 2,
-          "value": "ignora-carga",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.resistencias.trevas.imunidade",
-          "mode": 5,
-          "value": "true",
-          "priority": null
-        }
-      ],
+      "name": "Carne",
+      "img": "icons/environment/creatures/golem-stone-purple.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.O9O5PZTW7KcyWYnH",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.ic.value",
+            "type": "add",
+            "value": "metamorfose",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "type": "add",
+            "value": "trevas",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.movement.walk.base",
+            "type": "downgrade",
+            "value": 6,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.movement.tags",
+            "type": "add",
+            "value": "ignora-armadura",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.movement.tags",
+            "type": "add",
+            "value": "ignora-carga",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.tracos.resistencias.trevas.imunidade",
+            "type": "override",
+            "value": true,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
@@ -163,63 +161,79 @@
       "_key": "!items.effects!O9O5PZTW7KcyWYnH.fuohrw71vizSvOcL"
     },
     {
-      "name": "Carne (Atributos)",
-      "img": "icons/environment/creatures/golem-stone-purple.webp",
-      "origin": "Compendium.biblioteca-de-arton.ameacas-de-arton.Item.O9O5PZTW7KcyWYnH",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null
-      },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.atributos.con.bonus",
-          "mode": 2,
-          "value": "2"
-        },
-        {
-          "key": "system.atributos.for.bonus",
-          "mode": 2,
-          "value": "1"
-        },
-        {
-          "key": "system.atributos.car.bonus",
-          "mode": 2,
-          "value": "-1"
-        }
-      ],
       "_id": "sSTGUsyDcSlkDHmF",
       "type": "base",
-      "system": {},
+      "name": "Carne (Atributos)",
+      "img": "icons/environment/creatures/golem-stone-purple.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Compendium.biblioteca-de-arton.ameacas-de-arton.Item.O9O5PZTW7KcyWYnH",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.atributos.con.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.atributos.for.bonus",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.atributos.car.bonus",
+            "type": "add",
+            "value": -1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.351",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "createdTime": 1763862680660,
         "modifiedTime": 1763862680660,
         "lastModifiedBy": "7LlKwUUI971uKnE7"
@@ -227,44 +241,64 @@
       "_key": "!items.effects!O9O5PZTW7KcyWYnH.sSTGUsyDcSlkDHmF"
     },
     {
-      "name": "Lento",
-      "origin": "Item.O9O5PZTW7KcyWYnH",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/environment/creatures/golem-stone-purple.webp",
       "_id": "aFlhSbv9RFfOo12A",
       "type": "base",
-      "system": {},
-      "changes": [],
+      "name": "Lento",
+      "img": "icons/environment/creatures/golem-stone-purple.webp",
       "description": "",
+      "disabled": false,
       "transfer": false,
       "statuses": [
         "lento"
       ],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.O9O5PZTW7KcyWYnH",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": {
+          "category": "movimento",
+          "ignoreImunity": false,
+          "upgrade": "",
+          "childEffect": []
+        },
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!O9O5PZTW7KcyWYnH.aFlhSbv9RFfOo12A"

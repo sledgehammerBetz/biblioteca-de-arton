@@ -62,101 +62,136 @@
   },
   "effects": [
     {
-      "name": "Defesa Ágil: proficiência com armaduras pesadas",
-      "origin": "Item.g1aTZQ1JOGyDrYrQ",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "img": "icons/magic/nature/leaf-armor-scale-green.webp",
       "_id": "nKMZV7Lnb4SZZTuR",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.tracos.profArmaduras.value",
-          "mode": 2,
-          "value": "pes",
-          "priority": null
-        }
-      ],
+      "name": "Defesa Ágil: proficiência com armaduras pesadas",
+      "img": "icons/magic/nature/leaf-armor-scale-green.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.g1aTZQ1JOGyDrYrQ",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.profArmaduras.value",
+            "type": "add",
+            "value": "pes",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!g1aTZQ1JOGyDrYrQ.nKMZV7Lnb4SZZTuR"
     },
     {
-      "name": "Defesa Ágil: com armadura pesada (Destreza na Defesa, penalidade menor)",
-      "origin": "Item.g1aTZQ1JOGyDrYrQ",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/magic/nature/leaf-armor-scale-green.webp",
       "_id": "g9VmrqZ3HCg4TwQ6",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "min(@des, 1 + @CavaleiroSilvestre2)",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.defesa.pda",
-          "mode": 2,
-          "value": "1 + @CavaleiroSilvestre2",
-          "priority": null
-        }
-      ],
+      "name": "Defesa Ágil: com armadura pesada (Destreza na Defesa, penalidade menor)",
+      "img": "icons/magic/nature/leaf-armor-scale-green.webp",
       "description": "",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.g1aTZQ1JOGyDrYrQ",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.defesa.bonus",
+            "type": "add",
+            "value": "min(@des, 1 + @CavaleiroSilvestre2)",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.defesa.pda",
+            "type": "add",
+            "value": "1 + @CavaleiroSilvestre2",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!g1aTZQ1JOGyDrYrQ.g9VmrqZ3HCg4TwQ6"

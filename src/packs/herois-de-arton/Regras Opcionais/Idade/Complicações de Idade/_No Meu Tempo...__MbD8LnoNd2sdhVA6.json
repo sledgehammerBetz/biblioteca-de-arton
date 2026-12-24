@@ -46,58 +46,70 @@
   },
   "effects": [
     {
-      "name": "\"No Meu Tempo...\": –5 em Intuição e Vontade",
-      "img": "icons/svg/upgrade.svg",
-      "origin": "Item.MbD8LnoNd2sdhVA6",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
-      "changes": [
-        {
-          "key": "system.pericias.intu.bonus",
-          "mode": 2,
-          "value": "-5",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.vont.bonus",
-          "mode": 2,
-          "value": "-5",
-          "priority": null
-        }
-      ],
       "_id": "F6cuoxJb2L4fb3cL",
       "type": "base",
-      "system": {},
+      "name": "\"No Meu Tempo...\": –5 em Intuição e Vontade",
+      "img": "icons/svg/upgrade.svg",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.MbD8LnoNd2sdhVA6",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.intu.bonus",
+            "type": "add",
+            "value": -5,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.vont.bonus",
+            "type": "add",
+            "value": -5,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
       "_key": "!items.effects!MbD8LnoNd2sdhVA6.F6cuoxJb2L4fb3cL"
     }
   ],

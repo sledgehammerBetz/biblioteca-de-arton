@@ -4,67 +4,74 @@
   "img": "systems/tormenta20/icons/racas/elfo.webp",
   "effects": [
     {
-      "name": "Estirpe Arcana",
-      "origin": "Item.0BoqpBJmMavPSfgP",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
       "_id": "dwyvI0jSHqEvgtr5",
-      "changes": [
-        {
-          "key": "system.pericias.mist.bonus",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.pm.bonus.total",
-          "mode": 2,
-          "value": "@patamar*2",
-          "priority": null
-        }
-      ],
+      "type": "base",
+      "name": "Estirpe Arcana",
+      "img": "systems/tormenta20/icons/racas/elfo.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.0BoqpBJmMavPSfgP",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.mist.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.pm.bonus.total",
+            "type": "add",
+            "value": "@patamar*2",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.346",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.008",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "systems/tormenta20/icons/racas/elfo.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!xs3HIblyyMC97d5O.dwyvI0jSHqEvgtr5"
     }
   ],

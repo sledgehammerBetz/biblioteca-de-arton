@@ -61,59 +61,76 @@
   },
   "effects": [
     {
-      "name": "Acelerar Sacrário: criar como ação de movimento",
-      "origin": "Item.4xyG09bZHxYfuHS9",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Sacrário da Erudição;Sacrário da Misericórdia;Sacrário da Resiliência;Sacrário da Solenidade;Sacrário da Verdade;Sacrário das Sombras;Sacrário do Compartilhamento;Sacrário do Ocaso",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
-      "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
-      "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
       "_id": "AhwMcDS8Ps4oWjOW",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "execucao",
-          "mode": 5,
-          "value": "movimento",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "name": "Acelerar Sacrário",
+      "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
+      "description": "<p>Criar como ação de movimento</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.4xyG09bZHxYfuHS9",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "execucao",
+            "type": "override",
+            "value": "movimento",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [
+            "Sacrário da Erudição",
+            "Sacrário da Misericórdia",
+            "Sacrário da Resiliência",
+            "Sacrário da Solenidade",
+            "Sacrário da Verdade",
+            "Sacrário das Sombras",
+            "Sacrário do Compartilhamento",
+            "Sacrário do Ocaso"
+          ],
+          "types": [
+            "power"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
       "_key": "!items.effects!4xyG09bZHxYfuHS9.AhwMcDS8Ps4oWjOW"

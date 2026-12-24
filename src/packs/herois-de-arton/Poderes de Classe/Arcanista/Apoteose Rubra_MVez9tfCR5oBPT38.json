@@ -4,61 +4,69 @@
   "img": "systems/tormenta20/icons/poderes/classes/conjuradores/linhagem-rubra.webp",
   "effects": [
     {
-      "name": "Apoteose Rubra: Magias de dano psíquico causam +1 de dano para cada poder da Tormenta que possuir.",
-      "origin": "Item.MVez9tfCR5oBPT38",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": true,
       "_id": "UkiUokwOq4KTl6ny",
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "@Tormenta",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "type": "base",
+      "name": "Apoteose Rubra",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Magias de dano psíquico causam +1 de dano para cada poder da Tormenta que possuir.</p>",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.MVez9tfCR5oBPT38",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": "@Tormenta",
+            "phase": "initial",
+            "priority": 0
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!MVez9tfCR5oBPT38.UkiUokwOq4KTl6ny"
     }
   ],

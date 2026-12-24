@@ -46,56 +46,74 @@
   },
   "effects": [
     {
-      "name": "Falastrão",
-      "origin": "Item.wFiBWRhIsbsGc07j",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
-      "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
-      },
-      "disabled": false,
       "_id": "aVmG9Zp98frxFCOg",
-      "changes": [
-        {
-          "key": "system.pericias.furt.bonus",
-          "mode": 2,
-          "value": "-5",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.nobr.bonus",
-          "mode": 2,
-          "value": "-5",
-          "priority": null
-        }
-      ],
+      "type": "base",
+      "name": "Falastrão",
+      "img": "icons/magic/control/voodoo-doll-pain-damage-pink.webp",
       "description": "",
+      "disabled": false,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.wFiBWRhIsbsGc07j",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.furt.bonus",
+            "type": "add",
+            "value": -5,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.nobr.bonus",
+            "type": "add",
+            "value": -5,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/magic/control/voodoo-doll-pain-damage-pink.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
       "_key": "!items.effects!wFiBWRhIsbsGc07j.aVmG9Zp98frxFCOg"
     }
   ],

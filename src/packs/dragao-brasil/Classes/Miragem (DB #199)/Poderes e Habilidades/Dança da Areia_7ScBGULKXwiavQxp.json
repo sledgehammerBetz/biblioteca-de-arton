@@ -4,121 +4,137 @@
   "img": "icons/magic/control/debuff-energy-hold-levitate-yellow.webp",
   "effects": [
     {
+      "_id": "G06vcvbjO0EM04y5",
+      "type": "base",
+      "name": "Dança da Areia (Dano)",
+      "img": "icons/svg/upgrade.svg",
+      "description": "",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
       "origin": "Item.xhRCRXeSjY0avzCK",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "",
-          "equipment": false
-        }
-      },
+      "sort": 0,
+      "folder": null,
+      "flags": {},
       "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
       },
-      "disabled": false,
-      "_id": "G06vcvbjO0EM04y5",
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d4",
-          "priority": null
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": "1d4",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
         }
-      ],
-      "transfer": false,
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": "GQP2vhN0Okb2vXTH",
         "modifiedTime": 1758752976465
       },
-      "name": "Dança da Areia (Dano)",
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "statuses": [],
-      "sort": 0,
       "_key": "!items.effects!7ScBGULKXwiavQxp.G06vcvbjO0EM04y5"
     },
     {
+      "_id": "XPXweXqgvWZY5KCo",
+      "type": "base",
+      "name": "Dança da Areia",
+      "img": "icons/svg/upgrade.svg",
+      "description": "<p>Aumenta o Dano</p>",
+      "disabled": true,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
       "origin": "Item.xhRCRXeSjY0avzCK",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": "1",
-          "equipment": false
-        }
-      },
+      "sort": 0,
+      "folder": null,
+      "flags": {},
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
-      "disabled": true,
-      "_id": "XPXweXqgvWZY5KCo",
-      "changes": [
-        {
-          "key": "efeito.dano",
-          "mode": 5,
-          "value": ":1d6;1d8;1d10;1d12",
-          "priority": 0
+      "system": {
+        "changes": [
+          {
+            "key": "efeito.dano",
+            "type": "override",
+            "value": ":1d6;1d8;1d10;1d12",
+            "phase": "initial",
+            "priority": 0
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
         }
-      ],
-      "transfer": false,
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": "GQP2vhN0Okb2vXTH",
         "modifiedTime": 1758749559854
       },
-      "name": "Aumenta o Dano",
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "description": "",
-      "statuses": [],
-      "sort": 0,
       "_key": "!items.effects!7ScBGULKXwiavQxp.XPXweXqgvWZY5KCo"
     }
   ],

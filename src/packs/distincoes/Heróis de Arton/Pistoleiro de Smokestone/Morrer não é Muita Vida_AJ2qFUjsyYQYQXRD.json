@@ -49,59 +49,72 @@
   },
   "effects": [
     {
-      "name": "Morrer não é Muita Vida (+2 na Defesa e em Reflexos)",
-      "img": "modules/biblioteca-de-arton/assets/imgur/Usl3SyB.png",
-      "origin": "Compendium.distincoes.distincoes.Item.AJ2qFUjsyYQYQXRD",
-      "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
-      "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "combat": null
-      },
-      "disabled": true,
-      "changes": [
-        {
-          "key": "system.pericias.refl.bonus",
-          "mode": 2,
-          "value": "2"
-        },
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "2"
-        }
-      ],
       "_id": "f3SsXiHxgNitQToV",
       "type": "base",
-      "system": {},
+      "name": "Morrer não é Muita Vida (+2 na Defesa e em Reflexos)",
+      "img": "modules/biblioteca-de-arton/assets/imgur/Usl3SyB.png",
       "description": "",
+      "disabled": true,
       "transfer": true,
       "statuses": [],
+      "start": null,
+      "showIcon": 2,
+      "origin": "Compendium.distincoes.distincoes.Item.AJ2qFUjsyYQYQXRD",
+      "tint": "#ffffff",
       "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.refl.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.attributes.defesa.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "createdTime": 1762714982649,
         "modifiedTime": 1762714984363,
         "lastModifiedBy": "G5EaYf87n6aQWlD8"
