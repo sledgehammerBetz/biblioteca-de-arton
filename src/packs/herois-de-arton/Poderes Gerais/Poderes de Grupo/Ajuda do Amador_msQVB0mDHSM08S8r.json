@@ -47,61 +47,68 @@
   },
   "effects": [
     {
-      "name": "Ajuda do Amador: +1 no ataque (clique 1 vez por ponto do bônus da ajuda)",
+      "name": "Ajuda do Amador",
       "origin": "Item.msQVB0mDHSM08S8r",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/environment/people/infantry-army.webp",
-      "_id": "n5bLyXMhKbmUw8Fr",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>+1 no ataque (clique 1 vez por ponto do bônus da ajuda)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "value": 1,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "n5bLyXMhKbmUw8Fr",
       "_key": "!items.effects!msQVB0mDHSM08S8r.n5bLyXMhKbmUw8Fr"
     }
   ],
@@ -114,9 +121,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.346",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.008",
+    "systemVersion": "1.6.7",
     "createdTime": 1752114818275,
     "modifiedTime": 1752114919381,
     "lastModifiedBy": null

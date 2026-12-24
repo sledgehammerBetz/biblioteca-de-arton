@@ -66,14 +66,27 @@
     "proposito": "corpo-a-corpo",
     "empunhadura": "uma",
     "upgrades": {
+      "itemType": [
+        "weapon"
+      ],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.OyFN0qEU2rNNknFc"
+      ],
+      "material": [],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.oG5R5vnn2tL5llef",
+        "Compendium.world.item-upgrades.ActiveEffect.ZREPdY1vs99w4sZ8"
+      ],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "atrocious",
       "melhoria2": "massive",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "adamant",
       "encanto1": "unholy",
       "encanto2": "bloodthirsty",
-      "encanto3": "sepulchral"
+      "encanto3": "sepulchral",
+      "materialEspecial1": "adamant"
     },
     "enableAutoUpgrades": true,
     "propriedades": {
@@ -115,293 +128,334 @@
   },
   "effects": [
     {
-      "name": "Atroz: +2 no dano",
+      "name": "Ódio",
       "origin": "Item.oGjiuKkexGsuz6ZZ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "icons/weapons/axes/axe-battle-black.webp",
-      "_id": "xj5Kmu7d1blZUawL",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Atroz: +2 no dano</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": 2,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "atrocious",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.OyFN0qEU2rNNknFc",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "xj5Kmu7d1blZUawL",
       "_key": "!items.effects!oGjiuKkexGsuz6ZZ.xj5Kmu7d1blZUawL"
     },
     {
-      "name": "Sanguinária: alvo vivo fica sangrando (cumulativo)",
+      "name": "Ódio",
       "origin": "Item.oGjiuKkexGsuz6ZZ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "icons/weapons/axes/axe-battle-black.webp",
-      "_id": "xfFfjMWetpRTQDpc",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "condicao",
-          "mode": 0,
-          "value": "sangrando",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Sanguinária: alvo vivo fica sangrando (cumulativo)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "condicao",
+            "value": "sangrando",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "bloodthirsty",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.ZREPdY1vs99w4sZ8",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "xfFfjMWetpRTQDpc",
       "_key": "!items.effects!oGjiuKkexGsuz6ZZ.xfFfjMWetpRTQDpc"
     },
     {
-      "name": "Tumular: +1d8 de trevas",
+      "name": "Ódio",
       "origin": "Item.oGjiuKkexGsuz6ZZ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "icons/weapons/axes/axe-battle-black.webp",
-      "_id": "KWZ7TVXHxsSftb8X",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d8[trevas]",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Tumular: +1d8 de trevas</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d8[trevas]",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "KWZ7TVXHxsSftb8X",
       "_key": "!items.effects!oGjiuKkexGsuz6ZZ.KWZ7TVXHxsSftb8X"
     },
     {
-      "name": "Tumular: mais 1d8 de trevas (total 2d8, você perde 1d8 PV)",
+      "name": "Ódio",
       "origin": "Item.oGjiuKkexGsuz6ZZ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/weapons/axes/axe-battle-black.webp",
-      "_id": "qkUiFLApxmaXcYpK",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d8[trevas]",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Tumular: mais 1d8 de trevas (total 2d8, você perde 1d8 PV)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d8[trevas]",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "qkUiFLApxmaXcYpK",
       "_key": "!items.effects!oGjiuKkexGsuz6ZZ.qkUiFLApxmaXcYpK"
     },
     {
-      "name": "Profana: +2d8 contra devotos de deuses de energia positiva e criaturas bondosas",
+      "name": "Ódio",
       "origin": "Item.oGjiuKkexGsuz6ZZ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/weapons/axes/axe-battle-black.webp",
-      "_id": "w4xq3MIoMYlg6ay2",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2d8",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Profana: +2d8 contra devotos de deuses de energia positiva e criaturas bondosas</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "2d8",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "unholy",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.oG5R5vnn2tL5llef",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "w4xq3MIoMYlg6ay2",
       "_key": "!items.effects!oGjiuKkexGsuz6ZZ.w4xq3MIoMYlg6ay2"
     }
   ],

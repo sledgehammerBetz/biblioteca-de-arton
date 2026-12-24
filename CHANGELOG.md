@@ -4,6 +4,16 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Adaptação ao Foundry v14 e ao sistema Tormenta20 1.6 (24/12)**: 3.741 itens convertidos nos 14 packs, sem mudar nome, pasta, id ou texto de nenhum item. A partir daqui o módulo pede o Foundry v14 e o Tormenta20 1.6; quem usa o v13 com o 1.5 fica na 2.2.0. Conferido no código do sistema 1.6.7; ainda não testado dentro do Foundry.
+  - **Efeitos**: os 6.660 efeitos passaram para o formato novo. Nas opções ao usar, o nome do efeito agora é o do item, e o texto da opção foi para a descrição, como nos compêndios do sistema.
+  - **Opções limitadas a certos itens**: continuam aparecendo só neles. No 1.6 a lista de itens passou a somar com o tipo, e não a restringir.
+  - **Magias sem custo**: as opções que lançam a magia de graça foram refeitas (Elmo de Morpheus, O Grande Golpe, Naturalmente Furtivo e outras), e as opções sem custo de magias não são lidas como truque.
+  - **Melhorias e encantos**: 237 ligados aos efeitos que o item já tinha, na aba nova da ficha.
+  - **Armas**: 41 armas que não são leves nem ágeis tinham o dano no atributo "padrão", que o 1.6 não calcula; agora usam Força, ou nenhum atributo nas de disparo.
+  - **Dano por rodada**: em chamas, sangrando e parecidos usam a chave nova do sistema.
+  - **Ids de efeito**: 1.361 trocados. 45 eram inválidos (itens de 23/12, como Caminho da Mão Vazia e Escafandro Kliren) e os outros se repetiam em mais de um item, o que o 1.6 desfaz toda vez que o mundo abre.
+  - **Ferramentas**: `npm run migrar-v14` converte itens que ainda estejam no formato do v13; o `npm run check` acusa efeito no formato antigo e id de efeito inválido ou repetido, e confere links com os compêndios do 1.6.7.
+
 - **Marca de Arsenal (23/12)**: item novo no pack `revista-tormenta20`, pasta Bênçãos (Revista Tormenta20 #21, campanha Fulgor dos Deuses, pág. 24). Tem opções ao usar de +2 no ataque (primeiro turno do combate) e +2 em testes sociais com devotos ou simpatizantes de Arsenal, e as mesmas opções com +5 para a versão aprimorada da #25.
 
 - **Dragão Brasil, revisão do pré-Jogo do Ano (#145 a #182) (23/12)**: última parte da revisão do pack `dragao-brasil`, com texto conferido, automação e 19 itens novos.

@@ -4,439 +4,491 @@
   "img": "icons/magic/light/projectile-beam-yellow.webp",
   "effects": [
     {
-      "name": "muda o alvo para uma criatura que tenha causado dano a você ou a seus aliados na última rodada e os dados de dano da magia para d10.",
+      "name": "Flecha de Luz",
       "origin": "Item.dwcNFEimt4ZqvoxJ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "1"
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "5ciCitbMjIL5E7G3",
-      "changes": [
-        {
-          "key": "alvo",
-          "mode": 5,
-          "value": "uma criatura que tenha causado dano a você ou a seus aliados na última rodada",
-          "priority": 0
-        },
-        {
-          "key": "dano",
-          "mode": 0,
-          "value": "d10",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "description": "<p>muda o alvo para uma criatura que tenha causado dano a você ou a seus aliados na última rodada e os dados de dano da magia para d10.</p>",
       "transfer": false,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "alvo",
+            "value": "uma criatura que tenha causado dano a você ou a seus aliados na última rodada",
+            "priority": 0,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "dano",
+            "value": "d10",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": 1747866368374,
         "lastModifiedBy": "G5EaYf87n6aQWlD8",
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "5ciCitbMjIL5E7G3",
       "_key": "!items.effects!dwcNFEimt4ZqvoxJ.5ciCitbMjIL5E7G3"
     },
     {
-      "name": "aumenta o dano em +1d8+1.",
+      "name": "Flecha de Luz",
       "origin": "Item.dwcNFEimt4ZqvoxJ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": "2"
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "qo4GhLFqGFd3HSLu",
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 0,
-          "value": "1d8+1",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>aumenta o dano em +1d8+1.</p>",
       "transfer": false,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d8+1",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "qo4GhLFqGFd3HSLu",
       "_key": "!items.effects!dwcNFEimt4ZqvoxJ.qo4GhLFqGFd3HSLu"
     },
     {
-      "name": "aumenta o número de alvos em +1 (número de alvos adicionais limitado pelo círculo máximo de magia que você pode lançar).",
+      "name": "Flecha de Luz",
       "origin": "Item.dwcNFEimt4ZqvoxJ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": "2"
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "EVve1iJl8xyQvEkT",
-      "changes": [],
-      "description": "",
+      "description": "<p>aumenta o número de alvos em +1 (número de alvos adicionais limitado pelo círculo máximo de magia que você pode lançar).</p>",
       "transfer": false,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": 1747866385245,
         "lastModifiedBy": "G5EaYf87n6aQWlD8",
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "EVve1iJl8xyQvEkT",
       "_key": "!items.effects!dwcNFEimt4ZqvoxJ.EVve1iJl8xyQvEkT"
     },
     {
-      "name": "(Apenas Arcanos): alvos que falhem na resistência ficam cegos por 1 rodada e então ofuscados. Requer 2º círculo.",
+      "name": "Flecha de Luz",
       "origin": "Item.dwcNFEimt4ZqvoxJ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "lmJaMaXX8qyG62h6",
-      "changes": [
-        {
-          "key": "condicao",
-          "mode": 0,
-          "value": "cego",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>(Apenas Arcanos): alvos que falhem na resistência ficam cegos por 1 rodada e então ofuscados. Requer 2º círculo.</p>",
       "transfer": false,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "condicao",
+            "value": "cego",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": 1747866393507,
         "lastModifiedBy": "G5EaYf87n6aQWlD8",
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "lmJaMaXX8qyG62h6",
       "_key": "!items.effects!dwcNFEimt4ZqvoxJ.lmJaMaXX8qyG62h6"
     },
     {
-      "name": "(Apenas Arqueiros de Lenórienn): muda o alcance para pessoal, o alvo para seu arco arcano, a duração para sustentada e a resistência para nenhuma. Em vez do normal, o alvo emite luz como uma tocha e causa +2d8+2 pontos de dano de luz. Criaturas que sofram dano do arco ficam ofuscadas (veja Arqueiro de Lenórienn em Heróis de Arton).",
+      "name": "Flecha de Luz",
       "origin": "Item.dwcNFEimt4ZqvoxJ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "3"
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "2DMWEoOY5rJ7vdDv",
-      "changes": [
-        {
-          "key": "alcance",
-          "mode": 5,
-          "value": "pessoal",
-          "priority": 0
-        },
-        {
-          "key": "alvo",
-          "mode": 5,
-          "value": "arco arcano",
-          "priority": 0
-        },
-        {
-          "key": "duracao",
-          "mode": 5,
-          "value": "sustentada",
-          "priority": 0
-        },
-        {
-          "key": "resistencia",
-          "mode": 5,
-          "value": "nenhuma",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "description": "<p>(Apenas Arqueiros de Lenórienn): muda o alcance para pessoal, o alvo para seu arco arcano, a duração para sustentada e a resistência para nenhuma. Em vez do normal, o alvo emite luz como uma tocha e causa +2d8+2 pontos de dano de luz. Criaturas que sofram dano do arco ficam ofuscadas (veja Arqueiro de Lenórienn em Heróis de Arton).</p>",
       "transfer": false,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "alcance",
+            "value": "pessoal",
+            "priority": 0,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "alvo",
+            "value": "arco arcano",
+            "priority": 0,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "duracao",
+            "value": "sustentada",
+            "priority": 0,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "resistencia",
+            "value": "nenhuma",
+            "priority": 0,
+            "type": "override",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 3,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": 1747866474235,
         "lastModifiedBy": "G5EaYf87n6aQWlD8",
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "2DMWEoOY5rJ7vdDv",
       "_key": "!items.effects!dwcNFEimt4ZqvoxJ.2DMWEoOY5rJ7vdDv"
     },
     {
-      "name": "(Apenas Elfos): muda o alvo para 1 duyshidakk ou 1 devoto de Aharadak, Tauron ou Thwor. Muda os dados de dano para d10.",
+      "name": "Flecha de Luz",
       "origin": "Item.dwcNFEimt4ZqvoxJ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "1"
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "8iV14wqdvRU8nmNl",
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 0,
-          "value": "d10",
-          "priority": 0
-        },
-        {
-          "key": "alvo",
-          "mode": 5,
-          "value": "1 duyshidakk ou 1 devoto de Aharadak, Tauron ou Thwor.",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "description": "<p>(Apenas Elfos): muda o alvo para 1 duyshidakk ou 1 devoto de Aharadak, Tauron ou Thwor. Muda os dados de dano para d10.</p>",
       "transfer": false,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "d10",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          },
+          {
+            "key": "alvo",
+            "value": "1 duyshidakk ou 1 devoto de Aharadak, Tauron ou Thwor.",
+            "priority": 0,
+            "type": "override",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": 1747866500861,
         "lastModifiedBy": "G5EaYf87n6aQWlD8",
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "8iV14wqdvRU8nmNl",
       "_key": "!items.effects!dwcNFEimt4ZqvoxJ.8iV14wqdvRU8nmNl"
     },
     {
-      "name": "(Apenas Divinos): além do normal, para cada alvo que falhar na resistência, o próximo aliado que causar dano a ele recebe uma quantidade de PV temporários igual à metade do dano causado pela magia. Requer 2º círculo.",
+      "name": "Flecha de Luz",
       "origin": "Item.dwcNFEimt4ZqvoxJ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "5Y9XPXqtHOCl3b7x",
-      "changes": [],
-      "description": "",
+      "description": "<p>(Apenas Divinos): além do normal, para cada alvo que falhar na resistência, o próximo aliado que causar dano a ele recebe uma quantidade de PV temporários igual à metade do dano causado pela magia. Requer 2º círculo.</p>",
       "transfer": false,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": 1747866513499,
         "lastModifiedBy": "G5EaYf87n6aQWlD8",
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "5Y9XPXqtHOCl3b7x",
       "_key": "!items.effects!dwcNFEimt4ZqvoxJ.5Y9XPXqtHOCl3b7x"
     },
     {
@@ -444,97 +496,124 @@
       "img": "systems/tormenta20/icons/conditions/ofuscado.svg",
       "origin": null,
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
       "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
-      "changes": [],
-      "_id": "KVJo20P3GHDgpYri",
       "type": "base",
-      "system": {},
       "description": "",
       "transfer": false,
       "statuses": [
         "ofuscado"
       ],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_id": "KVJo20P3GHDgpYri",
       "_key": "!items.effects!dwcNFEimt4ZqvoxJ.KVJo20P3GHDgpYri"
     },
     {
-      "name": "Flecha de Luz: +2d8+2 de luz com o arco arcano (Arqueiros de Lenórienn, +3 PM)",
+      "name": "Flecha de Luz",
       "origin": "Item.dwcNFEimt4ZqvoxJ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
       },
       "disabled": false,
       "img": "icons/magic/light/projectile-beam-yellow.webp",
-      "_id": "GV3Dwms0SlpfqbYZ",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2d8[luz]",
-          "priority": null
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2[luz]",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>+2d8+2 de luz com o arco arcano (Arqueiros de Lenórienn, +3 PM)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "2d8[luz]",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "dano",
+            "value": "2[luz]",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "GV3Dwms0SlpfqbYZ",
       "_key": "!items.effects!dwcNFEimt4ZqvoxJ.GV3Dwms0SlpfqbYZ"
     }
   ],
@@ -621,9 +700,9 @@
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.magias.Item.XJoWTcH8zVtHc2xa",
     "duplicateSource": null,
-    "coreVersion": "13.344",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.4.214",
+    "systemVersion": "1.6.7",
     "createdTime": 1747687540513,
     "modifiedTime": 1747687540513,
     "lastModifiedBy": null,

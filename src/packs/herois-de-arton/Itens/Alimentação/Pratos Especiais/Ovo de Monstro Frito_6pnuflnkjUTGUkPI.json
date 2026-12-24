@@ -59,14 +59,20 @@
       "bonus": 0
     },
     "upgrades": {
+      "itemType": [],
+      "improvement": [],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": ""
     },
     "enableAutoUpgrades": true,
     "rolls": [],
@@ -78,47 +84,63 @@
       "name": "Ovo de Monstro Frito: 10 PV temporários",
       "origin": "Item.6pnuflnkjUTGUkPI",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "icons/consumables/food/cooked-drumstick-turkey-brown.webp",
-      "_id": "v50pDfo6w1tYuxMf",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.pv.temp",
-          "mode": 2,
-          "value": "10",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.pv.temp",
+            "value": 10,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "v50pDfo6w1tYuxMf",
       "_key": "!items.effects!6pnuflnkjUTGUkPI.v50pDfo6w1tYuxMf"
     }
   ],
@@ -131,9 +153,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.015",
+    "systemVersion": "1.6.7",
     "createdTime": 1796342400000,
     "modifiedTime": 1796342400000,
     "lastModifiedBy": null

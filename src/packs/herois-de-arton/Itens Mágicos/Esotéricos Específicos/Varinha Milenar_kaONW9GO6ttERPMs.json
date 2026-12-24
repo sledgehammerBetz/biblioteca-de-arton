@@ -33,14 +33,22 @@
       "special": ""
     },
     "upgrades": {
+      "itemType": [
+        "esoteric"
+      ],
+      "improvement": [],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": ""
     },
     "enableAutoUpgrades": true,
     "rolls": [],
@@ -58,67 +66,75 @@
   },
   "effects": [
     {
-      "name": "Varinha Milenar: +4 na CD e +1 passo nos dados de dano (magias arcanas)",
+      "name": "Varinha Milenar",
       "img": "icons/svg/upgrade.svg",
       "origin": "Item.DVBx0I08owadm4m0",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "cd",
-          "mode": 2,
-          "value": "4",
-          "priority": null
-        },
-        {
-          "key": "passos",
-          "mode": 0,
-          "value": "1",
-          "priority": null
-        }
-      ],
-      "_id": "TV2my8cpC5zdnfje",
       "type": "base",
-      "system": {},
-      "description": "",
+      "description": "<p>+4 na CD e +1 passo nos dados de dano (magias arcanas)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "cd",
+            "value": 4,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "passos",
+            "value": 1,
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "TV2my8cpC5zdnfje",
       "_key": "!items.effects!kaONW9GO6ttERPMs.TV2my8cpC5zdnfje"
     }
   ],
@@ -127,9 +143,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.012",
+    "systemVersion": "1.6.7",
     "createdTime": 1759500393197,
     "modifiedTime": 1759500415014,
     "lastModifiedBy": null

@@ -60,188 +60,238 @@
   },
   "effects": [
     {
-      "name": "Tentáculo Obscuro",
+      "name": "Guia Elemental: Trevas",
       "origin": "Item.HPB4UcJKKndy1aCZ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/magic/control/silhouette-aura-energy.webp",
-      "_id": "4o6nCH8U9HhMIWAD",
       "type": "base",
-      "system": {},
-      "changes": [],
-      "description": "",
+      "description": "<p>Tentáculo Obscuro</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!HPB4UcJKKndy1aCZ.4o6nCH8U9HhMIWAD"
+      "_id": "HBGzRfAU2XCZN3JS",
+      "_key": "!items.effects!HPB4UcJKKndy1aCZ.HBGzRfAU2XCZN3JS"
     },
     {
       "name": "Manto Sombrio: +10 em Furtividade",
       "origin": "Item.HPB4UcJKKndy1aCZ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
       },
       "disabled": false,
       "img": "icons/magic/control/silhouette-aura-energy.webp",
-      "_id": "izTbXLXcSu2ancFx",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.pericias.furt.bonus",
-          "mode": 2,
-          "value": "10",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.furt.bonus",
+            "value": 10,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!HPB4UcJKKndy1aCZ.izTbXLXcSu2ancFx"
+      "_id": "DoCBtYPUtUaPLvYL",
+      "_key": "!items.effects!HPB4UcJKKndy1aCZ.DoCBtYPUtUaPLvYL"
     },
     {
       "name": "Abalado",
       "origin": "Item.HPB4UcJKKndy1aCZ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "systems/tormenta20/icons/conditions/abalado.svg",
-      "_id": "ZerBhTOgwNedToL9",
       "type": "base",
-      "system": {},
-      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "abalado"
       ],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!HPB4UcJKKndy1aCZ.ZerBhTOgwNedToL9"
+      "_id": "0dx4Tp8bFOMneeKn",
+      "_key": "!items.effects!HPB4UcJKKndy1aCZ.0dx4Tp8bFOMneeKn"
     },
     {
       "name": "Agarrado",
       "origin": "Item.HPB4UcJKKndy1aCZ",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "systems/tormenta20/icons/conditions/agarrado.svg",
-      "_id": "IPSDzAmCKYxqvF5R",
       "type": "base",
-      "system": {},
-      "changes": [],
       "description": "",
       "transfer": false,
       "statuses": [
         "agarrado"
       ],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!HPB4UcJKKndy1aCZ.IPSDzAmCKYxqvF5R"
+      "_id": "hByULjabWq2SbvrL",
+      "_key": "!items.effects!HPB4UcJKKndy1aCZ.hByULjabWq2SbvrL"
     }
   ],
   "flags": {
@@ -251,9 +301,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.012",
+    "systemVersion": "1.6.7",
     "createdTime": 1756641064857,
     "modifiedTime": 1759114104453,
     "lastModifiedBy": null

@@ -49,48 +49,64 @@
       "name": "Perícia Mística: +2, +1 por patamar acima de iniciante (troque ??? pela perícia do seu elemento)",
       "origin": "Item.kY8YHDNf17DcqeZ7",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "icons/magic/control/silhouette-aura-energy.webp",
-      "_id": "9r9cG3BIubCpK6cr",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.pericias.???.bonus",
-          "mode": 2,
-          "value": "1 + @patamar",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.???.bonus",
+            "value": "1 + @patamar",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!kY8YHDNf17DcqeZ7.9r9cG3BIubCpK6cr"
+      "_id": "PAsFdSVGLCOI8kl0",
+      "_key": "!items.effects!kY8YHDNf17DcqeZ7.PAsFdSVGLCOI8kl0"
     }
   ],
   "flags": {},
@@ -98,9 +114,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.012",
+    "systemVersion": "1.6.7",
     "createdTime": 1756641064857,
     "modifiedTime": 1759113140784,
     "lastModifiedBy": null

@@ -92,123 +92,137 @@
   },
   "effects": [
     {
-      "name": "aumenta a perda de vida para outras criaturas em +1d8 (número de dados de perda de vida máximos limitados pelo círculo máximo de magia que você pode lançar). Requer 3º círculo.",
+      "name": "Aura de Morte",
       "origin": "Item.bmfDk7V7PGCVaSlp",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": "1"
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/svg/upgrade.svg",
-      "_id": "XUgrwuga9jmSK2UU",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano1",
-          "mode": 2,
-          "value": "1d8[perda]",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>aumenta a perda de vida para outras criaturas em +1d8 (número de dados de perda de vida máximos limitados pelo círculo máximo de magia que você pode lançar). Requer 3º círculo.</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano1",
+            "value": "1d8[perda]",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
         "exportSource": null
       },
+      "_id": "XUgrwuga9jmSK2UU",
       "_key": "!items.effects!bmfDk7V7PGCVaSlp.XUgrwuga9jmSK2UU"
     },
     {
-      "name": "adiciona resistência (Fortitude parcial). Além do normal, outras criaturas que percam pontos de vida pela magia devem fazer um teste de Fortitude. Se falharem, não podem recuperar PV por 1 rodada. Requer 3º círculo.",
+      "name": "Aura de Morte",
       "origin": "Item.bmfDk7V7PGCVaSlp",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "3"
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/svg/upgrade.svg",
-      "_id": "IrYi3RYjtUAQPrmi",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "resistencia",
-          "mode": 5,
-          "value": "Fortitude parcial",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "description": "<p>adiciona resistência (Fortitude parcial). Além do normal, outras criaturas que percam pontos de vida pela magia devem fazer um teste de Fortitude. Se falharem, não podem recuperar PV por 1 rodada. Requer 3º círculo.</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "resistencia",
+            "value": "Fortitude parcial",
+            "priority": 0,
+            "type": "override",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 3,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
         "exportSource": null
       },
+      "_id": "IrYi3RYjtUAQPrmi",
       "_key": "!items.effects!bmfDk7V7PGCVaSlp.IrYi3RYjtUAQPrmi"
     }
   ],
@@ -220,9 +234,9 @@
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
-    "coreVersion": "13.344",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.4.214",
+    "systemVersion": "1.6.7",
     "createdTime": 1747959239929,
     "modifiedTime": 1747959239929,
     "lastModifiedBy": null,

@@ -33,14 +33,22 @@
       "special": ""
     },
     "upgrades": {
+      "itemType": [
+        "shield"
+      ],
+      "improvement": [],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": ""
     },
     "enableAutoUpgrades": true,
     "rolls": [],
@@ -61,53 +69,70 @@
       "name": "Escudo Impérvio: RD 30 e +5 em testes de resistência",
       "origin": "Item.jTs5TGWyvGEwrLzy",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "icons/equipment/shield/heater-steel-worn.webp",
-      "_id": "wPmoOVeLRzVcJYAX",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.tracos.resistencias.dano.bonus",
-          "mode": 2,
-          "value": "30",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.pericias.resistencia",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.resistencias.dano.bonus",
+            "value": 30,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.modificadores.pericias.resistencia",
+            "value": 5,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "wPmoOVeLRzVcJYAX",
       "_key": "!items.effects!jTs5TGWyvGEwrLzy.wPmoOVeLRzVcJYAX"
     }
   ],
@@ -116,9 +141,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.012",
+    "systemVersion": "1.6.7",
     "createdTime": 1759500092750,
     "modifiedTime": 1759500127691,
     "lastModifiedBy": null

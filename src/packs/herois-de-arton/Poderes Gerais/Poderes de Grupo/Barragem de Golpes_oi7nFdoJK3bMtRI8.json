@@ -47,63 +47,70 @@
   },
   "effects": [
     {
-      "name": "Barragem de Golpes: +1 no dano (clique 1 vez por acerto de aliado, até o seu nível)",
+      "name": "Barragem de Golpes",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.herois-de-arton.Item.oi7nFdoJK3bMtRI8",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        }
-      ],
-      "_id": "ksCBZoCNwtLIMI9g",
       "type": "base",
-      "system": {},
-      "description": "",
+      "description": "<p>+1 no dano (clique 1 vez por acerto de aliado, até o seu nível)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": 1,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.346",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.008",
+        "systemVersion": "1.6.7",
         "createdTime": 1752115295456,
         "modifiedTime": 1752115320961,
         "lastModifiedBy": "GQP2vhN0Okb2vXTH"
       },
+      "_id": "ksCBZoCNwtLIMI9g",
       "_key": "!items.effects!oi7nFdoJK3bMtRI8.ksCBZoCNwtLIMI9g"
     }
   ],
@@ -116,9 +123,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.346",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.008",
+    "systemVersion": "1.6.7",
     "createdTime": 1752114996884,
     "modifiedTime": 1752115051061,
     "lastModifiedBy": null

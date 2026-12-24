@@ -34,14 +34,22 @@
       "special": ""
     },
     "upgrades": {
+      "itemType": [
+        "tool"
+      ],
+      "improvement": [],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": ""
     },
     "enableAutoUpgrades": true,
     "rolls": [],
@@ -59,63 +67,70 @@
   },
   "effects": [
     {
-      "name": "Tamborete Marcial: Inspiração também dá +3m de deslocamento",
+      "name": "Tamborete Marcial",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.herois-de-arton.Item.wnJ2p2slk1ZO0NjU",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Inspiração",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "system.attributes.movement.walk.bonus",
-          "mode": 2,
-          "value": "3",
-          "priority": null
-        }
-      ],
-      "_id": "6D9zkMDrYyb3pjCC",
       "type": "base",
-      "system": {},
-      "description": "",
+      "description": "<p>Inspiração também dá +3m de deslocamento</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk.bonus",
+            "value": 3,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Inspiração"
+          ],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.346",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.008",
+        "systemVersion": "1.6.7",
         "createdTime": 1753834145628,
         "modifiedTime": 1753834165929,
         "lastModifiedBy": "GQP2vhN0Okb2vXTH"
       },
+      "_id": "6D9zkMDrYyb3pjCC",
       "_key": "!items.effects!wnJ2p2slk1ZO0NjU.6D9zkMDrYyb3pjCC"
     }
   ],
@@ -128,9 +143,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.346",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.008",
+    "systemVersion": "1.6.7",
     "createdTime": 1753833873026,
     "modifiedTime": 1753834271160,
     "lastModifiedBy": null

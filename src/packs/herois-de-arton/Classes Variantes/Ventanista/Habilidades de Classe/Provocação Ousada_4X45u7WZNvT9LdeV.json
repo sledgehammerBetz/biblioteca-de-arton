@@ -44,59 +44,77 @@
       "name": "Provocação Ousada",
       "origin": "Item.uWfJxXpCLfue7MoH",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
       },
       "disabled": false,
-      "_id": "W1Wy7FNBORvbE1eF",
-      "changes": [
-        {
-          "key": "system.pericias.perc.bonus",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.sobr.bonus",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.vont.bonus",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": false,
       "statuses": [],
+      "img": "icons/magic/control/encase-creature-humanoid-hold.webp",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.perc.bonus",
+            "value": 2,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.sobr.bonus",
+            "value": 2,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.vont.bonus",
+            "value": 2,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/magic/control/encase-creature-humanoid-hold.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "W1Wy7FNBORvbE1eF",
       "_key": "!items.effects!4X45u7WZNvT9LdeV.W1Wy7FNBORvbE1eF"
     }
   ],
@@ -105,9 +123,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.345",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.002",
+    "systemVersion": "1.6.7",
     "createdTime": 1750024574646,
     "modifiedTime": 1750024574822,
     "lastModifiedBy": null

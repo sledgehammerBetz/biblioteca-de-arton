@@ -107,14 +107,22 @@
       "type": ""
     },
     "upgrades": {
+      "itemType": [
+        "weapon"
+      ],
+      "improvement": [],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": ""
     },
     "enableAutoUpgrades": false,
     "ataques": 0,
@@ -126,61 +134,68 @@
   },
   "effects": [
     {
-      "name": "+1d12 a cada 2 pontos acima da Defesa (aumente conforme a diferença)",
+      "name": "Artefato de Cross",
       "origin": "Item.MZVWihAMmOmdDNHr",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/weapons/guns/rifle-fluted.webp",
-      "_id": "kuR0PllQszlh9Ej6",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 0,
-          "value": "1d12",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>+1d12 a cada 2 pontos acima da Defesa (aumente conforme a diferença)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d12",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "kuR0PllQszlh9Ej6",
       "_key": "!items.effects!MZVWihAMmOmdDNHr.kuR0PllQszlh9Ej6"
     }
   ],
@@ -193,9 +208,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.347",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.011",
+    "systemVersion": "1.6.7",
     "createdTime": 1756641049908,
     "modifiedTime": 1756641049908,
     "lastModifiedBy": null

@@ -4,127 +4,142 @@
   "img": "systems/tormenta20/icons/racas/anao.webp",
   "effects": [
     {
-      "name": "Atração pela Pólvora: Você recebe +1 em testes de ataque e +2 em rolagens de dano com armas de fogo.",
+      "name": "Atração pela Pólvora (Anão)",
       "origin": "Item.COu2ywZnGc76N8QO",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "HDNiKdNcSF01SiUO",
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "1",
-          "priority": 0
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "description": "<p>Atração pela Pólvora: Você recebe +1 em testes de ataque e +2 em rolagens de dano com armas de fogo.</p>",
       "transfer": true,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "value": 1,
+            "priority": 0,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "dano",
+            "value": 2,
+            "priority": 0,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
-      "_key": "!items.effects!COu2ywZnGc76N8QO.HDNiKdNcSF01SiUO"
+      "_id": "ObaUyr2q3qF6BHqi",
+      "_key": "!items.effects!COu2ywZnGc76N8QO.ObaUyr2q3qF6BHqi"
     },
     {
-      "name": "Atração pela Pólvora: +1 de dano por dado com bombas e itens de pólvora",
+      "name": "Atração pela Pólvora (Anão)",
       "origin": "Item.COu2ywZnGc76N8QO",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": true,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "systems/tormenta20/icons/racas/anao.webp",
-      "_id": "oTSUrZLwY1Cdhd7t",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 0,
-          "value": "d*1",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Atração pela Pólvora: +1 de dano por dado com bombas e itens de pólvora</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "d*1",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "consumable"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "oTSUrZLwY1Cdhd7t",
       "_key": "!items.effects!COu2ywZnGc76N8QO.oTSUrZLwY1Cdhd7t"
     }
   ],
@@ -188,9 +203,9 @@
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.poderes.Item.RXMivc0GvxCfnItR",
     "duplicateSource": null,
-    "coreVersion": "13.344",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.4.214",
+    "systemVersion": "1.6.7",
     "createdTime": 1747855530494,
     "modifiedTime": 1747855530494,
     "lastModifiedBy": null,

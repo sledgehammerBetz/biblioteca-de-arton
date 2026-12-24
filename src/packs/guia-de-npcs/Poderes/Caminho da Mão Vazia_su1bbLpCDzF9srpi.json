@@ -60,61 +60,68 @@
   },
   "effects": [
     {
-      "name": "Caminho da Mão Vazia: dois dados no ataque desarmado (melhor resultado)",
+      "name": "Caminho da Mão Vazia",
       "origin": "Item.su1bbLpCDzF9srpi",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
       },
       "disabled": false,
       "img": "icons/skills/melee/unarmed-punch-fist.webp",
-      "_id": "RArelhR4tD13tfXY",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 0,
-          "value": "kh",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Dois dados no ataque desarmado (melhor resultado)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "value": "kh",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "RArelhR4tD13tfXY",
       "_key": "!items.effects!su1bbLpCDzF9srpi.RArelhR4tD13tfXY"
     }
   ],
@@ -127,9 +134,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.347",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.011",
+    "systemVersion": "1.6.7",
     "createdTime": 1756641050706,
     "modifiedTime": 1756641050706,
     "lastModifiedBy": null

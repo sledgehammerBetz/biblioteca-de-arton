@@ -42,14 +42,22 @@
       "special": ""
     },
     "upgrades": {
+      "itemType": [
+        "clothing"
+      ],
+      "improvement": [],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": ""
     },
     "enableAutoUpgrades": false,
     "rolls": [],
@@ -60,47 +68,63 @@
       "name": "Chapéu Emplumado: 1 PM temporário (primeira rodada)",
       "origin": "Item.SgqgLfoytA6T0smP",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": true
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
       },
       "disabled": false,
       "img": "icons/equipment/head/crown-feather-brown.webp",
-      "_id": "Ykwaq4pliGWFzFHz",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.pm.temp",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.pm.temp",
+            "value": 1,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "Ykwaq4pliGWFzFHz",
       "_key": "!items.effects!SgqgLfoytA6T0smP.Ykwaq4pliGWFzFHz"
     }
   ],
@@ -113,9 +137,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.012",
+    "systemVersion": "1.6.7",
     "createdTime": 1759782103939,
     "modifiedTime": 1759782983519,
     "lastModifiedBy": null

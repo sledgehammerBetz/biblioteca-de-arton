@@ -8,100 +8,133 @@
       "name": "Asas do Devorador: –1 em Carisma (ligue se falhou no teste do implante; os outros benefícios deixam de valer)",
       "origin": "Item.raufAS8uRjCG90cO",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "AaDQ3wFpAIUYNAI7",
-      "changes": [
-        {
-          "key": "system.atributos.car.bonus",
-          "mode": 2,
-          "value": "-1",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": true,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.atributos.car.bonus",
+            "value": -1,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "AaDQ3wFpAIUYNAI7",
       "_key": "!items.effects!raufAS8uRjCG90cO.AaDQ3wFpAIUYNAI7"
     },
     {
       "name": "Asas do Devorador: voo igual ao deslocamento em terra (sustentada)",
       "origin": "Item.raufAS8uRjCG90cO",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "systems/tormenta20/icons/itens/itens-magicos/anel.webp",
-      "_id": "QtzUW7NOK2C3KrB3",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.movement.fly.base",
-          "mode": 4,
-          "value": "1",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.movement.fly.bonus",
-          "mode": 2,
-          "value": "@attributes.movement.walk.base - 1",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.fly.base",
+            "value": 1,
+            "priority": 40,
+            "type": "upgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.movement.fly.bonus",
+            "value": "@attributes.movement.walk.base - 1",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "QtzUW7NOK2C3KrB3",
       "_key": "!items.effects!raufAS8uRjCG90cO.QtzUW7NOK2C3KrB3"
     }
   ],
@@ -171,14 +204,22 @@
       "special": ""
     },
     "upgrades": {
+      "itemType": [
+        "accessory"
+      ],
+      "improvement": [],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": ""
     },
     "encantos": {}
   },
@@ -189,9 +230,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.015",
+    "systemVersion": "1.6.7",
     "createdTime": 1764547200000,
     "modifiedTime": 1764547200000,
     "lastModifiedBy": null

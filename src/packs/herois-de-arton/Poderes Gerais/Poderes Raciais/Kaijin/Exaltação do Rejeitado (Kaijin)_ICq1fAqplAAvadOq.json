@@ -47,64 +47,75 @@
   },
   "effects": [
     {
-      "name": "Exaltação do Rejeitado: +1 em resistência (clique 1 vez por círculo da magia divina lançada)",
+      "name": "Exaltação do Rejeitado (Kaijin)",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.herois-de-arton.Item.ICq1fAqplAAvadOq",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Fortitude;Reflexos;Vontade",
-          "aumenta": true,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        }
-      ],
-      "_id": "IVzU08V6D007Jcyj",
       "type": "base",
-      "system": {},
-      "description": "",
+      "description": "<p>Exaltação do Rejeitado: +1 em resistência (clique 1 vez por círculo da magia divina lançada)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "roll",
+            "value": 1,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": null,
+          "names": [
+            "Fortitude",
+            "Reflexos",
+            "Vontade"
+          ],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "createdTime": 1759367767112,
         "modifiedTime": 1759367775880,
         "lastModifiedBy": "G5EaYf87n6aQWlD8"
       },
-      "_key": "!items.effects!ICq1fAqplAAvadOq.IVzU08V6D007Jcyj"
+      "_id": "UCWpif6emlSDvTAd",
+      "_key": "!items.effects!ICq1fAqplAAvadOq.UCWpif6emlSDvTAd"
     }
   ],
   "sort": 0,
@@ -116,9 +127,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.012",
+    "systemVersion": "1.6.7",
     "createdTime": 1759367642267,
     "modifiedTime": 1759367811505,
     "lastModifiedBy": null

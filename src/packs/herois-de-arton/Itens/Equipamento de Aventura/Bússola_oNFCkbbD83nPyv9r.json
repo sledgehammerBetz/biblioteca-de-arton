@@ -66,63 +66,72 @@
   },
   "effects": [
     {
-      "name": "Bússola: rola dois dados para orientar-se e usa o melhor",
+      "name": "Bússola",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.herois-de-arton.Item.oNFCkbbD83nPyv9r",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Sobrevivência",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "4BdMtJE37jR49UL4",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 0,
-          "value": "kh",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Rola dois dados para orientar-se e usa o melhor</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "roll",
+            "value": "kh",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Sobrevivência"
+          ],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "createdTime": 1750470897597,
         "modifiedTime": 1750471286220,
         "lastModifiedBy": "m4L6HpvCyTrpt8Q3"
       },
+      "_id": "4BdMtJE37jR49UL4",
       "_key": "!items.effects!oNFCkbbD83nPyv9r.4BdMtJE37jR49UL4"
     }
   ],
@@ -132,9 +141,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.345",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.002",
+    "systemVersion": "1.6.7",
     "createdTime": 1750470610691,
     "modifiedTime": 1750595646503,
     "lastModifiedBy": null

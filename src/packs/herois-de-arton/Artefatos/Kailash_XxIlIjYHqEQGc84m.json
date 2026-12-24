@@ -41,14 +41,24 @@
     },
     "alcance": "medium",
     "upgrades": {
+      "itemType": [
+        "weapon"
+      ],
+      "improvement": [],
+      "material": [],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.LCHxalHyCOmvIVhs"
+      ],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "precise",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "throwable",
       "encanto2": "lacerating",
-      "encanto3": "flaming"
+      "encanto3": "flaming",
+      "materialEspecial1": ""
     },
     "enableAutoUpgrades": true,
     "rolls": [
@@ -116,695 +126,783 @@
   },
   "effects": [
     {
-      "name": "Magnífica: +4 no ataque e no dano",
+      "name": "Kailash",
       "origin": "Item.XxIlIjYHqEQGc84m",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "icons/weapons/thrown/bolas-steel.webp",
-      "_id": "843v4YsJNzSIaTfA",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "4",
-          "priority": null
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "4",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Magnífica: +4 no ataque e no dano</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "value": 4,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "dano",
+            "value": 4,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "843v4YsJNzSIaTfA",
       "_key": "!items.effects!XxIlIjYHqEQGc84m.843v4YsJNzSIaTfA"
     },
     {
-      "name": "Flamejante: +1d6 de dano de fogo",
+      "name": "Kailash",
       "origin": "Item.XxIlIjYHqEQGc84m",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "icons/weapons/thrown/bolas-steel.webp",
-      "_id": "qX8fDODfn88bc11n",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d6[fogo]",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Flamejante: +1d6 de dano de fogo</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d6[fogo]",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "qX8fDODfn88bc11n",
       "_key": "!items.effects!XxIlIjYHqEQGc84m.qX8fDODfn88bc11n"
     },
     {
-      "name": "Flamejante: bola de fogo no lugar do ataque, 6d6 em alcance médio (Reflexos CD For ou Des reduz à metade) (desmarque os outros bônus)",
+      "name": "Kailash",
       "origin": "Item.XxIlIjYHqEQGc84m",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/weapons/thrown/bolas-steel.webp",
-      "_id": "wGbT10fmth4ozavw",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 5,
-          "value": "-",
-          "priority": null
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "6d6[fogo]",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Flamejante: bola de fogo no lugar do ataque, 6d6 em alcance médio (Reflexos CD For ou Des reduz à metade) (desmarque os outros bônus)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "-",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "dano",
+            "value": "6d6[fogo]",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "wGbT10fmth4ozavw",
       "_key": "!items.effects!XxIlIjYHqEQGc84m.wGbT10fmth4ozavw"
     },
     {
-      "name": "Dilacerante: +10 de dano em acerto crítico",
+      "name": "Kailash",
       "origin": "Item.XxIlIjYHqEQGc84m",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/weapons/thrown/bolas-steel.webp",
-      "_id": "wp9u7frVhkM8YcM3",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "10",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Dilacerante: +10 de dano em acerto crítico</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": 10,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "lacerating",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.LCHxalHyCOmvIVhs",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "wp9u7frVhkM8YcM3",
       "_key": "!items.effects!XxIlIjYHqEQGc84m.wp9u7frVhkM8YcM3"
     },
     {
-      "name": "Captura: +5 para agarrar à distância",
+      "name": "Kailash",
       "origin": "Item.XxIlIjYHqEQGc84m",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/weapons/thrown/bolas-steel.webp",
-      "_id": "VTxc75NJvBuS6nOd",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Captura: +5 para agarrar à distância</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "value": 5,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "VTxc75NJvBuS6nOd",
       "_key": "!items.effects!XxIlIjYHqEQGc84m.VTxc75NJvBuS6nOd"
     },
     {
-      "name": "Nova Arma: maça-estrela (ataque corpo a corpo com Luta)",
+      "name": "Kailash",
       "origin": "Item.XxIlIjYHqEQGc84m",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/weapons/thrown/bolas-steel.webp",
-      "_id": "ORg1ajktzDzr5D1d",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 5,
-          "value": "1d8",
-          "priority": null
-        },
-        {
-          "key": "tipoDano",
-          "mode": 5,
-          "value": "impacto",
-          "priority": null
-        },
-        {
-          "key": "pericia",
-          "mode": 5,
-          "value": "luta",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Nova Arma: maça-estrela (ataque corpo a corpo com Luta)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d8",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "tipoDano",
+            "value": "impacto",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "pericia",
+            "value": "luta",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "ORg1ajktzDzr5D1d",
       "_key": "!items.effects!XxIlIjYHqEQGc84m.ORg1ajktzDzr5D1d"
     },
     {
-      "name": "Anticriatura (mortos-vivos): se acertar, +4d8 de dano (1 vez por rodada)",
+      "name": "Kailash",
       "origin": "Item.XxIlIjYHqEQGc84m",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/weapons/thrown/bolas-steel.webp",
-      "_id": "7whaXiTpLWnWCmra",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "4d8",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Anticriatura (mortos-vivos): se acertar, +4d8 de dano (1 vez por rodada)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "4d8",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "7whaXiTpLWnWCmra",
       "_key": "!items.effects!XxIlIjYHqEQGc84m.7whaXiTpLWnWCmra"
     },
     {
-      "name": "Nova Arma: picareta (ataque corpo a corpo com Luta)",
+      "name": "Kailash",
       "origin": "Item.XxIlIjYHqEQGc84m",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/weapons/thrown/bolas-steel.webp",
-      "_id": "6ihriL05gTglQdUQ",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 5,
-          "value": "1d6",
-          "priority": null
-        },
-        {
-          "key": "tipoDano",
-          "mode": 5,
-          "value": "perfuracao",
-          "priority": null
-        },
-        {
-          "key": "criticoX",
-          "mode": 5,
-          "value": "4",
-          "priority": null
-        },
-        {
-          "key": "pericia",
-          "mode": 5,
-          "value": "luta",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Nova Arma: picareta (ataque corpo a corpo com Luta)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d6",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "tipoDano",
+            "value": "perfuracao",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "criticoX",
+            "value": 4,
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "pericia",
+            "value": "luta",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "6ihriL05gTglQdUQ",
       "_key": "!items.effects!XxIlIjYHqEQGc84m.6ihriL05gTglQdUQ"
     },
     {
-      "name": "Anticriatura (gigantes): se acertar, +4d8 de dano (1 vez por rodada)",
+      "name": "Kailash",
       "origin": "Item.XxIlIjYHqEQGc84m",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/weapons/thrown/bolas-steel.webp",
-      "_id": "K6pJvKnVIa9UXmA1",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "4d8",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Anticriatura (gigantes): se acertar, +4d8 de dano (1 vez por rodada)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "4d8",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "K6pJvKnVIa9UXmA1",
       "_key": "!items.effects!XxIlIjYHqEQGc84m.K6pJvKnVIa9UXmA1"
     },
     {
-      "name": "Nova Arma: lança (ataque corpo a corpo com Luta)",
+      "name": "Kailash",
       "origin": "Item.XxIlIjYHqEQGc84m",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/weapons/thrown/bolas-steel.webp",
-      "_id": "Gk85Hv4hUQlB1EPr",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 5,
-          "value": "1d6",
-          "priority": null
-        },
-        {
-          "key": "tipoDano",
-          "mode": 5,
-          "value": "perfuracao",
-          "priority": null
-        },
-        {
-          "key": "pericia",
-          "mode": 5,
-          "value": "luta",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Nova Arma: lança (ataque corpo a corpo com Luta)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d6",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "tipoDano",
+            "value": "perfuracao",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "pericia",
+            "value": "luta",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "Gk85Hv4hUQlB1EPr",
       "_key": "!items.effects!XxIlIjYHqEQGc84m.Gk85Hv4hUQlB1EPr"
     },
     {
-      "name": "Anticriatura (dragões): se acertar, +4d8 de dano (1 vez por rodada)",
+      "name": "Kailash",
       "origin": "Item.XxIlIjYHqEQGc84m",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/weapons/thrown/bolas-steel.webp",
-      "_id": "UoP8CDHBTSPdWbaK",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "4d8",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Anticriatura (dragões): se acertar, +4d8 de dano (1 vez por rodada)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "4d8",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "UoP8CDHBTSPdWbaK",
       "_key": "!items.effects!XxIlIjYHqEQGc84m.UoP8CDHBTSPdWbaK"
     }
   ],
@@ -817,9 +915,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.012",
+    "systemVersion": "1.6.7",
     "createdTime": 1759433223709,
     "modifiedTime": 1759433991348,
     "lastModifiedBy": null

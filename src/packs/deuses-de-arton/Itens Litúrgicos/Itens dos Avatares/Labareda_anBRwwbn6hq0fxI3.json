@@ -39,14 +39,28 @@
     },
     "alcance": "",
     "upgrades": {
+      "itemType": [
+        "weapon"
+      ],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.OyFN0qEU2rNNknFc",
+        "Compendium.world.item-upgrades.ActiveEffect.9Ucy2STfp9OyvybD"
+      ],
+      "material": [],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.0x4aCncEjOSEBShh",
+        "Compendium.world.item-upgrades.ActiveEffect.0hFE9OZaqn6yQCEi"
+      ],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "atrocious",
       "melhoria2": "precise",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "keen",
       "encanto2": "bane",
-      "encanto3": "magnificent"
+      "encanto3": "magnificent",
+      "materialEspecial1": ""
     },
     "enableAutoUpgrades": true,
     "rolls": [
@@ -132,270 +146,340 @@
       "name": "Atroz",
       "description": "A arma é um amontoado de pontas, ganchos e protuberâncias. É difícil empunhá-la sem se machucar, mas ela fornece +2 nas rolagens de dano. Pré-requisito: Cruel.",
       "tint": "#ff0000",
-      "changes": [
-        {
-          "key": "dano",
-          "value": "2",
-          "mode": 2,
-          "priority": 0
-        }
-      ],
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "upgrade": "atrocious",
-          "self": true,
-          "items": ""
-        }
-      },
       "disabled": false,
       "transfer": false,
       "origin": "Item.anBRwwbn6hq0fxI3",
       "img": "icons/weapons/axes/axe-broad-jagged.webp",
-      "_id": "Nq0NKajh0634qpuL",
       "type": "base",
-      "system": {},
       "duration": {
-        "startTime": null,
-        "combat": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": 2,
+            "priority": 0,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "atrocious",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.OyFN0qEU2rNNknFc",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "Nq0NKajh0634qpuL",
       "_key": "!items.effects!anBRwwbn6hq0fxI3.Nq0NKajh0634qpuL"
     },
     {
       "name": "Precisa",
       "description": "Cuidado especial foi tomado ao temperar o aço desta arma, para que seu fio se mantenha sempre como uma navalha. A margem de ameaça aumenta em 1 ponto. Uma arma não pode ser precisa e maciça.",
       "tint": "#808080",
-      "changes": [
-        {
-          "key": "criticoM",
-          "value": "-1",
-          "mode": 2,
-          "priority": 0
-        }
-      ],
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "upgrade": "precise",
-          "self": true,
-          "items": ""
-        }
-      },
       "disabled": false,
       "transfer": false,
       "origin": "Item.anBRwwbn6hq0fxI3",
       "img": "icons/svg/sword.svg",
-      "_id": "yB8yQXm3fkPQFohC",
       "type": "base",
-      "system": {},
       "duration": {
-        "startTime": null,
-        "combat": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "criticoM",
+            "value": -1,
+            "priority": 0,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "precise",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.9Ucy2STfp9OyvybD",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "yB8yQXm3fkPQFohC",
       "_key": "!items.effects!anBRwwbn6hq0fxI3.yB8yQXm3fkPQFohC"
     },
     {
-      "name": "Magnífica: +4 no ataque e no dano",
+      "name": "Labareda",
       "origin": "Item.anBRwwbn6hq0fxI3",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "modules/biblioteca-de-arton/assets/imgur/p9bUsRh.png",
-      "_id": "jPlIaGyEJXdeXvPJ",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "4",
-          "priority": null
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "4",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Magnífica: +4 no ataque e no dano</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "value": 4,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "dano",
+            "value": 4,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "magnificent",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.0hFE9OZaqn6yQCEi",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "jPlIaGyEJXdeXvPJ",
       "_key": "!items.effects!anBRwwbn6hq0fxI3.jPlIaGyEJXdeXvPJ"
     },
     {
-      "name": "Labareda: +6d6 de fogo",
+      "name": "Labareda",
       "origin": "Item.anBRwwbn6hq0fxI3",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "modules/biblioteca-de-arton/assets/imgur/p9bUsRh.png",
-      "_id": "N2yDWdA6mxL97Ypf",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "6d6[fogo]",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>+6d6 de fogo</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "6d6[fogo]",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "N2yDWdA6mxL97Ypf",
       "_key": "!items.effects!anBRwwbn6hq0fxI3.N2yDWdA6mxL97Ypf"
     },
     {
-      "name": "Anticriatura (mortos-vivos): se acertar, +4d8 de dano (1 vez por rodada)",
+      "name": "Labareda",
       "origin": "Item.anBRwwbn6hq0fxI3",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "modules/biblioteca-de-arton/assets/imgur/p9bUsRh.png",
-      "_id": "15lWuhOfFj9knGYA",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "4d8",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Anticriatura (mortos-vivos): se acertar, +4d8 de dano (1 vez por rodada)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "4d8",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "bane",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.0x4aCncEjOSEBShh",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "15lWuhOfFj9knGYA",
       "_key": "!items.effects!anBRwwbn6hq0fxI3.15lWuhOfFj9knGYA"
     }
   ],
@@ -405,9 +489,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.013",
+    "systemVersion": "1.6.7",
     "createdTime": 1761765792305,
     "modifiedTime": 1761782525521,
     "lastModifiedBy": null

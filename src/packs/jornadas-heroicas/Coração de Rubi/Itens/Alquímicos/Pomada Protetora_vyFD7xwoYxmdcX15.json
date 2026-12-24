@@ -75,14 +75,20 @@
     "tags": [],
     "chatGif": "",
     "upgrades": {
+      "itemType": [],
+      "improvement": [],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": ""
     },
     "melhorias": {},
     "encantos": {},
@@ -94,47 +100,63 @@
       "name": "Pomada Protetora: redução de dano 5",
       "origin": "Item.vyFD7xwoYxmdcX15",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": true
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
       },
       "disabled": false,
       "img": "icons/consumables/potions/bottle-round-corked-green.webp",
-      "_id": "XC2UYBAagUnrv2X8",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.tracos.resistencias.dano.bonus",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.tracos.resistencias.dano.bonus",
+            "value": 5,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "XC2UYBAagUnrv2X8",
       "_key": "!items.effects!vyFD7xwoYxmdcX15.XC2UYBAagUnrv2X8"
     }
   ],
@@ -148,9 +170,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.015",
+    "systemVersion": "1.6.7",
     "createdTime": 1796342400000,
     "modifiedTime": 1796342400000,
     "lastModifiedBy": null

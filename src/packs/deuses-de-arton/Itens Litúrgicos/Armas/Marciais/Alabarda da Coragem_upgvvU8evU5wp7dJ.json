@@ -40,14 +40,25 @@
     },
     "alcance": "",
     "upgrades": {
+      "itemType": [
+        "weapon"
+      ],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.eVBLxzCuFJW3GTis",
+        "Compendium.world.item-upgrades.ActiveEffect.9Ucy2STfp9OyvybD"
+      ],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "accurate",
       "melhoria2": "precise",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": ""
     },
     "enableAutoUpgrades": true,
     "rolls": [
@@ -86,7 +97,7 @@
             ""
           ],
           [
-            "padrao",
+            "@for",
             "",
             ""
           ]
@@ -133,90 +144,134 @@
       "name": "Certeira",
       "description": "Fabricada para ser mais precisa e balanceada, a arma fornece +1 nos testes de ataque.",
       "tint": "#ffffff",
-      "changes": [
-        {
-          "key": "ataque",
-          "value": "1",
-          "mode": 2,
-          "priority": 0
-        }
-      ],
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "upgrade": "accurate",
-          "self": true,
-          "items": ""
-        }
-      },
       "disabled": false,
       "transfer": false,
       "origin": "Item.upgvvU8evU5wp7dJ",
       "img": "icons/svg/sword.svg",
-      "_id": "URoGM6WklwOrvl8t",
       "type": "base",
-      "system": {},
       "duration": {
-        "startTime": null,
-        "combat": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "value": 1,
+            "priority": 0,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "accurate",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.eVBLxzCuFJW3GTis",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "URoGM6WklwOrvl8t",
       "_key": "!items.effects!upgvvU8evU5wp7dJ.URoGM6WklwOrvl8t"
     },
     {
       "name": "Precisa",
       "description": "Cuidado especial foi tomado ao temperar o aço desta arma, para que seu fio se mantenha sempre como uma navalha. A margem de ameaça aumenta em 1 ponto. Uma arma não pode ser precisa e maciça.",
       "tint": "#808080",
-      "changes": [
-        {
-          "key": "criticoM",
-          "value": "-1",
-          "mode": 2,
-          "priority": 0
-        }
-      ],
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "upgrade": "precise",
-          "self": true,
-          "items": ""
-        }
-      },
       "disabled": false,
       "transfer": false,
       "origin": "Item.upgvvU8evU5wp7dJ",
       "img": "icons/svg/sword.svg",
-      "_id": "Ho84un6wNWGPWFMl",
       "type": "base",
-      "system": {},
       "duration": {
-        "startTime": null,
-        "combat": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "criticoM",
+            "value": -1,
+            "priority": 0,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "precise",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.9Ucy2STfp9OyvybD",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "Ho84un6wNWGPWFMl",
       "_key": "!items.effects!upgvvU8evU5wp7dJ.Ho84un6wNWGPWFMl"
     }
   ],
@@ -225,9 +280,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.012",
+    "systemVersion": "1.6.7",
     "createdTime": 1758754731095,
     "modifiedTime": 1758754731095,
     "lastModifiedBy": null

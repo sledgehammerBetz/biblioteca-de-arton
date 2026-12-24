@@ -4,61 +4,68 @@
   "img": "systems/tormenta20/icons/classes/bucaneiro.webp",
   "effects": [
     {
-      "name": "Sucesso Atrai Sucesso: +2 no dano (clique a cada acerto crítico, até o Carisma)",
+      "name": "Sucesso Atrai Sucesso",
       "origin": "Item.nzqjVUHioBXza0t3",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
       },
       "disabled": false,
       "img": "icons/svg/upgrade.svg",
-      "_id": "jYrFtiyHVZ9eCspC",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "description": "<p>+2 no dano (clique a cada acerto crítico, até o Carisma)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": 2,
+            "priority": 0,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "jYrFtiyHVZ9eCspC",
       "_key": "!items.effects!nzqjVUHioBXza0t3.jYrFtiyHVZ9eCspC"
     }
   ],
@@ -106,9 +113,9 @@
     "compendiumSource": "Compendium.tormenta20.poderes.Item.7Fpu8hgiSDENm9X2",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.345",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.002",
+    "systemVersion": "1.6.7",
     "createdTime": 1750618270061,
     "modifiedTime": 1750618270061,
     "lastModifiedBy": null

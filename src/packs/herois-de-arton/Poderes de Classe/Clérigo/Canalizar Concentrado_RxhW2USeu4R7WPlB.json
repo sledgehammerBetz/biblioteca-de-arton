@@ -4,67 +4,75 @@
   "img": "systems/tormenta20/icons/classes/clerigo.webp",
   "effects": [
     {
-      "name": "Canalizar Concentrado: afeta apenas uma criatura no alcance, aumenta o efeito em +1 por dado e a CD em +2.",
+      "name": "Canalizar Concentrado",
       "origin": "Item.RxhW2USeu4R7WPlB",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Canalizar Energia Positiva/Negativa",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "hIQAnRgZZLr8Sa6G",
-      "changes": [
-        {
-          "key": "cd",
-          "mode": 2,
-          "value": "2",
-          "priority": 0
-        },
-        {
-          "key": "dano",
-          "mode": 0,
-          "value": "d*1",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "description": "<p>Afeta apenas uma criatura no alcance, aumenta o efeito em +1 por dado e a CD em +2.</p>",
       "transfer": true,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "cd",
+            "value": 2,
+            "priority": 0,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "dano",
+            "value": "d*1",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Canalizar Energia Positiva/Negativa"
+          ],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "hIQAnRgZZLr8Sa6G",
       "_key": "!items.effects!RxhW2USeu4R7WPlB.hIQAnRgZZLr8Sa6G"
     }
   ],
@@ -112,9 +120,9 @@
     "compendiumSource": "Compendium.tormenta20.poderes.Item.AdSrW4Y9GnJqOPMm",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.345",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.002",
+    "systemVersion": "1.6.7",
     "createdTime": 1750618289385,
     "modifiedTime": 1750618289385,
     "lastModifiedBy": null

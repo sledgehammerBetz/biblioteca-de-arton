@@ -47,56 +47,69 @@
   },
   "effects": [
     {
-      "name": "Bombardeiro: +2 na CD (e alcance uma categoria maior)",
+      "name": "Bombardeiro",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.distincoes.Item.DUwlmpHiz8txhAW7",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": true,
-          "spell": false,
-          "consumable": true,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "cd",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        }
-      ],
-      "_id": "OxA40p9HEjjTjX2X",
       "type": "base",
-      "system": {},
-      "description": "",
+      "description": "<p>+2 na CD (e alcance uma categoria maior)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "cd",
+            "value": 2,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "consumable",
+            "equipment"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "OxA40p9HEjjTjX2X",
       "_key": "!items.effects!DUwlmpHiz8txhAW7.OxA40p9HEjjTjX2X"
     }
   ],
@@ -109,9 +122,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.012",
+    "systemVersion": "1.6.7",
     "createdTime": 1760738531481,
     "modifiedTime": 1760738531481,
     "lastModifiedBy": null

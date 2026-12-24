@@ -49,61 +49,68 @@
   },
   "effects": [
     {
-      "name": "Arma da Floresta: dano mágico e +1 passo (espada longa ou florete)",
+      "name": "Arma da Floresta",
       "origin": "Item.56Fna1BvSXBmNamc",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
       },
       "disabled": false,
       "img": "modules/biblioteca-de-arton/assets/imgur/fF178Vo.png",
-      "_id": "PXjrWhXudm47WnjF",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "passos",
-          "mode": 0,
-          "value": "1",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Dano mágico e +1 passo (espada longa ou florete)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "passos",
+            "value": 1,
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "PXjrWhXudm47WnjF",
       "_key": "!items.effects!56Fna1BvSXBmNamc.PXjrWhXudm47WnjF"
     }
   ],
@@ -116,9 +123,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.013",
+    "systemVersion": "1.6.7",
     "createdTime": 1762523032400,
     "modifiedTime": 1762523032400,
     "lastModifiedBy": null

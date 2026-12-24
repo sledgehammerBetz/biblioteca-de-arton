@@ -7,100 +7,133 @@
       "name": "Batráquio: visão na penumbra",
       "origin": "Item.lnE53FxgS02WBZos",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "icons/creatures/amphibians/bullfrog-glass-teal.webp",
-      "_id": "XWCwaIjtL9WP03F1",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.sentidos.value",
-          "mode": 2,
-          "value": "penumbra",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.sentidos.value",
+            "value": "penumbra",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "XWCwaIjtL9WP03F1",
       "_key": "!items.effects!lnE53FxgS02WBZos.XWCwaIjtL9WP03F1"
     },
     {
       "name": "Batráquio: natação igual ao deslocamento em terra",
       "origin": "Item.lnE53FxgS02WBZos",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "icons/creatures/amphibians/bullfrog-glass-teal.webp",
-      "_id": "WN7DLeBhi6TtZ6Jk",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.movement.swim.base",
-          "mode": 4,
-          "value": "1",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.movement.swim.bonus",
-          "mode": 2,
-          "value": "@attributes.movement.walk.base - 1",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.swim.base",
+            "value": 1,
+            "priority": 40,
+            "type": "upgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.movement.swim.bonus",
+            "value": "@attributes.movement.walk.base - 1",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "WN7DLeBhi6TtZ6Jk",
       "_key": "!items.effects!lnE53FxgS02WBZos.WN7DLeBhi6TtZ6Jk"
     }
   ],
@@ -164,9 +197,9 @@
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.poderes.Item.RXMivc0GvxCfnItR",
     "duplicateSource": null,
-    "coreVersion": "13.345",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.002",
+    "systemVersion": "1.6.7",
     "createdTime": 1747696428289,
     "modifiedTime": 1750680884796,
     "lastModifiedBy": null,

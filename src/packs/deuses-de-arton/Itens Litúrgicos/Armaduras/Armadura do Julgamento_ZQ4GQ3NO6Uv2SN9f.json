@@ -33,14 +33,24 @@
       "special": ""
     },
     "upgrades": {
+      "itemType": [
+        "armor"
+      ],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.llliKAKcg78h6Ifj"
+      ],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "polished",
       "melhoria2": "reinforced",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": ""
     },
     "enableAutoUpgrades": true,
     "rolls": [],
@@ -61,47 +71,66 @@
       "name": "Polida: +5 na Defesa (só na 1ª rodada de combate, em lugar iluminado)",
       "origin": "Item.ZQ4GQ3NO6Uv2SN9f",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/equipment/chest/breastplate-cuirass-steel-blue.webp",
-      "_id": "yTbhTWdLGwNWEoIA",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.defesa.bonus",
+            "value": 5,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "polished",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "armor",
+            "shield"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.llliKAKcg78h6Ifj",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "yTbhTWdLGwNWEoIA",
       "_key": "!items.effects!ZQ4GQ3NO6Uv2SN9f.yTbhTWdLGwNWEoIA"
     }
   ],
@@ -110,9 +139,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.012",
+    "systemVersion": "1.6.7",
     "createdTime": 1758754728755,
     "modifiedTime": 1758754728755,
     "lastModifiedBy": null

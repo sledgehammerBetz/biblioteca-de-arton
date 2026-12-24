@@ -49,102 +49,131 @@
       "name": "Iaijutsu",
       "origin": "Item.201lGAHrrwbOgN03",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
-      "_id": "OWooe9UkKQddkIcM",
-      "changes": [
-        {
-          "key": "system.pericias.inic.bonus",
-          "mode": 2,
-          "value": "@sab",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": true,
       "statuses": [],
+      "img": "icons/weapons/swords/sword-katana-purple.webp",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.inic.bonus",
+            "value": "@sab",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/weapons/swords/sword-katana-purple.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "OWooe9UkKQddkIcM",
       "_key": "!items.effects!201lGAHrrwbOgN03.OWooe9UkKQddkIcM"
     },
     {
-      "name": "Iaijutsu: 1ª rodada (+1 por 10 pontos na Iniciativa)",
+      "name": "Iaijutsu",
       "origin": "Compendium.biblioteca-de-arton.dragao-brasil.Item.201lGAHrrwbOgN03",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/svg/upgrade.svg",
-      "_id": "KH9X1JfgoslpG7mZ",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>1ª rodada (+1 por 10 pontos na Iniciativa)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "value": 1,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "dano",
+            "value": 1,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_id": "KH9X1JfgoslpG7mZ",
       "_key": "!items.effects!201lGAHrrwbOgN03.KH9X1JfgoslpG7mZ"
     }
   ],
@@ -153,9 +182,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.012",
+    "systemVersion": "1.6.7",
     "createdTime": 1756641064857,
     "modifiedTime": 1758752563683,
     "lastModifiedBy": null

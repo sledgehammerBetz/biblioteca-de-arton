@@ -4,109 +4,134 @@
   "img": "systems/tormenta20/icons/classes/lutador.webp",
   "effects": [
     {
-      "name": "Passo Leve: +10 para saltar",
+      "name": "Passo Leve",
       "origin": "Item.OGiGTFK8HBzGfAY3",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Atletismo",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "dSoZHd9e5u96ZjeE",
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "10",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>+10 para saltar</p>",
       "transfer": true,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "roll",
+            "value": 10,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Atletismo"
+          ],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.015",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "dSoZHd9e5u96ZjeE",
       "_key": "!items.effects!OGiGTFK8HBzGfAY3.dSoZHd9e5u96ZjeE"
     },
     {
       "name": "Passo Leve: escalada igual ao seu deslocamento",
       "origin": "Item.OGiGTFK8HBzGfAY3",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "systems/tormenta20/icons/classes/lutador.webp",
-      "_id": "zWlG5xbWMw2xHnLH",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.movement.climb.bonus",
-          "mode": 2,
-          "value": "@attributes.movement.walk.base",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.climb.bonus",
+            "value": "@attributes.movement.walk.base",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!OGiGTFK8HBzGfAY3.zWlG5xbWMw2xHnLH"
+      "_id": "DzqSnapEj621LB9W",
+      "_key": "!items.effects!OGiGTFK8HBzGfAY3.DzqSnapEj621LB9W"
     }
   ],
   "folder": "sHS7NakBobSz8e8s",
@@ -151,9 +176,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.015",
+    "systemVersion": "1.6.7",
     "createdTime": 1764547200000,
     "modifiedTime": 1764547200000,
     "lastModifiedBy": null

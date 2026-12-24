@@ -40,14 +40,25 @@
     },
     "alcance": "",
     "upgrades": {
+      "itemType": [
+        "weapon"
+      ],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.9Ucy2STfp9OyvybD",
+        "Compendium.world.item-upgrades.ActiveEffect.41EpzQQRSPKKhcEj"
+      ],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "precise",
       "melhoria2": "pungent",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": ""
     },
     "enableAutoUpgrades": true,
     "rolls": [
@@ -133,90 +144,134 @@
       "name": "Precisa",
       "description": "Cuidado especial foi tomado ao temperar o aço desta arma, para que seu fio se mantenha sempre como uma navalha. A margem de ameaça aumenta em 1 ponto. Uma arma não pode ser precisa e maciça.",
       "tint": "#808080",
-      "changes": [
-        {
-          "key": "criticoM",
-          "value": "-1",
-          "mode": 2,
-          "priority": 0
-        }
-      ],
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "upgrade": "precise",
-          "self": true,
-          "items": ""
-        }
-      },
       "disabled": false,
       "transfer": false,
       "origin": "Item.nD6CWb9A6AfyydXm",
       "img": "icons/svg/sword.svg",
-      "_id": "2VUOMAJ1c9GzmkfI",
       "type": "base",
-      "system": {},
       "duration": {
-        "startTime": null,
-        "combat": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "criticoM",
+            "value": -1,
+            "priority": 0,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "precise",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.9Ucy2STfp9OyvybD",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "2VUOMAJ1c9GzmkfI",
       "_key": "!items.effects!nD6CWb9A6AfyydXm.2VUOMAJ1c9GzmkfI"
     },
     {
       "name": "Pungente",
       "description": "Temperada diversas vezes para adquirir o fio ou o equilíbrio perfeito, a arma fornece +2 nos testes de ataque. Pré-requisito: Certeira.",
       "tint": "#ffffff",
-      "changes": [
-        {
-          "key": "ataque",
-          "value": "2",
-          "mode": 2,
-          "priority": 0
-        }
-      ],
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "upgrade": "pungent",
-          "self": true,
-          "items": ""
-        }
-      },
       "disabled": false,
       "transfer": false,
       "origin": "Item.nD6CWb9A6AfyydXm",
       "img": "icons/svg/sword.svg",
-      "_id": "YQDqRYcsjtscAMCj",
       "type": "base",
-      "system": {},
       "duration": {
-        "startTime": null,
-        "combat": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "value": 2,
+            "priority": 0,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "pungent",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.41EpzQQRSPKKhcEj",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "YQDqRYcsjtscAMCj",
       "_key": "!items.effects!nD6CWb9A6AfyydXm.YQDqRYcsjtscAMCj"
     }
   ],
@@ -225,9 +280,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.012",
+    "systemVersion": "1.6.7",
     "createdTime": 1758754731095,
     "modifiedTime": 1758754731095,
     "lastModifiedBy": null

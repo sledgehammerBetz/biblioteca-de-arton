@@ -4,61 +4,68 @@
   "img": "systems/tormenta20/icons/classes/nobre.webp",
   "effects": [
     {
-      "name": "Palavras de Efeito: soma seu Carisma no dano e reduz a ação para usá-la em um passo.",
+      "name": "Palavras de Efeito",
       "origin": "Item.g1KWg2HLvCgBmWLF",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Palavras Afiadas",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
-      "_id": "yLIj09u6Tw8AD3vz",
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "@car",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "description": "<p>Soma seu Carisma no dano e reduz a ação para usá-la em um passo.</p>",
       "transfer": true,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "@car",
+            "priority": 0,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Palavras Afiadas"
+          ],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "yLIj09u6Tw8AD3vz",
       "_key": "!items.effects!g1KWg2HLvCgBmWLF.yLIj09u6Tw8AD3vz"
     }
   ],
@@ -106,9 +113,9 @@
     "compendiumSource": "Compendium.tormenta20.poderes.Item.vkEMHB8LOif8TNlr",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.345",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.002",
+    "systemVersion": "1.6.7",
     "createdTime": 1750618316811,
     "modifiedTime": 1750618316811,
     "lastModifiedBy": null

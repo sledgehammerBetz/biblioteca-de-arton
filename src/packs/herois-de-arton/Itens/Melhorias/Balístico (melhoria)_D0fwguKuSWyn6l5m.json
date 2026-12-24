@@ -74,66 +74,84 @@
     "tags": [],
     "chatGif": "",
     "upgrades": {
+      "itemType": [],
+      "improvement": [],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": ""
     },
     "melhorias": {},
     "encantos": {}
   },
   "effects": [
     {
-      "name": "Balístico: gasta 1 bala, +2d6 no dano do escudo",
+      "name": "Balístico (melhoria)",
       "img": "icons/svg/upgrade.svg",
       "origin": "Item.D0fwguKuSWyn6l5m",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2d6",
-          "priority": null
-        }
-      ],
-      "_id": "u3Dc3PA6zWp1BHZP",
       "type": "base",
-      "system": {},
-      "description": "",
+      "description": "<p>Balístico: gasta 1 bala, +2d6 no dano do escudo</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "2d6",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_id": "u3Dc3PA6zWp1BHZP",
       "_key": "!items.effects!D0fwguKuSWyn6l5m.u3Dc3PA6zWp1BHZP"
     }
   ],
@@ -142,9 +160,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.015",
+    "systemVersion": "1.6.7",
     "createdTime": 1796342400000,
     "modifiedTime": 1796342400000,
     "lastModifiedBy": null

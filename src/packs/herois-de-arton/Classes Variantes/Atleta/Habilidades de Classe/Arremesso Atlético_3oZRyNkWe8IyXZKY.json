@@ -4,61 +4,68 @@
   "img": "icons/skills/movement/feet-winged-boots-glowing-yellow.webp",
   "effects": [
     {
-      "name": "Arremesso Atlético: dano da Briga no lugar do dano da arma (edite o dado ao subir: 1d8 no 5º, 1d10 no 9º, 2d6 no 13º, 2d8 no 17º, 2d10 no 20º)",
+      "name": "Arremesso Atlético",
       "origin": "Item.3oZRyNkWe8IyXZKY",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/skills/movement/feet-winged-boots-glowing-yellow.webp",
-      "_id": "Nb195MfG7IFkjspj",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 5,
-          "value": "1d6",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Dano da Briga no lugar do dano da arma (edite o dado ao subir: 1d8 no 5º, 1d10 no 9º, 2d6 no 13º, 2d8 no 17º, 2d10 no 20º)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d6",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "Nb195MfG7IFkjspj",
       "_key": "!items.effects!3oZRyNkWe8IyXZKY.Nb195MfG7IFkjspj"
     }
   ],
@@ -123,9 +130,9 @@
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.poderes.1gvsbH8ljOuhBdKM",
     "duplicateSource": null,
-    "coreVersion": "13.344",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.4.214",
+    "systemVersion": "1.6.7",
     "createdTime": 1748453798603,
     "modifiedTime": 1748453951359,
     "lastModifiedBy": null,

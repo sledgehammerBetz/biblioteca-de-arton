@@ -4,61 +4,68 @@
   "img": "systems/tormenta20/icons/classes/guerreiro.webp",
   "effects": [
     {
-      "name": "Executor: dano extra contra criaturas com menos da metade dos PV (sobe de passo com o nível; no 17º, troque por 3d6)",
+      "name": "Executor",
       "origin": "Item.rb33PPW9vSJi9jHq",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "klyv4vWHmwneJl6r",
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d(min(12, 2 * ceil(max(@nvl.guerreiro, @nvl.inovador) / 4) - (0 - 4)))",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "description": "<p>Dano extra contra criaturas com menos da metade dos PV (sobe de passo com o nível; no 17º, troque por 3d6)</p>",
       "transfer": true,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d(min(12, 2 * ceil(max(@nvl.guerreiro, @nvl.inovador) / 4) - (0 - 4)))",
+            "priority": 0,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "klyv4vWHmwneJl6r",
       "_key": "!items.effects!rb33PPW9vSJi9jHq.klyv4vWHmwneJl6r"
     }
   ],
@@ -105,9 +112,9 @@
     "compendiumSource": "Compendium.tormenta20.poderes.Item.4kjvx9DHlb04ImrO",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.346",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.002",
+    "systemVersion": "1.6.7",
     "createdTime": 1750618299575,
     "modifiedTime": 1752100126638,
     "lastModifiedBy": null

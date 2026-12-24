@@ -8,60 +8,78 @@
       "name": "Lançado pelo escudo: +5 em ataque, Acrobacia e Atletismo (até o fim do turno)",
       "origin": "Item.I7T7qT8SN6wvSBLH",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
       },
       "disabled": false,
       "img": "systems/tormenta20/icons/poderes/combate.webp",
-      "_id": "9A0MQrney8RDYncI",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.modificadores.pericias.ataque",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.acro.bonus",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.atle.bonus",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.pericias.ataque",
+            "value": 5,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.acro.bonus",
+            "value": 5,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.atle.bonus",
+            "value": 5,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!I7T7qT8SN6wvSBLH.9A0MQrney8RDYncI"
+      "_id": "AtcqrE3dXPY4we2o",
+      "_key": "!items.effects!I7T7qT8SN6wvSBLH.AtcqrE3dXPY4we2o"
     }
   ],
   "folder": "tZ4Ixg0AHZihuFMK",
@@ -127,9 +145,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.015",
+    "systemVersion": "1.6.7",
     "createdTime": 1764547200000,
     "modifiedTime": 1764547200000,
     "lastModifiedBy": null

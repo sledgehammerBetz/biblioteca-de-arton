@@ -63,96 +63,79 @@
       "name": "Ferro",
       "origin": "Item.I2kQw0yWATUDkveo",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        },
-        "statuscounter": {
-          "value": 1,
-          "config": {
-            "type": "default"
-          },
-          "visible": false
-        },
-        "ActiveAuras": {
-          "isAura": false,
-          "aura": "None",
-          "nameOverride": "",
-          "radius": "",
-          "alignment": "",
-          "type": "",
-          "customCheck": "",
-          "ignoreSelf": false,
-          "height": false,
-          "hidden": false,
-          "displayTemp": false,
-          "hostile": false,
-          "onlyOnce": false,
-          "wallsBlock": "system",
-          "statuses": []
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "icons/environment/creatures/golem-stone-purple.webp",
-      "_id": "VkYkpVmjUgFmfbCG",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.movement.walk.base",
-          "mode": 3,
-          "value": "6",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "2",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.defesa.pda",
-          "mode": 2,
-          "value": "-2",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk.base",
+            "value": 6,
+            "priority": 30,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.defesa.bonus",
+            "value": 2,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.defesa.pda",
+            "value": -2,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.351",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": 1763862772820,
         "lastModifiedBy": "7LlKwUUI971uKnE7",
         "exportSource": null
       },
+      "_id": "VkYkpVmjUgFmfbCG",
       "_key": "!items.effects!I2kQw0yWATUDkveo.VkYkpVmjUgFmfbCG"
     },
     {
@@ -160,58 +143,71 @@
       "img": "icons/environment/creatures/golem-stone-purple.webp",
       "origin": "Compendium.biblioteca-de-arton.ameacas-de-arton.Item.I2kQw0yWATUDkveo",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
-      "changes": [
-        {
-          "key": "system.atributos.for.bonus",
-          "mode": 2,
-          "value": "1"
-        },
-        {
-          "key": "system.atributos.con.bonus",
-          "mode": 2,
-          "value": "1"
-        }
-      ],
-      "_id": "TIKsmc0CfHgX9yte",
       "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.atributos.for.bonus",
+            "value": 1,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.atributos.con.bonus",
+            "value": 1,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.351",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "createdTime": 1763862793817,
         "modifiedTime": 1763862793817,
         "lastModifiedBy": "7LlKwUUI971uKnE7"
       },
+      "_id": "TIKsmc0CfHgX9yte",
       "_key": "!items.effects!I2kQw0yWATUDkveo.TIKsmc0CfHgX9yte"
     },
     {
@@ -219,43 +215,65 @@
       "img": "icons/environment/creatures/golem-stone-purple.webp",
       "origin": null,
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
-      "changes": [
-        {
-          "key": "system.attributes.movement.tags",
-          "mode": 2,
-          "value": "ignora-armadura",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.movement.tags",
-          "mode": 2,
-          "value": "ignora-carga",
-          "priority": null
-        }
-      ],
-      "_id": "a9ka0fwf4oAU4moT",
       "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.tags",
+            "value": "ignora-armadura",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.movement.tags",
+            "value": "ignora-carga",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_id": "a9ka0fwf4oAU4moT",
       "_key": "!items.effects!I2kQw0yWATUDkveo.a9ka0fwf4oAU4moT"
     }
   ],
@@ -267,9 +285,9 @@
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
-    "coreVersion": "13.345",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.002",
+    "systemVersion": "1.6.7",
     "createdTime": 1747681359468,
     "modifiedTime": 1750680406493,
     "lastModifiedBy": null,

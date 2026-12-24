@@ -62,7 +62,7 @@
             ""
           ],
           [
-            "padrao",
+            "@for",
             "",
             ""
           ]
@@ -102,14 +102,22 @@
       "type": ""
     },
     "upgrades": {
+      "itemType": [
+        "weapon"
+      ],
+      "improvement": [],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": ""
     },
     "melhorias": {},
     "encantos": {},
@@ -125,53 +133,70 @@
       "name": "Açoite Finntroll: –2 em perícias e no dano",
       "origin": "Item.VFJssyeMH4YfZM7c",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
       },
       "disabled": false,
       "img": "icons/weapons/misc/whip-red-yellow.webp",
-      "_id": "HlxZqgXSb32C5N0Q",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.modificadores.pericias.geral",
-          "mode": 2,
-          "value": "-2",
-          "priority": null
-        },
-        {
-          "key": "system.modificadores.dano.geral",
-          "mode": 2,
-          "value": "-2",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.pericias.geral",
+            "value": -2,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.modificadores.dano.geral",
+            "value": -2,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "HlxZqgXSb32C5N0Q",
       "_key": "!items.effects!VFJssyeMH4YfZM7c.HlxZqgXSb32C5N0Q"
     }
   ],
@@ -183,9 +208,9 @@
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
-    "coreVersion": "13.344",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.4.214",
+    "systemVersion": "1.6.7",
     "createdTime": 1747697917486,
     "modifiedTime": 1747706987596,
     "lastModifiedBy": null,

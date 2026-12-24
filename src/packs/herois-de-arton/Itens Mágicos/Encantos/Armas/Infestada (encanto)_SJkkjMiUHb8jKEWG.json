@@ -74,81 +74,95 @@
     "tags": [],
     "chatGif": "",
     "upgrades": {
+      "itemType": [],
+      "improvement": [],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": ""
     },
     "melhorias": {},
     "encantos": {}
   },
   "effects": [
     {
-      "name": "Infestada: 2d6 de perda de vida por veneno e enjoado por 1d4 rodadas (Fort CD For ou Des evita a condição)",
+      "name": "Infestada (encanto)",
       "origin": "Item.SJkkjMiUHb8jKEWG",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "systems/tormenta20/icons/itens/gerais/adamante.webp",
-      "_id": "f6assOZ4LWGMd9YY",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2d6[perda]",
-          "priority": null
-        },
-        {
-          "key": "condicao",
-          "mode": 0,
-          "value": "enjoado",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Infestada: 2d6 de perda de vida por veneno e enjoado por 1d4 rodadas (Fort CD For ou Des evita a condição)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "2d6[perda]",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "condicao",
+            "value": "enjoado",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "f6assOZ4LWGMd9YY",
       "_key": "!items.effects!SJkkjMiUHb8jKEWG.f6assOZ4LWGMd9YY"
     }
   ],

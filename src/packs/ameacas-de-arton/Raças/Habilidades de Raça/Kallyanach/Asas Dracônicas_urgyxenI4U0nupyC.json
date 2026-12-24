@@ -63,49 +63,65 @@
       "name": "Asas Dracônicas: voo 9m por 1 rodada",
       "origin": "Compendium.world.ameacas-de-arton.Item.urgyxenI4U0nupyC",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
       },
       "disabled": false,
       "img": "icons/creatures/reptiles/dragon-winged-blue.webp",
-      "_id": "GTW2mnUkt8uknJCI",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.movement.fly.base",
-          "mode": 4,
-          "value": "9",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.movement.fly.base",
+            "value": 9,
+            "priority": 40,
+            "type": "upgrade",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": 1747683139896,
         "modifiedTime": 1747683186438,
         "lastModifiedBy": "GQP2vhN0Okb2vXTH",
         "exportSource": null
       },
+      "_id": "GTW2mnUkt8uknJCI",
       "_key": "!items.effects!urgyxenI4U0nupyC.GTW2mnUkt8uknJCI"
     },
     {
@@ -113,33 +129,52 @@
       "img": "systems/tormenta20/icons/conditions/vulneravel.svg",
       "origin": null,
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
       "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
-      "changes": [],
-      "_id": "V0t5W9AqydyCUFdy",
       "type": "base",
-      "system": {},
       "description": "",
       "transfer": false,
       "statuses": [
         "vulneravel"
       ],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_id": "V0t5W9AqydyCUFdy",
       "_key": "!items.effects!urgyxenI4U0nupyC.V0t5W9AqydyCUFdy"
     }
   ],
@@ -151,9 +186,9 @@
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
-    "coreVersion": "13.345",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.002",
+    "systemVersion": "1.6.7",
     "createdTime": 1747683070096,
     "modifiedTime": 1750680497596,
     "lastModifiedBy": null,

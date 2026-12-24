@@ -61,67 +61,82 @@
   },
   "effects": [
     {
-      "name": "Ampliar Sacrário: alcance médio e 6m de raio",
+      "name": "Ampliar Sacrário",
       "origin": "Item.aUCSlDhcxykhFwr3",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Sacrário da Erudição;Sacrário da Misericórdia;Sacrário da Resiliência;Sacrário da Solenidade;Sacrário da Verdade;Sacrário das Sombras;Sacrário do Compartilhamento;Sacrário do Ocaso",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/magic/holy/prayer-hands-glowing-yellow.webp",
-      "_id": "wHesnFXFU5Rd5TcJ",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "alcance",
-          "mode": 5,
-          "value": "médio",
-          "priority": null
-        },
-        {
-          "key": "area",
-          "mode": 5,
-          "value": "esfera de 6m de raio",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Alcance médio e 6m de raio</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "alcance",
+            "value": "médio",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "area",
+            "value": "esfera de 6m de raio",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Sacrário da Erudição",
+            "Sacrário da Misericórdia",
+            "Sacrário da Resiliência",
+            "Sacrário da Solenidade",
+            "Sacrário da Verdade",
+            "Sacrário das Sombras",
+            "Sacrário do Compartilhamento",
+            "Sacrário do Ocaso"
+          ],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "wHesnFXFU5Rd5TcJ",
       "_key": "!items.effects!aUCSlDhcxykhFwr3.wHesnFXFU5Rd5TcJ"
     }
   ],
@@ -133,9 +148,9 @@
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
-    "coreVersion": "13.345",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.002",
+    "systemVersion": "1.6.7",
     "createdTime": 1747939290786,
     "modifiedTime": 1750681812289,
     "lastModifiedBy": null,

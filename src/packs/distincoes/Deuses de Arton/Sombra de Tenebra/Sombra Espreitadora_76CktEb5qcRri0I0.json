@@ -49,63 +49,70 @@
   },
   "effects": [
     {
-      "name": "Sombra Espreitadora: +1 por dado de dano (alvo desprevenido)",
+      "name": "Sombra Espreitadora",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.distincoes.distincoes.Item.76CktEb5qcRri0I0",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 0,
-          "value": "d*1",
-          "priority": null
-        }
-      ],
-      "_id": "dhtOUEcxjSSQMkX2",
       "type": "base",
-      "system": {},
-      "description": "",
+      "description": "<p>+1 por dado de dano (alvo desprevenido)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "d*1",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "createdTime": 1762646068137,
         "modifiedTime": 1762646079326,
         "lastModifiedBy": "G5EaYf87n6aQWlD8"
       },
+      "_id": "dhtOUEcxjSSQMkX2",
       "_key": "!items.effects!76CktEb5qcRri0I0.dhtOUEcxjSSQMkX2"
     },
     {
@@ -113,33 +120,52 @@
       "img": "systems/tormenta20/icons/conditions/desprevenido.svg",
       "origin": null,
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
       "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
-      "changes": [],
-      "_id": "Fhfz8ja0itw7DfBx",
       "type": "base",
-      "system": {},
       "description": "",
       "transfer": false,
       "statuses": [
         "desprevenido"
       ],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_id": "Fhfz8ja0itw7DfBx",
       "_key": "!items.effects!76CktEb5qcRri0I0.Fhfz8ja0itw7DfBx"
     }
   ],
@@ -152,9 +178,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.013",
+    "systemVersion": "1.6.7",
     "createdTime": 1762645993051,
     "modifiedTime": 1762646043587,
     "lastModifiedBy": null

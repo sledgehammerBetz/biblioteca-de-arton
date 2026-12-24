@@ -51,61 +51,76 @@
       "img": "modules/biblioteca-de-arton/assets/imgur/IoqcTVp.png",
       "origin": "Compendium.world.distincoes.Item.B6dPn8ufNJ97qlDg",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
-      "changes": [
-        {
-          "key": "system.pericias.ades.bonus",
-          "mode": 2,
-          "value": "-1*(@Implante)"
-        },
-        {
-          "key": "system.pericias.fort.bonus",
-          "mode": 2,
-          "value": "-1*(@Implante)"
-        },
-        {
-          "key": "system.pericias.dipl.bonus",
-          "mode": 2,
-          "value": "-1*(@Implante)"
-        }
-      ],
-      "_id": "irWJUlc0Sq74uMlR",
       "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.ades.bonus",
+            "value": "-1*(@Implante)",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.fort.bonus",
+            "value": "-1*(@Implante)",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.dipl.bonus",
+            "value": "-1*(@Implante)",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "irWJUlc0Sq74uMlR",
       "_key": "!items.effects!B6dPn8ufNJ97qlDg.irWJUlc0Sq74uMlR"
     }
   ],
@@ -118,9 +133,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.013",
+    "systemVersion": "1.6.7",
     "createdTime": 1762523042885,
     "modifiedTime": 1762523042885,
     "lastModifiedBy": null

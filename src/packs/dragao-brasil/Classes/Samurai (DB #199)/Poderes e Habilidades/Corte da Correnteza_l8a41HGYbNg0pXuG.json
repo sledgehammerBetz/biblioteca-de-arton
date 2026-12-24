@@ -46,69 +46,77 @@
   },
   "effects": [
     {
-      "name": "Corte da Correnteza: +2 na margem de ameaça e causa +1d6 pontos de dano com acertos críticos.",
+      "name": "Corte da Correnteza",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.guia-de-npcs-and-dbs.Item.l8a41HGYbNg0pXuG",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "criticoM",
-          "mode": 2,
-          "value": "-2",
-          "priority": null
-        },
-        {
-          "key": "danoCritico",
-          "mode": 2,
-          "value": "1d6",
-          "priority": null
-        }
-      ],
-      "_id": "Hum8YFtrdjfGCpjc",
       "type": "base",
-      "system": {},
-      "description": "",
+      "description": "<p>+2 na margem de ameaça e causa +1d6 pontos de dano com acertos críticos.</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "criticoM",
+            "value": -2,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "danoCritico",
+            "value": "1d6",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
+        "systemVersion": "1.6.7",
         "createdTime": 1758752139185,
         "modifiedTime": 1758752256884,
         "lastModifiedBy": "GQP2vhN0Okb2vXTH"
       },
+      "_id": "Hum8YFtrdjfGCpjc",
       "_key": "!items.effects!l8a41HGYbNg0pXuG.Hum8YFtrdjfGCpjc"
     }
   ],
@@ -117,9 +125,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.012",
+    "systemVersion": "1.6.7",
     "createdTime": 1756641064857,
     "modifiedTime": 1758752008636,
     "lastModifiedBy": null

@@ -7,65 +7,71 @@
       "name": "Senhor do Submundo (Passivo)",
       "origin": "Item.JXAUrwks2p9XHcwM",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
-      "_id": "TBipq0xcb7UVK2Yy",
-      "changes": [
-        {
-          "key": "system.pericias.inti.bonus",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.ic.value",
-          "mode": 2,
-          "value": "medo",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": true,
       "statuses": [],
+      "img": "systems/tormenta20/icons/classes/ladino.webp",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.inti.bonus",
+            "value": 5,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "value": "medo",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.346",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.008",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": "c5DTTjrpSx4Ha65W",
         "modifiedTime": 1752100208950
       },
-      "img": "systems/tormenta20/icons/classes/ladino.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "TBipq0xcb7UVK2Yy",
       "_key": "!items.effects!JXAUrwks2p9XHcwM.TBipq0xcb7UVK2Yy"
     },
     {
@@ -73,71 +79,78 @@
       "img": "icons/magic/unholy/silhouette-robe-evil-power.webp",
       "origin": "Compendium.world.herois-de-arton.Item.JXAUrwks2p9XHcwM",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
       },
       "disabled": false,
-      "changes": [
-        {
-          "key": "system.pericias.*.condi",
-          "mode": 3,
-          "value": "-5",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.refl.condi",
-          "mode": 3,
-          "value": "-5",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.defesa.condi",
-          "mode": 3,
-          "value": "-5",
-          "priority": null
-        }
-      ],
-      "_id": "rXd6gvPWzexN0Ad5",
       "type": "base",
-      "system": {},
       "description": "",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.*.condi",
+            "value": -5,
+            "priority": 30,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.refl.condi",
+            "value": -5,
+            "priority": 30,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.defesa.condi",
+            "value": -5,
+            "priority": 30,
+            "type": "downgrade",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.346",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.008",
+        "systemVersion": "1.6.7",
         "createdTime": 1752100213269,
         "modifiedTime": 1752100368642,
         "lastModifiedBy": "c5DTTjrpSx4Ha65W"
       },
+      "_id": "rXd6gvPWzexN0Ad5",
       "_key": "!items.effects!JXAUrwks2p9XHcwM.rXd6gvPWzexN0Ad5"
     },
     {
@@ -145,33 +158,52 @@
       "img": "systems/tormenta20/icons/conditions/desprevenido.svg",
       "origin": null,
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
       "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
-      "changes": [],
-      "_id": "xnk0UucigQIOxY1V",
       "type": "base",
-      "system": {},
       "description": "",
       "transfer": false,
       "statuses": [
         "desprevenido"
       ],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_id": "xnk0UucigQIOxY1V",
       "_key": "!items.effects!JXAUrwks2p9XHcwM.xnk0UucigQIOxY1V"
     },
     {
@@ -179,33 +211,52 @@
       "img": "systems/tormenta20/icons/conditions/apavorado.svg",
       "origin": null,
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
       "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
-      "changes": [],
-      "_id": "CtWIPBsw2On95ku4",
       "type": "base",
-      "system": {},
       "description": "",
       "transfer": false,
       "statuses": [
         "apavorado"
       ],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_id": "CtWIPBsw2On95ku4",
       "_key": "!items.effects!JXAUrwks2p9XHcwM.CtWIPBsw2On95ku4"
     }
   ],
@@ -254,9 +305,9 @@
     "compendiumSource": "Compendium.tormenta20.poderes.Item.85VYFnsUNdUTjYtp",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.346",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.008",
+    "systemVersion": "1.6.7",
     "createdTime": 1750618361926,
     "modifiedTime": 1752100441288,
     "lastModifiedBy": null

@@ -7,60 +7,65 @@
       "name": "Repulsivo: penalidade no primeiro ataque de cada inimigo",
       "origin": "Item.t03wYhkHdzIHYzS4",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
       },
       "disabled": false,
-      "_id": "WtOEEptXrRSIJIe9",
-      "changes": [
-        {
-          "key": "system.modificadores.pericias.ataque",
-          "mode": 2,
-          "value": "@Tormenta * -1",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": false,
       "statuses": [],
+      "img": "systems/tormenta20/icons/poderes/tormenta.webp",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.pericias.ataque",
+            "value": "@Tormenta * -1",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
         "exportSource": null
       },
-      "img": "systems/tormenta20/icons/poderes/tormenta.webp",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "WtOEEptXrRSIJIe9",
       "_key": "!items.effects!aXqY71g2atv3RNxo.WtOEEptXrRSIJIe9"
     }
   ],
@@ -129,9 +134,9 @@
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
-    "coreVersion": "13.344",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.4.214",
+    "systemVersion": "1.6.7",
     "createdTime": 1747856706763,
     "modifiedTime": 1747856706763,
     "lastModifiedBy": null,

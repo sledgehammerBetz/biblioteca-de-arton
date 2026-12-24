@@ -46,67 +46,76 @@
   },
   "effects": [
     {
-      "name": "Magia Ofídica: +1 na CD e +1 de perda por dado em efeito de veneno (clique 1 vez por círculo que pode lançar)",
+      "name": "Magia Ofídica (Moreau da Serpente)",
       "origin": "Item.z3wD9EMHKQTbnvMp",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/creatures/reptiles/snake-poised-white.webp",
-      "_id": "vPtCbQT1TZfdCFXz",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "cd",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        },
-        {
-          "key": "dano",
-          "mode": 0,
-          "value": ":d*1;d*2;d*3;d*4;d*5",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Magia Ofídica: +1 na CD e +1 de perda por dado em efeito de veneno (clique 1 vez por círculo que pode lançar)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "cd",
+            "value": 1,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "dano",
+            "value": ":d*1;d*2;d*3;d*4;d*5",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": null,
+          "names": [],
+          "types": [
+            "power",
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "vPtCbQT1TZfdCFXz",
       "_key": "!items.effects!z3wD9EMHKQTbnvMp.vPtCbQT1TZfdCFXz"
     }
   ],
@@ -115,9 +124,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.012",
+    "systemVersion": "1.6.7",
     "createdTime": 1759405011384,
     "modifiedTime": 1759405011384,
     "lastModifiedBy": null

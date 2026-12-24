@@ -48,62 +48,69 @@
   },
   "effects": [
     {
-      "name": "Tiro à Traição: aumenta em um passo o dano de seus ataques com armas contra alvos desprevenidos ou sob alguma condição de medo",
+      "name": "Tiro à Traição",
       "img": "icons/svg/upgrade.svg",
       "origin": "Item.0E96w8tLopgRPIsk",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "passos",
-          "mode": 0,
-          "value": "1",
-          "priority": null
-        }
-      ],
-      "_id": "CkO3n0egvjxARPRl",
       "type": "base",
-      "system": {},
-      "description": "",
+      "description": "<p>Aumenta em um passo o dano de seus ataques com armas contra alvos desprevenidos ou sob alguma condição de medo</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "passos",
+            "value": 1,
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": "GQP2vhN0Okb2vXTH",
         "modifiedTime": 1762221810201
       },
+      "_id": "CkO3n0egvjxARPRl",
       "_key": "!items.effects!zSbjOSp4DfRMm5PB.CkO3n0egvjxARPRl"
     }
   ],
@@ -112,9 +119,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.013",
+    "systemVersion": "1.6.7",
     "createdTime": 1762221173654,
     "modifiedTime": 1762221763917,
     "lastModifiedBy": null

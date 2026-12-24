@@ -7,183 +7,219 @@
       "name": "Lich (ligue ao concluir o ritual)",
       "origin": "Item.TUtiUI1gl6s5hJQA",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/magic/death/undead-skeleton-lich-armor.webp",
-      "_id": "Jg6K5A4KZnjmQTCA",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.atributos.int.bonus",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        },
-        {
-          "key": "system.atributos.sab.bonus",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        },
-        {
-          "key": "system.atributos.car.bonus",
-          "mode": 2,
-          "value": "1",
-          "priority": null
-        },
-        {
-          "key": "system.atributos.con.bonus",
-          "mode": 2,
-          "value": "-1",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.defesa.bonus",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.resistencias.dano.bonus",
-          "mode": 2,
-          "value": "10",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.ic.value",
-          "mode": 2,
-          "value": "cansaco",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.ic.value",
-          "mode": 2,
-          "value": "metabolismo",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.ic.value",
-          "mode": 2,
-          "value": "metamorfose",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.ic.value",
-          "mode": 2,
-          "value": "trevas",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.ic.value",
-          "mode": 2,
-          "value": "veneno",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.resistencias.eletricidade.imunidade",
-          "mode": 5,
-          "value": "true",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.resistencias.frio.imunidade",
-          "mode": 5,
-          "value": "true",
-          "priority": null
-        },
-        {
-          "key": "system.tracos.resistencias.trevas.imunidade",
-          "mode": 5,
-          "value": "true",
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.atributos.int.bonus",
+            "value": 1,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.atributos.sab.bonus",
+            "value": 1,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.atributos.car.bonus",
+            "value": 1,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.atributos.con.bonus",
+            "value": -1,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.defesa.bonus",
+            "value": 5,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.tracos.resistencias.dano.bonus",
+            "value": 10,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "value": "cansaco",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "value": "metabolismo",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "value": "metamorfose",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "value": "trevas",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.tracos.ic.value",
+            "value": "veneno",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.tracos.resistencias.eletricidade.imunidade",
+            "value": true,
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "system.tracos.resistencias.frio.imunidade",
+            "value": true,
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "system.tracos.resistencias.trevas.imunidade",
+            "value": true,
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "Jg6K5A4KZnjmQTCA",
       "_key": "!items.effects!TUtiUI1gl6s5hJQA.Jg6K5A4KZnjmQTCA"
     },
     {
-      "name": "Toque Gélido: 6d6+6 de frio no lugar do dano do ataque desarmado e alvo paralisado por 1 rodada (1 vez por cena)",
+      "name": "Ritual do Lich",
       "origin": "Item.TUtiUI1gl6s5hJQA",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "3"
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/magic/death/undead-skeleton-lich-armor.webp",
-      "_id": "2rx48AArVk6vzyfC",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "condicao",
-          "mode": 0,
-          "value": "paralisado",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Toque Gélido: 6d6+6 de frio no lugar do dano do ataque desarmado e alvo paralisado por 1 rodada (1 vez por cena)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "condicao",
+            "value": "paralisado",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 3,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "2rx48AArVk6vzyfC",
       "_key": "!items.effects!TUtiUI1gl6s5hJQA.2rx48AArVk6vzyfC"
     }
   ],
@@ -250,9 +286,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.345",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.002",
+    "systemVersion": "1.6.7",
     "createdTime": 1750022865072,
     "modifiedTime": 1750022866360,
     "lastModifiedBy": null

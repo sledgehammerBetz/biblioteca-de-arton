@@ -4,62 +4,71 @@
   "img": "systems/tormenta20/icons/classes/ladino.webp",
   "effects": [
     {
-      "name": "Sabotagem Corrosiva: quando faz um teste para abrir fechaduras ou sabotar, você pode gastar um ácido para receber +5 nesse teste.",
+      "name": "Sabotagem Corrosiva",
       "origin": "Item.6DGWm2HoKIyuFL3v",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Ladinagem",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "6c5Ur9wy6TPFpKgZ",
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "5",
-          "priority": 0
-        }
-      ],
-      "description": "",
+      "description": "<p>Quando faz um teste para abrir fechaduras ou sabotar, você pode gastar um ácido para receber +5 nesse teste.</p>",
       "transfer": true,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "roll",
+            "value": 5,
+            "priority": 0,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Ladinagem"
+          ],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.346",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.008",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": "c5DTTjrpSx4Ha65W",
         "modifiedTime": 1752098905900
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "6c5Ur9wy6TPFpKgZ",
       "_key": "!items.effects!6DGWm2HoKIyuFL3v.6c5Ur9wy6TPFpKgZ"
     },
     {
@@ -67,124 +76,139 @@
       "img": "icons/skills/toxins/cauldron-bubbles-overflow-green.webp",
       "origin": "Compendium.world.herois-de-arton.Item.6DGWm2HoKIyuFL3v",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
       },
       "disabled": false,
-      "changes": [
-        {
-          "key": "system.modificadores.ataque.geral",
-          "mode": 2,
-          "value": "-5",
-          "priority": null
-        },
-        {
-          "key": "system.pericias.refl.condi",
-          "mode": 3,
-          "value": "-5",
-          "priority": null
-        },
-        {
-          "key": "system.attributes.defesa.condi",
-          "mode": 3,
-          "value": "-5",
-          "priority": null
-        }
-      ],
-      "_id": "exWSnrMZd55NZKGM",
       "type": "base",
-      "system": {},
       "description": "",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.modificadores.ataque.geral",
+            "value": -5,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.refl.condi",
+            "value": -5,
+            "priority": 30,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.defesa.condi",
+            "value": -5,
+            "priority": 30,
+            "type": "downgrade",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.346",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.008",
+        "systemVersion": "1.6.7",
         "createdTime": 1752099525008,
         "modifiedTime": 1752100320413,
         "lastModifiedBy": "c5DTTjrpSx4Ha65W"
       },
+      "_id": "exWSnrMZd55NZKGM",
       "_key": "!items.effects!6DGWm2HoKIyuFL3v.exWSnrMZd55NZKGM"
     },
     {
-      "name": "Sabotagem Corrosiva: gaste um ácido e uma ação de movimento para fazer um teste oposto ao reflexos de uma criatura em alcance curto, se vencer, ela fica desprevenida e sofre -5 em testes de ataque por 1 rodada.",
+      "name": "Sabotagem Corrosiva",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.herois-de-arton.Item.6DGWm2HoKIyuFL3v",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Ladinagem",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "changes": [],
-      "_id": "AOmkenTb6elpl42F",
       "type": "base",
-      "system": {},
-      "description": "",
+      "description": "<p>Gaste um ácido e uma ação de movimento para fazer um teste oposto ao reflexos de uma criatura em alcance curto, se vencer, ela fica desprevenida e sofre -5 em testes de ataque por 1 rodada.</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Ladinagem"
+          ],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.346",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.008",
+        "systemVersion": "1.6.7",
         "createdTime": 1752099743075,
         "modifiedTime": 1752100033983,
         "lastModifiedBy": "c5DTTjrpSx4Ha65W"
       },
+      "_id": "AOmkenTb6elpl42F",
       "_key": "!items.effects!6DGWm2HoKIyuFL3v.AOmkenTb6elpl42F"
     },
     {
@@ -192,33 +216,52 @@
       "img": "systems/tormenta20/icons/conditions/desprevenido.svg",
       "origin": null,
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
       "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
-      "changes": [],
-      "_id": "QtiYLW8DblGe8lKv",
       "type": "base",
-      "system": {},
       "description": "",
       "transfer": false,
       "statuses": [
         "desprevenido"
       ],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_id": "QtiYLW8DblGe8lKv",
       "_key": "!items.effects!6DGWm2HoKIyuFL3v.QtiYLW8DblGe8lKv"
     }
   ],
@@ -267,9 +310,9 @@
     "compendiumSource": "Compendium.tormenta20.poderes.Item.85VYFnsUNdUTjYtp",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.346",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.008",
+    "systemVersion": "1.6.7",
     "createdTime": 1750618361926,
     "modifiedTime": 1752100350720,
     "lastModifiedBy": null

@@ -7,112 +7,144 @@
       "name": "Vulnerável",
       "origin": "Item.mOx4Lh1VLY1vSnTW",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": true,
-          "condition": true
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
       },
       "disabled": false,
       "img": "systems/tormenta20/icons/conditions/vulneravel.svg",
-      "_id": "2ATGNXmEajdHVpnh",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.attributes.defesa.condi",
-          "value": "-2",
-          "mode": 3,
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": false,
       "statuses": [
         "vulneravel"
       ],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.defesa.condi",
+            "value": -2,
+            "priority": 30,
+            "type": "downgrade",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "2ATGNXmEajdHVpnh",
       "_key": "!items.effects!mOx4Lh1VLY1vSnTW.2ATGNXmEajdHVpnh"
     },
     {
       "name": "Caído",
       "origin": "Item.mOx4Lh1VLY1vSnTW",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
       },
       "disabled": false,
       "img": "systems/tormenta20/icons/conditions/caido.svg",
-      "_id": "kGd42xKQ33ZeSIdU",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "system.pericias.luta.condi",
-          "value": "-5",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.attributes.defesa.outros",
-          "value": "-5",
-          "mode": 3,
-          "priority": null
-        },
-        {
-          "key": "system.attributes.movement.*.base",
-          "value": "1.5",
-          "mode": 3,
-          "priority": null
-        }
-      ],
       "description": "",
       "transfer": false,
       "statuses": [
         "caido"
       ],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.luta.condi",
+            "value": -5,
+            "priority": 30,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.defesa.outros",
+            "value": -5,
+            "priority": 30,
+            "type": "downgrade",
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.movement.*.base",
+            "value": 1.5,
+            "priority": 30,
+            "type": "downgrade",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "kGd42xKQ33ZeSIdU",
       "_key": "!items.effects!mOx4Lh1VLY1vSnTW.kGd42xKQ33ZeSIdU"
     },
     {
@@ -120,33 +152,52 @@
       "img": "systems/tormenta20/icons/conditions/desprevenido.svg",
       "origin": null,
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "condition": true
-        }
-      },
       "duration": {
-        "rounds": null,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
-      "changes": [],
-      "_id": "KjplQI5tgFsV7r3z",
       "type": "base",
-      "system": {},
       "description": "",
       "transfer": false,
       "statuses": [
         "desprevenido"
       ],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_id": "KjplQI5tgFsV7r3z",
       "_key": "!items.effects!mOx4Lh1VLY1vSnTW.KjplQI5tgFsV7r3z"
     }
   ],
@@ -194,9 +245,9 @@
     "compendiumSource": "Compendium.tormenta20.poderes.Item.UlUz0416mmGuizJw",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.345",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.002",
+    "systemVersion": "1.6.7",
     "createdTime": 1750618257371,
     "modifiedTime": 1750618257371,
     "lastModifiedBy": null

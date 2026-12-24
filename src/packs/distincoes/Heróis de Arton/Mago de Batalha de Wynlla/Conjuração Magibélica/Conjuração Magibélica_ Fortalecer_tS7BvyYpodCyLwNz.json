@@ -47,63 +47,70 @@
   },
   "effects": [
     {
-      "name": "Fortalecer: +1 dado de dano do mesmo tipo (clique 1 vez, +1 para cada dois outros poderes da distinção)",
+      "name": "Conjuração Magibélica: Fortalecer",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.distincoes.distincoes.Item.tS7BvyYpodCyLwNz",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 0,
-          "value": "1d8",
-          "priority": null
-        }
-      ],
-      "_id": "fC5HJCjOtAb1mRNu",
       "type": "base",
-      "system": {},
-      "description": "",
+      "description": "<p>Fortalecer: +1 dado de dano do mesmo tipo (clique 1 vez, +1 para cada dois outros poderes da distinção)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d8",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": null,
+          "names": [],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "createdTime": 1762782139029,
         "modifiedTime": 1762782526732,
         "lastModifiedBy": "c5DTTjrpSx4Ha65W"
       },
+      "_id": "fC5HJCjOtAb1mRNu",
       "_key": "!items.effects!tS7BvyYpodCyLwNz.fC5HJCjOtAb1mRNu"
     }
   ],
@@ -116,9 +123,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.013",
+    "systemVersion": "1.6.7",
     "createdTime": 1762523088754,
     "modifiedTime": 1762787120053,
     "lastModifiedBy": null

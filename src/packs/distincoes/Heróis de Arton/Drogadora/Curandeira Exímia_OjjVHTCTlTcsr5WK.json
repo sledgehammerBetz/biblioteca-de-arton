@@ -53,114 +53,134 @@
       "img": "modules/biblioteca-de-arton/assets/imgur/mXN3D0F.png",
       "origin": "Compendium.world.distincoes.Item.OjjVHTCTlTcsr5WK",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
-      "changes": [
-        {
-          "key": "system.pericias.cura.bonus",
-          "mode": 2,
-          "value": "+1*(@Drogadora)"
-        },
-        {
-          "key": "system.pericias.alqu.bonus",
-          "mode": 2,
-          "value": "+1*(@Drogadora)"
-        }
-      ],
-      "_id": "hdBlb8ZRMEPdDpLi",
       "type": "base",
-      "system": {},
       "description": "",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.cura.bonus",
+            "value": "+1*(@Drogadora)",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.alqu.bonus",
+            "value": "+1*(@Drogadora)",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "hdBlb8ZRMEPdDpLi",
       "_key": "!items.effects!OjjVHTCTlTcsr5WK.hdBlb8ZRMEPdDpLi"
     },
     {
-      "name": "Curandeira Exímia: +CON na cura em preparados.",
+      "name": "Curandeira Exímia",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.distincoes.Item.OjjVHTCTlTcsr5WK",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": true,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "@con",
-          "priority": null
-        }
-      ],
-      "_id": "V5JtbJJoQ8vTNhkd",
       "type": "base",
-      "system": {},
-      "description": "",
+      "description": "<p>+CON na cura em preparados.</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "@con",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "consumable"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "V5JtbJJoQ8vTNhkd",
       "_key": "!items.effects!OjjVHTCTlTcsr5WK.V5JtbJJoQ8vTNhkd"
     }
   ],
@@ -173,9 +193,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.013",
+    "systemVersion": "1.6.7",
     "createdTime": 1762523052196,
     "modifiedTime": 1762523052196,
     "lastModifiedBy": null

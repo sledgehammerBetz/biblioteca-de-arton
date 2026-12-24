@@ -46,14 +46,22 @@
       "special": ""
     },
     "upgrades": {
+      "itemType": [
+        "esoteric"
+      ],
+      "improvement": [],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "",
       "encanto2": "",
-      "encanto3": ""
+      "encanto3": "",
+      "materialEspecial1": ""
     },
     "melhorias": {},
     "encantos": {},
@@ -62,52 +70,64 @@
   },
   "effects": [
     {
-      "name": "Medalhão Afiado (+1 na margem, magia com bônus de ataque ativa)",
+      "name": "Medalhão Afiado",
       "origin": "Compendium.biblioteca-de-arton.deuses-de-arton.Item.KEEn7ootqWdx50bt",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/svg/upgrade.svg",
-      "_id": "2Zf8VLZhXM2u3vti",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "criticoM",
-          "mode": 2,
-          "value": "-1",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Medalhão Afiado (+1 na margem, magia com bônus de ataque ativa)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "criticoM",
+            "value": -1,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7"
+      },
+      "_id": "2Zf8VLZhXM2u3vti",
       "_key": "!items.effects!KEEn7ootqWdx50bt.2Zf8VLZhXM2u3vti"
     }
   ],
@@ -123,9 +143,9 @@
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
-    "coreVersion": "13.344",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.4.214",
+    "systemVersion": "1.6.7",
     "createdTime": 1748272890754,
     "modifiedTime": 1748273081817,
     "lastModifiedBy": null,

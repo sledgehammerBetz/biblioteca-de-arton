@@ -77,63 +77,72 @@
   },
   "effects": [
     {
-      "name": "Não Fui Eu: +5 em Enganação (alvo devoto de uma divindade sua)",
+      "name": "Não Fui Eu",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.distincoes.distincoes.Item.wDnXbO4a9vmmqz8h",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Enganação",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "roll",
-          "mode": 2,
-          "value": "5",
-          "priority": null
-        }
-      ],
-      "_id": "3gucz1iHXl09WBcO",
       "type": "base",
-      "system": {},
-      "description": "",
+      "description": "<p>+5 em Enganação (alvo devoto de uma divindade sua)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "roll",
+            "value": 5,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Enganação"
+          ],
+          "types": [
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "createdTime": 1762644577926,
         "modifiedTime": 1762644595572,
         "lastModifiedBy": "G5EaYf87n6aQWlD8"
       },
+      "_id": "3gucz1iHXl09WBcO",
       "_key": "!items.effects!wDnXbO4a9vmmqz8h.3gucz1iHXl09WBcO"
     }
   ],
@@ -146,9 +155,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.013",
+    "systemVersion": "1.6.7",
     "createdTime": 1762644475492,
     "modifiedTime": 1762644543280,
     "lastModifiedBy": null

@@ -4,498 +4,569 @@
   "img": "systems/tormenta20/icons/magias/conjurar-mortos-vivos.webp",
   "effects": [
     {
-      "_id": "4qjvv6kmamN4fee7",
-      "flags": {
-        "t20": {},
-        "tormenta20": {
-          "onuse": true,
-          "self": true,
-          "custo": "2",
-          "aumenta": true
-        }
-      },
-      "changes": [],
       "disabled": true,
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "origin": "Compendium.tormenta20.magias.5ZjS4bVvSxWNpBL9",
       "transfer": false,
       "tint": "#ffffff",
-      "name": "aumenta o número de mortos-vivos conjurados em +1.",
-      "description": "",
+      "name": "Conjurar Mortos-Vivos",
+      "description": "<p>aumenta o número de mortos-vivos conjurados em +1.</p>",
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "4qjvv6kmamN4fee7",
       "_key": "!items.effects!Ls2KULLhbbM9lZDx.4qjvv6kmamN4fee7"
     },
     {
-      "_id": "NgMgwIWCx2QWJ9yq",
-      "flags": {
-        "t20": {},
-        "tormenta20": {
-          "onuse": true,
-          "self": true,
-          "custo": "3",
-          "aumenta": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "spell": false,
-          "consumable": false,
-          "durationScene": false,
-          "items": ""
-        }
-      },
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 5,
-          "value": "1d8+3",
-          "priority": null
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d8[perda]",
-          "priority": null
-        },
-        {
-          "key": "resistencia",
-          "mode": 5,
-          "value": "Fortitude evita a condição",
-          "priority": null
-        },
-        {
-          "key": "condicao",
-          "mode": 0,
-          "value": "paralisado",
-          "priority": null
-        }
-      ],
       "disabled": true,
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "origin": "Compendium.tormenta20.magias.5ZjS4bVvSxWNpBL9",
       "transfer": false,
       "tint": "#ffffff",
-      "name": "em vez de esqueletos, conjura carniçais. Requer 3º círculo.",
-      "description": "",
+      "name": "Conjurar Mortos-Vivos",
+      "description": "<p>em vez de esqueletos, conjura carniçais. Requer 3º círculo.</p>",
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d8+3",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "dano",
+            "value": "1d8[perda]",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "resistencia",
+            "value": "Fortitude evita a condição",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "condicao",
+            "value": "paralisado",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 3,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "NgMgwIWCx2QWJ9yq",
       "_key": "!items.effects!Ls2KULLhbbM9lZDx.NgMgwIWCx2QWJ9yq"
     },
     {
-      "_id": "4O6MhQ318Rz4ggO0",
-      "flags": {
-        "t20": {},
-        "tormenta20": {
-          "onuse": true,
-          "self": true,
-          "custo": "7",
-          "aumenta": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "spell": false,
-          "consumable": false,
-          "durationScene": false,
-          "items": ""
-        }
-      },
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 5,
-          "value": "2d10",
-          "priority": null
-        },
-        {
-          "key": "resistencia",
-          "mode": 5,
-          "value": "Fortitude evita a perda de 1d4 PM",
-          "priority": null
-        }
-      ],
       "disabled": true,
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "origin": "Compendium.tormenta20.magias.5ZjS4bVvSxWNpBL9",
       "transfer": false,
       "tint": "#ffffff",
-      "name": "em vez de esqueletos, conjura sombras. Requer 4º círculo.",
-      "description": "",
+      "name": "Conjurar Mortos-Vivos",
+      "description": "<p>em vez de esqueletos, conjura sombras. Requer 4º círculo.</p>",
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "2d10",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "resistencia",
+            "value": "Fortitude evita a perda de 1d4 PM",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 7,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "4O6MhQ318Rz4ggO0",
       "_key": "!items.effects!Ls2KULLhbbM9lZDx.4O6MhQ318Rz4ggO0"
     },
     {
-      "name": "(Apenas Arcanos): em vez de esqueletos, conjura soterrados. Requer 3º círculo.",
+      "name": "Conjurar Mortos-Vivos",
       "origin": "Item.Ls2KULLhbbM9lZDx",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "guJtrSyGwNmgXqmN",
-      "changes": [
-        {
-          "key": "tipoDano",
-          "mode": 5,
-          "value": "frio",
-          "priority": null
-        },
-        {
-          "key": "resistencia",
-          "mode": 5,
-          "value": "Fortitude evita a condição",
-          "priority": null
-        },
-        {
-          "key": "condicao",
-          "mode": 0,
-          "value": "enredado",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>(Apenas Arcanos): em vez de esqueletos, conjura soterrados. Requer 3º círculo.</p>",
       "transfer": false,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "tipoDano",
+            "value": "frio",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "resistencia",
+            "value": "Fortitude evita a condição",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "condicao",
+            "value": "enredado",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "guJtrSyGwNmgXqmN",
       "_key": "!items.effects!Ls2KULLhbbM9lZDx.guJtrSyGwNmgXqmN"
     },
     {
-      "name": "em vez de esqueletos, conjura fúrias de Tauron. Requer 3º círculo.",
+      "name": "Conjurar Mortos-Vivos",
       "origin": "Item.Ls2KULLhbbM9lZDx",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "3"
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "Gcj2dNrI67pIArFP",
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 5,
-          "value": "1d6",
-          "priority": null
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d6[fogo]",
-          "priority": null
-        },
-        {
-          "key": "resistencia",
-          "mode": 5,
-          "value": "Fortitude evita chamas",
-          "priority": null
-        },
-        {
-          "key": "condicao",
-          "mode": 0,
-          "value": "desprevenido",
-          "priority": null
-        },
-        {
-          "key": "condicao",
-          "mode": 0,
-          "value": "emchamas",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>em vez de esqueletos, conjura fúrias de Tauron. Requer 3º círculo.</p>",
       "transfer": false,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d6",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "dano",
+            "value": "1d6[fogo]",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "resistencia",
+            "value": "Fortitude evita chamas",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "condicao",
+            "value": "desprevenido",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          },
+          {
+            "key": "condicao",
+            "value": "emchamas",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 3,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "Gcj2dNrI67pIArFP",
       "_key": "!items.effects!Ls2KULLhbbM9lZDx.Gcj2dNrI67pIArFP"
     },
     {
-      "name": "(Apenas Devotos de Arsenal): em vez de esqueletos, conjura guerreiros perpétuos. Requer 3º círculo.",
+      "name": "Conjurar Mortos-Vivos",
       "origin": "Item.Ls2KULLhbbM9lZDx",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "3"
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "eYekFwLdFAWNC2X9",
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 5,
-          "value": "3d6",
-          "priority": null
-        },
-        {
-          "key": "tipoDano",
-          "mode": 5,
-          "value": "impacto",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>(Apenas Devotos de Arsenal): em vez de esqueletos, conjura guerreiros perpétuos. Requer 3º círculo.</p>",
       "transfer": false,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "3d6",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "tipoDano",
+            "value": "impacto",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 3,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "eYekFwLdFAWNC2X9",
       "_key": "!items.effects!Ls2KULLhbbM9lZDx.eYekFwLdFAWNC2X9"
     },
     {
-      "name": "(Apenas Devotos de Sszzaas): em vez de esqueletos, conjura zumbis peçonha. Requer 3º círculo.",
+      "name": "Conjurar Mortos-Vivos",
       "origin": "Item.Ls2KULLhbbM9lZDx",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "3"
-        }
-      },
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "d1BoN9h4QhY3pOPU",
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 5,
-          "value": "1d8+1",
-          "priority": null
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "2d6[perda]",
-          "priority": null
-        },
-        {
-          "key": "resistencia",
-          "mode": 5,
-          "value": "Fortitude parcial",
-          "priority": null
-        },
-        {
-          "key": "condicao",
-          "mode": 0,
-          "value": "atordoado",
-          "priority": null
-        },
-        {
-          "key": "condicao",
-          "mode": 0,
-          "value": "fraco",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>(Apenas Devotos de Sszzaas): em vez de esqueletos, conjura zumbis peçonha. Requer 3º círculo.</p>",
       "transfer": false,
       "statuses": [],
+      "img": "icons/svg/upgrade.svg",
+      "type": "base",
+      "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d8+1",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "dano",
+            "value": "2d6[perda]",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "resistencia",
+            "value": "Fortitude parcial",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "condicao",
+            "value": "atordoado",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          },
+          {
+            "key": "condicao",
+            "value": "fraco",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 3,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
-        "coreVersion": "13.344",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.4.214",
+        "systemVersion": "1.6.7",
         "createdTime": null,
         "modifiedTime": null,
         "lastModifiedBy": null,
         "exportSource": null
       },
-      "img": "icons/svg/upgrade.svg",
-      "type": "base",
-      "system": {},
-      "sort": 0,
+      "_id": "d1BoN9h4QhY3pOPU",
       "_key": "!items.effects!Ls2KULLhbbM9lZDx.d1BoN9h4QhY3pOPU"
     }
   ],
@@ -580,9 +651,9 @@
   "_stats": {
     "compendiumSource": "Compendium.tormenta20.magias.Item.5ZjS4bVvSxWNpBL9",
     "duplicateSource": null,
-    "coreVersion": "13.344",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.4.214",
+    "systemVersion": "1.6.7",
     "createdTime": 1747686681260,
     "modifiedTime": 1747686681260,
     "lastModifiedBy": null,

@@ -4,126 +4,141 @@
   "img": "icons/magic/water/projectile-icecicle-glowing.webp",
   "effects": [
     {
-      "name": "aumenta o dano em +1d8+1.",
+      "name": "Disparo Gélido",
       "origin": "Item.xjCn0ZS6LmOUr2Yp",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": "1"
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/magic/water/projectile-icecicle-glowing.webp",
-      "_id": "LVfh7bvzLZ01ytnc",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 0,
-          "value": "1d8+1",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>aumenta o dano em +1d8+1.</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d8+1",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!xjCn0ZS6LmOUr2Yp.LVfh7bvzLZ01ytnc"
+      "_id": "nEiC5cbkmdQf5tFN",
+      "_key": "!items.effects!xjCn0ZS6LmOUr2Yp.nEiC5cbkmdQf5tFN"
     },
     {
-      "name": "muda a resistência para Fortitude parcial. Se passar, reduz o dano à metade; se falhar, fica lento até o fim da cena.",
+      "name": "Disparo Gélido",
       "origin": "Item.xjCn0ZS6LmOUr2Yp",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": true,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "1"
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/magic/water/projectile-icecicle-glowing.webp",
-      "_id": "8iT0niGpE1OfEHmd",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "resistencia",
-          "mode": 5,
-          "value": "Fortitude parcial",
-          "priority": null
-        },
-        {
-          "key": "condicao",
-          "mode": 0,
-          "value": "lento",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>muda a resistência para Fortitude parcial. Se passar, reduz o dano à metade; se falhar, fica lento até o fim da cena.</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "resistencia",
+            "value": "Fortitude parcial",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          },
+          {
+            "key": "condicao",
+            "value": "lento",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!xjCn0ZS6LmOUr2Yp.8iT0niGpE1OfEHmd"
+      "_id": "HajWHs1ZaEDckuSX",
+      "_key": "!items.effects!xjCn0ZS6LmOUr2Yp.HajWHs1ZaEDckuSX"
     }
   ],
   "system": {
@@ -206,9 +221,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.015",
+    "systemVersion": "1.6.7",
     "createdTime": 1796342400000,
     "modifiedTime": 1796342400000,
     "lastModifiedBy": null

@@ -42,61 +42,73 @@
   },
   "effects": [
     {
-      "name": "Comandos Distantes: alcance curto vira médio",
+      "name": "Comandos Distantes",
       "origin": "Item.Nxxud0Es1RXD3rjO",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Direcionar;Domar Criatura;Amigo Divino;Asas Aliadas;Petisco Merecido;Proteção Fraterna",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
       "img": "icons/creatures/abilities/paw-print-orange.webp",
-      "_id": "qehux9YpLDjOYK8S",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "alcance",
-          "mode": 5,
-          "value": "médio",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Alcance curto vira médio</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "alcance",
+            "value": "médio",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Direcionar",
+            "Domar Criatura",
+            "Amigo Divino",
+            "Asas Aliadas",
+            "Petisco Merecido",
+            "Proteção Fraterna"
+          ],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "qehux9YpLDjOYK8S",
       "_key": "!items.effects!Nxxud0Es1RXD3rjO.qehux9YpLDjOYK8S"
     }
   ],
@@ -109,9 +121,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.345",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.002",
+    "systemVersion": "1.6.7",
     "createdTime": 1749741161516,
     "modifiedTime": 1749741419475,
     "lastModifiedBy": null

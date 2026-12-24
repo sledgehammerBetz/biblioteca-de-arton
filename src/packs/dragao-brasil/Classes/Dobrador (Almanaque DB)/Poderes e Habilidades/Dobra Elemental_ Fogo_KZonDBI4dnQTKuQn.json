@@ -4,62 +4,70 @@
   "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
   "effects": [
     {
-      "name": "Dobra de Fogo: dano de fogo",
+      "name": "Dobra Elemental: Fogo",
       "origin": "Item.KZonDBI4dnQTKuQn",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Ataque Desarmado;Desarmado",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/magic/symbols/elements-air-earth-fire-water.webp",
-      "_id": "PZyq2E2pNOeDCpCZ",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "tipoDano",
-          "mode": 5,
-          "value": "fogo",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Dobra de Fogo: dano de fogo</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "tipoDano",
+            "value": "fogo",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Ataque Desarmado",
+            "Desarmado"
+          ],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!KZonDBI4dnQTKuQn.PZyq2E2pNOeDCpCZ"
+      "_id": "UL4U9KqsBluNu2ev",
+      "_key": "!items.effects!KZonDBI4dnQTKuQn.UL4U9KqsBluNu2ev"
     }
   ],
   "system": {
@@ -126,9 +134,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.015",
+    "systemVersion": "1.6.7",
     "createdTime": 1796342400000,
     "modifiedTime": 1796342400000,
     "lastModifiedBy": null

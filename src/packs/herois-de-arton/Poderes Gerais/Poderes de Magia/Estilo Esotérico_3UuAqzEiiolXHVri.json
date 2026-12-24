@@ -47,61 +47,68 @@
   },
   "effects": [
     {
-      "name": "Estilo Esotérico: lança a magia como ação livre (1 vez por rodada, ao agredir)",
+      "name": "Estilo Esotérico",
       "origin": "Item.3UuAqzEiiolXHVri",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "2"
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "systems/tormenta20/icons/poderes/magia.webp",
-      "_id": "r0y0aT0X8lefuBTD",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "execucao",
-          "mode": 5,
-          "value": "livre",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Lança a magia como ação livre (1 vez por rodada, ao agredir)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "execucao",
+            "value": "livre",
+            "priority": 50,
+            "type": "override",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 2,
+          "names": [],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "r0y0aT0X8lefuBTD",
       "_key": "!items.effects!3UuAqzEiiolXHVri.r0y0aT0X8lefuBTD"
     }
   ],
@@ -114,9 +121,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.346",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.008",
+    "systemVersion": "1.6.7",
     "createdTime": 1752112541148,
     "modifiedTime": 1752112579700,
     "lastModifiedBy": null

@@ -32,7 +32,7 @@ Conferido no código do Toolkit 0.16.0-beta.2:
 
 ## Livro Básico (`livro-basico`, 101 itens)
 
-Só o que o sistema Tormenta20 1.5 não tem.
+Só o que o sistema Tormenta20 1.6 não tem.
 
 - Armadilhas e Perigos (37)
   - Armadilhas (23)

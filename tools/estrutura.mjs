@@ -39,7 +39,7 @@ Conferido no código do Toolkit 0.16.0-beta.2:
 - Mudar esses nomes exige mudar o Toolkit junto.
 `;
 
-const INTRO = { "livro-basico": "Só o que o sistema Tormenta20 1.5 não tem." };
+const INTRO = { "livro-basico": "Só o que o sistema Tormenta20 1.6 não tem." };
 
 const mod = readModule();
 let out = CABECALHO.replace("VERSAO", mod.version);

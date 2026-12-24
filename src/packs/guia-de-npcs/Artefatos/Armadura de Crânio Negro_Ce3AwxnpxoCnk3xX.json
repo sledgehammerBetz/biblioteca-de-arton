@@ -7,57 +7,78 @@
       "name": "Macabro",
       "description": "Um item macabro é pintado com sangue seco, esculpido na forma de uma caveira ou decorado com pedaços de orelhas, dedos e olhos. Essa aparência assustadora fornece +2 em testes de Intimidação, mas impõe uma penalidade de –2 em testes de Diplomacia.",
       "tint": "#8b0000",
-      "changes": [
-        {
-          "key": "system.pericias.inti.bonus",
-          "value": "2",
-          "mode": 2,
-          "priority": 0
-        },
-        {
-          "key": "system.pericias.dipl.bonus",
-          "value": "-2",
-          "mode": 2,
-          "priority": 0
-        }
-      ],
-      "flags": {
-        "tormenta20": {
-          "onuse": false,
-          "durationScene": false,
-          "upgrade": "macabre",
-          "self": false,
-          "items": "",
-          "custo": ""
-        }
-      },
       "disabled": false,
       "transfer": true,
       "origin": "Compendium.world.guia-de-npcs.Item.Ce3AwxnpxoCnk3xX",
       "img": "icons/equipment/chest/breastplate-layered-steel.webp",
-      "_id": "5apMRbCtQBYnejoi",
       "type": "base",
-      "system": {},
       "duration": {
-        "startTime": null,
-        "seconds": null,
-        "combat": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.inti.bonus",
+            "value": 2,
+            "priority": 0,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.dipl.bonus",
+            "value": -2,
+            "priority": 0,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "macabre",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon",
+            "armor",
+            "shield",
+            "esoteric",
+            "tool",
+            "clothing",
+            "accessory"
+          ]
+        }
+      },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.RYURUDPY4hEcS8cT",
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.347",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.011",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "5apMRbCtQBYnejoi",
       "_key": "!items.effects!Ce3AwxnpxoCnk3xX.5apMRbCtQBYnejoi"
     }
   ],
@@ -108,14 +129,24 @@
       "special": ""
     },
     "upgrades": {
+      "itemType": [
+        "armor"
+      ],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.RYURUDPY4hEcS8cT"
+      ],
+      "material": [],
+      "enchantment": [],
+      "curse": [],
+      "innovation": [],
       "melhoria1": "macabre",
       "melhoria2": "",
       "melhoria3": "",
       "melhoria4": "",
-      "material": "",
       "encanto1": "ortification",
       "encanto2": "defending",
-      "encanto3": "guardian"
+      "encanto3": "guardian",
+      "materialEspecial1": ""
     },
     "rolltags": [],
     "enableAutoUpgrades": true,
@@ -125,9 +156,9 @@
     "compendiumSource": "Compendium.tormenta20.equipamentos.CTeeKAq8zZlaJTpA",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.347",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.011",
+    "systemVersion": "1.6.7",
     "createdTime": 1756641049908,
     "modifiedTime": 1756641049908,
     "lastModifiedBy": null

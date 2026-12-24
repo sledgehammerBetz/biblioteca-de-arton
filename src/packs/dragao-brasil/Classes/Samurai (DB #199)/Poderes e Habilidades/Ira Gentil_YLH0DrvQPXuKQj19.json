@@ -46,68 +46,76 @@
   },
   "effects": [
     {
-      "name": "Ira Gentil: bônus de Olhar Assustador (com PV temporários) (arma ancestral)",
+      "name": "Ira Gentil",
       "origin": "Item.YLH0DrvQPXuKQj19",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": null,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
       "img": "icons/weapons/swords/sword-katana-purple.webp",
-      "_id": "qz9TSZxCsRoBy3fA",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 2,
-          "value": "floor((@nvl.samurai + 3)/6)",
-          "priority": null
-        },
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "floor((@nvl.samurai + 3)/6)",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Bônus de Olhar Assustador (com PV temporários) (arma ancestral)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "value": "floor((@nvl.samurai + 3)/6)",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "dano",
+            "value": "floor((@nvl.samurai + 3)/6)",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
-      "_key": "!items.effects!YLH0DrvQPXuKQj19.qz9TSZxCsRoBy3fA"
+      "_id": "6s8S2qQHlF73jxz8",
+      "_key": "!items.effects!YLH0DrvQPXuKQj19.6s8S2qQHlF73jxz8"
     }
   ],
   "flags": {},
@@ -115,9 +123,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.012",
+    "systemVersion": "1.6.7",
     "createdTime": 1756641064857,
     "modifiedTime": 1758752593907,
     "lastModifiedBy": null

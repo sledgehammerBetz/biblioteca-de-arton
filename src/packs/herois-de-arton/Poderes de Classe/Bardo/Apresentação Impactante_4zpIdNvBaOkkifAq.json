@@ -4,67 +4,76 @@
   "img": "systems/tormenta20/icons/classes/bardo.webp",
   "effects": [
     {
-      "name": "Apresentação Impactante: o inimigo rola dois dados e usa o pior (uma vez na cena)",
+      "name": "Apresentação Impactante",
       "origin": "Item.4zpIdNvBaOkkifAq",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
-          "skill": true,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "seconds": null,
-        "startTime": null,
-        "combat": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
       },
       "disabled": false,
       "img": "systems/tormenta20/icons/classes/bardo.webp",
-      "_id": "CKcdX6nQkSgz6AGy",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "ataque",
-          "mode": 0,
-          "value": "kl",
-          "priority": null
-        },
-        {
-          "key": "roll",
-          "mode": 0,
-          "value": "kl",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>O inimigo rola dois dados e usa o pior (uma vez na cena)</p>",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "value": "kl",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          },
+          {
+            "key": "roll",
+            "value": "kl",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack",
+            "skill"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "CKcdX6nQkSgz6AGy",
       "_key": "!items.effects!4zpIdNvBaOkkifAq.CKcdX6nQkSgz6AGy"
     }
   ],
@@ -112,9 +121,9 @@
     "compendiumSource": "Compendium.tormenta20.poderes.Item.Iy451ypKTxXIu337",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.345",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.002",
+    "systemVersion": "1.6.7",
     "createdTime": 1750618260568,
     "modifiedTime": 1750618260568,
     "lastModifiedBy": null

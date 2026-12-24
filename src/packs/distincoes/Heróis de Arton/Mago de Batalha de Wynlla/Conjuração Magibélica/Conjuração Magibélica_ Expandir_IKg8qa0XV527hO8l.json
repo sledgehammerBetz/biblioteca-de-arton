@@ -47,62 +47,69 @@
   },
   "effects": [
     {
-      "name": "Expandir: +3m de área (clique 1 vez, +1 para cada dois outros poderes da distinção)",
+      "name": "Conjuração Magibélica: Expandir",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.distincoes.Item.IKg8qa0XV527hO8l",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": true,
-          "consumable": false,
-          "items": "",
-          "aumenta": true,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "changes": [
-        {
-          "key": "area",
-          "mode": 2,
-          "value": "3",
-          "priority": null
-        }
-      ],
-      "_id": "IAjMnjQ45ferkdHL",
       "type": "base",
-      "system": {},
-      "description": "",
+      "description": "<p>Expandir: +3m de área (clique 1 vez, +1 para cada dois outros poderes da distinção)</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "area",
+            "value": 3,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": true,
+          "custo": null,
+          "names": [],
+          "types": [
+            "spell"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.348",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.013",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": "c5DTTjrpSx4Ha65W",
         "modifiedTime": 1762786230119
       },
+      "_id": "IAjMnjQ45ferkdHL",
       "_key": "!items.effects!IKg8qa0XV527hO8l.IAjMnjQ45ferkdHL"
     }
   ],
@@ -115,9 +122,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.013",
+    "systemVersion": "1.6.7",
     "createdTime": 1762523088754,
     "modifiedTime": 1762787107691,
     "lastModifiedBy": null

@@ -8,119 +8,133 @@
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.herois-de-arton.Item.wvayo74rDYnXaJ0W",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": true,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "rounds": 1,
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
       },
       "disabled": false,
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d6[luz]",
-          "priority": null
-        }
-      ],
-      "_id": "4elvgQhkwdRp4YBU",
       "type": "base",
-      "system": {},
       "description": "",
       "transfer": false,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d6[luz]",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.346",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.008",
+        "systemVersion": "1.6.7",
         "createdTime": 1752101148648,
         "modifiedTime": 1752101439048,
         "lastModifiedBy": "c5DTTjrpSx4Ha65W"
       },
+      "_id": "4elvgQhkwdRp4YBU",
       "_key": "!items.effects!wvayo74rDYnXaJ0W.4elvgQhkwdRp4YBU"
     },
     {
-      "name": "Aura Vingadora: você e seus aliados recebem +1d6 de luz em uma rolagem de dano corpo a corpo uma vez por rodada",
+      "name": "Aura Vingadora",
       "img": "icons/svg/upgrade.svg",
       "origin": "Compendium.world.herois-de-arton.Item.wvayo74rDYnXaJ0W",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": false,
-          "skill": false,
-          "ability": false,
-          "power": true,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "Aura Sagrada",
-          "aumenta": false,
-          "custo": ""
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": false,
-      "changes": [
-        {
-          "key": "efeito",
-          "mode": 0,
-          "value": "Aura Vingadora (Dano)",
-          "priority": null
-        }
-      ],
-      "_id": "L9O4oKVnEDsrDdxs",
       "type": "base",
-      "system": {},
-      "description": "",
+      "description": "<p>Você e seus aliados recebem +1d6 de luz em uma rolagem de dano corpo a corpo uma vez por rodada</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "efeito",
+            "value": "Aura Vingadora (Dano)",
+            "priority": 0,
+            "type": "custom",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [
+            "Aura Sagrada"
+          ],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.346",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.008",
+        "systemVersion": "1.6.7",
         "createdTime": 1752101200003,
         "modifiedTime": 1752101463635,
         "lastModifiedBy": "c5DTTjrpSx4Ha65W"
       },
+      "_id": "L9O4oKVnEDsrDdxs",
       "_key": "!items.effects!wvayo74rDYnXaJ0W.L9O4oKVnEDsrDdxs"
     }
   ],
@@ -173,9 +187,9 @@
     "compendiumSource": "Compendium.tormenta20.poderes.Item.CsTu9cMRXHv90a2I",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.346",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.008",
+    "systemVersion": "1.6.7",
     "createdTime": 1750618371796,
     "modifiedTime": 1752101571357,
     "lastModifiedBy": null

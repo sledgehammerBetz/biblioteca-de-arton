@@ -4,61 +4,68 @@
   "img": "systems/tormenta20/icons/classes/guerreiro.webp",
   "effects": [
     {
-      "name": "Criar Oportunidade: você ou um aliado em alcance curto causa +1d10 de dano em um ataque num alvo sob efeito de seu Xadrez de Batalha",
+      "name": "Criar Oportunidade",
       "img": "icons/svg/upgrade.svg",
       "origin": "Item.NgbEg0HRVdsZAFAN",
       "tint": "#ffffff",
-      "flags": {
-        "tormenta20": {
-          "onuse": true,
-          "durationScene": false,
-          "self": false,
-          "attack": true,
-          "skill": false,
-          "ability": false,
-          "power": false,
-          "equipment": false,
-          "spell": false,
-          "consumable": false,
-          "items": "",
-          "aumenta": false,
-          "custo": "1"
-        }
-      },
       "duration": {
-        "startTime": null,
-        "combat": null,
-        "seconds": null,
-        "rounds": null,
-        "turns": null,
-        "startRound": null,
-        "startTurn": null
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
       },
       "disabled": true,
-      "_id": "B4DSQKyirFnLGlKZ",
       "type": "base",
-      "system": {},
-      "changes": [
-        {
-          "key": "dano",
-          "mode": 2,
-          "value": "1d10",
-          "priority": null
-        }
-      ],
-      "description": "",
+      "description": "<p>Você ou um aliado em alcance curto causa +1d10 de dano em um ataque num alvo sob efeito de seu Xadrez de Batalha</p>",
       "transfer": true,
       "statuses": [],
       "sort": 0,
+      "start": null,
+      "showIcon": 1,
+      "flags": {},
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "value": "1d10",
+            "priority": 20,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "attack"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "",
+        "upgrade": {
+          "type": null,
+          "itemType": []
+        }
+      },
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
-        "coreVersion": "13.345",
+        "coreVersion": "14.369",
         "systemId": "tormenta20",
-        "systemVersion": "1.5.002",
+        "systemVersion": "1.6.7",
         "lastModifiedBy": null
       },
+      "_id": "B4DSQKyirFnLGlKZ",
       "_key": "!items.effects!NgbEg0HRVdsZAFAN.B4DSQKyirFnLGlKZ"
     }
   ],
@@ -121,9 +128,9 @@
     "compendiumSource": "Compendium.tormenta20.poderes.Item.4kjvx9DHlb04ImrO",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.346",
+    "coreVersion": "14.369",
     "systemId": "tormenta20",
-    "systemVersion": "1.5.002",
+    "systemVersion": "1.6.7",
     "createdTime": 1750618299575,
     "modifiedTime": 1752100126638,
     "lastModifiedBy": null
