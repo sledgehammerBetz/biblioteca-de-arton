@@ -33,7 +33,7 @@ function walk(dir, ext) {
 const fonte = path.join(tmp, "src", "packs");
 const packs = {};
 const condicoes = {};  // status -> campos do efeito oficial
-const melhorias = {};  // identificador (pungent, formidable...) -> efeito oficial
+const melhorias = {};  // identificador (pungent, formidable...) -> efeitos oficiais (um por tipo de item, se mudar)
 for (const pack of fs.readdirSync(fonte).sort()) {
   const docs = {};
   for (const f of walk(path.join(fonte, pack), ".json")) {
@@ -45,8 +45,8 @@ for (const pack of fs.readdirSync(fonte).sort()) {
     if (status && doc.statuses?.length)
       condicoes[doc.statuses[0]] = { nome: doc.name, changes, status };
     else if (identifier && upgrade?.type)
-      melhorias[identifier] = { id: doc._id, nome: doc.name, img: doc.img, description: doc.description,
-        transfer: doc.transfer, changes, onuse, abilityUse, upgrade };
+      (melhorias[identifier] ??= []).push({ id: doc._id, nome: doc.name, img: doc.img, description: doc.description,
+        transfer: doc.transfer, disabled: doc.disabled, changes, onuse, abilityUse, upgrade });
   }
   packs[pack] = Object.fromEntries(Object.entries(docs).sort());
 }

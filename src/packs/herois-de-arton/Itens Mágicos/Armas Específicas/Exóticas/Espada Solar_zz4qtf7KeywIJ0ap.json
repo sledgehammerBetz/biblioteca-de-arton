@@ -41,20 +41,15 @@
     },
     "alcance": "",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "",
-      "melhoria3": "",
-      "melhoria4": "",
       "material": [],
-      "encanto1": "magnificent",
-      "encanto2": "",
-      "encanto3": "",
-      "materialEspecial1": "",
       "itemType": [
         "weapon"
       ],
       "improvement": [],
-      "enchantment": [],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV",
+        "Compendium.world.item-upgrades.ActiveEffect.0hFE9OZaqn6yQCEi"
+      ],
       "curse": [],
       "innovation": []
     },
@@ -126,10 +121,10 @@
     {
       "_id": "XTUdcfOBxxJ1JG1D",
       "type": "base",
-      "name": "Espada Solar",
-      "img": "icons/weapons/swords/greatsword-crossguard-flanged-red.webp",
-      "description": "<p>Magnífica: +4 no ataque e no dano</p>",
-      "disabled": true,
+      "name": "Magnífica",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes perfeitos. Ela fornece +4 em testes de ataque e rolagens de dano. Pré-requisito: formidável.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -150,14 +145,14 @@
           {
             "key": "ataque",
             "type": "add",
-            "value": 4,
+            "value": 2,
             "phase": "initial",
             "priority": null
           },
           {
             "key": "dano",
             "type": "add",
-            "value": 4,
+            "value": 2,
             "phase": "initial",
             "priority": null
           }
@@ -179,20 +174,21 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "magnificent",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.0hFE9OZaqn6yQCEi"
       },
       "_key": "!items.effects!zz4qtf7KeywIJ0ap.XTUdcfOBxxJ1JG1D"
     },
@@ -261,6 +257,80 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!zz4qtf7KeywIJ0ap.jJapYvibyQ8GcnrS"
+    },
+    {
+      "_id": "Qj0PTOKNwCv0TUxK",
+      "type": "base",
+      "name": "Formidável",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes precisos. Ela fornece +2 em testes de ataque e rolagens de dano.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.zz4qtf7KeywIJ0ap",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "formidable",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV"
+      },
+      "_key": "!items.effects!zz4qtf7KeywIJ0ap.Qj0PTOKNwCv0TUxK"
     }
   ],
   "sort": 0,

@@ -10,7 +10,22 @@ const TIPO_DE_MELHORIA = {
 };
 // No sistema 1.6 a melhoria avançada soma com a básica (Certeira +1 e Pungente +1).
 // No 1.5 o efeito da avançada já trazia o total (+2).
-const PRE_REQUISITO = { pungent: "accurate", atrocious: "cruel" };
+const PRE_REQUISITO = {
+  pungent: "accurate", atrocious: "cruel", magnificent: "formidable", energy: "formidable",
+  guardian: "defending", undermeasure: "adjusted",
+};
+// Efeitos antigos feitos à mão com o total (Magnífica +4): viram o oficial mais o do pré-requisito.
+const TOTAL_NO_EFEITO = {
+  pungent: { ataque: 2 }, atrocious: { dano: 2 }, magnificent: { ataque: 4, dano: 4 }, energy: { ataque: 4, ignoraRD: 20 },
+};
+// Nomes diferentes que a versão V13 usava para a mesma chave.
+const CHAVE_CERTA = { defender: "defending", fortification: "ortification" };
+// Sem efeito próprio, já contam nos números da arma (dado de dano, margem e multiplicador de crítico).
+const NOS_NUMEROS_DA_ARMA = new Set(["adamant", "mithril", "massive", "keen"]);
+// Em armadura e escudo a Defesa, a penalidade e as resistências já contam; perícias, não.
+const FORA_DOS_NUMEROS_DA_ARMADURA = new Set(["macabre", "golden", "gems"]);
+const JA_INCLUIDO = "<p><em>Já incluído nos números deste item: este efeito não soma nada.</em></p>";
+const CHAVE_ANTIGA = /^(melhoria|encanto|materialEspecial)\d+$/;
 const VERSAO = { coreVersion: "14.369", systemId: "tormenta20", systemVersion: "1.6.7" };
 
 // Efeitos de uso que duram 1 dia pelo texto do item, sem que o nome do efeito diga isso.
@@ -25,6 +40,21 @@ const UM_DIA = { value: 1, units: "days", expiry: "roundStart", expired: false }
 const uuidMelhoria = m => `Compendium.world.item-upgrades.ActiveEffect.${m.id}`;
 const escapa = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const copia = v => structuredClone(v);
+
+const plano = s => String(s ?? "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+const textoDoEfeito = e => plano(e.description) || e.name;
+const semAcento = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+const tipoDeMelhoria = item => item.type === "arma" ? "weapon" : TIPO_DE_MELHORIA[item.system.tipo];
+
+/** Efeito oficial da chave. Defensor, Adamante e outros têm uma versão para cada tipo de item. */
+function oficialDe(sistema, chave, item) {
+  const versoes = sistema.melhorias?.[chave];
+  if (!versoes) throw new Error(`${item.name}: melhoria "${chave}" não existe no sistema`);
+  const tipo = tipoDeMelhoria(item);
+  if (chave === "invulnerable") return versoes.find(m => m.nome.includes(tipo === "shield" ? "Escudo" : "Armadura"));
+  return versoes.find(m => m.upgrade.itemType.includes(tipo)) ?? versoes[0];
+}
 
 /** Id estável, para que rodar a conversão de novo gere o mesmo arquivo. */
 function idDerivado(texto) {
@@ -61,10 +91,11 @@ function duraUmDia(item, efeito) {
 
 function efeitoDeMelhoria(item, antigo, chave, oficial) {
   // O item já traz a própria penalidade de armadura: fica só o que o efeito antigo somava.
-  const changes = chave === "reinforced" ? antigo.changes.map(mudanca) : copia(oficial.changes);
+  const changes = chave === "reinforced" && antigo.changes ? antigo.changes.map(mudanca) : copia(oficial.changes);
   return montar(antigo, {
     name: oficial.nome, img: oficial.img, description: oficial.description,
-    transfer: oficial.transfer, disabled: false, duration: SEM_DURACAO,
+    // Protetor, Guardião e outros vêm do sistema sem transferir: o bônus não chegaria à ficha.
+    transfer: oficial.transfer || (!oficial.onuse && changes.length > 0), disabled: oficial.disabled, duration: SEM_DURACAO,
     system: { changes, onuse: oficial.onuse, abilityUse: copia(oficial.abilityUse), upgrade: copia(oficial.upgrade), identifier: chave },
     _stats: { compendiumSource: uuidMelhoria(oficial) },
   });
@@ -168,22 +199,81 @@ function converteEfeito(item, e, { sistema, referidos, anota }) {
   });
 }
 
-/** Melhorias do item: itemType, campo material e efeitos oficiais no lugar das chaves antigas. */
-function converteMelhorias(item, anota) {
+/** Efeito feito à mão que representa a melhoria: "Veloz: um ataque extra", "Exploradora (defensora)". */
+function efeitoFeitoAMao(item, oficial) {
+  const raiz = semAcento(oficial.nome).replace(/ \(.*/, "").replace(/[ao]$/, "").replace(/[-]/g, "[- ]");
+  const re = new RegExp(`^(?:devot[^:]*: )?${raiz}[ao]?(?![a-z])|^[^:]*\\(${raiz}[ao]?\\)`);
+  const achados = (item.effects ?? []).filter(e => e.type === "base" && !e.system.upgrade.type && !e.system.status
+    && re.test(semAcento(textoDoEfeito(e))));
+  return achados.find(e => !e.system.onuse || e.system.abilityUse.automatic) ?? achados[0];
+}
+
+const resumo = changes => JSON.stringify(changes.map(c => [c.key, c.type, c.value]));
+
+/** O efeito feito à mão passa a ser o da melhoria, com as mudanças e o texto que já tinha. */
+function ligaAoOficial(e, chave, oficial) {
+  if (!plano(e.description)) e.description = `<p>${escapa(e.name)}</p>`;
+  e.name = oficial.nome;
+  e.system.identifier = chave;
+  e.system.upgrade = copia(oficial.upgrade);
+  e._stats.compendiumSource = uuidMelhoria(oficial);
+}
+
+/** Troca as chaves antigas (melhoria1, encanto1, materialEspecial1) pelas listas e efeitos do 1.6. */
+function instalaChaves(item, sistema, anota) {
+  const u = item.system.upgrades;
+  const chaves = [];
+  for (const k of Object.keys(u).filter(k => CHAVE_ANTIGA.test(k))) {
+    if (u[k]) chaves.push(CHAVE_CERTA[u[k]] ?? u[k]);
+    delete u[k];
+  }
+  const instaladas = new Set(item.effects.filter(e => e.system?.upgrade?.type).map(e => e.system.identifier));
+  const fila = [...new Set(chaves.flatMap(c => PRE_REQUISITO[c] ? [PRE_REQUISITO[c], c] : [c]))];
+  for (const chave of fila) {
+    if (instaladas.has(chave)) continue;
+    const oficial = oficialDe(sistema, chave, item);
+    // "Arremesso: ..." nos itens é uma ação própria deles, não o encanto.
+    const amao = chave === "throwable" ? null : efeitoFeitoAMao(item, oficial);
+    const soma = Object.fromEntries((amao?.system.changes ?? []).map(c => [c.key, c.value]));
+    const total = TOTAL_NO_EFEITO[chave];
+    const eTotal = !!amao && !!total && Object.entries(total).every(([k, v]) => soma[k] === v);
+    const igual = !!amao && amao.system.abilityUse.automatic === oficial.abilityUse.automatic && !textoDoEfeito(amao).includes("(")
+      && resumo(amao.system.changes) === resumo(oficial.changes);
+
+    if (amao && !eTotal && !igual) {
+      ligaAoOficial(amao, chave, oficial);
+      anota("Efeito do item ligado à melhoria ou encanto", oficial.nome);
+    } else {
+      const _id = amao?._id ?? idDerivado(`${item._id}.${chave}`);
+      const novo = efeitoDeMelhoria(item, {
+        _id, origin: `Item.${item._id}`, tint: "#ffffff", _stats: { duplicateSource: null, exportSource: null },
+        _key: `!items.effects!${item._id}.${_id}`,
+      }, chave, oficial);
+      const incluido = !amao && novo.system.changes.length > 0 && (item.type === "arma"
+        ? NOS_NUMEROS_DA_ARMA.has(chave) : item.type === "equipamento" && !FORA_DOS_NUMEROS_DA_ARMADURA.has(chave));
+      if (incluido) { novo.system.changes = []; novo.description += JA_INCLUIDO; }
+      if (amao) item.effects[item.effects.indexOf(amao)] = novo;
+      else item.effects.push(novo);
+      anota(incluido ? "Melhoria ou encanto já incluído nos números do item" : "Melhoria ou encanto com o efeito oficial", oficial.nome);
+    }
+    instaladas.add(chave);
+    u[oficial.upgrade.type].push(uuidMelhoria(oficial));
+  }
+}
+
+/** Melhorias do item: itemType, listas de melhorias e efeitos no lugar das chaves antigas. */
+function converteMelhorias(item, sistema, anota) {
   if (!["arma", "equipamento", "consumivel"].includes(item.type)) return;
   if (item.type !== "consumivel") item.system.upgrades ??= {};
   const u = item.system.upgrades;
-  if (!u || Array.isArray(u.improvement)) return;
-  if (typeof u.material === "string") { u.materialEspecial1 = u.material; u.material = []; }
-  const tipo = item.type === "arma" ? "weapon" : TIPO_DE_MELHORIA[item.system.tipo];
-  Object.assign(u, { itemType: tipo ? [tipo] : [], improvement: [], enchantment: [], curse: [], innovation: [] });
-  for (const e of item.effects ?? []) if (e.system?.upgrade?.type) {
-    const lista = u[e.system.upgrade.type];
-    lista.push(e._stats.compendiumSource);
-    for (let i = 1; i <= 4; i++) if (u[`melhoria${i}`] === e.system.identifier) u[`melhoria${i}`] = "";
+  if (!u) return;
+  if (!Array.isArray(u.improvement)) {
+    if (typeof u.material === "string") { u.materialEspecial1 = u.material; u.material = []; }
+    const tipo = tipoDeMelhoria(item);
+    Object.assign(u, { itemType: tipo ? [tipo] : [], improvement: [], material: [], enchantment: [], curse: [], innovation: [] });
+    for (const e of item.effects ?? []) if (e.system?.upgrade?.type) u[e.system.upgrade.type].push(e._stats.compendiumSource);
   }
-  for (const [k, v] of Object.entries(u)) if (/^(melhoria|encanto|materialEspecial)\d$/.test(k) && v)
-    anota("Melhoria ou encanto sem efeito próprio (chave antiga mantida)", v);
+  if (Object.keys(u).some(k => CHAVE_ANTIGA.test(k))) instalaChaves(item, sistema, anota);
 }
 
 /**
@@ -200,14 +290,13 @@ export function converteItem(item, sistema, anota = () => {}) {
   if (antigos.length) item.effects = item.effects.flatMap(e => {
     if (!eAntigo(e)) return [e];
     const chave = e.flags?.tormenta20?.upgrade;
-    const oficial = chave && sistema.melhorias[chave];
-    if (chave && !oficial) throw new Error(`${item.name}: melhoria "${chave}" não existe no sistema`);
+    const oficial = chave && oficialDe(sistema, chave, item);
     if (oficial) {
       const novos = [efeitoDeMelhoria(item, e, chave, oficial)];
       const base = PRE_REQUISITO[chave];
       if (base && !item.effects.some(x => x.flags?.tormenta20?.upgrade === base)) {
         const _id = idDerivado(`${item._id}.${base}`);
-        novos.unshift(efeitoDeMelhoria(item, { ...e, _id, _key: `!items.effects!${item._id}.${_id}` }, base, sistema.melhorias[base]));
+        novos.unshift(efeitoDeMelhoria(item, { ...e, _id, _key: `!items.effects!${item._id}.${_id}` }, base, oficialDe(sistema, base, item)));
       }
       anota("Melhoria convertida para o efeito oficial", oficial.nome);
       return novos;
@@ -217,6 +306,6 @@ export function converteItem(item, sistema, anota = () => {}) {
     if (!novo.origin && novo.system.changes.some(c => c.key === "efeito")) novo.origin = `Item.${item._id}`;
     return [novo];
   });
-  converteMelhorias(item, anota);
+  converteMelhorias(item, sistema, anota);
   return JSON.stringify(item) !== antes;
 }

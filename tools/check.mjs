@@ -180,6 +180,15 @@ for (const d of docs) {
   for (const e of (doc.effects ?? []).filter(eAntigo))
     erro("Efeito no formato do V13 (rode npm run converter-v14)", `${rel}: ${e.name}`);
 
+  // melhorias e encantos: só nas listas do 1.6, cada um com o seu efeito
+  const u = s.upgrades ?? {};
+  const antigas = Object.keys(u).filter(k => /^(melhoria|encanto|materialEspecial)\d+$/.test(k) && u[k]);
+  if (antigas.length) erro("Melhoria ou encanto no campo antigo (rode npm run converter-v14)", `${rel}: ${antigas.map(k => u[k]).join(", ")}`);
+  const naLista = ["improvement", "material", "enchantment", "curse", "innovation"].flatMap(k => Array.isArray(u[k]) ? u[k] : []);
+  const comEfeito = (doc.effects ?? []).filter(e => e.system?.upgrade?.type).map(e => e._stats?.compendiumSource);
+  if (naLista.length !== comEfeito.length || naLista.some(x => !comEfeito.includes(x)))
+    erro("Lista de melhorias diferente dos efeitos do item", `${rel}: ${naLista.length} na lista, ${comEfeito.length} com efeito`);
+
   // descrição
   if (!texto(s.description?.value ?? s.description).replace(/<[^>]*>|""/g, "").trim()) aviso("Descrição vazia", `${rel}`);
 

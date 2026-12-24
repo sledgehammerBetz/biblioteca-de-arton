@@ -286,10 +286,10 @@
     {
       "_id": "WvyknjQTsADZ1m9b",
       "type": "base",
-      "name": "Coroa de Chamas",
-      "img": "icons/weapons/axes/axe-double-engraved-blue.webp",
-      "description": "<p>Magnífica: +4 no ataque e no dano</p>",
-      "disabled": true,
+      "name": "Magnífica",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes perfeitos. Ela fornece +4 em testes de ataque e rolagens de dano. Pré-requisito: formidável.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -310,14 +310,14 @@
           {
             "key": "ataque",
             "type": "add",
-            "value": 4,
+            "value": 2,
             "phase": "initial",
             "priority": null
           },
           {
             "key": "dano",
             "type": "add",
-            "value": 4,
+            "value": 2,
             "phase": "initial",
             "priority": null
           }
@@ -339,30 +339,31 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "magnificent",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.0hFE9OZaqn6yQCEi"
       },
       "_key": "!items.effects!ghNZct6XHUqWBsiH.WvyknjQTsADZ1m9b"
     },
     {
       "_id": "94v1YlpvwdIhM6z5",
       "type": "base",
-      "name": "Coroa de Chamas",
-      "img": "icons/weapons/axes/axe-double-engraved-blue.webp",
-      "description": "<p>Flamejante: +1d6 de fogo</p>",
-      "disabled": true,
+      "name": "Flamejante",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma causa +1d6 de dano de fogo. Uma vez por rodada, quando ataca, você pode gastar 2 PM. Se fizer isso, em vez do ataque normal você dispara uma bola de fogo contra um alvo em alcance médio. O alvo sofre 6d6 pontos de dano. Um teste de Reflexos (CD For ou Des, à sua escolha) reduz à metade. Uma arma flamejante emana chamas como uma tocha.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -405,20 +406,21 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "flaming",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.Kun9NUwNMd4xkPju"
       },
       "_key": "!items.effects!ghNZct6XHUqWBsiH.94v1YlpvwdIhM6z5"
     },
@@ -539,6 +541,80 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!ghNZct6XHUqWBsiH.LdUDKtSEDR6MJ3cV"
+    },
+    {
+      "_id": "rdziGdh23onRCNHX",
+      "type": "base",
+      "name": "Formidável",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes precisos. Ela fornece +2 em testes de ataque e rolagens de dano.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.ghNZct6XHUqWBsiH",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "formidable",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV"
+      },
+      "_key": "!items.effects!ghNZct6XHUqWBsiH.rdziGdh23onRCNHX"
     }
   ],
   "system": {
@@ -652,15 +728,7 @@
     "tags": [],
     "chatGif": "",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "",
-      "melhoria3": "",
-      "melhoria4": "",
       "material": [],
-      "encanto1": "magnificent",
-      "encanto2": "flaming",
-      "encanto3": "",
-      "materialEspecial1": "",
       "itemType": [
         "weapon"
       ],
@@ -670,7 +738,11 @@
         "Compendium.world.item-upgrades.ActiveEffect.41EpzQQRSPKKhcEj",
         "Compendium.world.item-upgrades.ActiveEffect.APP7SGLU4dxHDNF1"
       ],
-      "enchantment": [],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV",
+        "Compendium.world.item-upgrades.ActiveEffect.0hFE9OZaqn6yQCEi",
+        "Compendium.world.item-upgrades.ActiveEffect.Kun9NUwNMd4xkPju"
+      ],
       "curse": [],
       "innovation": []
     },

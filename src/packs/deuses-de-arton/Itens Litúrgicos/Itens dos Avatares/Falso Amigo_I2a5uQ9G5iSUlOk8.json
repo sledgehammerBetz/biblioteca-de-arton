@@ -39,20 +39,16 @@
     },
     "alcance": "short",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "",
-      "melhoria3": "",
-      "melhoria4": "",
       "material": [],
-      "encanto1": "formidable",
-      "encanto2": "assassin",
-      "encanto3": "throwable",
-      "materialEspecial1": "",
       "itemType": [
         "weapon"
       ],
       "improvement": [],
-      "enchantment": [],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV",
+        "Compendium.world.item-upgrades.ActiveEffect.dilj4zcKjgo7fhU6",
+        "Compendium.world.item-upgrades.ActiveEffect.DeZtzzrabXAZZsCi"
+      ],
       "curse": [],
       "innovation": []
     },
@@ -142,10 +138,10 @@
     {
       "_id": "btdG2sJ1mkTpXZCk",
       "type": "base",
-      "name": "Falso Amigo",
-      "img": "modules/biblioteca-de-arton/assets/imgur/Cfo4eyz.png",
-      "description": "<p>Formidável: +2 no ataque e no dano</p>",
-      "disabled": true,
+      "name": "Formidável",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes precisos. Ela fornece +2 em testes de ataque e rolagens de dano.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -195,20 +191,21 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "formidable",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV"
       },
       "_key": "!items.effects!I2a5uQ9G5iSUlOk8.btdG2sJ1mkTpXZCk"
     },
@@ -271,6 +268,120 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!I2a5uQ9G5iSUlOk8.UDpPOBbd8ULzUhN9"
+    },
+    {
+      "_id": "9UBmHvPHiIH48SgP",
+      "type": "base",
+      "name": "Assassina",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma aumenta os dados de dano extra de um ataque furtivo para d8. Além disso, quando faz um Ataque Furtivo, você pode gastar 2 PM. Se fizer isso, pode rolar novamente quaisquer resultados 1 nesses dados de dano extra.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.I2a5uQ9G5iSUlOk8",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "assassin",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.dilj4zcKjgo7fhU6"
+      },
+      "_key": "!items.effects!I2a5uQ9G5iSUlOk8.9UBmHvPHiIH48SgP"
+    },
+    {
+      "_id": "c8qr3kMfoQrzor4C",
+      "type": "base",
+      "name": "Arremesso",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma pode ser arremessada em alcance curto. Caso já pudesse ser arremessada, seu alcance aumenta em uma categoria. Após o ataque, se estiver livre, a arma volta voando para você. Pegá-la é uma reação.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.I2a5uQ9G5iSUlOk8",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "throwable",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.DeZtzzrabXAZZsCi"
+      },
+      "_key": "!items.effects!I2a5uQ9G5iSUlOk8.c8qr3kMfoQrzor4C"
     }
   ],
   "folder": "nnTApGTs2VP0WO4r",

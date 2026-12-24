@@ -78,10 +78,10 @@
     {
       "_id": "ATzCv1lOSSYujIU3",
       "type": "base",
-      "name": "Glória de Mustaraf",
-      "img": "icons/weapons/swords/greatsword-crossguard-flanged-red.webp",
-      "description": "<p>Adamante: dano +1 passo</p>",
-      "disabled": true,
+      "name": "Adamante",
+      "img": "icons/commodities/metal/ingot-stamped-spiral.webp",
+      "description": "<p style=\"text-align:justify\">Encontrado apenas em meteoritos (e por isso também chamado de “ferro-meteórico”), o adamante é um metal escuro, fosco e mais denso que o aço.</p><p style=\"text-align:justify\">Arma. Aumenta o dano em um passo.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -124,30 +124,31 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "adamant",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "material",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.t6eDgWjvjsEG89NF"
       },
       "_key": "!items.effects!xtjpPnSmGI5F2fPi.ATzCv1lOSSYujIU3"
     },
     {
       "_id": "Q9ZGlLXKs0ddhzLJ",
       "type": "base",
-      "name": "Glória de Mustaraf",
-      "img": "icons/weapons/swords/greatsword-crossguard-flanged-red.webp",
-      "description": "<p>Maciça: multiplicador de crítico +1</p>",
-      "disabled": true,
+      "name": "Maciça",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">A arma é feita com material denso, fazendo com que seus golpes tenham impacto terrível. O multiplicador de crítico da arma aumenta em 1 ponto. Uma arma não pode ser maciça e precisa.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -190,30 +191,31 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "massive",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.APP7SGLU4dxHDNF1"
       },
       "_key": "!items.effects!xtjpPnSmGI5F2fPi.Q9ZGlLXKs0ddhzLJ"
     },
     {
       "_id": "4mehqTYEUXn3oecU",
       "type": "base",
-      "name": "Glória de Mustaraf",
-      "img": "icons/weapons/swords/greatsword-crossguard-flanged-red.webp",
-      "description": "<p>Atroz: +2 no dano</p>",
-      "disabled": true,
+      "name": "Atroz",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">A arma é um amontoado de pontas, ganchos e protuberâncias. É difícil empunhá-la sem se machucar, mas ela fornece +2 nas rolagens de dano. Pré-requisito: Cruel.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -231,6 +233,80 @@
       },
       "system": {
         "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "atrocious",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.OyFN0qEU2rNNknFc"
+      },
+      "_key": "!items.effects!xtjpPnSmGI5F2fPi.4mehqTYEUXn3oecU"
+    },
+    {
+      "_id": "eXWZdIDz2VPVz0ZW",
+      "type": "base",
+      "name": "Magnífica",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes perfeitos. Ela fornece +4 em testes de ataque e rolagens de dano. Pré-requisito: formidável.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.xtjpPnSmGI5F2fPi",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
           {
             "key": "dano",
             "type": "add",
@@ -256,100 +332,28 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "magnificent",
         "upgrade": {
-          "type": null,
-          "itemType": []
-        }
-      },
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "14.369",
-        "systemId": "tormenta20",
-        "systemVersion": "1.6.7",
-        "lastModifiedBy": null
-      },
-      "_key": "!items.effects!xtjpPnSmGI5F2fPi.4mehqTYEUXn3oecU"
-    },
-    {
-      "_id": "eXWZdIDz2VPVz0ZW",
-      "type": "base",
-      "name": "Glória de Mustaraf",
-      "img": "icons/weapons/swords/greatsword-crossguard-flanged-red.webp",
-      "description": "<p>Magnífica: +4 no ataque e no dano</p>",
-      "disabled": true,
-      "transfer": false,
-      "statuses": [],
-      "start": null,
-      "showIcon": 1,
-      "origin": "Item.xtjpPnSmGI5F2fPi",
-      "tint": "#ffffff",
-      "sort": 0,
-      "folder": null,
-      "flags": {},
-      "duration": {
-        "value": null,
-        "units": "seconds",
-        "expiry": null,
-        "expired": false
-      },
-      "system": {
-        "changes": [
-          {
-            "key": "ataque",
-            "type": "add",
-            "value": 4,
-            "phase": "initial",
-            "priority": null
-          },
-          {
-            "key": "dano",
-            "type": "add",
-            "value": 4,
-            "phase": "initial",
-            "priority": null
-          }
-        ],
-        "targets": [],
-        "status": null,
-        "onuse": true,
-        "abilityUse": {
-          "description": "",
-          "automatic": true,
-          "aumenta": false,
-          "custo": null,
-          "names": [],
-          "types": [
-            "self"
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
           ]
-        },
-        "aura": {
-          "isAura": false,
-          "range": 0
-        },
-        "identifier": "",
-        "upgrade": {
-          "type": null,
-          "itemType": []
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.0hFE9OZaqn6yQCEi"
       },
       "_key": "!items.effects!xtjpPnSmGI5F2fPi.eXWZdIDz2VPVz0ZW"
     },
     {
       "_id": "IvuIQBrHSzm6yikz",
       "type": "base",
-      "name": "Glória de Mustaraf",
+      "name": "Veloz",
       "img": "icons/weapons/swords/greatsword-crossguard-flanged-red.webp",
       "description": "<p>Veloz: um ataque extra (Ataque Extra, 1 vez por rodada; –1 PM se já tem a habilidade)</p>",
       "disabled": true,
@@ -387,14 +391,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "speed",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.G5iv0wtkVs4KQGWr",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -403,6 +409,147 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!xtjpPnSmGI5F2fPi.IvuIQBrHSzm6yikz"
+    },
+    {
+      "_id": "0DosrNhhd4GD2EXk",
+      "type": "base",
+      "name": "Cruel",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">Rebarbas, espinhos e até mesmo lâminas adicionais compõem uma arma cruel. Ela fornece +1 nas rolagens de dano.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.xtjpPnSmGI5F2fPi",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "cruel",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.VpOgZTojJuRsJWzj"
+      },
+      "_key": "!items.effects!xtjpPnSmGI5F2fPi.0DosrNhhd4GD2EXk"
+    },
+    {
+      "_id": "KGK9BFmlDQLYCc28",
+      "type": "base",
+      "name": "Formidável",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes precisos. Ela fornece +2 em testes de ataque e rolagens de dano.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.xtjpPnSmGI5F2fPi",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "formidable",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV"
+      },
+      "_key": "!items.effects!xtjpPnSmGI5F2fPi.KGK9BFmlDQLYCc28"
     }
   ],
   "folder": "cE3RVW99zdMjxvuw",
@@ -513,20 +660,22 @@
     "tags": [],
     "chatGif": "",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "",
-      "melhoria3": "",
-      "melhoria4": "",
-      "material": [],
-      "encanto1": "",
-      "encanto2": "",
-      "encanto3": "",
-      "materialEspecial1": "",
+      "material": [
+        "Compendium.world.item-upgrades.ActiveEffect.t6eDgWjvjsEG89NF"
+      ],
       "itemType": [
         "weapon"
       ],
-      "improvement": [],
-      "enchantment": [],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.APP7SGLU4dxHDNF1",
+        "Compendium.world.item-upgrades.ActiveEffect.VpOgZTojJuRsJWzj",
+        "Compendium.world.item-upgrades.ActiveEffect.OyFN0qEU2rNNknFc"
+      ],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV",
+        "Compendium.world.item-upgrades.ActiveEffect.0hFE9OZaqn6yQCEi",
+        "Compendium.world.item-upgrades.ActiveEffect.G5iv0wtkVs4KQGWr"
+      ],
       "curse": [],
       "innovation": []
     },

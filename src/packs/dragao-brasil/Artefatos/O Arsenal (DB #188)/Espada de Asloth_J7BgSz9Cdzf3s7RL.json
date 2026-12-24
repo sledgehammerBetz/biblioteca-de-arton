@@ -216,10 +216,10 @@
     {
       "_id": "Ag0qhvnfgAjQMdmb",
       "type": "base",
-      "name": "Espada de Asloth",
-      "img": "icons/weapons/swords/greatsword-crossguard-flanged-red.webp",
-      "description": "<p>Magnífica: +4 no ataque e no dano</p>",
-      "disabled": true,
+      "name": "Magnífica",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes perfeitos. Ela fornece +4 em testes de ataque e rolagens de dano. Pré-requisito: formidável.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -240,14 +240,14 @@
           {
             "key": "ataque",
             "type": "add",
-            "value": 4,
+            "value": 2,
             "phase": "initial",
             "priority": null
           },
           {
             "key": "dano",
             "type": "add",
-            "value": 4,
+            "value": 2,
             "phase": "initial",
             "priority": null
           }
@@ -269,27 +269,28 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "magnificent",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.0hFE9OZaqn6yQCEi"
       },
       "_key": "!items.effects!J7BgSz9Cdzf3s7RL.Ag0qhvnfgAjQMdmb"
     },
     {
       "_id": "WvqquTyBLf14QzbF",
       "type": "base",
-      "name": "Espada de Asloth",
+      "name": "Tumular",
       "img": "icons/weapons/swords/greatsword-crossguard-flanged-red.webp",
       "description": "<p>Tumular: +1d8 de trevas</p>",
       "disabled": true,
@@ -335,14 +336,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "sepulchral",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.489o5l2Fgn0GdsgR",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -421,7 +424,7 @@
     {
       "_id": "EqqjQcxFn4vUvJ0M",
       "type": "base",
-      "name": "Espada de Asloth",
+      "name": "Drenante",
       "img": "icons/weapons/swords/greatsword-crossguard-flanged-red.webp",
       "description": "<p>Drenante: em acerto crítico, alvo vivo fraco e você ganha 2d10 PV temporários</p>",
       "disabled": true,
@@ -467,14 +470,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "draining",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.eT7sW9XbdroUg44G",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -483,6 +488,80 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!J7BgSz9Cdzf3s7RL.EqqjQcxFn4vUvJ0M"
+    },
+    {
+      "_id": "C2y9L60BrMWFuEGa",
+      "type": "base",
+      "name": "Formidável",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes precisos. Ela fornece +2 em testes de ataque e rolagens de dano.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.J7BgSz9Cdzf3s7RL",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "formidable",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV"
+      },
+      "_key": "!items.effects!J7BgSz9Cdzf3s7RL.C2y9L60BrMWFuEGa"
     }
   ],
   "system": {
@@ -595,15 +674,7 @@
     "tags": [],
     "chatGif": "",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "",
-      "melhoria3": "",
-      "melhoria4": "",
       "material": [],
-      "encanto1": "magnificent",
-      "encanto2": "sepulchral",
-      "encanto3": "draining",
-      "materialEspecial1": "",
       "itemType": [
         "weapon"
       ],
@@ -612,7 +683,12 @@
         "Compendium.world.item-upgrades.ActiveEffect.eVBLxzCuFJW3GTis",
         "Compendium.world.item-upgrades.ActiveEffect.41EpzQQRSPKKhcEj"
       ],
-      "enchantment": [],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV",
+        "Compendium.world.item-upgrades.ActiveEffect.0hFE9OZaqn6yQCEi",
+        "Compendium.world.item-upgrades.ActiveEffect.489o5l2Fgn0GdsgR",
+        "Compendium.world.item-upgrades.ActiveEffect.eT7sW9XbdroUg44G"
+      ],
       "curse": [],
       "innovation": []
     },

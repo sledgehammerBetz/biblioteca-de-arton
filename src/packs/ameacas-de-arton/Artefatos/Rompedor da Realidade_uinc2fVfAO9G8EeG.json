@@ -286,7 +286,7 @@
     {
       "_id": "iIM4UxdwwsqVqAiJ",
       "type": "base",
-      "name": "Rompedor da Realidade",
+      "name": "Matéria Vermelha",
       "img": "icons/svg/upgrade.svg",
       "description": "<p>Matéria Vermelha: +1d6 (você perde 1 PV ao acertar; não vale contra lefou e lefeu)</p>",
       "disabled": true,
@@ -332,14 +332,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "red-matter",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "material",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.K7clFz6iSSE084XY",
         "duplicateSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
@@ -354,15 +356,15 @@
     {
       "_id": "d5arkrATy6UjUkxB",
       "type": "base",
-      "name": "Rompedor da Realidade",
-      "img": "icons/svg/upgrade.svg",
-      "description": "<p>Magnífica</p>",
-      "disabled": true,
+      "name": "Magnífica",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes perfeitos. Ela fornece +4 em testes de ataque e rolagens de dano. Pré-requisito: formidável.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
       "showIcon": 1,
-      "origin": "Compendium.world.ameacas-de-arton.Item.uinc2fVfAO9G8EeG",
+      "origin": "Item.uinc2fVfAO9G8EeG",
       "tint": "#ffffff",
       "sort": 0,
       "folder": null,
@@ -378,16 +380,16 @@
           {
             "key": "ataque",
             "type": "add",
-            "value": 4,
+            "value": 2,
             "phase": "initial",
-            "priority": 0
+            "priority": null
           },
           {
             "key": "dano",
             "type": "add",
-            "value": 4,
+            "value": 2,
             "phase": "initial",
-            "priority": 0
+            "priority": null
           }
         ],
         "targets": [],
@@ -407,22 +409,21 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "magnificent",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
+        "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "createdTime": 1747876036150,
-        "modifiedTime": 1747876063675,
-        "lastModifiedBy": "GQP2vhN0Okb2vXTH",
-        "exportSource": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.0hFE9OZaqn6yQCEi"
       },
       "_key": "!items.effects!uinc2fVfAO9G8EeG.d5arkrATy6UjUkxB"
     },
@@ -633,7 +634,7 @@
     {
       "_id": "d7EO7DWypoUrmgtR",
       "type": "base",
-      "name": "Rompedor da Realidade",
+      "name": "Anticriatura",
       "img": "icons/weapons/axes/axe-battle-eyes-red.webp",
       "description": "<p>Anticriatura (não lefeu): se acertar, +4d8 de dano (1 vez por rodada)</p>",
       "disabled": true,
@@ -679,14 +680,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "bane",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.0x4aCncEjOSEBShh",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -766,6 +769,80 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!uinc2fVfAO9G8EeG.xZhUa5qQp16hi8Ry"
+    },
+    {
+      "_id": "LjbIMR6qVCs18y3a",
+      "type": "base",
+      "name": "Formidável",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes precisos. Ela fornece +2 em testes de ataque e rolagens de dano.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.uinc2fVfAO9G8EeG",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "formidable",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV"
+      },
+      "_key": "!items.effects!uinc2fVfAO9G8EeG.LjbIMR6qVCs18y3a"
     }
   ],
   "folder": "TbjZ2HR8kLjADhJ5",
@@ -897,15 +974,9 @@
     "tags": [],
     "chatGif": "",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "",
-      "melhoria3": "",
-      "melhoria4": "",
-      "material": [],
-      "encanto1": "formidable",
-      "encanto2": "magnificent",
-      "encanto3": "",
-      "materialEspecial1": "red-matter",
+      "material": [
+        "Compendium.world.item-upgrades.ActiveEffect.K7clFz6iSSE084XY"
+      ],
       "itemType": [
         "weapon"
       ],
@@ -915,7 +986,11 @@
         "Compendium.world.item-upgrades.ActiveEffect.eVBLxzCuFJW3GTis",
         "Compendium.world.item-upgrades.ActiveEffect.41EpzQQRSPKKhcEj"
       ],
-      "enchantment": [],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV",
+        "Compendium.world.item-upgrades.ActiveEffect.0hFE9OZaqn6yQCEi",
+        "Compendium.world.item-upgrades.ActiveEffect.0x4aCncEjOSEBShh"
+      ],
       "curse": [],
       "innovation": []
     },
@@ -924,7 +999,7 @@
     "proficiencia": "marcial",
     "proposito": "corpo-a-corpo",
     "empunhadura": "duas",
-    "size": "normal",
+    "size": "gigante",
     "rolltags": [],
     "enableAutoUpgrades": true
   },

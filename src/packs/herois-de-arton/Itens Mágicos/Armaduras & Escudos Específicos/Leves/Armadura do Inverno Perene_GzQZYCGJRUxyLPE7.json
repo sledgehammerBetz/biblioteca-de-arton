@@ -34,20 +34,19 @@
       "special": ""
     },
     "upgrades": {
-      "melhoria1": "specialmaterial",
-      "melhoria2": "",
-      "melhoria3": "",
-      "melhoria4": "",
-      "material": [],
-      "encanto1": "defending",
-      "encanto2": "frost",
-      "encanto3": "",
-      "materialEspecial1": "everlasting-ice",
+      "material": [
+        "Compendium.world.item-upgrades.ActiveEffect.tdrbB9k7sDcQbhPr"
+      ],
       "itemType": [
         "armor"
       ],
-      "improvement": [],
-      "enchantment": [],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.v4q3ecS1ReJEH51E"
+      ],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.ZTGkHrKhLSMxJuAe",
+        "Compendium.world.item-upgrades.ActiveEffect.MrGEuOqLOp7ccSEY"
+      ],
       "curse": [],
       "innovation": []
     },
@@ -69,9 +68,9 @@
     {
       "_id": "R9wAST44N0uT8Wzq",
       "type": "base",
-      "name": "Defensora e Gélida: +2 na Defesa, redução de frio 10",
+      "name": "Defensor",
       "img": "icons/equipment/chest/breastplate-purple.webp",
-      "description": "",
+      "description": "<p>Defensora e Gélida: +2 na Defesa, redução de frio 10</p>",
       "disabled": false,
       "transfer": true,
       "statuses": [],
@@ -120,14 +119,17 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "defending",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "armor",
+            "shield"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.ZTGkHrKhLSMxJuAe",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -142,9 +144,9 @@
     {
       "_id": "xY4SR7JlFGk3E9zL",
       "type": "base",
-      "name": "Gelo eterno: redução de fogo 5",
+      "name": "Gelo Eterno",
       "img": "icons/equipment/chest/breastplate-purple.webp",
-      "description": "",
+      "description": "<p>Gelo eterno: redução de fogo 5</p>",
       "disabled": false,
       "transfer": true,
       "statuses": [],
@@ -186,14 +188,17 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "everlasting-ice",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "material",
+          "itemType": [
+            "armor",
+            "shield"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.tdrbB9k7sDcQbhPr",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -208,9 +213,9 @@
     {
       "_id": "jXwFhmycksJdhZaq",
       "type": "base",
-      "name": "Gélida (ação de movimento, 2 PM): 20 PV temporários",
+      "name": "Gélido",
       "img": "icons/equipment/chest/breastplate-purple.webp",
-      "description": "",
+      "description": "<p>Gélida (ação de movimento, 2 PM): 20 PV temporários</p>",
       "disabled": false,
       "transfer": false,
       "statuses": [],
@@ -252,14 +257,17 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "frost",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "armor",
+            "shield"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.MrGEuOqLOp7ccSEY",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -396,6 +404,66 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!GzQZYCGJRUxyLPE7.PORfLuOdhQAofELq"
+    },
+    {
+      "_id": "zBGDLDUaHqBut5xN",
+      "type": "base",
+      "name": "Material Especial",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">A arma, armadura, escudo ou item esotérico é feito de, ou banhado com, um material especial. Cada material fornece um benefício, cumulativo com outros benefícios de melhorias, mas possui um preço adicional que deve ser pago além do preço da melhoria. Veja a seção a seguir para a descrição dos materiais especiais. Fabricar um item de material especial é uma melhoria porque materiais especiais exigem um trabalho mais complexo do que materiais comuns.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.GzQZYCGJRUxyLPE7",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "specialmaterial",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon",
+            "armor",
+            "shield",
+            "esoteric"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.v4q3ecS1ReJEH51E"
+      },
+      "_key": "!items.effects!GzQZYCGJRUxyLPE7.zBGDLDUaHqBut5xN"
     }
   ],
   "sort": 300000,

@@ -74,10 +74,10 @@
     {
       "_id": "8qJjiz2VWRjbAU8H",
       "type": "base",
-      "name": "Exploradora",
-      "img": "modules/biblioteca-de-arton/assets/imgur/PWAyUmW.png",
-      "description": "<p>Magnífica: +4 no ataque e no dano</p>",
-      "disabled": true,
+      "name": "Magnífica",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes perfeitos. Ela fornece +4 em testes de ataque e rolagens de dano. Pré-requisito: formidável.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -98,14 +98,14 @@
           {
             "key": "ataque",
             "type": "add",
-            "value": 4,
+            "value": 2,
             "phase": "initial",
             "priority": null
           },
           {
             "key": "dano",
             "type": "add",
-            "value": 4,
+            "value": 2,
             "phase": "initial",
             "priority": null
           }
@@ -127,27 +127,28 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "magnificent",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.0hFE9OZaqn6yQCEi"
       },
       "_key": "!items.effects!1uEIfD8vAcSWdS8V.8qJjiz2VWRjbAU8H"
     },
     {
       "_id": "cSAIKouFXRA8u2IN",
       "type": "base",
-      "name": "Exploradora",
+      "name": "Veloz",
       "img": "modules/biblioteca-de-arton/assets/imgur/PWAyUmW.png",
       "description": "<p>Veloz: um ataque extra (Ataque Extra, 1 vez por rodada; –1 PM se já tem a habilidade)</p>",
       "disabled": true,
@@ -185,14 +186,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "speed",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.G5iv0wtkVs4KQGWr",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -205,9 +208,9 @@
     {
       "_id": "6ulLVFecDMaj5sBM",
       "type": "base",
-      "name": "Exploradora (defensora): +2 na Defesa",
+      "name": "Defensora",
       "img": "modules/biblioteca-de-arton/assets/imgur/PWAyUmW.png",
-      "description": "",
+      "description": "<p>Exploradora (defensora): +2 na Defesa</p>",
       "disabled": false,
       "transfer": true,
       "statuses": [],
@@ -249,14 +252,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "defending",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.Et3jF5pcRw2COWaN",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -265,6 +270,196 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!1uEIfD8vAcSWdS8V.6ulLVFecDMaj5sBM"
+    },
+    {
+      "_id": "cvH3nYDpPxFQtSxY",
+      "type": "base",
+      "name": "Ameaçadora",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p>A margem de ameaça da arma duplica. Por exemplo, uma espada longa ameaçadora tem margem de ameaça 17. Efeitos que duplicam a margem de ameaça são aplicados antes de quaisquer efeitos que a aumentem.</p><p><em>Já incluído nos números deste item: este efeito não soma nada.</em></p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.1uEIfD8vAcSWdS8V",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "keen",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.6hTWkrFyKhKcbZ9m"
+      },
+      "_key": "!items.effects!1uEIfD8vAcSWdS8V.cvH3nYDpPxFQtSxY"
+    },
+    {
+      "_id": "HbgDAXJvh55fGkN7",
+      "type": "base",
+      "name": "Lancinante",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma inflige ferimentos mortais. Quando faz um acerto crítico com a arma, você causa +10 pontos de dano ou, além de multiplicar os dados de dano, multiplica também quaisquer bônus numéricos, a sua escolha. Este efeito substitui o efeito de dilacerante. Pré-requisito: dilacerante.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.1uEIfD8vAcSWdS8V",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "lancinating",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.ezfahJOBQ7Ql4C4G"
+      },
+      "_key": "!items.effects!1uEIfD8vAcSWdS8V.HbgDAXJvh55fGkN7"
+    },
+    {
+      "_id": "BlD7rvHx0CdV8igp",
+      "type": "base",
+      "name": "Formidável",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes precisos. Ela fornece +2 em testes de ataque e rolagens de dano.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.1uEIfD8vAcSWdS8V",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "formidable",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV"
+      },
+      "_key": "!items.effects!1uEIfD8vAcSWdS8V.BlD7rvHx0CdV8igp"
     }
   ],
   "folder": "nnTApGTs2VP0WO4r",
@@ -376,22 +571,21 @@
     "tags": [],
     "chatGif": "",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "",
-      "melhoria3": "",
-      "melhoria4": "",
       "material": [],
-      "encanto1": "keen",
-      "encanto2": "defending",
-      "encanto3": "lancinating",
-      "materialEspecial1": "",
       "itemType": [
         "weapon"
       ],
       "improvement": [
         "Compendium.world.item-upgrades.ActiveEffect.9Ucy2STfp9OyvybD"
       ],
-      "enchantment": [],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.6hTWkrFyKhKcbZ9m",
+        "Compendium.world.item-upgrades.ActiveEffect.Et3jF5pcRw2COWaN",
+        "Compendium.world.item-upgrades.ActiveEffect.ezfahJOBQ7Ql4C4G",
+        "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV",
+        "Compendium.world.item-upgrades.ActiveEffect.0hFE9OZaqn6yQCEi",
+        "Compendium.world.item-upgrades.ActiveEffect.G5iv0wtkVs4KQGWr"
+      ],
       "curse": [],
       "innovation": []
     },

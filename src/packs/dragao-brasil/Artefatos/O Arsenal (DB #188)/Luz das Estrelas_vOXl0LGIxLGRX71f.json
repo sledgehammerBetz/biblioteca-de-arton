@@ -216,10 +216,10 @@
     {
       "_id": "iLUSLxud8tKcp4z2",
       "type": "base",
-      "name": "Luz das Estrelas",
-      "img": "icons/weapons/maces/mace-round-spiked-black.webp",
-      "description": "<p>Formidável: +2 no ataque e no dano</p>",
-      "disabled": true,
+      "name": "Formidável",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes precisos. Ela fornece +2 em testes de ataque e rolagens de dano.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -269,30 +269,31 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "formidable",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV"
       },
       "_key": "!items.effects!vOXl0LGIxLGRX71f.iLUSLxud8tKcp4z2"
     },
     {
       "_id": "rnTH0LAKKVpHqdJf",
       "type": "base",
-      "name": "Luz das Estrelas",
-      "img": "icons/weapons/maces/mace-round-spiked-black.webp",
-      "description": "<p>Energética: +4 no ataque, ignora RD 20, dano de essência</p>",
-      "disabled": true,
+      "name": "Energética",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma tem sua parte perigosa (a lâmina de uma espada, a ponta de uma lança...) transformada em magia pura. Ela fornece +4 em testes de ataque, ignora 20 pontos de redução de dano, converte todo o dano causado para essência e emana luz como uma tocha. Pré-requisito: formidável.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -313,7 +314,7 @@
           {
             "key": "ataque",
             "type": "add",
-            "value": 4,
+            "value": 2,
             "phase": "initial",
             "priority": null
           },
@@ -349,20 +350,21 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "energy",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.Pbf7wGI4ugC69p7u"
       },
       "_key": "!items.effects!vOXl0LGIxLGRX71f.rnTH0LAKKVpHqdJf"
     }
@@ -472,15 +474,7 @@
     "tags": [],
     "chatGif": "",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "",
-      "melhoria3": "",
-      "melhoria4": "",
       "material": [],
-      "encanto1": "formidable",
-      "encanto2": "energy",
-      "encanto3": "",
-      "materialEspecial1": "",
       "itemType": [
         "weapon"
       ],
@@ -489,7 +483,10 @@
         "Compendium.world.item-upgrades.ActiveEffect.eVBLxzCuFJW3GTis",
         "Compendium.world.item-upgrades.ActiveEffect.41EpzQQRSPKKhcEj"
       ],
-      "enchantment": [],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV",
+        "Compendium.world.item-upgrades.ActiveEffect.Pbf7wGI4ugC69p7u"
+      ],
       "curse": [],
       "innovation": []
     },

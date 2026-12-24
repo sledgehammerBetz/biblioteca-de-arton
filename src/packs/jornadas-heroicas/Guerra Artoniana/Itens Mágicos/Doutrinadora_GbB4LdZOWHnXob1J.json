@@ -66,20 +66,21 @@
     "proposito": "corpo-a-corpo-arremesso",
     "empunhadura": "uma",
     "upgrades": {
-      "melhoria1": "pungent",
-      "melhoria2": "massive",
-      "melhoria3": "",
-      "melhoria4": "",
-      "material": [],
-      "encanto1": "formidable",
-      "encanto2": "throwable",
-      "encanto3": "",
-      "materialEspecial1": "adamant",
+      "material": [
+        "Compendium.world.item-upgrades.ActiveEffect.t6eDgWjvjsEG89NF"
+      ],
       "itemType": [
         "weapon"
       ],
-      "improvement": [],
-      "enchantment": [],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.eVBLxzCuFJW3GTis",
+        "Compendium.world.item-upgrades.ActiveEffect.41EpzQQRSPKKhcEj",
+        "Compendium.world.item-upgrades.ActiveEffect.APP7SGLU4dxHDNF1"
+      ],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV",
+        "Compendium.world.item-upgrades.ActiveEffect.DeZtzzrabXAZZsCi"
+      ],
       "curse": [],
       "innovation": []
     },
@@ -125,10 +126,10 @@
     {
       "_id": "zOuKHEIFkIyMgBGP",
       "type": "base",
-      "name": "Doutrinadora",
-      "img": "icons/weapons/swords/greatsword-crossguard-blue.webp",
-      "description": "<p>Pungente: +2 no ataque</p>",
-      "disabled": true,
+      "name": "Pungente",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p>Temperada diversas vezes para adquirir o fio ou o equilíbrio perfeito, a arma fornece +2 nos testes de ataque. Pré-requisito: Certeira.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -149,7 +150,7 @@
           {
             "key": "ataque",
             "type": "add",
-            "value": 2,
+            "value": 1,
             "phase": "initial",
             "priority": null
           }
@@ -171,30 +172,31 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "pungent",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.41EpzQQRSPKKhcEj"
       },
       "_key": "!items.effects!GbB4LdZOWHnXob1J.zOuKHEIFkIyMgBGP"
     },
     {
       "_id": "igFhvsTsG64eT2WS",
       "type": "base",
-      "name": "Doutrinadora",
-      "img": "icons/weapons/swords/greatsword-crossguard-blue.webp",
-      "description": "<p>Formidável: +2 no ataque e no dano</p>",
-      "disabled": true,
+      "name": "Formidável",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes precisos. Ela fornece +2 em testes de ataque e rolagens de dano.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -244,22 +246,265 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "formidable",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV"
       },
       "_key": "!items.effects!GbB4LdZOWHnXob1J.igFhvsTsG64eT2WS"
+    },
+    {
+      "_id": "F9YRbWVDaLbASCB0",
+      "type": "base",
+      "name": "Certeira",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">Fabricada para ser mais precisa e balanceada, a arma fornece +1 nos testes de ataque.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.GbB4LdZOWHnXob1J",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "accurate",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.eVBLxzCuFJW3GTis"
+      },
+      "_key": "!items.effects!GbB4LdZOWHnXob1J.F9YRbWVDaLbASCB0"
+    },
+    {
+      "_id": "NpLI8G6F9fieO9ti",
+      "type": "base",
+      "name": "Maciça",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">A arma é feita com material denso, fazendo com que seus golpes tenham impacto terrível. O multiplicador de crítico da arma aumenta em 1 ponto. Uma arma não pode ser maciça e precisa.</p><p><em>Já incluído nos números deste item: este efeito não soma nada.</em></p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.GbB4LdZOWHnXob1J",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "massive",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.APP7SGLU4dxHDNF1"
+      },
+      "_key": "!items.effects!GbB4LdZOWHnXob1J.NpLI8G6F9fieO9ti"
+    },
+    {
+      "_id": "VyR3v0momWm8Zv8G",
+      "type": "base",
+      "name": "Arremesso",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma pode ser arremessada em alcance curto. Caso já pudesse ser arremessada, seu alcance aumenta em uma categoria. Após o ataque, se estiver livre, a arma volta voando para você. Pegá-la é uma reação.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.GbB4LdZOWHnXob1J",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "throwable",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.DeZtzzrabXAZZsCi"
+      },
+      "_key": "!items.effects!GbB4LdZOWHnXob1J.VyR3v0momWm8Zv8G"
+    },
+    {
+      "_id": "lJ4pybuQquSpx4fB",
+      "type": "base",
+      "name": "Adamante",
+      "img": "icons/commodities/metal/ingot-stamped-spiral.webp",
+      "description": "<p style=\"text-align:justify\">Encontrado apenas em meteoritos (e por isso também chamado de “ferro-meteórico”), o adamante é um metal escuro, fosco e mais denso que o aço.</p><p style=\"text-align:justify\">Arma. Aumenta o dano em um passo.</p><p><em>Já incluído nos números deste item: este efeito não soma nada.</em></p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.GbB4LdZOWHnXob1J",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "adamant",
+        "upgrade": {
+          "type": "material",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.t6eDgWjvjsEG89NF"
+      },
+      "_key": "!items.effects!GbB4LdZOWHnXob1J.lJ4pybuQquSpx4fB"
     }
   ],
   "folder": "C3amYY0pidPSBoyD",

@@ -41,20 +41,18 @@
     },
     "alcance": "medium",
     "upgrades": {
-      "melhoria1": "precise",
-      "melhoria2": "",
-      "melhoria3": "",
-      "melhoria4": "",
       "material": [],
-      "encanto1": "throwable",
-      "encanto2": "lacerating",
-      "encanto3": "flaming",
-      "materialEspecial1": "",
       "itemType": [
         "weapon"
       ],
-      "improvement": [],
-      "enchantment": [],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.9Ucy2STfp9OyvybD"
+      ],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.DeZtzzrabXAZZsCi",
+        "Compendium.world.item-upgrades.ActiveEffect.LCHxalHyCOmvIVhs",
+        "Compendium.world.item-upgrades.ActiveEffect.Kun9NUwNMd4xkPju"
+      ],
       "curse": [],
       "innovation": []
     },
@@ -199,10 +197,10 @@
     {
       "_id": "qX8fDODfn88bc11n",
       "type": "base",
-      "name": "Kailash",
-      "img": "icons/weapons/thrown/bolas-steel.webp",
-      "description": "<p>Flamejante: +1d6 de dano de fogo</p>",
-      "disabled": true,
+      "name": "Flamejante",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma causa +1d6 de dano de fogo. Uma vez por rodada, quando ataca, você pode gastar 2 PM. Se fizer isso, em vez do ataque normal você dispara uma bola de fogo contra um alvo em alcance médio. O alvo sofre 6d6 pontos de dano. Um teste de Reflexos (CD For ou Des, à sua escolha) reduz à metade. Uma arma flamejante emana chamas como uma tocha.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -245,20 +243,21 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "flaming",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.Kun9NUwNMd4xkPju"
       },
       "_key": "!items.effects!XxIlIjYHqEQGc84m.qX8fDODfn88bc11n"
     },
@@ -338,7 +337,7 @@
     {
       "_id": "wp9u7frVhkM8YcM3",
       "type": "base",
-      "name": "Kailash",
+      "name": "Dilacerante",
       "img": "icons/weapons/thrown/bolas-steel.webp",
       "description": "<p>Dilacerante: +10 de dano em acerto crítico</p>",
       "disabled": true,
@@ -384,14 +383,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "lacerating",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.LCHxalHyCOmvIVhs",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -911,6 +912,122 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!XxIlIjYHqEQGc84m.UoP8CDHBTSPdWbaK"
+    },
+    {
+      "_id": "e3G2uON6dKu6D6kW",
+      "type": "base",
+      "name": "Precisa",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">Cuidado especial foi tomado ao temperar o aço desta arma, para que seu fio se mantenha sempre como uma navalha. A margem de ameaça aumenta em 1 ponto. Uma arma não pode ser precisa e maciça.</p><p><em>Já incluído nos números deste item: este efeito não soma nada.</em></p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.XxIlIjYHqEQGc84m",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "precise",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.9Ucy2STfp9OyvybD"
+      },
+      "_key": "!items.effects!XxIlIjYHqEQGc84m.e3G2uON6dKu6D6kW"
+    },
+    {
+      "_id": "iNzkQ40E1zoEmaD1",
+      "type": "base",
+      "name": "Arremesso",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma pode ser arremessada em alcance curto. Caso já pudesse ser arremessada, seu alcance aumenta em uma categoria. Após o ataque, se estiver livre, a arma volta voando para você. Pegá-la é uma reação.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.XxIlIjYHqEQGc84m",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "throwable",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.DeZtzzrabXAZZsCi"
+      },
+      "_key": "!items.effects!XxIlIjYHqEQGc84m.iNzkQ40E1zoEmaD1"
     }
   ],
   "sort": 0,

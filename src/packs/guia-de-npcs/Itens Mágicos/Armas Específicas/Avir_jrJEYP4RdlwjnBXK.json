@@ -6,9 +6,9 @@
     {
       "_id": "i0FvfKZXfQbHWi1p",
       "type": "base",
-      "name": "Macabro: +2 em Intimidação e –2 em Diplomacia",
-      "img": "icons/weapons/swords/greatsword-crossguard-blue.webp",
-      "description": "",
+      "name": "Macabro",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">O item é pintado com sangue seco, esculpido na forma de uma caveira ou decorado com pedaços de orelhas, dedos e olhos. Essa aparência assustadora fornece +2 em Intimidação, mas impõe uma penalidade de –2 em Diplomacia.</p>",
       "disabled": false,
       "transfer": true,
       "statuses": [],
@@ -57,27 +57,34 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "macabre",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "improvement",
+          "itemType": [
+            "weapon",
+            "armor",
+            "shield",
+            "esoteric",
+            "tool",
+            "clothing",
+            "accessory"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.RYURUDPY4hEcS8cT"
       },
       "_key": "!items.effects!jrJEYP4RdlwjnBXK.i0FvfKZXfQbHWi1p"
     },
     {
       "_id": "qIwPPHn371g2wWaJ",
       "type": "base",
-      "name": "Avir",
+      "name": "Tumular",
       "img": "icons/weapons/swords/greatsword-crossguard-blue.webp",
       "description": "<p>Tumular: mais 1d8 de trevas, mas você perde 1d8 PV (uma vez por rodada)</p>",
       "disabled": true,
@@ -123,14 +130,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "sepulchral",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.489o5l2Fgn0GdsgR",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -271,6 +280,139 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!jrJEYP4RdlwjnBXK.ENSKoIyNSR9Dqajq"
+    },
+    {
+      "_id": "UrxvzjuTmgX95yFN",
+      "type": "base",
+      "name": "Maciça",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">A arma é feita com material denso, fazendo com que seus golpes tenham impacto terrível. O multiplicador de crítico da arma aumenta em 1 ponto. Uma arma não pode ser maciça e precisa.</p><p><em>Já incluído nos números deste item: este efeito não soma nada.</em></p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.jrJEYP4RdlwjnBXK",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "massive",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.APP7SGLU4dxHDNF1"
+      },
+      "_key": "!items.effects!jrJEYP4RdlwjnBXK.UrxvzjuTmgX95yFN"
+    },
+    {
+      "_id": "t3IRYbkDI0v3U37a",
+      "type": "base",
+      "name": "Formidável",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes precisos. Ela fornece +2 em testes de ataque e rolagens de dano.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.jrJEYP4RdlwjnBXK",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "formidable",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV"
+      },
+      "_key": "!items.effects!jrJEYP4RdlwjnBXK.t3IRYbkDI0v3U37a"
     }
   ],
   "folder": "YL2BaaPtSMYFsyWL",
@@ -315,7 +457,7 @@
             ""
           ],
           [
-            "2",
+            "0",
             "",
             ""
           ]
@@ -329,7 +471,7 @@
         "type": "dano",
         "parts": [
           [
-            "3d6+2",
+            "3d6",
             "corte",
             ""
           ],
@@ -389,20 +531,18 @@
     "tags": [],
     "chatGif": "",
     "upgrades": {
-      "melhoria1": "macabre",
-      "melhoria2": "massive",
-      "melhoria3": "",
-      "melhoria4": "",
       "material": [],
-      "encanto1": "formidable",
-      "encanto2": "sepulchral",
-      "encanto3": "",
-      "materialEspecial1": "",
       "itemType": [
         "weapon"
       ],
-      "improvement": [],
-      "enchantment": [],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.RYURUDPY4hEcS8cT",
+        "Compendium.world.item-upgrades.ActiveEffect.APP7SGLU4dxHDNF1"
+      ],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV",
+        "Compendium.world.item-upgrades.ActiveEffect.489o5l2Fgn0GdsgR"
+      ],
       "curse": [],
       "innovation": []
     },

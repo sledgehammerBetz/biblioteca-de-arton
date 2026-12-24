@@ -79,20 +79,22 @@
     "proposito": "corpo-a-corpo",
     "empunhadura": "uma",
     "upgrades": {
-      "melhoria1": "pungent",
-      "melhoria2": "massive",
-      "melhoria3": "",
-      "melhoria4": "",
-      "material": [],
-      "encanto1": "draining",
-      "encanto2": "bloodthirsty",
-      "encanto3": "sepulchral",
-      "materialEspecial1": "mithril",
+      "material": [
+        "Compendium.world.item-upgrades.ActiveEffect.7apVrQDXAOmTvcQW"
+      ],
       "itemType": [
         "weapon"
       ],
-      "improvement": [],
-      "enchantment": [],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.eVBLxzCuFJW3GTis",
+        "Compendium.world.item-upgrades.ActiveEffect.41EpzQQRSPKKhcEj",
+        "Compendium.world.item-upgrades.ActiveEffect.APP7SGLU4dxHDNF1"
+      ],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.eT7sW9XbdroUg44G",
+        "Compendium.world.item-upgrades.ActiveEffect.ZREPdY1vs99w4sZ8",
+        "Compendium.world.item-upgrades.ActiveEffect.489o5l2Fgn0GdsgR"
+      ],
       "curse": [],
       "innovation": []
     },
@@ -138,10 +140,10 @@
     {
       "_id": "ZKyzBkHfEuGiajDL",
       "type": "base",
-      "name": "Lâmina de Sangue",
-      "img": "icons/weapons/swords/sword-guard-red.webp",
-      "description": "<p>Pungente: +2 no ataque</p>",
-      "disabled": true,
+      "name": "Pungente",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p>Temperada diversas vezes para adquirir o fio ou o equilíbrio perfeito, a arma fornece +2 nos testes de ataque. Pré-requisito: Certeira.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -162,7 +164,7 @@
           {
             "key": "ataque",
             "type": "add",
-            "value": 2,
+            "value": 1,
             "phase": "initial",
             "priority": null
           }
@@ -184,27 +186,28 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "pungent",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.41EpzQQRSPKKhcEj"
       },
       "_key": "!items.effects!2AMgfbaam4aI2Wwx.ZKyzBkHfEuGiajDL"
     },
     {
       "_id": "duPjchwLBgtxDRlb",
       "type": "base",
-      "name": "Lâmina de Sangue",
+      "name": "Sanguinária",
       "img": "icons/weapons/swords/sword-guard-red.webp",
       "description": "<p>Sanguinária: alvo vivo fica sangrando (cumulativo)</p>",
       "disabled": true,
@@ -250,14 +253,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "bloodthirsty",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.ZREPdY1vs99w4sZ8",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -270,7 +275,7 @@
     {
       "_id": "q0hh6aFI9OHgknsq",
       "type": "base",
-      "name": "Lâmina de Sangue",
+      "name": "Tumular",
       "img": "icons/weapons/swords/sword-guard-red.webp",
       "description": "<p>Tumular: +1d8 de trevas</p>",
       "disabled": true,
@@ -316,14 +321,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "sepulchral",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.489o5l2Fgn0GdsgR",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -540,6 +547,248 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!2AMgfbaam4aI2Wwx.JK6AXf9joJKxF54W"
+    },
+    {
+      "_id": "uYuKRXzSpyulNRpf",
+      "type": "base",
+      "name": "Certeira",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">Fabricada para ser mais precisa e balanceada, a arma fornece +1 nos testes de ataque.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.2AMgfbaam4aI2Wwx",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "accurate",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.eVBLxzCuFJW3GTis"
+      },
+      "_key": "!items.effects!2AMgfbaam4aI2Wwx.uYuKRXzSpyulNRpf"
+    },
+    {
+      "_id": "GLlONWZe01Cj0HSO",
+      "type": "base",
+      "name": "Maciça",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">A arma é feita com material denso, fazendo com que seus golpes tenham impacto terrível. O multiplicador de crítico da arma aumenta em 1 ponto. Uma arma não pode ser maciça e precisa.</p><p><em>Já incluído nos números deste item: este efeito não soma nada.</em></p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.2AMgfbaam4aI2Wwx",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "massive",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.APP7SGLU4dxHDNF1"
+      },
+      "_key": "!items.effects!2AMgfbaam4aI2Wwx.GLlONWZe01Cj0HSO"
+    },
+    {
+      "_id": "7phwnRk85WIzdsDF",
+      "type": "base",
+      "name": "Drenante",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">Quando você faz um acerto crítico em uma criatura viva, a criatura fica fraca e você ganha 2d10 pontos de vida temporários. Uma arma drenante emite um brilho púrpura.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.2AMgfbaam4aI2Wwx",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "draining",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.eT7sW9XbdroUg44G"
+      },
+      "_key": "!items.effects!2AMgfbaam4aI2Wwx.7phwnRk85WIzdsDF"
+    },
+    {
+      "_id": "tYaynBWC7277GMFv",
+      "type": "base",
+      "name": "Mitral",
+      "img": "icons/commodities/metal/ingot-stamped-spiral.webp",
+      "description": "<p style=\"text-align:justify\">Metal raro e valioso, o mitral é prateado, brilhante e mais leve que aço. Itens de mitral ocupam –1 espaço (mínimo 1).</p><p style=\"text-align:justify\">Arma. Aumenta sua margem de ameaça em 1. Por exemplo, uma espada longa de mitral tem margem de ameaça 18-20.</p><p><em>Já incluído nos números deste item: este efeito não soma nada.</em></p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.2AMgfbaam4aI2Wwx",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "mithril",
+        "upgrade": {
+          "type": "material",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.7apVrQDXAOmTvcQW"
+      },
+      "_key": "!items.effects!2AMgfbaam4aI2Wwx.tYaynBWC7277GMFv"
     }
   ],
   "folder": "C3amYY0pidPSBoyD",

@@ -22,20 +22,18 @@
       "maxAtr": 0
     },
     "upgrades": {
-      "melhoria1": "reinforced",
-      "melhoria2": "sealed",
-      "melhoria3": "",
-      "melhoria4": "",
       "material": [],
-      "encanto1": "defender",
-      "encanto2": "invulnerable",
-      "encanto3": "",
-      "materialEspecial1": "",
       "itemType": [
         "armor"
       ],
-      "improvement": [],
-      "enchantment": [],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.kQ1HqPTawycbm25q",
+        "Compendium.world.item-upgrades.ActiveEffect.mYcKdul62VpjASLX"
+      ],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.ZTGkHrKhLSMxJuAe",
+        "Compendium.world.item-upgrades.ActiveEffect.9qtyaxELLc4xqkMk"
+      ],
       "curse": [],
       "innovation": []
     },
@@ -47,9 +45,9 @@
     {
       "_id": "2423JraKRfSCCq3C",
       "type": "base",
-      "name": "Selada (+1 em resistência) e invulnerável (RD 5)",
+      "name": "Selada",
       "img": "systems/tormenta20/icons/itens/gerais/veleiro.webp",
-      "description": "",
+      "description": "<p>Selada (+1 em resistência) e invulnerável (RD 5)</p>",
       "disabled": false,
       "transfer": true,
       "statuses": [],
@@ -98,14 +96,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "sealed",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "improvement",
+          "itemType": [
+            "armor"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.mYcKdul62VpjASLX",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -114,6 +114,180 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!hmiSBAiBDQKRf2rG.2423JraKRfSCCq3C"
+    },
+    {
+      "_id": "vrVdITz8QvgEZD99",
+      "type": "base",
+      "name": "Reforçada",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">Se for uma armadura, o item possui uma camada adicional de tecido, malha mais densa ou placas mais grossas. Se for um escudo, possui uma chapa mais espessa. O bônus na Defesa e a penalidade de armadura do item aumentam em 1. Um item não pode ser reforçado e delicado.</p><p><em>Já incluído nos números deste item: este efeito não soma nada.</em></p>",
+      "disabled": false,
+      "transfer": true,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.hmiSBAiBDQKRf2rG",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "reinforced",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "armor",
+            "shield"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.kQ1HqPTawycbm25q"
+      },
+      "_key": "!items.effects!hmiSBAiBDQKRf2rG.vrVdITz8QvgEZD99"
+    },
+    {
+      "_id": "u2IRECKYfGZjkghM",
+      "type": "base",
+      "name": "Defensor",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">O item é encantado para desviar golpes. O bônus na Defesa do item aumenta em +2.</p><p><em>Já incluído nos números deste item: este efeito não soma nada.</em></p>",
+      "disabled": false,
+      "transfer": true,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.hmiSBAiBDQKRf2rG",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "defending",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "armor",
+            "shield"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.ZTGkHrKhLSMxJuAe"
+      },
+      "_key": "!items.effects!hmiSBAiBDQKRf2rG.u2IRECKYfGZjkghM"
+    },
+    {
+      "_id": "3lkJTxrpfRolBGfR",
+      "type": "base",
+      "name": "Invulnerável (Armadura)",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">Você recebe redução de dano 2 (para escudos) ou 5 (para armaduras).</p><p><em>Já incluído nos números deste item: este efeito não soma nada.</em></p>",
+      "disabled": false,
+      "transfer": true,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.hmiSBAiBDQKRf2rG",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "invulnerable",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "armor",
+            "shield"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.9qtyaxELLc4xqkMk"
+      },
+      "_key": "!items.effects!hmiSBAiBDQKRf2rG.3lkJTxrpfRolBGfR"
     }
   ],
   "folder": "C3amYY0pidPSBoyD",

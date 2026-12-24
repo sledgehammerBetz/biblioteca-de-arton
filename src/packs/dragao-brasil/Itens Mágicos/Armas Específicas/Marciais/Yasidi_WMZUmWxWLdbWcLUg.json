@@ -7,10 +7,10 @@
     {
       "_id": "svqb5jIfAuPjNev7",
       "type": "base",
-      "name": "Yasidi",
-      "img": "icons/weapons/swords/sword-hilt-steel-green.webp",
-      "description": "<p>Formidável: +2 no ataque e no dano</p>",
-      "disabled": true,
+      "name": "Formidável",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes precisos. Ela fornece +2 em testes de ataque e rolagens de dano.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -60,27 +60,28 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "formidable",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV"
       },
       "_key": "!items.effects!WMZUmWxWLdbWcLUg.svqb5jIfAuPjNev7"
     },
     {
       "_id": "HmsOMMw688SwW4k1",
       "type": "base",
-      "name": "Yasidi",
+      "name": "Corrosiva",
       "img": "icons/weapons/swords/sword-hilt-steel-green.webp",
       "description": "<p>Corrosiva: +1d6 de ácido</p>",
       "disabled": true,
@@ -126,14 +127,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "corrosive",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.45BfMaNp8jjc2fN6",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -204,10 +207,10 @@
     {
       "_id": "CwCV00pDQJx3QoHg",
       "type": "base",
-      "name": "Yasidi",
-      "img": "icons/weapons/swords/sword-hilt-steel-green.webp",
-      "description": "<p>Energética: +4 no ataque, ignora RD 20, dano de essência</p>",
-      "disabled": true,
+      "name": "Energética",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma tem sua parte perigosa (a lâmina de uma espada, a ponta de uma lança...) transformada em magia pura. Ela fornece +4 em testes de ataque, ignora 20 pontos de redução de dano, converte todo o dano causado para essência e emana luz como uma tocha. Pré-requisito: formidável.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -228,7 +231,7 @@
           {
             "key": "ataque",
             "type": "add",
-            "value": 4,
+            "value": 2,
             "phase": "initial",
             "priority": null
           },
@@ -264,20 +267,21 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "energy",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.Pbf7wGI4ugC69p7u"
       },
       "_key": "!items.effects!WMZUmWxWLdbWcLUg.CwCV00pDQJx3QoHg"
     }
@@ -395,20 +399,16 @@
     "tags": [],
     "chatGif": "",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "",
-      "melhoria3": "",
-      "melhoria4": "",
       "material": [],
-      "encanto1": "",
-      "encanto2": "",
-      "encanto3": "",
-      "materialEspecial1": "",
       "itemType": [
         "weapon"
       ],
       "improvement": [],
-      "enchantment": [],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.45BfMaNp8jjc2fN6",
+        "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV",
+        "Compendium.world.item-upgrades.ActiveEffect.Pbf7wGI4ugC69p7u"
+      ],
       "curse": [],
       "innovation": []
     },

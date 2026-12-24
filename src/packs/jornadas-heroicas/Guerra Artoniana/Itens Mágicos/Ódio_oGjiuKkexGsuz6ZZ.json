@@ -66,20 +66,22 @@
     "proposito": "corpo-a-corpo",
     "empunhadura": "uma",
     "upgrades": {
-      "melhoria1": "atrocious",
-      "melhoria2": "massive",
-      "melhoria3": "",
-      "melhoria4": "",
-      "material": [],
-      "encanto1": "unholy",
-      "encanto2": "bloodthirsty",
-      "encanto3": "sepulchral",
-      "materialEspecial1": "adamant",
+      "material": [
+        "Compendium.world.item-upgrades.ActiveEffect.t6eDgWjvjsEG89NF"
+      ],
       "itemType": [
         "weapon"
       ],
-      "improvement": [],
-      "enchantment": [],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.VpOgZTojJuRsJWzj",
+        "Compendium.world.item-upgrades.ActiveEffect.OyFN0qEU2rNNknFc",
+        "Compendium.world.item-upgrades.ActiveEffect.APP7SGLU4dxHDNF1"
+      ],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.oG5R5vnn2tL5llef",
+        "Compendium.world.item-upgrades.ActiveEffect.ZREPdY1vs99w4sZ8",
+        "Compendium.world.item-upgrades.ActiveEffect.489o5l2Fgn0GdsgR"
+      ],
       "curse": [],
       "innovation": []
     },
@@ -125,10 +127,10 @@
     {
       "_id": "xj5Kmu7d1blZUawL",
       "type": "base",
-      "name": "Ódio",
-      "img": "icons/weapons/axes/axe-battle-black.webp",
-      "description": "<p>Atroz: +2 no dano</p>",
-      "disabled": true,
+      "name": "Atroz",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">A arma é um amontoado de pontas, ganchos e protuberâncias. É difícil empunhá-la sem se machucar, mas ela fornece +2 nas rolagens de dano. Pré-requisito: Cruel.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -149,7 +151,7 @@
           {
             "key": "dano",
             "type": "add",
-            "value": 2,
+            "value": 1,
             "phase": "initial",
             "priority": null
           }
@@ -171,27 +173,28 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "atrocious",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.OyFN0qEU2rNNknFc"
       },
       "_key": "!items.effects!oGjiuKkexGsuz6ZZ.xj5Kmu7d1blZUawL"
     },
     {
       "_id": "xfFfjMWetpRTQDpc",
       "type": "base",
-      "name": "Ódio",
+      "name": "Sanguinária",
       "img": "icons/weapons/axes/axe-battle-black.webp",
       "description": "<p>Sanguinária: alvo vivo fica sangrando (cumulativo)</p>",
       "disabled": true,
@@ -237,14 +240,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "bloodthirsty",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.ZREPdY1vs99w4sZ8",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -257,7 +262,7 @@
     {
       "_id": "KWZ7TVXHxsSftb8X",
       "type": "base",
-      "name": "Ódio",
+      "name": "Tumular",
       "img": "icons/weapons/axes/axe-battle-black.webp",
       "description": "<p>Tumular: +1d8 de trevas</p>",
       "disabled": true,
@@ -303,14 +308,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "sepulchral",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.489o5l2Fgn0GdsgR",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -389,7 +396,7 @@
     {
       "_id": "w4xq3MIoMYlg6ay2",
       "type": "base",
-      "name": "Ódio",
+      "name": "Profana",
       "img": "icons/weapons/axes/axe-battle-black.webp",
       "description": "<p>Profana: +2d8 contra devotos de deuses de energia positiva e criaturas bondosas</p>",
       "disabled": true,
@@ -435,14 +442,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "unholy",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.oG5R5vnn2tL5llef",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -451,6 +460,191 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!oGjiuKkexGsuz6ZZ.w4xq3MIoMYlg6ay2"
+    },
+    {
+      "_id": "8GayY2Ix1yUpj4RS",
+      "type": "base",
+      "name": "Cruel",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">Rebarbas, espinhos e até mesmo lâminas adicionais compõem uma arma cruel. Ela fornece +1 nas rolagens de dano.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.oGjiuKkexGsuz6ZZ",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "cruel",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.VpOgZTojJuRsJWzj"
+      },
+      "_key": "!items.effects!oGjiuKkexGsuz6ZZ.8GayY2Ix1yUpj4RS"
+    },
+    {
+      "_id": "owwjEakplFJLZx4F",
+      "type": "base",
+      "name": "Maciça",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">A arma é feita com material denso, fazendo com que seus golpes tenham impacto terrível. O multiplicador de crítico da arma aumenta em 1 ponto. Uma arma não pode ser maciça e precisa.</p><p><em>Já incluído nos números deste item: este efeito não soma nada.</em></p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.oGjiuKkexGsuz6ZZ",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "massive",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.APP7SGLU4dxHDNF1"
+      },
+      "_key": "!items.effects!oGjiuKkexGsuz6ZZ.owwjEakplFJLZx4F"
+    },
+    {
+      "_id": "WQgKp22jvpWQMpFa",
+      "type": "base",
+      "name": "Adamante",
+      "img": "icons/commodities/metal/ingot-stamped-spiral.webp",
+      "description": "<p style=\"text-align:justify\">Encontrado apenas em meteoritos (e por isso também chamado de “ferro-meteórico”), o adamante é um metal escuro, fosco e mais denso que o aço.</p><p style=\"text-align:justify\">Arma. Aumenta o dano em um passo.</p><p><em>Já incluído nos números deste item: este efeito não soma nada.</em></p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.oGjiuKkexGsuz6ZZ",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "adamant",
+        "upgrade": {
+          "type": "material",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.t6eDgWjvjsEG89NF"
+      },
+      "_key": "!items.effects!oGjiuKkexGsuz6ZZ.WQgKp22jvpWQMpFa"
     }
   ],
   "folder": "C3amYY0pidPSBoyD",

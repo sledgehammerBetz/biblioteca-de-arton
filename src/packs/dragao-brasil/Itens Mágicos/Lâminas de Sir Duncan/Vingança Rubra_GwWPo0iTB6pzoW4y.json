@@ -73,10 +73,10 @@
     {
       "_id": "DQheTvO2n3MTPbbo",
       "type": "base",
-      "name": "Vingança Rubra",
-      "img": "systems/tormenta20/icons/itens/equipamentos/espada-longa.webp",
-      "description": "<p>Cruel: +1 no dano</p>",
-      "disabled": true,
+      "name": "Cruel",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">Rebarbas, espinhos e até mesmo lâminas adicionais compõem uma arma cruel. Ela fornece +1 nas rolagens de dano.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -119,27 +119,28 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "cruel",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.VpOgZTojJuRsJWzj"
       },
       "_key": "!items.effects!GwWPo0iTB6pzoW4y.DQheTvO2n3MTPbbo"
     },
     {
       "_id": "gK4MyRqSF32OyiiE",
       "type": "base",
-      "name": "Vingança Rubra",
+      "name": "Matéria Vermelha",
       "img": "systems/tormenta20/icons/itens/equipamentos/espada-longa.webp",
       "description": "<p>Matéria vermelha: +1d6 de dano (você perde 1 PV por acerto; não afeta lefou e lefeu)</p>",
       "disabled": true,
@@ -185,14 +186,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "red-matter",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "material",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.K7clFz6iSSE084XY",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -205,7 +208,7 @@
     {
       "_id": "6sFNKM8AjYhNtJhW",
       "type": "base",
-      "name": "Vingança Rubra",
+      "name": "Excruciante",
       "img": "systems/tormenta20/icons/itens/equipamentos/espada-longa.webp",
       "description": "<p>Excruciante: alvo vivo fraco (se já fraco, debilitado)</p>",
       "disabled": true,
@@ -251,14 +254,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "excruciating",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.ZBbKw46JpWEHIy1G",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -331,6 +336,84 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!GwWPo0iTB6pzoW4y.Umq8QDPgQ8VEVlv8"
+    },
+    {
+      "_id": "KLC4VstFVlDgSmwW",
+      "type": "base",
+      "name": "Macabro",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">O item é pintado com sangue seco, esculpido na forma de uma caveira ou decorado com pedaços de orelhas, dedos e olhos. Essa aparência assustadora fornece +2 em Intimidação, mas impõe uma penalidade de –2 em Diplomacia.</p>",
+      "disabled": false,
+      "transfer": true,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.GwWPo0iTB6pzoW4y",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.inti.bonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.pericias.dipl.bonus",
+            "type": "add",
+            "value": -2,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "macabre",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon",
+            "armor",
+            "shield",
+            "esoteric",
+            "tool",
+            "clothing",
+            "accessory"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.RYURUDPY4hEcS8cT"
+      },
+      "_key": "!items.effects!GwWPo0iTB6pzoW4y.KLC4VstFVlDgSmwW"
     }
   ],
   "folder": "5vs7zPkEyHqR49ZY",
@@ -459,20 +542,19 @@
     "tags": [],
     "chatGif": "",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "",
-      "melhoria3": "",
-      "melhoria4": "",
-      "material": [],
-      "encanto1": "",
-      "encanto2": "",
-      "encanto3": "",
-      "materialEspecial1": "",
+      "material": [
+        "Compendium.world.item-upgrades.ActiveEffect.K7clFz6iSSE084XY"
+      ],
       "itemType": [
         "weapon"
       ],
-      "improvement": [],
-      "enchantment": [],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.VpOgZTojJuRsJWzj",
+        "Compendium.world.item-upgrades.ActiveEffect.RYURUDPY4hEcS8cT"
+      ],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.ZBbKw46JpWEHIy1G"
+      ],
       "curse": [],
       "innovation": []
     },

@@ -41,22 +41,19 @@
     },
     "alcance": "",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "specialmaterial",
-      "melhoria3": "",
-      "melhoria4": "",
-      "material": [],
-      "encanto1": "formidable",
-      "encanto2": "",
-      "encanto3": "",
-      "materialEspecial1": "adamant",
+      "material": [
+        "Compendium.world.item-upgrades.ActiveEffect.t6eDgWjvjsEG89NF"
+      ],
       "itemType": [
         "weapon"
       ],
       "improvement": [
-        "Compendium.world.item-upgrades.ActiveEffect.Q9yEGJsj8d4MjbTa"
+        "Compendium.world.item-upgrades.ActiveEffect.Q9yEGJsj8d4MjbTa",
+        "Compendium.world.item-upgrades.ActiveEffect.v4q3ecS1ReJEH51E"
       ],
-      "enchantment": [],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV"
+      ],
       "curse": [],
       "innovation": []
     },
@@ -202,10 +199,10 @@
     {
       "_id": "GVRs8AHQ7EqK09dz",
       "type": "base",
-      "name": "Martelo da terra",
-      "img": "icons/weapons/hammers/hammer-double-engraved-gold.webp",
-      "description": "<p>Formidável: +2 no ataque e no dano</p>",
-      "disabled": true,
+      "name": "Formidável",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes precisos. Ela fornece +2 em testes de ataque e rolagens de dano.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -255,20 +252,21 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "formidable",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV"
       },
       "_key": "!items.effects!XAFoNBwGJE6cqUvY.GVRs8AHQ7EqK09dz"
     },
@@ -344,6 +342,125 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!XAFoNBwGJE6cqUvY.Spzd5BURwfqPfN0G"
+    },
+    {
+      "_id": "TtTcdbRn0An7x6ap",
+      "type": "base",
+      "name": "Material Especial",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">A arma, armadura, escudo ou item esotérico é feito de, ou banhado com, um material especial. Cada material fornece um benefício, cumulativo com outros benefícios de melhorias, mas possui um preço adicional que deve ser pago além do preço da melhoria. Veja a seção a seguir para a descrição dos materiais especiais. Fabricar um item de material especial é uma melhoria porque materiais especiais exigem um trabalho mais complexo do que materiais comuns.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.XAFoNBwGJE6cqUvY",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": []
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "specialmaterial",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon",
+            "armor",
+            "shield",
+            "esoteric"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.v4q3ecS1ReJEH51E"
+      },
+      "_key": "!items.effects!XAFoNBwGJE6cqUvY.TtTcdbRn0An7x6ap"
+    },
+    {
+      "_id": "SazYTXklikQGoXFo",
+      "type": "base",
+      "name": "Adamante",
+      "img": "icons/commodities/metal/ingot-stamped-spiral.webp",
+      "description": "<p style=\"text-align:justify\">Encontrado apenas em meteoritos (e por isso também chamado de “ferro-meteórico”), o adamante é um metal escuro, fosco e mais denso que o aço.</p><p style=\"text-align:justify\">Arma. Aumenta o dano em um passo.</p><p><em>Já incluído nos números deste item: este efeito não soma nada.</em></p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.XAFoNBwGJE6cqUvY",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "adamant",
+        "upgrade": {
+          "type": "material",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.t6eDgWjvjsEG89NF"
+      },
+      "_key": "!items.effects!XAFoNBwGJE6cqUvY.SazYTXklikQGoXFo"
     }
   ],
   "sort": 0,

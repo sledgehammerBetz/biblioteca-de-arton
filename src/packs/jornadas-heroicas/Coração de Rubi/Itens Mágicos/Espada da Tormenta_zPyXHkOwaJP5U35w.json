@@ -7,10 +7,10 @@
     {
       "_id": "kmEAZVdLyLBVANDr",
       "type": "base",
-      "name": "Espada da Tormenta",
-      "img": "systems/tormenta20/icons/itens/equipamentos/espada-bastarda.webp",
-      "description": "<p>Formidável: +2 no ataque e no dano</p>",
-      "disabled": true,
+      "name": "Formidável",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p style=\"text-align:justify\">A arma é encantada para desferir golpes precisos. Ela fornece +2 em testes de ataque e rolagens de dano.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -60,27 +60,28 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "formidable",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV"
       },
       "_key": "!items.effects!zPyXHkOwaJP5U35w.kmEAZVdLyLBVANDr"
     },
     {
       "_id": "zWBqI2c1kkXaVtSI",
       "type": "base",
-      "name": "Espada da Tormenta",
+      "name": "Matéria Vermelha",
       "img": "systems/tormenta20/icons/itens/equipamentos/espada-bastarda.webp",
       "description": "<p>Matéria vermelha: +1d6 de dano (você perde 1 PV ao acertar)</p>",
       "disabled": true,
@@ -126,14 +127,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "red-matter",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "material",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.K7clFz6iSSE084XY",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -210,6 +213,199 @@
         "lastModifiedBy": null
       },
       "_key": "!items.effects!zPyXHkOwaJP5U35w.QYsAlqSzTEoCbjKk"
+    },
+    {
+      "_id": "ae2fCI53if5yj0GD",
+      "type": "base",
+      "name": "Cruel",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">Rebarbas, espinhos e até mesmo lâminas adicionais compõem uma arma cruel. Ela fornece +1 nas rolagens de dano.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.zPyXHkOwaJP5U35w",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "cruel",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.VpOgZTojJuRsJWzj"
+      },
+      "_key": "!items.effects!zPyXHkOwaJP5U35w.ae2fCI53if5yj0GD"
+    },
+    {
+      "_id": "Jqjp4Xi2y2WA7mxP",
+      "type": "base",
+      "name": "Atroz",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">A arma é um amontoado de pontas, ganchos e protuberâncias. É difícil empunhá-la sem se machucar, mas ela fornece +2 nas rolagens de dano. Pré-requisito: Cruel.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.zPyXHkOwaJP5U35w",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "dano",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "atrocious",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.OyFN0qEU2rNNknFc"
+      },
+      "_key": "!items.effects!zPyXHkOwaJP5U35w.Jqjp4Xi2y2WA7mxP"
+    },
+    {
+      "_id": "qvLOzvbpRTXZDz2w",
+      "type": "base",
+      "name": "Ameaçadora",
+      "img": "icons/commodities/treasure/token-engraved-purple-glowing.webp",
+      "description": "<p>A margem de ameaça da arma duplica. Por exemplo, uma espada longa ameaçadora tem margem de ameaça 17. Efeitos que duplicam a margem de ameaça são aplicados antes de quaisquer efeitos que a aumentem.</p><p><em>Já incluído nos números deste item: este efeito não soma nada.</em></p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.zPyXHkOwaJP5U35w",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "keen",
+        "upgrade": {
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.6hTWkrFyKhKcbZ9m"
+      },
+      "_key": "!items.effects!zPyXHkOwaJP5U35w.qvLOzvbpRTXZDz2w"
     }
   ],
   "folder": "qA6eW4kfB9dJLubG",
@@ -264,7 +460,7 @@
         "type": "dano",
         "parts": [
           [
-            "1d12+2",
+            "1d12",
             "corte",
             ""
           ],
@@ -322,20 +518,20 @@
     "tags": [],
     "chatGif": "",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "",
-      "melhoria3": "",
-      "melhoria4": "",
-      "material": [],
-      "encanto1": "",
-      "encanto2": "",
-      "encanto3": "",
-      "materialEspecial1": "",
+      "material": [
+        "Compendium.world.item-upgrades.ActiveEffect.K7clFz6iSSE084XY"
+      ],
       "itemType": [
         "weapon"
       ],
-      "improvement": [],
-      "enchantment": [],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.VpOgZTojJuRsJWzj",
+        "Compendium.world.item-upgrades.ActiveEffect.OyFN0qEU2rNNknFc"
+      ],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.GC1N8KuycOLZKJQV",
+        "Compendium.world.item-upgrades.ActiveEffect.6hTWkrFyKhKcbZ9m"
+      ],
       "curse": [],
       "innovation": []
     },
@@ -344,7 +540,7 @@
     "proficiencia": "exotica",
     "proposito": "corpo-a-corpo",
     "empunhadura": "uma",
-    "size": "normal"
+    "size": "aumentada"
   },
   "ownership": {
     "default": 0

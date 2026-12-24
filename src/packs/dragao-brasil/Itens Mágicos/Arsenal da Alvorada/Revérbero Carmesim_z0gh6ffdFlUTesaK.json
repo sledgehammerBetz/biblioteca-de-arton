@@ -73,10 +73,10 @@
     {
       "_id": "LdUDKtSEDR6MJ3cV",
       "type": "base",
-      "name": "Revérbero Carmesim",
-      "img": "icons/weapons/guns/gun-pistol-flintlock-metal.webp",
-      "description": "<p>Pungente: +2 no ataque</p>",
-      "disabled": true,
+      "name": "Pungente",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p>Temperada diversas vezes para adquirir o fio ou o equilíbrio perfeito, a arma fornece +2 nos testes de ataque. Pré-requisito: Certeira.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -97,7 +97,7 @@
           {
             "key": "ataque",
             "type": "add",
-            "value": 2,
+            "value": 1,
             "phase": "initial",
             "priority": null
           }
@@ -119,27 +119,28 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "pungent",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.41EpzQQRSPKKhcEj"
       },
       "_key": "!items.effects!z0gh6ffdFlUTesaK.LdUDKtSEDR6MJ3cV"
     },
     {
       "_id": "Ag0qhvnfgAjQMdmb",
       "type": "base",
-      "name": "Revérbero Carmesim",
+      "name": "Drenante",
       "img": "icons/weapons/guns/gun-pistol-flintlock-metal.webp",
       "description": "<p>Drenante: em acerto crítico, alvo vivo fraco e você ganha 2d10 PV temporários</p>",
       "disabled": true,
@@ -185,14 +186,16 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "draining",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "enchantment",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.eT7sW9XbdroUg44G",
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
@@ -205,10 +208,10 @@
     {
       "_id": "WvqquTyBLf14QzbF",
       "type": "base",
-      "name": "Revérbero Carmesim",
-      "img": "icons/weapons/guns/gun-pistol-flintlock-metal.webp",
-      "description": "<p>Adamante: dano +1 passo</p>",
-      "disabled": true,
+      "name": "Adamante",
+      "img": "icons/commodities/metal/ingot-stamped-spiral.webp",
+      "description": "<p style=\"text-align:justify\">Encontrado apenas em meteoritos (e por isso também chamado de “ferro-meteórico”), o adamante é um metal escuro, fosco e mais denso que o aço.</p><p style=\"text-align:justify\">Arma. Aumenta o dano em um passo.</p>",
+      "disabled": false,
       "transfer": false,
       "statuses": [],
       "start": null,
@@ -251,22 +254,90 @@
           "isAura": false,
           "range": 0
         },
-        "identifier": "",
+        "identifier": "adamant",
         "upgrade": {
-          "type": null,
-          "itemType": []
+          "type": "material",
+          "itemType": [
+            "weapon"
+          ]
         }
       },
       "_stats": {
-        "compendiumSource": null,
         "duplicateSource": null,
         "exportSource": null,
         "coreVersion": "14.369",
         "systemId": "tormenta20",
         "systemVersion": "1.6.7",
-        "lastModifiedBy": null
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.t6eDgWjvjsEG89NF"
       },
       "_key": "!items.effects!z0gh6ffdFlUTesaK.WvqquTyBLf14QzbF"
+    },
+    {
+      "_id": "wf0AXpbtzUtPaTbs",
+      "type": "base",
+      "name": "Certeira",
+      "img": "icons/commodities/treasure/plaque-stone-hammer.webp",
+      "description": "<p style=\"text-align:justify\">Fabricada para ser mais precisa e balanceada, a arma fornece +1 nos testes de ataque.</p>",
+      "disabled": false,
+      "transfer": false,
+      "statuses": [],
+      "start": null,
+      "showIcon": 1,
+      "origin": "Item.z0gh6ffdFlUTesaK",
+      "tint": "#ffffff",
+      "sort": 0,
+      "folder": null,
+      "flags": {},
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "system": {
+        "changes": [
+          {
+            "key": "ataque",
+            "type": "add",
+            "value": 1,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": true,
+          "aumenta": false,
+          "custo": null,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        },
+        "aura": {
+          "isAura": false,
+          "range": 0
+        },
+        "identifier": "accurate",
+        "upgrade": {
+          "type": "improvement",
+          "itemType": [
+            "weapon"
+          ]
+        }
+      },
+      "_stats": {
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.369",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "compendiumSource": "Compendium.world.item-upgrades.ActiveEffect.eVBLxzCuFJW3GTis"
+      },
+      "_key": "!items.effects!z0gh6ffdFlUTesaK.wf0AXpbtzUtPaTbs"
     }
   ],
   "folder": "ZNXjbgHtGozHEaoR",
@@ -382,20 +453,19 @@
     "tags": [],
     "chatGif": "",
     "upgrades": {
-      "melhoria1": "",
-      "melhoria2": "",
-      "melhoria3": "",
-      "melhoria4": "",
-      "material": [],
-      "encanto1": "",
-      "encanto2": "",
-      "encanto3": "",
-      "materialEspecial1": "",
+      "material": [
+        "Compendium.world.item-upgrades.ActiveEffect.t6eDgWjvjsEG89NF"
+      ],
       "itemType": [
         "weapon"
       ],
-      "improvement": [],
-      "enchantment": [],
+      "improvement": [
+        "Compendium.world.item-upgrades.ActiveEffect.eVBLxzCuFJW3GTis",
+        "Compendium.world.item-upgrades.ActiveEffect.41EpzQQRSPKKhcEj"
+      ],
+      "enchantment": [
+        "Compendium.world.item-upgrades.ActiveEffect.eT7sW9XbdroUg44G"
+      ],
       "curse": [],
       "innovation": []
     },
