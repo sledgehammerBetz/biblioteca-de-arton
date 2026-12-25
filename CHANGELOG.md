@@ -4,6 +4,10 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+Nada ainda.
+
+## 2.3.0: Revisão PDF por PDF, 349 itens novos e automação
+
 - **Ids de efeito corrigidos (24/12)**: 45 efeitos de itens criados em 23/12 tinham `_id` fora do padrão de 16 letras e números, que o Foundry pode recusar. Nada mais muda nesses itens.
 
 - **Marca de Arsenal (23/12)**: item novo no pack `revista-tormenta20`, pasta Bênçãos (Revista Tormenta20 #21, campanha Fulgor dos Deuses, pág. 24). Tem opções ao usar de +2 no ataque (primeiro turno do combate) e +2 em testes sociais com devotos ou simpatizantes de Arsenal, e as mesmas opções com +5 para a versão aprimorada da #25.
