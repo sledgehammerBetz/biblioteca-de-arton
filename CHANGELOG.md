@@ -4,7 +4,9 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
-Nada ainda.
+- **Construções de domínio**: os 13 bônus fixos (Adega, Antro de Jogatina, Botica, Cadafalso, Capela, Estrada, Obra de Arte, Palco, Quarto Luxuoso, Sala do Trono, Salão dos Mistérios, Torre de Vigia e Trupe de Malabaristas) agora vêm desligados, como os dos negócios. Com o T20 Toolkit, a janela Domínios já dá o bônus, e ele somava em dobro. Sem o Toolkit, ligue o efeito na ficha do regente. Itens que já estão nas fichas não mudam.
+
+- **Melhorias e encantos da Dragão Brasil e da Revista**: 13 itens ganharam no texto a linha que diz em que o item se aplica ("Melhoria para armas de fogo."), que o T20 Toolkit lê para os oferecer na aba de melhorias e na Forja: Cano Duplo, Cartucho de Papel, Engraxado, Estampada, Lâmina-Bruxa, Munição Expansiva, Tambor, Tesoura e as munições Agulha, Cauda-de-Andorinha, Crescente de Lena, Punhal e Rombuda. As cinco munições pedem a próxima versão do Toolkit.
 
 ## 2.3.0: Revisão PDF por PDF, 349 itens novos e automação
 
