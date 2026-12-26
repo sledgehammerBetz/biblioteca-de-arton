@@ -4,6 +4,10 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+Nada ainda.
+
+## 2.4.0: Compêndios por livro
+
 - **Compêndios reorganizados (26/12)**: de 14 para 12 compêndios, com os mesmos 4.939 itens e os mesmos ids.
   - **Distinções**: o compêndio `distincoes` deixou de existir. Cada distinção foi para o compêndio do seu livro, na pasta Distinções: `herois-de-arton` (36), `deuses-de-arton` (23), `dragao-brasil` (14), `revista-tormenta20` (Cavaleiro Cerúleo) e `aventuras` (Andarilho do Horizonte e Cavaleiro Libertador em A Libertação de Valkaria; Cavaleiro da Redenção em Fim dos Tempos).
   - **Aventuras**: `jornadas-heroicas` e `so-aventuras` viraram o compêndio `aventuras`, com uma pasta por aventura.
@@ -12,6 +16,10 @@ Da versão mais nova para a mais antiga.
   - **Links antigos**: o arquivo novo `scripts/redirecionamentos.js` leva os links de fichas, diários e macros para o endereço novo.
   - **Opções de distinção**: 83 itens (implantes, gambiarras, inovações, cabriolas, melhorias de ornitóptero, armadilhas etc.) agora são do tipo habilidade, para o Planejador do T20 Toolkit não os oferecer como poder.
   - **Correções**: fonte de Guardião da Realidade e Herói Henshin (12 poderes) é Deuses de Arton; a pasta Aeronauto Goblin agora se chama Aeronauta Goblin.
+
+- **Construções de domínio**: os 13 bônus fixos (Adega, Antro de Jogatina, Botica, Cadafalso, Capela, Estrada, Obra de Arte, Palco, Quarto Luxuoso, Sala do Trono, Salão dos Mistérios, Torre de Vigia e Trupe de Malabaristas) agora vêm desligados, como os dos negócios. Com o T20 Toolkit, a janela Domínios já dá o bônus, e ele somava em dobro. Sem o Toolkit, ligue o efeito na ficha do regente. Itens que já estão nas fichas não mudam.
+
+- **Melhorias e encantos da Dragão Brasil e da Revista**: 13 itens ganharam no texto a linha que diz em que o item se aplica ("Melhoria para armas de fogo."), que o T20 Toolkit lê para os oferecer na aba de melhorias e na Forja: Cano Duplo, Cartucho de Papel, Engraxado, Estampada, Lâmina-Bruxa, Munição Expansiva, Tambor, Tesoura e as munições Agulha, Cauda-de-Andorinha, Crescente de Lena, Punhal e Rombuda. As cinco munições pedem a próxima versão do Toolkit.
 
 ## 2.3.0: Revisão PDF por PDF, 349 itens novos e automação
 
