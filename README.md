@@ -10,22 +10,20 @@ Projeto pessoal e sem fins lucrativos. Começou como uma versão corrigida do [S
 
 | Compêndio | Pack | Itens |
 |---|---|---|
-| Livro Básico | `livro-basico` | 71 |
-| Ameaças de Arton | `ameacas-de-arton` | 401 |
-| Atlas de Arton | `atlas-de-arton` | 78 |
-| Bestiário de Arton | `bestiario-de-arton` | 81 |
-| Deuses de Arton | `deuses-de-arton` | 316 |
-| Heróis de Arton | `herois-de-arton` | 1281 |
-| Jornadas Heroicas | `jornadas-heroicas` | 57 |
-| Uma Visita a Vectora | `uma-visita-a-vectora` | 33 |
-| Só Aventuras | `so-aventuras` | 5 |
-| Revista Tormenta20 | `revista-tormenta20` | 35 |
+| Livro Básico | `livro-basico` | 101 |
+| Ameaças de Arton | `ameacas-de-arton` | 453 |
+| Atlas de Arton | `atlas-de-arton` | 89 |
+| Bestiário de Arton | `bestiario-de-arton` | 100 |
+| Deuses de Arton | `deuses-de-arton` | 601 |
+| Heróis de Arton | `herois-de-arton` | 1821 |
+| Uma Visita a Vectora | `uma-visita-a-vectora` | 60 |
 | Guia de Deuses Menores | `guia-de-deuses-menores` | 60 |
-| Guia de NPCs | `guia-de-npcs` | 29 |
-| Dragão Brasil | `dragao-brasil` | 913 |
-| Distinções | `distincoes` | 607 |
+| Guia de NPCs | `guia-de-npcs` | 33 |
+| Aventuras | `aventuras` | 421 |
+| Revista Tormenta20 | `revista-tormenta20` | 84 |
+| Dragão Brasil | `dragao-brasil` | 1116 |
 
-Os compêndios ficam nas pastas **Biblioteca de Arton** e **Distinções** da aba de compêndios. A organização interna (pastas, tipos e fontes) está descrita em [docs/estrutura.md](docs/estrutura.md).
+Os compêndios ficam na pasta **Biblioteca de Arton** da aba de compêndios, em três subpastas: **Livros**, **Suplementos e Aventuras** e **Revistas**. As distinções ficam no compêndio do livro delas, na pasta `Distinções`; cada aventura tem a sua pasta no compêndio Aventuras. A organização interna (pastas, tipos e fontes) está descrita em [docs/estrutura.md](docs/estrutura.md).
 
 ## O que tem
 
@@ -44,13 +42,13 @@ Os compêndios ficam nas pastas **Biblioteca de Arton** e **Distinções** da ab
 - Itens e magias da DB #183 a #222: armas específicas do Swordtember, armas de pólvora, melhorias de munição, itens amaldiçoados, itens dracônicos, Arsenal da Alvorada, as dez Lâminas de Sir Duncan e as magias de condições da #219;
 - Material de antes da revisão Jogo do Ano (DB #166 a #182), adaptado: Golpe Sujo, poderes e escolas de combate da Ode às Armas, mentores, Dividir Fardo, Cargas Elementais, instrumentos e Performances de bardo, Presa de Coral, Escudo de Azgher, Cozinhar Receita Mágica e os gênios parceiros de "Sim, Amo!" (#181);
 - Revista Tormenta20 (#01 a #29, pack próprio): raça Naidora, distinção Cavaleiro Cerúleo, Espada Enigma, Katar, melhorias Guarda e Tesoura, Quitina Razza e os poderes Método Zaratt e Enigma da Espada;
-- Livros de aventura (um pack para cada: Jornadas Heroicas, Uma Visita a Vectora, Só Aventuras): distinção Cavaleiro Libertador, origem Criação dos Deuses e os Escolhidos dos Deuses, versão final do Cavaleiro da Redenção (Fim dos Tempos), itens, catalisadores, melhorias e parceiros à venda em Vectora, itens mágicos de Coração de Rubi e Guerra Artoniana e o vitarium;
+- Livros de aventura (pack Aventuras, com uma pasta por aventura) e Uma Visita a Vectora (pack próprio): distinção Cavaleiro Libertador, origem Criação dos Deuses e os Escolhidos dos Deuses, versão final do Cavaleiro da Redenção (Fim dos Tempos), itens, catalisadores, melhorias e parceiros à venda em Vectora, itens mágicos de Coração de Rubi e Guerra Artoniana e o vitarium;
 - Bestiário de Arton (pack próprio): raças Elfo-do-Gelo, Lâmia, Manotauro, Salamandra e Vampiro, habilidades de lobisomem e Controlar Licantropia, parceiros (aspectos divinos, engenhômatos e outros), familiares vestígios e itens e materiais de monstros;
 - Lacunas dos livros oficiais: aparatos de engenhoca, veículos e mobílias de base do Heróis de Arton; origem Desertor da Supremacia, parceiro alikunhá e receitas do Atlas de Arton; Dádivas de Aharadak e parceiro Besta de Carga do Ameaças de Arton;
 - Deuses de Arton: Nova Classe (Frade); Heranças de Suraggel; Todos os itens litúrgicos, junto dos novos equipamentos religiosos; Novas magias divinas; Novos Poderes Concedidos;
 - Heróis de Arton: Nova Classe (Treinador); Todas as classes variantes; Novas raças; Novos itens; Novas magias arcanas; Novos poderes de Classe e Gerais; Complicações;
 - Guia de Deuses Menores: Novos poderes concedidos pelos deuses menores;
-- Distinções provenientes do Deuses e Heróis de Arton;
+- Distinções de Deuses de Arton e Heróis de Arton, na pasta `Distinções` de cada livro;
 
 Não traz as fichas de ameaças dos livros.
 
@@ -80,6 +78,7 @@ biblioteca-de-arton/
 ├── README.md, CHANGELOG.md, CREDITOS.md, LICENSE
 ├── .github/workflows/ check (confere a cada envio), release (gera a versão), espelho no GitLab
 ├── assets/            imagens usadas pelos itens
+├── scripts/           redirecionamento dos links antigos de compêndio
 ├── packs/             compêndios compilados (o que o Foundry lê; fora do git)
 ├── src/packs/<pack>/  um JSON por documento: a fonte de verdade
 ├── tools/             build, extract-all, check, listas, novo, compare, backup e zip (.mjs); regras.json

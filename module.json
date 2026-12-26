@@ -28,6 +28,9 @@
       }
     ]
   },
+  "esmodules": [
+    "scripts/redirecionamentos.js"
+  ],
   "flags": {
     "t20-toolkit": {
       "suplementos": true
@@ -38,28 +41,40 @@
       "name": "Biblioteca de Arton",
       "sorting": "m",
       "color": "#5c3d2b",
-      "packs": [
-        "livro-basico",
-        "ameacas-de-arton",
-        "atlas-de-arton",
-        "bestiario-de-arton",
-        "deuses-de-arton",
-        "herois-de-arton",
-        "jornadas-heroicas",
-        "uma-visita-a-vectora",
-        "so-aventuras",
-        "revista-tormenta20",
-        "guia-de-deuses-menores",
-        "guia-de-npcs",
-        "dragao-brasil"
-      ]
-    },
-    {
-      "name": "Distinções",
-      "sorting": "m",
-      "color": "#227d9b",
-      "packs": [
-        "distincoes"
+      "folders": [
+        {
+          "name": "Livros",
+          "sorting": "m",
+          "color": "#5c3d2b",
+          "packs": [
+            "livro-basico",
+            "ameacas-de-arton",
+            "atlas-de-arton",
+            "bestiario-de-arton",
+            "deuses-de-arton",
+            "herois-de-arton"
+          ]
+        },
+        {
+          "name": "Suplementos e Aventuras",
+          "sorting": "m",
+          "color": "#5c3d2b",
+          "packs": [
+            "uma-visita-a-vectora",
+            "guia-de-deuses-menores",
+            "guia-de-npcs",
+            "aventuras"
+          ]
+        },
+        {
+          "name": "Revistas",
+          "sorting": "m",
+          "color": "#5c3d2b",
+          "packs": [
+            "revista-tormenta20",
+            "dragao-brasil"
+          ]
+        }
       ]
     }
   ],
@@ -113,34 +128,10 @@
       "locked": true
     },
     {
-      "name": "jornadas-heroicas",
-      "label": "Jornadas Heroicas",
-      "type": "Item",
-      "path": "./packs/jornadas-heroicas",
-      "system": "tormenta20",
-      "locked": true
-    },
-    {
       "name": "uma-visita-a-vectora",
       "label": "Uma Visita a Vectora",
       "type": "Item",
       "path": "./packs/uma-visita-a-vectora",
-      "system": "tormenta20",
-      "locked": true
-    },
-    {
-      "name": "so-aventuras",
-      "label": "Só Aventuras",
-      "type": "Item",
-      "path": "./packs/so-aventuras",
-      "system": "tormenta20",
-      "locked": true
-    },
-    {
-      "name": "revista-tormenta20",
-      "label": "Revista Tormenta20",
-      "type": "Item",
-      "path": "./packs/revista-tormenta20",
       "system": "tormenta20",
       "locked": true
     },
@@ -161,18 +152,26 @@
       "locked": true
     },
     {
-      "name": "dragao-brasil",
-      "label": "Dragão Brasil",
+      "name": "aventuras",
+      "label": "Aventuras",
       "type": "Item",
-      "path": "./packs/dragao-brasil",
+      "path": "./packs/aventuras",
       "system": "tormenta20",
       "locked": true
     },
     {
-      "name": "distincoes",
-      "label": "Distinções",
+      "name": "revista-tormenta20",
+      "label": "Revista Tormenta20",
       "type": "Item",
-      "path": "./packs/distincoes",
+      "path": "./packs/revista-tormenta20",
+      "system": "tormenta20",
+      "locked": true
+    },
+    {
+      "name": "dragao-brasil",
+      "label": "Dragão Brasil",
+      "type": "Item",
+      "path": "./packs/dragao-brasil",
       "system": "tormenta20",
       "locked": true
     }

@@ -24,7 +24,8 @@ Gerado por \`npm run estrutura\` a partir de \`src/packs\` (versão VERSAO). Ent
   - \`Artefatos\` e \`Itens Litúrgicos\` no topo
   - \`Parceiros\`, \`Familiares\`, \`Montarias\` no topo
   - \`Armadilhas e Perigos\` › \`Armadilhas\` / \`Perigos\` / \`Perigos Complexos\`; \`Doenças\`; \`Condições\`
-- **Aventuras** (Jornadas Heroicas, Só Aventuras): uma pasta por aventura e, dentro dela, o mesmo padrão.
+- **Distinções** ficam no pack do livro delas: \`Distinções\` › \`<distinção>\`. As opções de um poder da distinção (implantes, gambiarras, inovações...) são \`poder/ability\`, para o T20 Toolkit não as oferecer como poder geral.
+- **Aventuras** (\`aventuras\`): uma pasta por aventura e, dentro dela, o mesmo padrão.
 - **Dragão Brasil**: organizado por tipo, como os livros; a edição fica no nome da subpasta (ex.: \`Raças › Hyrule (DB #190)\`) e na fonte do item. Exceções: \`Divinas Organizações (DB #228)\` fica junta, e o material de antes do Jogo do Ano fica em \`Pré-Jogo do Ano (DB #145–#182)\`, com uma subpasta por matéria.
 - **Tipos**: comida é consumível \`food\`; alquímicos \`alchemy\`; complicações \`poder/complicacao\`; poderes concedidos \`poder/concedido\` com subtipo = deus; distinções \`poder/distincao\` com subtipo = distinção.
 
@@ -33,7 +34,7 @@ Gerado por \`npm run estrutura\` a partir de \`src/packs\` (versão VERSAO). Ent
 Conferido no código do Toolkit 0.16.0-beta.2:
 
 - Reconhece o módulo pela flag \`"t20-toolkit": {"suplementos": true}\` no \`module.json\` (e pelo id \`biblioteca-de-arton\`).
-- **Nomes de pack**: \`herois-de-arton\`, \`ameacas-de-arton\`, \`deuses-de-arton\` e \`atlas-de-arton\` (tabelas de tesouro); qualquer pack com "distin" no nome (distinções).
+- **Nomes de pack**: \`herois-de-arton\`, \`ameacas-de-arton\`, \`deuses-de-arton\` e \`atlas-de-arton\` (tabelas de tesouro). Os poderes de distinção são achados pelo tipo \`poder/distincao\`, em qualquer pack.
 - **Item mágico na Loja**: o item conta como mágico se ele, ou uma pasta acima dele, tiver no nome "magic", "artefato", "avatar", "liturgic" ou "especific" (sem acento, minúsculo).
 - **Tabelas de tesouro**: ficam fora os itens com "mágic", "artefato", "litúrgic", "avatar", "aliment", "animais" ou "montaria" no caminho da pasta; armadura só entra com "armadura" ou "escudo" no caminho.
 - Mudar esses nomes exige mudar o Toolkit junto.

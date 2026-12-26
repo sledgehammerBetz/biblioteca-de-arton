@@ -3,7 +3,7 @@
 // ERROS (o check falha, o PR fica vermelho):
 //   JSON inválido, _id/_key, _id repetido (no pack ou entre packs), pasta inexistente,
 //   link @UUID quebrado para item do módulo ou do sistema, pack/pasta que o T20 Toolkit usa,
-//   item repetido sem nenhuma diferença (Regra 3).
+//   item repetido sem nenhuma diferença (Regra 3), link antigo redirecionado para item que não existe.
 // AVISOS (aparecem, mas não falham; com --estrito viram erro):
 //   nome repetido entre packs, fonte fora do padrão, tipo fora da pasta certa, subtipo vazio,
 //   PM no texto com custo 0, custo sem execução, custo sem PM no texto, links velhos (world.*, distincoes.*),
@@ -17,6 +17,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { ROOT, SRC, MODULE_ID, packNames, listJson, readModule } from "./lib.mjs";
+import { redirecionamentos } from "../scripts/redirecionamentos.js";
 import { lerLista, itensDoPack, SITUACOES } from "./listas-lib.mjs";
 
 const args = process.argv.slice(2);
@@ -79,9 +80,14 @@ function caminho(pack, folderId) {
 
 // ---------- T20 Toolkit (seção 2) ----------
 for (const p of regras.toolkit.packs) if (!all.includes(p)) erro("T20 Toolkit", `pack "${p}" sumiu do module.json (o Toolkit procura por ele)`);
-if (regras.toolkit.packComDistin && !all.some(p => p.includes("distin"))) erro("T20 Toolkit", `nenhum pack tem "distin" no nome`);
 const nomesDePasta = new Set(Object.values(pastas).flatMap(m => [...m.values()].map(p => p.name)));
 for (const n of regras.toolkit.pastas) if (!nomesDePasta.has(n)) erro("T20 Toolkit", `nenhuma pasta se chama "${n}"`);
+
+// ---------- links antigos (scripts/redirecionamentos.js) ----------
+for (const [de, para] of Object.entries(redirecionamentos())) {
+  const [, , pack, , id] = para.split(".");
+  if (!ids[pack] || (id && wanted.includes(pack) && !ids[pack].has(id))) erro("Redirecionamento quebrado", `${de} -> ${para}`);
+}
 
 // ---------- _id repetido entre packs ----------
 const donoDoId = new Map();

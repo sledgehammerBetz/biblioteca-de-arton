@@ -8,7 +8,7 @@ O Foundry preenche o resto com os valores padrão do sistema Tormenta20 1.5 quan
 |---|---|---|
 | `poder-geral`, `poder-classe`, `poder-racial`, `poder-origem` | poderes | `Poderes Gerais`, `Poderes de Classe › <classe>`, `Raças › Habilidades de Raça › <raça>`, `Origens` |
 | `poder-concedido` | poder concedido (`--subtipo <deus>`) | `Poderes Concedidos` |
-| `poder-distincao` | poder de distinção (`--subtipo <distinção>`) | pack `distincoes` |
+| `poder-distincao` | poder de distinção (`--subtipo <distinção>`) | pasta `Distinções › <distinção>` do pack do livro |
 | `poder-complicacao` | complicação | `Complicações` |
 | `poder-ability` | habilidade, doença, armadilha, perigo | conforme o livro |
 | `magia-arc`, `magia-div`, `magia-uni` | magias | `Magias › Arcanas / Divinas / Universais` |

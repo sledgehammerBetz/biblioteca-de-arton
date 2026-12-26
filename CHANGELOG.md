@@ -4,7 +4,14 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
-Nada ainda.
+- **Compêndios reorganizados (26/12)**: de 14 para 12 compêndios, com os mesmos 4.939 itens e os mesmos ids.
+  - **Distinções**: o compêndio `distincoes` deixou de existir. Cada distinção foi para o compêndio do seu livro, na pasta Distinções: `herois-de-arton` (36), `deuses-de-arton` (23), `dragao-brasil` (14), `revista-tormenta20` (Cavaleiro Cerúleo) e `aventuras` (Andarilho do Horizonte e Cavaleiro Libertador em A Libertação de Valkaria; Cavaleiro da Redenção em Fim dos Tempos).
+  - **Aventuras**: `jornadas-heroicas` e `so-aventuras` viraram o compêndio `aventuras`, com uma pasta por aventura.
+  - **Barra de compêndios**: dentro de Biblioteca de Arton, as subpastas Livros, Suplementos e Aventuras e Revistas.
+  - **Pastas no mesmo padrão**: Origens Regionais e Origens Mundanas viraram Origens; Itens Regionais virou Itens (com Itens de Origem e Alimentação); Encartes › Empório Purpúrea foi para Itens › Alquímicos; Chapéus foi para Itens › Vestuário; no `guia-de-npcs`, Poderes virou Poderes Gerais e Poderes de Classe › Arcanista; em `aventuras`, Perigos, Armaduras, Serviços e Poderes usam os nomes dos outros livros.
+  - **Links antigos**: o arquivo novo `scripts/redirecionamentos.js` leva os links de fichas, diários e macros para o endereço novo.
+  - **Opções de distinção**: 83 itens (implantes, gambiarras, inovações, cabriolas, melhorias de ornitóptero, armadilhas etc.) agora são do tipo habilidade, para o Planejador do T20 Toolkit não os oferecer como poder.
+  - **Correções**: fonte de Guardião da Realidade e Herói Henshin (12 poderes) é Deuses de Arton; a pasta Aeronauto Goblin agora se chama Aeronauta Goblin.
 
 ## 2.3.0: Revisão PDF por PDF, 349 itens novos e automação
 
