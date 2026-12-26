@@ -2,7 +2,7 @@
   "id": "biblioteca-de-arton",
   "title": "Biblioteca de Arton",
   "description": "Biblioteca de Arton: conteúdo dos livros de Tormenta20 (Heróis, Ameaças, Deuses, Atlas e Bestiário de Arton, guias, livros de aventura, Revista Tormenta20 e Dragão Brasil) para o sistema Tormenta20 no Foundry VTT. Projeto pessoal, sem fins lucrativos, derivado do Suplementos de Arton (mobguilherme).",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "authors": [
     {
       "name": "Betzfer"
@@ -10,7 +10,7 @@
   ],
   "url": "https://github.com/sledgehammerBetz/biblioteca-de-arton",
   "manifest": "https://github.com/sledgehammerBetz/biblioteca-de-arton/releases/latest/download/module.json",
-  "download": "https://github.com/sledgehammerBetz/biblioteca-de-arton/releases/download/v2.3.0/module.zip",
+  "download": "https://github.com/sledgehammerBetz/biblioteca-de-arton/releases/download/v2.4.0/module.zip",
   "bugs": "https://github.com/sledgehammerBetz/biblioteca-de-arton/issues",
   "compatibility": {
     "minimum": "13",
@@ -28,6 +28,9 @@
       }
     ]
   },
+  "esmodules": [
+    "scripts/redirecionamentos.js"
+  ],
   "flags": {
     "t20-toolkit": {
       "suplementos": true
@@ -38,28 +41,40 @@
       "name": "Biblioteca de Arton",
       "sorting": "m",
       "color": "#5c3d2b",
-      "packs": [
-        "livro-basico",
-        "ameacas-de-arton",
-        "atlas-de-arton",
-        "bestiario-de-arton",
-        "deuses-de-arton",
-        "herois-de-arton",
-        "jornadas-heroicas",
-        "uma-visita-a-vectora",
-        "so-aventuras",
-        "revista-tormenta20",
-        "guia-de-deuses-menores",
-        "guia-de-npcs",
-        "dragao-brasil"
-      ]
-    },
-    {
-      "name": "Distinções",
-      "sorting": "m",
-      "color": "#227d9b",
-      "packs": [
-        "distincoes"
+      "folders": [
+        {
+          "name": "Livros",
+          "sorting": "m",
+          "color": "#5c3d2b",
+          "packs": [
+            "livro-basico",
+            "ameacas-de-arton",
+            "atlas-de-arton",
+            "bestiario-de-arton",
+            "deuses-de-arton",
+            "herois-de-arton"
+          ]
+        },
+        {
+          "name": "Suplementos e Aventuras",
+          "sorting": "m",
+          "color": "#5c3d2b",
+          "packs": [
+            "uma-visita-a-vectora",
+            "guia-de-deuses-menores",
+            "guia-de-npcs",
+            "aventuras"
+          ]
+        },
+        {
+          "name": "Revistas",
+          "sorting": "m",
+          "color": "#5c3d2b",
+          "packs": [
+            "revista-tormenta20",
+            "dragao-brasil"
+          ]
+        }
       ]
     }
   ],
@@ -113,34 +128,10 @@
       "locked": true
     },
     {
-      "name": "jornadas-heroicas",
-      "label": "Jornadas Heroicas",
-      "type": "Item",
-      "path": "./packs/jornadas-heroicas",
-      "system": "tormenta20",
-      "locked": true
-    },
-    {
       "name": "uma-visita-a-vectora",
       "label": "Uma Visita a Vectora",
       "type": "Item",
       "path": "./packs/uma-visita-a-vectora",
-      "system": "tormenta20",
-      "locked": true
-    },
-    {
-      "name": "so-aventuras",
-      "label": "Só Aventuras",
-      "type": "Item",
-      "path": "./packs/so-aventuras",
-      "system": "tormenta20",
-      "locked": true
-    },
-    {
-      "name": "revista-tormenta20",
-      "label": "Revista Tormenta20",
-      "type": "Item",
-      "path": "./packs/revista-tormenta20",
       "system": "tormenta20",
       "locked": true
     },
@@ -161,18 +152,26 @@
       "locked": true
     },
     {
-      "name": "dragao-brasil",
-      "label": "Dragão Brasil",
+      "name": "aventuras",
+      "label": "Aventuras",
       "type": "Item",
-      "path": "./packs/dragao-brasil",
+      "path": "./packs/aventuras",
       "system": "tormenta20",
       "locked": true
     },
     {
-      "name": "distincoes",
-      "label": "Distinções",
+      "name": "revista-tormenta20",
+      "label": "Revista Tormenta20",
       "type": "Item",
-      "path": "./packs/distincoes",
+      "path": "./packs/revista-tormenta20",
+      "system": "tormenta20",
+      "locked": true
+    },
+    {
+      "name": "dragao-brasil",
+      "label": "Dragão Brasil",
+      "type": "Item",
+      "path": "./packs/dragao-brasil",
       "system": "tormenta20",
       "locked": true
     }
