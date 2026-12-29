@@ -253,7 +253,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Golem (1)
     - Variantes de Suraggel (22)
 
-## Heróis de Arton (`herois-de-arton`, 1821 itens)
+## Heróis de Arton (`herois-de-arton`, 1818 itens)
 
 - Artefatos (8)
 - Bases (72)
@@ -486,10 +486,10 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Galokk (3)
     - Meio-Elfo (3)
     - Sátiro (4)
-- Regras Opcionais (28)
-  - Idade (28)
+- Regras Opcionais (25)
+  - Idade (25)
     - Complicações de Idade (19)
-    - Faixas Etárias (9)
+    - Faixas Etárias (6)
 
 ## Uma Visita a Vectora (`uma-visita-a-vectora`, 60 itens)
 
