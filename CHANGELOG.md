@@ -8,6 +8,12 @@ Da versão mais nova para a mais antiga.
   - **Aumento de Atributo**: é do sistema, no compêndio Poderes. As seis cópias por atributo saem da janela do compêndio, mas continuam existindo, porque o Planejador do T20 Toolkit escolhe por elas. O código fica em `scripts/escolha-atributo.js`.
   - **Aspirante a herói** (`atlas-de-arton`, pasta Origens): os efeitos agora usam `system.atributos.X.value`, como os do sistema. Com `.bonus`, o +1 em Constituição não aumentava os PV. Itens que já estão nas fichas não mudam.
 
+- **Atributos permanentes agora contam nos PV e PM (29/12)**: 40 itens trocaram `system.atributos.X.bonus` por `system.atributos.X.value`. O sistema calcula PV e PM antes de somar o `.bonus`, então o atributo mudava e os PV e PM não. Itens que já estão nas fichas não mudam.
+  - **Raças e origens**: os oito chassis de Golem com atributo (Barro, Carne, Espelhos, Ferro, Gelo Eterno, Pedra, Sucata e Chassi Dourado), Herança de Al-Gazara, Bênção das Fadas e Cria da Favela.
+  - **Poderes**: Imperador, Rei, Rei Mercenário, Visconde, Ritual do Lich, Rainha Amazona, Saúde Perfeita, Habilidade de Herói, Grão-Mestre por Aclamação, Autoridade Eclesiástica (Marah), Linhagem Abençoada Superior, Aprimoramento Divino e Tatuagem do Ritual de Iskandor.
+  - **Itens**: Soro Supremo, Implante: Braço de Ogro e Medalhão dos Povos (o texto diz que a penalidade afeta PV e PM).
+  - **Perdas permanentes**: Gripe do Fluxo, Infecção Escarlate, Podridão da Múmia, Praga Coral, Moléstia Demoníaca, Varíola, Maldição: Conhecimento Proibido, Bênção de Megalokk e o –1 em Carisma dos cinco simbiontes do Devorador.
+
 ## 2.4.0: Compêndios por livro
 
 - **Compêndios reorganizados (26/12)**: de 14 para 12 compêndios, com os mesmos 4.939 itens e os mesmos ids.
