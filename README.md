@@ -78,7 +78,7 @@ biblioteca-de-arton/
 ├── README.md, CHANGELOG.md, CREDITOS.md, LICENSE
 ├── .github/workflows/ check (confere a cada envio), release (gera a versão), espelho no GitLab
 ├── assets/            imagens usadas pelos itens
-├── scripts/           redirecionamento dos links antigos de compêndio
+├── scripts/           redirecionamento dos links antigos de compêndio; escolha de atributo ao soltar o poder na ficha
 ├── packs/             compêndios compilados (o que o Foundry lê; fora do git)
 ├── src/packs/<pack>/  um JSON por documento: a fonte de verdade
 ├── tools/             build, extract-all, check, listas, novo, compare, backup e zip (.mjs); regras.json

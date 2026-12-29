@@ -12,6 +12,10 @@ Da versão mais nova para a mais antiga.
 
 - **PV e PM nas faixas etárias (29/12)**: Criança, Adolescente, Velho e Ancião mudavam o atributo sem mudar os PV e PM. Agora a Constituição conta nos PV e o atributo-chave conta nos PM (`system.atributos.X.bonus` virou `system.atributos.X.value`). Cópias que já estão em fichas não mudam: troque pelo item novo.
 
+- **Aumento de Atributo e Aspirante a herói automáticos (29/12)**: ao soltar um dos dois na ficha, uma janela pergunta o atributo e o item entra com o +1 já ligado e o atributo no nome, como "Aumento de Atributo (Força)". Fechar a janela não cria nada.
+  - **Aumento de Atributo**: é do sistema, no compêndio Poderes. As seis cópias por atributo saem da janela do compêndio, mas continuam existindo, porque o Planejador do T20 Toolkit escolhe por elas. O código fica em `scripts/escolha-atributo.js`.
+  - **Aspirante a herói** (`atlas-de-arton`, pasta Origens): os efeitos agora usam `system.atributos.X.value`, como os do sistema. Com `.bonus`, o +1 em Constituição não aumentava os PV. Itens que já estão nas fichas não mudam.
+
 ## 2.4.0: Compêndios por livro
 
 - **Compêndios reorganizados (26/12)**: de 14 para 12 compêndios, com os mesmos 4.939 itens e os mesmos ids.
