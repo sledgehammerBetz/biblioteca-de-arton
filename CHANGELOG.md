@@ -16,6 +16,16 @@ Da versão mais nova para a mais antiga.
   - **Aumento de Atributo**: é do sistema, no compêndio Poderes. As seis cópias por atributo saem da janela do compêndio, mas continuam existindo, porque o Planejador do T20 Toolkit escolhe por elas. O código fica em `scripts/escolha-atributo.js`.
   - **Aspirante a herói** (`atlas-de-arton`, pasta Origens): os efeitos agora usam `system.atributos.X.value`, como os do sistema. Com `.bonus`, o +1 em Constituição não aumentava os PV. Itens que já estão nas fichas não mudam.
 
+- **Mudanças de atributo agora contam nos PV e PM (29/12)**: 97 itens trocaram `system.atributos.X.bonus` por `system.atributos.X.value`. O sistema calcula PV e PM antes de somar o `.bonus`, então o atributo mudava e os PV e PM não. Itens que já estão nas fichas não mudam.
+  - **Raças e origens**: os oito chassis de Golem com atributo (Barro, Carne, Espelhos, Ferro, Gelo Eterno, Pedra, Sucata e Chassi Dourado), Herança de Al-Gazara, Bênção das Fadas e Cria da Favela.
+  - **Poderes**: Imperador, Rei, Rei Mercenário, Visconde, Ritual do Lich, Rainha Amazona, Saúde Perfeita, Habilidade de Herói, Grão-Mestre por Aclamação, Autoridade Eclesiástica (Marah), Linhagem Abençoada Superior, Aprimoramento Divino e Tatuagem do Ritual de Iskandor.
+  - **Itens**: Soro Supremo, Implante: Braço de Ogro e Medalhão dos Povos (o texto diz que a penalidade afeta PV e PM).
+  - **Perdas permanentes**: Gripe do Fluxo, Infecção Escarlate, Podridão da Múmia, Praga Coral, Moléstia Demoníaca, Varíola, Maldição: Conhecimento Proibido, Bênção de Megalokk e o –1 em Carisma dos cinco simbiontes do Devorador.
+  - **Itens vestidos ou empunhados**: os 14 cristais de invocação da DB #192, Coroa Imperial, Coroa de Allihanna, Gemas Eternas, A Joia da Alma, Botas de Alward, Medalha do Deicida, Glória de Mustaraf, Necroespada, Vingança Rubra, Cetro da Permuta Funesta, Botas Inquietas, Coroa de Flores, Ossos Dracônicos, Pira Póstera, Véu Diáfano, Braçadeiras da Força do Colosso (só o +4 fixo), Coroa da Majestade Distorcida, Couraça do Guardião Celeste, Braço das Uivantes e Mente do Devorador.
+  - **Outros ganhos e perdas duradouros**: 18 Atividades em Valkaria, Tratamento Monstruoso, Noite no Cemitério Errante, Tomo do Pesadelo, Fígado de Lagarto-Trovão, A Mesa dos Santos Solares e Maldição (Mil Verrugas).
+  - **Continuam com `.bonus`**: efeitos que duram até um dia ou que o texto diz não darem PV nem PM (magias, transformações, fúrias, comidas).
+  - **Regra**: Livro Básico JdA, pág. 17: se a Constituição muda, os PV mudam junto. As exceções vêm escritas no próprio efeito.
+
 ## 2.4.0: Compêndios por livro
 
 - **Compêndios reorganizados (26/12)**: de 14 para 12 compêndios, com os mesmos 4.939 itens e os mesmos ids.
