@@ -31,7 +31,7 @@ Conferido no código do Toolkit 0.16.0-beta.2:
 - **Tabelas de tesouro**: ficam fora os itens com "mágic", "artefato", "litúrgic", "avatar", "aliment", "animais" ou "montaria" no caminho da pasta; armadura só entra com "armadura" ou "escudo" no caminho.
 - Mudar esses nomes exige mudar o Toolkit junto.
 
-## Livro Básico (`livro-basico`, 101 itens)
+## Livro Básico (`livro-basico`, 103 itens)
 
 Só o que o sistema Tormenta20 1.5 não tem.
 
@@ -48,6 +48,8 @@ Só o que o sistema Tormenta20 1.5 não tem.
   - Armas Específicas (1)
     - Simples (1)
 - Origens (35)
+- Regras Opcionais (2)
+  - Idade (2)
 
 ## Ameaças de Arton (`ameacas-de-arton`, 453 itens)
 
@@ -253,7 +255,7 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Golem (1)
     - Variantes de Suraggel (22)
 
-## Heróis de Arton (`herois-de-arton`, 1821 itens)
+## Heróis de Arton (`herois-de-arton`, 1818 itens)
 
 - Artefatos (8)
 - Bases (72)
@@ -486,10 +488,10 @@ Só o que o sistema Tormenta20 1.5 não tem.
     - Galokk (3)
     - Meio-Elfo (3)
     - Sátiro (4)
-- Regras Opcionais (28)
-  - Idade (28)
+- Regras Opcionais (25)
+  - Idade (25)
     - Complicações de Idade (19)
-    - Faixas Etárias (9)
+    - Faixas Etárias (6)
 
 ## Uma Visita a Vectora (`uma-visita-a-vectora`, 60 itens)
 

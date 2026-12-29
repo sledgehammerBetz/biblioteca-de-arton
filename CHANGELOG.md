@@ -4,6 +4,14 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
+- **Faixas etárias em um item por idade (29/12)**: em `herois-de-arton` › Regras Opcionais › Idade › Faixas Etárias, os 9 itens viraram 6, com o nome da idade: Criança, Adolescente, Adulto, Maduro, Velho e Ancião.
+  - **Criança** reúne Sem Origem, Tamanho Menor e Protegido dos Deuses; **Adolescente** reúne Origem em Construção e Ímpeto Juvenil. Os efeitos foram reunidos, e o nome de cada habilidade do livro continua no texto.
+  - Saíram os itens separados Sem Origem, Tamanho Menor e Origem em Construção. As cópias que já estão em fichas não mudam.
+
+- **Envelhecimento do livro básico (29/12)**: 2 itens novos em `livro-basico` › Regras Opcionais › Idade: Maduro (45+ anos) e Velho (70+ anos), pág. 108, com os modificadores dos seis atributos sempre ligados. Velho já traz o total acumulado, por isso substitui Maduro. Heróis de Arton troca esta regra pela das faixas etárias: usar só uma das duas na ficha.
+
+- **PV e PM nas faixas etárias (29/12)**: Criança, Adolescente, Velho e Ancião mudavam o atributo sem mudar os PV e PM. Agora a Constituição conta nos PV e o atributo-chave conta nos PM (`system.atributos.X.bonus` virou `system.atributos.X.value`). Cópias que já estão em fichas não mudam: troque pelo item novo.
+
 - **Aumento de Atributo e Aspirante a herói automáticos (29/12)**: ao soltar um dos dois na ficha, uma janela pergunta o atributo e o item entra com o +1 já ligado e o atributo no nome, como "Aumento de Atributo (Força)". Fechar a janela não cria nada.
   - **Aumento de Atributo**: é do sistema, no compêndio Poderes. As seis cópias por atributo saem da janela do compêndio, mas continuam existindo, porque o Planejador do T20 Toolkit escolhe por elas. O código fica em `scripts/escolha-atributo.js`.
   - **Aspirante a herói** (`atlas-de-arton`, pasta Origens): os efeitos agora usam `system.atributos.X.value`, como os do sistema. Com `.bonus`, o +1 em Constituição não aumentava os PV. Itens que já estão nas fichas não mudam.

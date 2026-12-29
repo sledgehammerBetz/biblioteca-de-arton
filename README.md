@@ -10,12 +10,12 @@ Projeto pessoal e sem fins lucrativos. Começou como uma versão corrigida do [S
 
 | Compêndio | Pack | Itens |
 |---|---|---|
-| Livro Básico | `livro-basico` | 101 |
+| Livro Básico | `livro-basico` | 103 |
 | Ameaças de Arton | `ameacas-de-arton` | 453 |
 | Atlas de Arton | `atlas-de-arton` | 89 |
 | Bestiário de Arton | `bestiario-de-arton` | 100 |
 | Deuses de Arton | `deuses-de-arton` | 601 |
-| Heróis de Arton | `herois-de-arton` | 1821 |
+| Heróis de Arton | `herois-de-arton` | 1818 |
 | Uma Visita a Vectora | `uma-visita-a-vectora` | 60 |
 | Guia de Deuses Menores | `guia-de-deuses-menores` | 60 |
 | Guia de NPCs | `guia-de-npcs` | 33 |
@@ -27,7 +27,7 @@ Os compêndios ficam na pasta **Biblioteca de Arton** da aba de compêndios, em 
 
 ## O que tem
 
-- Livro Básico (pack próprio, só o que o sistema Tormenta20 1.5 não tem): Adaga da Tormenta, os 5 artefatos, cavalo de guerra e pôneis, as 35 origens como item, doenças, armadilhas e perigos complexos;
+- Livro Básico (pack próprio, só o que o sistema Tormenta20 1.5 não tem): Adaga da Tormenta, os 5 artefatos, cavalo de guerra e pôneis, as 35 origens como item, doenças, as regras de envelhecimento, armadilhas e perigos complexos;
 - Dragão Brasil #143 a #233 e Almanaque do Dobrador (revisão completa): O Arsenal, Os Perpétuos, Runas dos Nove Reinos, Cristais de Invocação, Cartas Clow, raças de God of War e Dragon Age, classe Dobrador, condições da #219, comidas de Dungeon Meshi, Dragões de Westeros e outros parceiros, e o material de antes do Jogo do Ano em pastas próprias;
 - Aventuras: itens, artefatos, parceiros e montarias que faltavam de Jornadas Heroicas, Revista Tormenta20, Só Aventuras e Torre dos Pesadelos, e os navios de Guerra Artoniana;
 - Ameaças de Arton: Familiares, Montarias e Parceiros, junto dos novos poderes de montaria; Raças Novas; Artefatos, Equipamentos e Itens; Novas Magias;
