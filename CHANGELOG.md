@@ -2,7 +2,7 @@
 
 Da versão mais nova para a mais antiga.
 
-## Não lançado
+## 2.5.0: Regras de idade e escolha de atributo
 
 - **Faixas etárias em um item por idade (29/12)**: em `herois-de-arton` › Regras Opcionais › Idade › Faixas Etárias, os 9 itens viraram 6, com o nome da idade: Criança, Adolescente, Adulto, Maduro, Velho e Ancião.
   - **Criança** reúne Sem Origem, Tamanho Menor e Protegido dos Deuses; **Adolescente** reúne Origem em Construção e Ímpeto Juvenil. Os efeitos foram reunidos, e o nome de cada habilidade do livro continua no texto.
