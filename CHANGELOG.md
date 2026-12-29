@@ -8,6 +8,8 @@ Da versão mais nova para a mais antiga.
   - **Criança** reúne Sem Origem, Tamanho Menor e Protegido dos Deuses; **Adolescente** reúne Origem em Construção e Ímpeto Juvenil. Os efeitos são os mesmos, e o nome de cada habilidade do livro continua no texto.
   - Saíram os itens separados Sem Origem, Tamanho Menor e Origem em Construção. As cópias que já estão em fichas não mudam.
 
+- **Envelhecimento do livro básico (29/12)**: 2 itens novos em `livro-basico` › Regras Opcionais › Idade: Maduro (45+ anos) e Velho (70+ anos), pág. 108, com os modificadores dos seis atributos sempre ligados. Velho já traz o total acumulado, por isso substitui Maduro. Heróis de Arton troca esta regra pela das faixas etárias: usar só uma das duas na ficha.
+
 ## 2.4.0: Compêndios por livro
 
 - **Compêndios reorganizados (26/12)**: de 14 para 12 compêndios, com os mesmos 4.939 itens e os mesmos ids.
