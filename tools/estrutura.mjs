@@ -37,6 +37,7 @@ Conferido no código do Toolkit 0.16.0-beta.2:
 - **Nomes de pack**: \`herois-de-arton\`, \`ameacas-de-arton\`, \`deuses-de-arton\` e \`atlas-de-arton\` (tabelas de tesouro). Os poderes de distinção são achados pelo tipo \`poder/distincao\`, em qualquer pack.
 - **Item mágico na Loja**: o item conta como mágico se ele, ou uma pasta acima dele, tiver no nome "magic", "artefato", "avatar", "liturgic" ou "especific" (sem acento, minúsculo).
 - **Tabelas de tesouro**: ficam fora os itens com "mágic", "artefato", "litúrgic", "avatar", "aliment", "animais" ou "montaria" no caminho da pasta; armadura só entra com "armadura" ou "escudo" no caminho.
+- **Bases, negócios e domínios** (a partir da próxima versão do Toolkit): as fichas mostram a descrição e a imagem do item com o mesmo nome e aceitam o item arrastado. O Toolkit acha cada um pelo tipo \`comodo\` ou \`mobilia\`, ou pelo fim do nome: "(construção)", "(ativo)", "(tipo de base)" e "(domínio)". Imagem repetida em mais de cinco opções do mesmo tipo conta como genérica e não aparece.
 - Mudar esses nomes exige mudar o Toolkit junto.
 `;
 

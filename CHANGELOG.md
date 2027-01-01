@@ -2,6 +2,18 @@
 
 Da versão mais nova para a mais antiga.
 
+## Não lançado
+
+- **Construções especiais das aventuras (01/01)**: 17 itens novos em `aventuras`.
+  - **Guerra Artoniana › Domínios**: o Baronato de Karst (pág. 123), com a ficha pronta do domínio, e as 11 estruturas únicas que o grupo ganha na campanha (pág. 123–126 e 210): Guilda dos Arqueiros, Restaurante Barril de Fogo, A Torre de Loras, Estábulo dos Cavalariços, Templo-Biblioteca de Tibar, Orquestra Vazia, Filial do Presunto, A Guarda de Karst, Capela da Guerra, Píer dos Piratas e Exclave Kovith.
+  - **A Libertação de Valkaria › Bases**: Torre dos Libertadores e seus três cômodos próprios, Cristal Dimensional, Runa de Levitação e Quarto Adicional (Dragão Brasil #211, pág. 69–74).
+  - **Fim dos Tempos › Bases**: Residência Paterfax (Arco 2, pág. 44).
+  - Os efeitos vêm desligados, como os das outras construções. Com o T20 Toolkit, as fichas de domínio e de base já aplicam as regras.
+
+- **Um ícone para cada opção (01/01)**: as 80 construções de domínio, os 41 cômodos, os 6 tipos de base, os 45 ativos de negócio e as 15 mobílias que usavam o mesmo ícone genérico agora têm um ícone que combina com o que são. O T20 Toolkit passa a mostrar essa imagem nas fichas. Itens que já estão nas fichas não mudam.
+
+- **Tipos de base (01/01)**: os cinco bônus fixos (Centro de Poder, Esconderijo, Fortificação, Móvel e Residência) agora vêm desligados, como os das construções. Com o T20 Toolkit, a ficha da base já dá o bônus, e ele somava em dobro. Sem o Toolkit, ligue o efeito na ficha de cada residente. Itens que já estão nas fichas não mudam.
+
 ## 2.5.0: Regras de idade e escolha de atributo
 
 - **Faixas etárias em um item por idade (29/12)**: em `herois-de-arton` › Regras Opcionais › Idade › Faixas Etárias, os 9 itens viraram 6, com o nome da idade: Criança, Adolescente, Adulto, Maduro, Velho e Ancião.
