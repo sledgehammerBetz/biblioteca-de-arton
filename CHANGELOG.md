@@ -4,13 +4,14 @@ Da versão mais nova para a mais antiga.
 
 ## Não lançado
 
-- **Correções da revisão geral (01/01)**: 104 itens corrigidos. Nenhum item mudou de nome, de pasta ou de compêndio.
+- **Correções da revisão geral (01/01)**: 108 itens corrigidos. Nenhum item mudou de nome, de pasta ou de compêndio.
   - **Deslocamento que ficava em 0 (18 itens)**: voo, natação, escalada ou escavação igual ao deslocamento agora aparece na ficha. São 7 poderes de Místico e Dobrador, Salto Oceânico, Em Chamas, Dádiva das Guildas, Necroespada, Âncora Naufragista, Carta Clow: Alada, Urodelo, Asas do Dragão, Passo Leve, Tratamento Monstruoso e Escolhido de Oceano.
   - **Botões que não apareciam no chat (28 itens, 45 efeitos)**: Poder do Vínculo, Futuro Melhor, Instante Estoico, Sorriso da Fortuna, Suflê Rubro, Buquê de Thantalla, Inspirar Bravura e outros. O botão "Terminar Cena" do mestre também apaga esses efeitos, mesmo os que duram um dia.
   - **Opções ligadas a um nome que não existe no sistema (27 itens, 58 opções)**: "Ataque Desarmado" virou "Ataque desarmado" (todo o Golpe Elemental do Dobrador dependia disso); o mesmo para espada curta, longa e bastarda, arco curto, Soco do Mestre, Seta Infalível, Lança Ígnea, Autoridade Feudal e Ofício: Cozinheiro.
   - **Coureiro e Defesa Ágil**: o efeito aumentava a penalidade de armadura em vez de reduzir. O sistema não deixa um efeito reduzir essa penalidade, então o nome do efeito avisa para reduzir na própria armadura.
   - **Outros**: Fúria Primitiva (PV temporários), Paradoxo do Gume (margem de ameaça em cliques), Memorizar Conhecimento (escola Adivinhação), Armadura Gélida e Perturbação Sombria (execução), Atrás das Linhas Inimigas e Forma Vegetal (imunidade a atordoado), Afinidade Dracônica (saiu a redução de veneno, que não existe no sistema) e Hálito Peçonhento (o dano de veneno agora é perda de vida).
   - **Textos (22 itens)**: erros de digitação e restos de diagramação.
+  - **Números conferidos com os livros (5 itens)**: Yidishan (sem o Con +1), Memorizar Conhecimento (3 PM), Narga (+1d8), Greng (texto do adepto) e Defensor Rochoso Desperto (+3 na Defesa).
 
 - **Construções especiais das aventuras (01/01)**: 17 itens novos em `aventuras`.
   - **Guerra Artoniana › Domínios**: o Baronato de Karst (pág. 123), com a ficha pronta do domínio, e as 11 estruturas únicas que o grupo ganha na campanha (pág. 123–126 e 210): Guilda dos Arqueiros, Restaurante Barril de Fogo, A Torre de Loras, Estábulo dos Cavalariços, Templo-Biblioteca de Tibar, Orquestra Vazia, Filial do Presunto, A Guarda de Karst, Capela da Guerra, Píer dos Piratas e Exclave Kovith.
